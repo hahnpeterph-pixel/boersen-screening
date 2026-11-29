@@ -1,6 +1,6 @@
 # Bilanz-Ampel (Dotcom-Warnzeichen)
 
-Stand: 2026-11-29 18:11 UTC · woechentlich · reine Info, veraendert kein Ranking.
+Stand: 2026-11-29 18:17 UTC · woechentlich · reine Info, veraendert kein Ranking.
 
 Kriterien: Schulden zu Umsatz · Investitionen > Cashflow · Lager & Forderungen gegen Umsatz · Zinslast.
 
@@ -16,17 +16,17 @@ Verteilung: rot 17 · gelb 27 · gruen 141 · grau 50
 | CHTR | Schulden 2,0x Umsatz; Gewinn deckt Zinsen nur 1,4x | 2026-09-30 |
 | CSCO | Lager +88 % bei Umsatz +24 % | 2026-10-31 |
 | DELL | Lager +195 % bei Umsatz +58 % | 2026-07-31 |
-| GILD | Gewinn deckt Zinsen nur -1,5x | 2026-09-30 |
-| INTC | Gewinn deckt Zinsen nur -7,8x | 2026-09-30 |
-| MRNA | Schulden 1,7x Umsatz; operativer Cashflow negativ; Gewinn deckt Zinsen nur -44,5x | 2026-09-30 |
+| GILD | operativer Verlust - Zinsen nicht gedeckt | 2026-09-30 |
+| INTC | operativer Verlust - Zinsen nicht gedeckt | 2026-09-30 |
+| MRNA | Schulden 1,7x Umsatz; operativer Cashflow negativ; operativer Verlust - Zinsen nicht gedeckt | 2026-09-30 |
 | MSTR | Schulden 13,7x Umsatz; operativer Cashflow negativ | 2026-09-30 |
-| NET | Schulden 1,7x Umsatz; Gewinn deckt Zinsen nur -17,8x | 2026-09-30 |
+| NET | Schulden 1,7x Umsatz; operativer Verlust - Zinsen nicht gedeckt | 2026-09-30 |
 | ORCL | Schulden 2,2x Umsatz; Investitionen 1,6x Cashflow | 2026-08-31 |
 | SNDK | Forderungen +452 % bei Umsatz +378 % | 2026-09-30 |
-| SNOW | Gewinn deckt Zinsen nur -128,3x | 2026-07-31 |
-| SPCX | Investitionen 3,5x Cashflow; Gewinn deckt Zinsen nur -0,2x | 2026-09-30 |
+| SNOW | operativer Verlust - Zinsen nicht gedeckt | 2026-07-31 |
+| SPCX | Investitionen 3,5x Cashflow; operativer Verlust - Zinsen nicht gedeckt | 2026-09-30 |
 | XEL | Investitionen 2,5x Cashflow; Gewinn deckt Zinsen nur 2,6x | 2026-09-30 |
-| ZS | Gewinn deckt Zinsen nur -9,8x | 2026-07-31 |
+| ZS | operativer Verlust - Zinsen nicht gedeckt | 2026-07-31 |
 
 ## Gelb (27)
 

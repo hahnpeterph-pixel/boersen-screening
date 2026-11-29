@@ -1024,6 +1024,24 @@ def main() -> None:
 
         zeilen.append(zeile)
 
+    # BILANZ-AMPEL (29.11.2026, Peter: Dotcom-Warnzeichen "Nur Warnampel"):
+    # reine Info aus docs/bilanzampel.csv (woechentlich, bilanzampel.py),
+    # veraendert keinen Filter und kein Ranking. Fehlt die Datei, laut
+    # melden und "keine Daten" eintragen - nie still leer lassen.
+    ampel_pfad = os.path.join(DOCS, "bilanzampel.csv")
+    if os.path.exists(ampel_pfad):
+        ampel = (pd.read_csv(ampel_pfad, dtype=str).fillna("")
+                 .set_index("ticker")[["bilanz_ampel", "bilanz_grund", "bilanz_stand"]]
+                 .to_dict("index"))
+    else:
+        ampel = {}
+        print("WARNUNG: docs/bilanzampel.csv fehlt - Bilanz-Ampel heute ohne Daten.")
+    for z in zeilen:
+        a_ = ampel.get(z["ticker"])
+        z["bilanz_ampel"] = a_["bilanz_ampel"] if a_ else "keine Daten"
+        z["bilanz_grund"] = a_["bilanz_grund"] if a_ else ""
+        z["bilanz_stand"] = a_["bilanz_stand"] if a_ else ""
+
     # EU vor USA: Ticker mit .DE-Endung zuerst, dann Rest alphabetisch.
     zeilen.sort(key=lambda z: (0 if str(z["ticker"]).endswith(".DE") else 1, z["ticker"]))
 

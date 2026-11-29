@@ -1,0 +1,63 @@
+name: Bilanz-Ampel
+
+# 29.11.2026 (Peter: Dotcom-Warnzeichen als Warnampel, woechentlich): Quartalsbilanzen von Yahoo ->
+# docs/bilanzampel.csv / .md. Reine Info, beruehrt kein Ranking. heute.py liest die CSV und traegt
+# bilanz_ampel / bilanz_grund / bilanz_stand je Kandidat in docs/heute.csv ein.
+# Laeuft in der Kette "Anstoss Wochenendkette" (vor dem abschliessenden Screening),
+# bei Aenderung an bilanzampel.py und von Hand.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "bilanzampel.py"
+      - ".github/workflows/bilanzampel.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: repo-schreiben
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  ampel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Abhaengigkeiten installieren
+        run: pip install -r requirements.txt
+
+      # continue-on-error: auch bei einem Fehler speichern, damit docs/bilanzampel_log.txt lesbar ist.
+      - name: Bilanzen abrufen und bewerten
+        run: python bilanzampel.py
+        continue-on-error: true
+
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "screening-bot"
+          git config user.email "actions@github.com"
+          git add docs/bilanzampel.csv docs/bilanzampel.md docs/bilanzampel_log.txt 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "Nichts geaendert."
+            exit 0
+          fi
+          git commit -m "Bilanz-Ampel $(date -u +%Y-%m-%d\ %H:%M)"
+          for versuch in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push origin main; then
+              echo "Gespeichert im Versuch $versuch."
+              exit 0
+            fi
+            echo "Versuch $versuch fehlgeschlagen, neuer Anlauf in 10 Sekunden ..."
+            sleep 10
+          done
+          echo "Push nach drei Versuchen fehlgeschlagen."
+          exit 1

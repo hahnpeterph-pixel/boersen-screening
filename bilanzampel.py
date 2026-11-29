@@ -1,4 +1,4 @@
-"""bilanzampel.py V1.0 (29.11.2026, Peter: Dotcom-Warnzeichen "als feste Kriterien" ins Screening; gewaehlt:
+"""bilanzampel.py V1.1 (29.11.2026; V1.1: Klartext bei operativem Verlust, Peter: Dotcom-Warnzeichen "als feste Kriterien" ins Screening; gewaehlt:
 "Nur Warnampel", "Woechentlich", alle vier Kriterien).
 
 Zweck: Warnt vor dem Risiko eines ploetzlichen Kurseinbruchs (KO-Gefahr bei Zahlen oder Finanzierungs-News),
@@ -181,7 +181,8 @@ def bewerte(daten: dict, sektor: str) -> dict:
             a = "rot" if deckung < ZINS_ROT else "gelb" if deckung < ZINS_GELB else "gruen"
             erg["k_zinslast"] = a
             if a != "gruen":
-                gruende.append(f"Gewinn deckt Zinsen nur {deckung:.1f}x".replace(".", ","))
+                gruende.append("operativer Verlust - Zinsen nicht gedeckt" if deckung < 0
+                               else f"Gewinn deckt Zinsen nur {deckung:.1f}x".replace(".", ","))
 
     kriterien = [v for k, v in erg.items() if k.startswith("k_")]
     if sektor in OHNE_ZINS_UND_LAGER:

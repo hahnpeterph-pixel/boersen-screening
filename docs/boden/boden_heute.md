@@ -1,52 +1,70 @@
-# Boden-Screening 2026-11-27 (Stand 2026-11-28 08:02 UTC)
+# Boden-Screening 2026-11-30 (Stand 2026-12-01 05:34 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
-## Kandidaten (8)
+## Kandidaten (16)
 
 | Wert | Tief | RSI | Anker | KO-Marke | Analysten |
 |---|---|---|---|---|---|
-| ASML | 3 | 41 | 3.25 | 904.29 | 93 % |
-| BBVA | 3 | 46 | 3.75 | 19.13 | 33 % |
-| HSBC | 2 | 43 | 3.50 | 11.09 | 67 % |
-| ING | 2 | 40 | 2.75 | 24.48 | 33 % |
-| PM | 3 | 41 | 2.50 | 169.61 | 75 % |
-| RIO | 2 | 39 | 2.75 | 50.66 | 60 % |
-| ROST | 3 | 47 | 2.50 | 188.33 | 80 % |
-| XOM | 2 | 40 | 3.50 | 144.40 | 60 % |
+| C | 2 | 45 | 3.00 | 100.34 | 67 % |
+| MRK | 2 | 49 | 2.00 | 123.04 | 78 % |
+| VLO | 3 | 40 | 1.50 | 294.20 | 43 % |
+| AMAT | 3 | 42 | 4.00 | 181.52 | 89 % |
+| ASML | 3 | 43 | 3.25 | 906.48 | 93 % |
+| BA | 2 | 49 | 2.75 | 142.06 | 93 % |
+| BNS | 2 | 34 | - | - | 38 % |
+| CNQ | 2 | 44 | 2.75 | 39.97 | 43 % |
+| GS | 3 | 42 | 2.25 | 705.90 | 36 % |
+| LRCX | 5 | 41 | 2.75 | 125.16 | 100 % |
+| MS | 2 | 41 | 2.25 | 149.63 | 40 % |
+| PFE | 2 | 48 | 1.50 | 26.44 | 33 % |
+| PLD | 2 | 47 | 3.00 | 115.48 | 86 % |
+| PSX | 3 | 43 | 2.75 | 208.51 | 54 % |
+| RIO | 2 | 44 | 2.75 | 50.60 | 60 % |
+| UBS | 2 | 46 | 3.00 | 34.01 | 33 % |
 
-## Weitere Pruefttage (29)
+## Weitere Pruefttage (41)
 
 | Wert | Punkte | Grund |
 |---|---|---|
-| BABA | 2 | Tief 1 |
-| CEG | 1 | 1 P |
-| COST | 1 | 1 P, RSI >= 50 |
-| GILD | 1 | 1 P, Tief 1, RSI >= 50 |
-| MO | 1 | 1 P, RSI >= 50 |
-| MRNA | 1 | 1 P, Tief 1, RSI >= 50 |
-| MUFG | 1 | 1 P, Tief 1 |
-| REGN | 1 | 1 P, Tief 1, RSI >= 50 |
-| SKHY | 1 | 1 P |
-| TMUS | 1 | 1 P, Tief 1, RSI >= 50 |
-| TSM | 1 | 1 P, Daten unvollstaendig (2026-10-23) |
-| UBS | 1 | 1 P |
-| VZ | 1 | 1 P, Tief 1, RSI >= 50 |
-| AZN | 0 | 0 P, RSI >= 50, Umkehr a |
-| BTI | 0 | 0 P, RSI >= 50, Umkehr a |
-| CL | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| JNJ | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| KO | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| ACN | 3 | Tief 1, RSI >= 50 |
+| GOOG | 3 | RSI >= 50 |
+| GOOGL | 3 | RSI >= 50 |
+| AMT | 2 | Tief 1, RSI >= 50 |
+| FANG | 2 | Tief 1 |
+| FAST | 2 | Tief 1 |
+| ISRG | 2 | Tief 1 |
+| NVDA | 2 | Tief 1 |
+| ABBV | 1 | 1 P, Tief 1, RSI >= 50 |
+| APH | 1 | 1 P, RSI >= 50 |
+| BMY | 1 | 1 P, RSI >= 50 |
+| BP | 1 | 1 P |
+| CM | 1 | 1 P, Umkehr a |
+| CVX | 1 | 1 P |
+| ENB | 1 | 1 P, RSI >= 50 |
+| EQIX | 1 | 1 P |
+| EQNR | 1 | 1 P |
+| HDB | 1 | 1 P, Tief 1, RSI >= 50 |
+| IBN | 1 | 1 P, Tief 1, RSI >= 50 |
+| MDB | 1 | 1 P |
+| MSTR | 1 | 1 P, Umkehr a |
+| NFLX | 1 | 1 P |
+| ODFL | 1 | 1 P, RSI >= 50 |
+| PCAR | 1 | 1 P, RSI >= 50 |
+| PH | 1 | 1 P, RSI >= 50 |
+| RTX | 1 | 1 P, Tief 1, RSI >= 50 |
+| SMFG | 1 | 1 P, Tief 1 |
+| TM | 1 | 1 P, RSI >= 50 |
+| TMO | 1 | 1 P, Tief 1 |
+| TRV | 1 | 1 P, Tief 1, RSI >= 50 |
+| TTE | 1 | 1 P |
+| BKNG | 0 | 0 P, Umkehr a |
+| CHTR | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| CTSH | 0 | 0 P, RSI >= 50, Umkehr a |
+| DASH | 0 | 0 P, Tief 1, Umkehr a |
 | MCK | 0 | 0 P, RSI >= 50, Umkehr a |
-| NEE | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| NVS | 0 | 0 P, Tief 1, Umkehr a |
-| PG | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| PGR | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| ROP | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| SNY | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| SONY | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| UL | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| SHOP | 0 | 0 P, Umkehr a |
+| SPOT | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| T | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| UNP | 0 | 0 P, RSI >= 50, Umkehr a |
 | VRSK | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| VRTX | 0 | 0 P, Tief 1, Umkehr a |
-
-Nicht aktuell (kein Kurs vom 2026-11-27): SNDK

@@ -14,9 +14,9 @@
    "CPRT",
    "CCEP",
    "ISRG",
+   "BTI",
    "ABT",
-   "FAST",
-   "AEP"
+   "FAST"
   ],
   "momentum": [
    "ADP",
@@ -43,8 +43,8 @@
    "WDC",
    "VLO",
    "ABNB",
-   "TTE",
    "PSX",
+   "TTE",
    "RIO",
    "SCCO",
    "APP",
@@ -55,8 +55,18 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "BTI",
+     "rank": 13
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "AEP",
+     "old_rank": 15
+    }
+   ],
    "moves": []
   },
   "momentum": {

@@ -1,4 +1,5 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
+BABA,HKEX,2026-12-01,,2026-12-01: Wochentief 85.40 liegt UNTER allen bekannten Tagestiefs (85.70) - der fehlende Tag hatte ein tieferes Tief
 BHP,ASX,2026-12-01,,2026-12-01: Wochentief 55.35 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 MFG,TSE,2026-12-01,,2026-12-01: Wochentief 7803.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 MUFG,TSE,2026-12-01,,2026-12-01: Wochentief 3214.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)

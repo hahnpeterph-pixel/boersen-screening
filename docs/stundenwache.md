@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-11-30 · 233 Werte mit Stundendaten · erstellt 2026-12-01 08:55 UTC
+Stand: 2026-11-30 · 233 Werte mit Stundendaten · erstellt 2026-12-01 10:52 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 22 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 1, 5, 6, 7). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 20 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 3, 5, 6, 7). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -13,9 +13,13 @@ Lesart der Urteile:
 - **angetestet** - nur mit dem Docht beruehrt, kein Schluss dahinter
 - **unklar** - Stunden- und Tagesreihe passen nicht zusammen, siehe unten
 
-## Tief gebrochen (0)
+## Tief gebrochen (1)
 
-Keine.
+Schluss unter dem juengsten Swing-Tief. Die Sequenz ist gerissen.
+
+| Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
+|---|---|---|---|---|
+| GSK | 18.91 | 18.905 | -0.013 | 1 |
 
 ## Tief zurueckerobert (0)
 
@@ -36,19 +40,20 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | DXCM | 81.47 | 82.52 | 0.388 | 0 |
 | MCK | 1066.27 | 1075.98 | 0.429 | 0 |
 
-## Swing-Hoch ueberwunden (51)
+## Swing-Hoch ueberwunden (52)
 
 | Wert | Hoch | Schluss | Abstand (ATR) | Stunden darueber |
 |---|---|---|---|---|
 | TM | 3115.0 | 3446.0 | 4.267 | 7 |
 | DIS | 120.44 | 128.59 | 2.501 | 7 |
+| HDB | 821.0 | 868.05 | 2.284 | 7 |
 | AXON | 320.17 | 366.35 | 2.186 | 7 |
-| SHEL | 35.88 | 37.095 | 2.035 | 1 |
+| SHEL | 35.88 | 37.165 | 2.138 | 3 |
 | PANW | 367.24 | 403.755 | 1.632 | 7 |
-| RIO | 58.06 | 60.21 | 1.305 | 1 |
 | NET | 304.0 | 331.55 | 1.254 | 7 |
 | LOW | 228.7 | 236.63 | 1.253 | 7 |
-| SAN | 10.612 | 10.97 | 1.196 | 1 |
+| SAN | 10.612 | 10.942 | 1.103 | 3 |
+| RIO | 58.06 | 59.84 | 1.081 | 3 |
 | MFG | 7784.0 | 8127.0 | 1.073 | 7 |
 | TSLA | 393.83 | 413.465 | 1.001 | 7 |
 | MUFG | 3178.0 | 3279.0 | 0.999 | 7 |
@@ -64,7 +69,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | APP | 390.56 | 408.78 | 0.768 | 7 |
 | HD | 349.73 | 355.97 | 0.734 | 7 |
 | NEM | 102.07 | 105.54 | 0.69 | 7 |
-| UBS | 38.17 | 38.75 | 0.657 | 1 |
+| UBS | 38.17 | 38.75 | 0.657 | 3 |
 | SKHY | 1212000.0 | 1270000.0 | 0.632 | 6 |
 | TSM | 2230.0 | 2290.0 | 0.589 | 5 |
 | MDB | 317.0 | 328.28 | 0.581 | 7 |
@@ -72,7 +77,6 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | FANG | 180.12 | 182.83 | 0.539 | 7 |
 | C | 115.37 | 117.055 | 0.524 | 7 |
 | WDC | 308.28 | 321.93 | 0.512 | 7 |
-| UL | 49.355 | 49.76 | 0.444 | 1 |
 | CAT | 560.0 | 572.1 | 0.437 | 7 |
 | CVX | 210.13 | 212.02 | 0.426 | 7 |
 | BKR | 47.18 | 47.87 | 0.414 | 7 |
@@ -86,6 +90,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | CSCO | 97.24 | 98.06 | 0.208 | 7 |
 | COP | 137.73 | 138.47 | 0.203 | 7 |
 | STX | 554.4 | 563.54 | 0.188 | 7 |
+| UL | 49.355 | 49.49 | 0.146 | 3 |
 | UPS | 113.24 | 113.55 | 0.123 | 3 |
 | BLK | 1159.87 | 1163.03 | 0.101 | 7 |
 | MO | 76.23 | 76.39 | 0.096 | 3 |

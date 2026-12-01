@@ -1,70 +1,17 @@
-# Boden-Screening 2026-11-30 (Stand 2026-12-01 05:34 UTC)
+# Boden-Screening 2026-12-01 (Stand 2026-12-01 08:56 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
-## Kandidaten (16)
+## Kandidaten (0)
 
-| Wert | Tief | RSI | Anker | KO-Marke | Analysten |
-|---|---|---|---|---|---|
-| C | 2 | 45 | 3.00 | 100.34 | 67 % |
-| MRK | 2 | 49 | 2.00 | 123.04 | 78 % |
-| VLO | 3 | 40 | 1.50 | 294.20 | 43 % |
-| AMAT | 3 | 42 | 4.00 | 181.52 | 89 % |
-| ASML | 3 | 43 | 3.25 | 906.48 | 93 % |
-| BA | 2 | 49 | 2.75 | 142.06 | 93 % |
-| BNS | 2 | 34 | - | - | 38 % |
-| CNQ | 2 | 44 | 2.75 | 39.97 | 43 % |
-| GS | 3 | 42 | 2.25 | 705.90 | 36 % |
-| LRCX | 5 | 41 | 2.75 | 125.16 | 100 % |
-| MS | 2 | 41 | 2.25 | 149.63 | 40 % |
-| PFE | 2 | 48 | 1.50 | 26.44 | 33 % |
-| PLD | 2 | 47 | 3.00 | 115.48 | 86 % |
-| PSX | 3 | 43 | 2.75 | 208.51 | 54 % |
-| RIO | 2 | 44 | 2.75 | 50.60 | 60 % |
-| UBS | 2 | 46 | 3.00 | 34.01 | 33 % |
+_Keine._
 
-## Weitere Pruefttage (41)
+## Weitere Pruefttage (3)
 
 | Wert | Punkte | Grund |
 |---|---|---|
-| ACN | 3 | Tief 1, RSI >= 50 |
-| GOOG | 3 | RSI >= 50 |
-| GOOGL | 3 | RSI >= 50 |
-| AMT | 2 | Tief 1, RSI >= 50 |
-| FANG | 2 | Tief 1 |
-| FAST | 2 | Tief 1 |
-| ISRG | 2 | Tief 1 |
-| NVDA | 2 | Tief 1 |
-| ABBV | 1 | 1 P, Tief 1, RSI >= 50 |
-| APH | 1 | 1 P, RSI >= 50 |
-| BMY | 1 | 1 P, RSI >= 50 |
-| BP | 1 | 1 P |
-| CM | 1 | 1 P, Umkehr a |
-| CVX | 1 | 1 P |
-| ENB | 1 | 1 P, RSI >= 50 |
-| EQIX | 1 | 1 P |
-| EQNR | 1 | 1 P |
-| HDB | 1 | 1 P, Tief 1, RSI >= 50 |
-| IBN | 1 | 1 P, Tief 1, RSI >= 50 |
-| MDB | 1 | 1 P |
-| MSTR | 1 | 1 P, Umkehr a |
-| NFLX | 1 | 1 P |
-| ODFL | 1 | 1 P, RSI >= 50 |
-| PCAR | 1 | 1 P, RSI >= 50 |
-| PH | 1 | 1 P, RSI >= 50 |
-| RTX | 1 | 1 P, Tief 1, RSI >= 50 |
-| SMFG | 1 | 1 P, Tief 1 |
+| MUFG | 1 | 1 P, Tief 1 |
+| SMFG | 1 | 1 P, Tief 1, RSI >= 50 |
 | TM | 1 | 1 P, RSI >= 50 |
-| TMO | 1 | 1 P, Tief 1 |
-| TRV | 1 | 1 P, Tief 1, RSI >= 50 |
-| TTE | 1 | 1 P |
-| BKNG | 0 | 0 P, Umkehr a |
-| CHTR | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| CTSH | 0 | 0 P, RSI >= 50, Umkehr a |
-| DASH | 0 | 0 P, Tief 1, Umkehr a |
-| MCK | 0 | 0 P, RSI >= 50, Umkehr a |
-| SHOP | 0 | 0 P, Umkehr a |
-| SPOT | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| T | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| UNP | 0 | 0 P, RSI >= 50, Umkehr a |
-| VRSK | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+
+Nicht aktuell (kein Kurs vom 2026-12-01): AAPL, ABBV, ABNB, ABT, ACN, ADBE, ADI, ADP, ADSK, AEP, AMAT, AMD, AMGN, AMT, AMZN, ANET, APH, APP, ARM, ASML, AVGO, AXON, AXP, AZN, BA, BABA, BAC, BBVA, BIIB, BKNG, BKR, BLK, BMO, BMY, BNS, BNY, BP, BRK-B, BTI, C, CAT, CB, CCEP, CDNS, CDW, CEG, CHTR, CL, CM, CMCSA, CNQ, COF, COP, COST, CPRT, CRM, CRWD, CSCO, CSGP, CSX, CTAS, CTSH, CVS, CVX, DASH, DDOG, DE, DELL, DHR, DIS, DUK, DXCM, EMR, ENB, EQIX, EQNR, ETN, EXC, FANG, FAST, FDX, FTNT, GD, GE, GEHC, GEV, GFS, GILD, GLW, GM, GOOG, GOOGL, GS, GSK, HD, HDB, HON, HSBC, IBM, IBN, IDXX, ILMN, ING, INTC, INTU, ISRG, JNJ, JPM, KDP, KHC, KLAC, KO, LIN, LLY, LMT, LOW, LRCX, LULU, MA, MAR, MCD, MCHP, MCK, MDB, MDLZ, MDT, MELI, META, MMM, MNST, MO, MPC, MRK, MRNA, MRVL, MS, MSFT, MSTR, MU, NEE, NEM, NET, NFLX, NKE, NOW, NVDA, NVO, NVS, NXPI, ODFL, ON, ORCL, ORLY, PANW, PAYX, PBR, PCAR, PDD, PEP, PFE, PG, PGR, PH, PLD, PLTR, PM, PSX, PYPL, QCOM, REGN, RIO, ROP, ROST, RTX, RY, SAN, SBUX, SCCO, SCHW, SHEL, SHOP, SHW, SNDK, SNOW, SNPS, SNY, SO, SPG, SPGI, SPOT, STX, SYK, T, TD, TEAM, TJX, TMO, TMUS, TRV, TSLA, TTD, TTE, TTWO, TXN, UBER, UBS, UL, UNH, UNP, UPS, USB, V, VLO, VRSK, VRTX, VZ, WDAY, WDC, WELL, WFC, WMT, XEL, XOM, ZS

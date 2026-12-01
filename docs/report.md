@@ -1,31 +1,14 @@
 # Boersen-Screening - 2026-12-01
 
-_Stand: Schlusskurse vom 2026-12-01, aber 221 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-01T05:30:59+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-01, aber 203 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-01T08:53:37+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 221 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-01.
+> **Standwarnung: 203 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-01.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
 > | Wert | letzte Kerze |
 > |---|---|
 > | SNDK | 2026-11-19 |
-> | ASML | 2026-11-27 |
-> | AZN | 2026-11-27 |
-> | BBVA | 2026-11-27 |
-> | BP | 2026-11-27 |
-> | BTI | 2026-11-27 |
-> | EQNR | 2026-11-27 |
-> | GSK | 2026-11-27 |
-> | HSBC | 2026-11-27 |
-> | ING | 2026-11-27 |
-> | NVO | 2026-11-27 |
-> | PBR | 2026-11-27 |
-> | RIO | 2026-11-27 |
-> | SAN | 2026-11-27 |
-> | SHEL | 2026-11-27 |
-> | SNY | 2026-11-27 |
-> | TTE | 2026-11-27 |
-> | UL | 2026-11-27 |
 > | AAPL | 2026-11-30 |
 > | ABBV | 2026-11-30 |
 > | ABNB | 2026-11-30 |
@@ -160,7 +143,6 @@ _Stand: Schlusskurse vom 2026-12-01, aber 221 Werte haengen zurueck - siehe Stan
 > | NKE | 2026-11-30 |
 > | NOW | 2026-11-30 |
 > | NVDA | 2026-11-30 |
-> | NVS | 2026-11-30 |
 > | NXPI | 2026-11-30 |
 > | ODFL | 2026-11-30 |
 > | ON | 2026-11-30 |
@@ -168,6 +150,7 @@ _Stand: Schlusskurse vom 2026-12-01, aber 221 Werte haengen zurueck - siehe Stan
 > | ORLY | 2026-11-30 |
 > | PANW | 2026-11-30 |
 > | PAYX | 2026-11-30 |
+> | PBR | 2026-11-30 |
 > | PCAR | 2026-11-30 |
 > | PDD | 2026-11-30 |
 > | PEP | 2026-11-30 |
@@ -211,7 +194,6 @@ _Stand: Schlusskurse vom 2026-12-01, aber 221 Werte haengen zurueck - siehe Stan
 > | TTWO | 2026-11-30 |
 > | TXN | 2026-11-30 |
 > | UBER | 2026-11-30 |
-> | UBS | 2026-11-30 |
 > | UNH | 2026-11-30 |
 > | UNP | 2026-11-30 |
 > | UPS | 2026-11-30 |
@@ -246,10 +228,10 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | MU | US5951121038 | Micron Technology, Inc. | NASDAQ | 690.46 | -43% | 100% (13 Banken, ≤120T) | 1520.00 (120% ueber Kurs) | 44 | 44 | 61 | keine in 30T |
-| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1294000.00 | -55% | 100% (8 Banken, ≤120T) | 2426251.39 (88% ueber Kurs) | 55 | 46 | 70 | keine in 30T |
+| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1260000.00 | -56% | 100% (8 Banken, ≤120T) | 2426251.39 (93% ueber Kurs) | 53 | 45 | 65 | keine in 30T |
 | 3 | LRCX | - | Lam Research Corporation | NASDAQ | 198.08 | -54% | 100% (7 Banken, ≤120T) | 350.00 (77% ueber Kurs) | 41 | 39 | 54 | 2026-11-09 B. Riley Securities: Rating bestaetigt: Buy |
 | 4 | DDOG | US23804L1035 | Datadog, Inc. | NASDAQ | 170.86 | -42% | 100% (20 Banken, ≤120T) | 275.00 (61% ueber Kurs) | 38 | 42 | 62 | 2026-11-05 Citigroup: Rating bestaetigt: Buy |
-| 5 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2290.00 | -11% | 100% (5 Banken, ≤120T) | 3494.54 (53% ueber Kurs) | 53 | 51 | 62 | 2026-11-04 Bernstein: Rating bestaetigt: Outperform |
+| 5 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2280.00 | -12% | 100% (5 Banken, ≤120T) | 3494.54 (53% ueber Kurs) | 52 | 50 | 64 | 2026-11-04 Bernstein: Rating bestaetigt: Outperform |
 | 6 | ARM | US0420682058 | Arm Holdings plc | NASDAQ | 171.32 | -61% | 100% (7 Banken, ≤120T) | 260.00 (52% ueber Kurs) | 42 | 40 | 56 | 2026-11-06 UBS: Rating bestaetigt: Buy |
 | 7 | ETN | - | Eaton Corporation, PLC | Watchlist | 330.46 | -28% | 100% (7 Banken, ≤120T) | 480.00 (45% ueber Kurs) | 43 | 38 | 58 | 2026-11-10 Evercore ISI Group: Rating bestaetigt: Outperform |
 | 8 | CEG | - | Constellation Energy Corporatio | NASDAQ | 239.70 | -40% | 100% (7 Banken, ≤120T) | 346.00 (44% ueber Kurs) | 41 | 44 | 46 | keine in 30T |

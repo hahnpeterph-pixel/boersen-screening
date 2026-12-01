@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-01 05:31 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0933._
+_Erstellt 2026-12-01 08:53 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0933._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -66,11 +66,11 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | CB (CB) | 377.24 | - | - | ja | 59.47 |
 | PGR (PGR) | 231.66 | - | - | ja | 51.33 |
 | TJX (TJX) | 138.75 | - | - | ja | 49.0 |
-| HSBC (HSBC) | 12.566 | - | ja | ja | 40.99 |
+| HSBC (HSBC) | 12.594 | - | ja | ja | 41.38 |
 | RY (RY) | 187.8 | - | - | ja | 36.33 |
 | NVS (NVS) | 125.74 | - | - | ja | 39.9 |
 | TD (TD) | 115.76 | - | ja | ja | 39.05 |
-| UL (UL) | 49.7 | - | - | ja | 53.14 |
+| UL (UL) | 49.765 | - | - | ja | 53.57 |
 | BNS (BNS) | 84.55 | - | ja | ja | 34.11 |
 | CCEP (CCEP) | 116.49 | - | - | ja | 54.26 |
 | CVX (CVX) | 211.99 | - | ja | ja | 46.72 |

@@ -1,14 +1,14 @@
 # Indizes
 
-Stand Abruf: 01.12.2026 10:53 UTC
+Stand Abruf: 02.12.2026 07:01 UTC
 
-**Marktlage S&P 500:** VIX 22,0 normal · Fear & Greed 29 Angst – Risiko für einen Rückgang um 4 % in den nächsten 2 Wochen: **normal (13 von 100, sonst 11)**
+**Marktlage S&P 500:** VIX 19,3 normal · Fear & Greed 35 Angst – Risiko für einen Rückgang um 4 % in den nächsten 2 Wochen: **normal (13 von 100, sonst 11)**
 
 **Marktlage-Alarm:** S&P 500 über 40 Tage im untersten Fünftel: früher 22 % Einbrüche ≥ 10 % (Schnitt 12 %); VIX über 40 Tage im obersten Fünftel: früher 16 % Einbrüche ≥ 10 % (Schnitt 12 %)
 
-(intern, nur für die Alarme: 40 T: S&P -4,9 % (1/5) · VIX +6,7 (5/5) · F&G -9,4 (2/5); Fünftel 1 = stärkster Rückgang, 5 = stärkster Anstieg seit 2011)
+(intern, nur für die Alarme: 40 T: S&P -4,8 % (1/5) · VIX +3,7 (5/5) · F&G -8,2 (3/5); Fünftel 1 = stärkster Rückgang, 5 = stärkster Anstieg seit 2011)
 
-**Indizes:** S&P 500 7.345 (+6,3 % 5T, -6,1 % vom Jahreshoch) · Nasdaq 100 27.065 (+8,1 % 5T, -13,3 % vom Jahreshoch) · Dow Jones 50.824 (+5,6 % 5T, -6,5 % vom Jahreshoch) · DAX 25.563 (+2,2 % 5T, -4,5 % vom Jahreshoch)
+**Indizes:** S&P 500 7.404 (+2,3 % 5T, -5,3 % vom Jahreshoch) · Nasdaq 100 27.524 (+2,9 % 5T, -11,9 % vom Jahreshoch) · Dow Jones 50.935 (+2,7 % 5T, -6,3 % vom Jahreshoch) · DAX 25.559 (+2,2 % 5T, -4,5 % vom Jahreshoch)
 
 ## Index-Abhaengigkeit je Wert (docs/index_beta.csv)
 

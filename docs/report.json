@@ -1,82 +1,275 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "ranks": {
   "turnaround": [
-   "HON",
-   "IBM",
-   "SYK",
-   "EXC",
-   "ACN",
+   "CTSH",
+   "SPGI",
    "ADSK",
-   "TSLA",
    "MCD",
-   "ORLY",
-   "CPRT",
-   "CCEP",
-   "ISRG",
-   "BTI",
+   "SNPS",
+   "PEP",
+   "LLY",
+   "MO",
+   "MCK",
    "ABT",
-   "FAST"
+   "HON",
+   "FAST",
+   "TM",
+   "CL",
+   "TSLA"
   ],
   "momentum": [
-   "ADP",
-   "V",
-   "WELL",
+   "PANW",
+   "LLY",
    "NET",
-   "TRV",
-   "CCEP",
-   "MA",
-   "BIIB",
-   "MCK",
-   "AAPL",
-   "SPG",
-   "CTAS",
+   "CDW",
    "REGN",
+   "MAR",
+   "FAST",
    "MMM",
-   "MAR"
+   "PG",
+   "CB",
+   "MCK",
+   "MA",
+   "ABNB",
+   "TRV",
+   "EMR"
   ],
   "value": [
    "TSM",
    "META",
+   "MSFT",
    "MU",
    "NEM",
-   "WDC",
    "VLO",
-   "ABNB",
-   "PSX",
    "TTE",
    "RIO",
+   "ABNB",
+   "CVX",
    "SCCO",
-   "APP",
    "REGN",
    "BLK",
-   "V"
+   "APP",
+   "PH"
   ]
  },
  "changes": {
   "turnaround": {
    "entries": [
     {
-     "ticker": "BTI",
+     "ticker": "CTSH",
+     "rank": 1
+    },
+    {
+     "ticker": "SPGI",
+     "rank": 2
+    },
+    {
+     "ticker": "SNPS",
+     "rank": 5
+    },
+    {
+     "ticker": "PEP",
+     "rank": 6
+    },
+    {
+     "ticker": "LLY",
+     "rank": 7
+    },
+    {
+     "ticker": "MO",
+     "rank": 8
+    },
+    {
+     "ticker": "MCK",
+     "rank": 9
+    },
+    {
+     "ticker": "TM",
      "rank": 13
+    },
+    {
+     "ticker": "CL",
+     "rank": 14
     }
    ],
    "exits": [
     {
-     "ticker": "AEP",
+     "ticker": "IBM",
+     "old_rank": 2
+    },
+    {
+     "ticker": "SYK",
+     "old_rank": 3
+    },
+    {
+     "ticker": "EXC",
+     "old_rank": 4
+    },
+    {
+     "ticker": "ACN",
+     "old_rank": 5
+    },
+    {
+     "ticker": "ORLY",
+     "old_rank": 9
+    },
+    {
+     "ticker": "CPRT",
+     "old_rank": 10
+    },
+    {
+     "ticker": "CCEP",
+     "old_rank": 11
+    },
+    {
+     "ticker": "ISRG",
+     "old_rank": 12
+    },
+    {
+     "ticker": "BTI",
+     "old_rank": 13
+    }
+   ],
+   "moves": [
+    {
+     "ticker": "HON",
+     "rank": 11,
+     "delta": -10
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 15,
+     "delta": -8
+    }
+   ]
+  },
+  "momentum": {
+   "entries": [
+    {
+     "ticker": "PANW",
+     "rank": 1
+    },
+    {
+     "ticker": "LLY",
+     "rank": 2
+    },
+    {
+     "ticker": "CDW",
+     "rank": 4
+    },
+    {
+     "ticker": "FAST",
+     "rank": 7
+    },
+    {
+     "ticker": "PG",
+     "rank": 9
+    },
+    {
+     "ticker": "CB",
+     "rank": 10
+    },
+    {
+     "ticker": "ABNB",
+     "rank": 13
+    },
+    {
+     "ticker": "EMR",
+     "rank": 15
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "ADP",
+     "old_rank": 1
+    },
+    {
+     "ticker": "V",
+     "old_rank": 2
+    },
+    {
+     "ticker": "WELL",
+     "old_rank": 3
+    },
+    {
+     "ticker": "CCEP",
+     "old_rank": 6
+    },
+    {
+     "ticker": "BIIB",
+     "old_rank": 8
+    },
+    {
+     "ticker": "AAPL",
+     "old_rank": 10
+    },
+    {
+     "ticker": "SPG",
+     "old_rank": 11
+    },
+    {
+     "ticker": "CTAS",
+     "old_rank": 12
+    }
+   ],
+   "moves": [
+    {
+     "ticker": "REGN",
+     "rank": 5,
+     "delta": 8
+    },
+    {
+     "ticker": "MAR",
+     "rank": 6,
+     "delta": 9
+    },
+    {
+     "ticker": "MMM",
+     "rank": 8,
+     "delta": 6
+    },
+    {
+     "ticker": "MA",
+     "rank": 12,
+     "delta": -5
+    },
+    {
+     "ticker": "TRV",
+     "rank": 14,
+     "delta": -9
+    }
+   ]
+  },
+  "value": {
+   "entries": [
+    {
+     "ticker": "MSFT",
+     "rank": 3
+    },
+    {
+     "ticker": "CVX",
+     "rank": 10
+    },
+    {
+     "ticker": "PH",
+     "rank": 15
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "WDC",
+     "old_rank": 5
+    },
+    {
+     "ticker": "PSX",
+     "old_rank": 8
+    },
+    {
+     "ticker": "V",
      "old_rank": 15
     }
    ],
-   "moves": []
-  },
-  "momentum": {
-   "entries": [],
-   "exits": [],
-   "moves": []
-  },
-  "value": {
-   "entries": [],
-   "exits": [],
    "moves": []
   },
   "analyst_flips": []

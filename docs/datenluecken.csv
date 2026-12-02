@@ -1,12 +1,22 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
-BABA,HKEX,2026-12-01,,2026-12-01: Wochentief 85.40 liegt UNTER allen bekannten Tagestiefs (85.70) - der fehlende Tag hatte ein tieferes Tief
-BHP,ASX,2026-12-01,,2026-12-01: Wochentief 55.35 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-MFG,TSE,2026-12-01,,2026-12-01: Wochentief 7803.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-MUFG,TSE,2026-12-01,,2026-12-01: Wochentief 3214.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-SKHY,KRX,2026-12-01,,2026-12-01: Wochentief 1153000.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-SMFG,TSE,2026-12-01,,2026-12-01: Wochentief 3076.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-SNDK,USA,2026-11-27,2026-11-20:archiv 2026-11-23:archiv 2026-11-24:archiv 2026-11-25:archiv 2026-11-30:archiv,2026-11-27: Wochenkerze nicht verfuegbar
-SONY,TSE,2026-12-01,,2026-12-01: Wochentief 4286.00 liegt UNTER allen bekannten Tagestiefs (4440.00) - der fehlende Tag hatte ein tieferes Tief
-TM,TSE,2026-12-01,,2026-12-01: Wochentief 3365.00 liegt UNTER allen bekannten Tagestiefs (3399.00) - der fehlende Tag hatte ein tieferes Tief
-TSM,TWSE,2026-10-23 2026-12-01,,2026-10-23: Wochentief 2385.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle); 2026-12-01: Wochentief 2205.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+ASML,Euronext,,2026-12-01:stunden,
+AZN,LSE,,2026-12-01:stunden,
+BBVA,BME,,2026-12-01:stunden,
+BHP,ASX,2026-12-02,,2026-12-02: Wochentief 55.35 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+BP,LSE,,2026-12-01:stunden,
+BTI,LSE,,2026-12-01:stunden,
+EQNR,OSL,,2026-12-01:stunden,
+GSK,LSE,,2026-12-01:stunden,
+HSBC,LSE,,2026-12-01:stunden,
+ING,Euronext,,2026-12-01:stunden,
+NVO,CPH,,2026-12-01:stunden,
+PBR,B3,,2026-12-01:stunden,
+RIO,LSE,,2026-12-01:stunden,
+SAN,BME,,2026-12-01:stunden,
+SHEL,LSE,,2026-12-01:stunden,
+SNDK,USA,2026-11-27,2026-11-20:archiv 2026-11-23:archiv 2026-11-24:archiv 2026-11-25:archiv 2026-11-30:archiv 2026-12-01:stunden,2026-11-27: Wochenkerze nicht verfuegbar
+SNY,Euronext,,2026-12-01:stunden,
+TSM,TWSE,2026-10-23 2026-12-02,,2026-10-23: Wochentief 2385.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle); 2026-12-02: Wochentief 2205.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TTE,Euronext,,2026-12-01:stunden,
+UL,LSE,,2026-12-01:stunden,
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

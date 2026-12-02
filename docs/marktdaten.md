@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-02 06:59 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0883._
+_Erstellt 2026-12-02 15:32 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0883._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -12,7 +12,7 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 |---|---|---|---|---|---|
 | ADBE (ADBE) | 223.14 | - | - | ja | 39.14 |
 | ADP (ADP) | 312.42 | - | - | ja | 59.37 |
-| ASML (ASML) | 1210.4 | - | - | ja | 42.19 |
+| ASML (ASML) | 1216.2 | - | - | ja | 42.6 |
 | AXP (AXP) | 314.51 | - | ja | ja | 48.62 |
 | BIIB (BIIB) | 255.59 | - | - | ja | 53.62 |
 | CPRT (CPRT) | 30.23 | - | - | ja | 43.89 |
@@ -62,10 +62,10 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | RY (RY) | 185.36 | - | - | ja | 33.45 |
 | TD (TD) | 115.23 | - | - | ja | 37.89 |
 | SONY (SONY) | 4329.0 | - | - | ja | 55.46 |
-| UL (UL) | 49.68 | - | - | ja | 52.97 |
 | BMO (BMO) | 156.36 | - | - | ja | 33.16 |
 | BNS (BNS) | 84.21 | - | ja | ja | 33.32 |
 | CM (CM) | 103.24 | - | ja | ja | 31.05 |
+| GSK (GSK) | 19.195 | - | - | ja | 55.44 |
 | AXON (AXON) | 351.44 | - | - | ja | 49.59 |
 | Gold (GC=F) | 3627.7 | - | - | ja | 37.12 |
 | Zucker (SB=F) | 18.3 | - | - | ja | 48.2 |

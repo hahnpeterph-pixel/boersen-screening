@@ -1,26 +1,92 @@
-# Boden-Screening 2026-12-02 (Stand 2026-12-02 17:29 UTC)
+# Boden-Screening 2026-12-02 (Stand 2026-12-03 04:48 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
-## Kandidaten (1)
+## Kandidaten (8)
 
 | Wert | Tief | RSI | Anker | KO-Marke | Analysten |
 |---|---|---|---|---|---|
+| CM | 2 | 38 | - | - | 36 % |
+| CNQ | 2 | 48 | 2.75 | 39.84 | 43 % |
+| JPM | 2 | 46 | 1.75 | 296.35 | 44 % |
+| PFE | 2 | 49 | 1.50 | 26.41 | 33 % |
+| PM | 4 | 42 | 2.50 | 166.94 | 75 % |
 | RIO | 2 | 49 | 2.75 | 50.59 | 60 % |
+| UNH | 3 | 43 | 2.75 | 275.30 | 80 % |
+| WDAY | 2 | 39 | 2.00 | 154.10 | 43 % |
 
-## Weitere Pruefttage (10)
+## Weitere Pruefttage (71)
 
 | Wert | Punkte | Grund |
 |---|---|---|
+| AXP | 2 | RSI >= 50 |
+| COF | 2 | Tief 1 |
+| FTNT | 2 | RSI >= 50 |
+| ISRG | 2 | Tief 1 |
+| MRK | 2 | RSI >= 50 |
 | SAN | 2 | RSI >= 50 |
 | SKHY | 2 | Tief 1, RSI >= 50 |
+| ABT | 1 | 1 P, Tief 1, RSI >= 50 |
+| ADP | 1 | 1 P, Tief 1, RSI >= 50 |
+| AMGN | 1 | 1 P, RSI >= 50 |
+| BAC | 1 | 1 P |
 | BBVA | 1 | 1 P, Tief 1 |
 | BHP | 1 | 1 P, Tief 1, RSI >= 50 |
+| BLK | 1 | 1 P, RSI >= 50 |
+| BMO | 1 | 1 P |
+| BMY | 1 | 1 P, RSI >= 50 |
+| BNS | 1 | 1 P, Umkehr a |
+| BRK-B | 1 | 1 P, Tief 1, RSI >= 50 |
 | BTI | 1 | 1 P, RSI >= 50 |
+| CCEP | 1 | 1 P, Tief 1, RSI >= 50 |
+| CHTR | 1 | 1 P, Tief 1, RSI >= 50 |
+| CL | 1 | 1 P, Tief 1, RSI >= 50 |
+| COP | 1 | 1 P, Tief 1, RSI >= 50 |
+| CRWD | 1 | 1 P, RSI >= 50 |
+| CSGP | 1 | 1 P, Tief 1, RSI >= 50 |
+| CTAS | 1 | 1 P, RSI >= 50 |
+| CTSH | 1 | 1 P, RSI >= 50 |
+| CVS | 1 | 1 P |
+| CVX | 1 | 1 P, RSI >= 50 |
+| DUK | 1 | 1 P, Tief 1, RSI >= 50 |
+| GILD | 1 | 1 P, Tief 1, RSI >= 50 |
 | GSK | 1 | 1 P, Tief 1, RSI >= 50 |
 | IBN | 1 | 1 P, Tief 1, RSI >= 50 |
+| IDXX | 1 | 1 P, Tief 1, RSI >= 50 |
+| ILMN | 1 | 1 P |
+| KHC | 1 | 1 P, Tief 1, RSI >= 50 |
+| LLY | 1 | 1 P, Tief 1, RSI >= 50 |
+| MA | 1 | 1 P, Tief 1, RSI >= 50 |
+| MCD | 1 | 1 P, Tief 1, RSI >= 50 |
+| MDLZ | 1 | 1 P, Tief 1, RSI >= 50 |
+| MO | 1 | 1 P, Tief 1, RSI >= 50 |
+| MRNA | 1 | 1 P, Tief 1, RSI >= 50 |
+| MSFT | 1 | 1 P, Umkehr a |
+| MSTR | 1 | 1 P, Umkehr a |
+| NEM | 1 | 1 P |
+| NKE | 1 | 1 P, Tief 1 |
+| PAYX | 1 | 1 P, Tief 1, RSI >= 50 |
+| PEP | 1 | 1 P, Tief 1, RSI >= 50 |
+| PG | 1 | 1 P, RSI >= 50 |
+| ROP | 1 | 1 P, Tief 1, RSI >= 50 |
+| SHW | 1 | 1 P, Tief 1, RSI >= 50 |
+| SO | 1 | 1 P, Tief 1, RSI >= 50 |
+| SPG | 1 | 1 P, Tief 1, RSI >= 50 |
+| SPGI | 1 | 1 P, Tief 1, RSI >= 50 |
+| T | 1 | 1 P, Tief 1, RSI >= 50 |
+| TD | 1 | 1 P |
+| TMO | 1 | 1 P, Tief 1, RSI >= 50 |
+| TRV | 1 | 1 P, Tief 1, RSI >= 50 |
 | UL | 1 | 1 P, Tief 1, RSI >= 50 |
+| USB | 1 | 1 P |
+| V | 1 | 1 P, RSI >= 50 |
+| VZ | 1 | 1 P, Tief 1, RSI >= 50 |
+| WFC | 1 | 1 P |
+| ZS | 1 | 1 P, Tief 1, RSI >= 50 |
+| AXON | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| DHR | 0 | 0 P, RSI >= 50, Umkehr a |
+| MPC | 0 | 0 P, Umkehr a |
+| MRVL | 0 | 0 P, Tief 1, Umkehr a |
 | NVO | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| SONY | 0 | 0 P, RSI >= 50 |
-
-Nicht aktuell (kein Kurs vom 2026-12-02): AAPL, ABBV, ABNB, ABT, ACN, ADBE, ADI, ADP, ADSK, AEP, AMAT, AMD, AMGN, AMT, AMZN, ANET, APH, APP, ARM, AVGO, AXON, AXP, BA, BAC, BIIB, BKNG, BKR, BLK, BMO, BMY, BNS, BNY, BRK-B, C, CAT, CB, CCEP, CDNS, CDW, CEG, CHTR, CL, CM, CMCSA, CNQ, COF, COP, COST, CPRT, CRM, CRWD, CSCO, CSGP, CSX, CTAS, CTSH, CVS, CVX, DASH, DDOG, DE, DELL, DHR, DIS, DUK, DXCM, EMR, ENB, EQIX, ETN, EXC, FANG, FAST, FDX, FTNT, GD, GE, GEHC, GEV, GFS, GILD, GLW, GM, GOOG, GOOGL, GS, HD, HON, IBM, IDXX, ILMN, INTC, INTU, ISRG, JNJ, JPM, KDP, KHC, KLAC, KO, LIN, LLY, LMT, LOW, LRCX, LULU, MA, MAR, MCD, MCHP, MCK, MDB, MDLZ, MDT, MELI, META, MMM, MNST, MO, MPC, MRK, MRNA, MRVL, MS, MSFT, MSTR, MU, NEE, NEM, NET, NFLX, NKE, NOW, NVDA, NXPI, ODFL, ON, ORCL, ORLY, PANW, PAYX, PBR, PCAR, PDD, PEP, PFE, PG, PGR, PH, PLD, PLTR, PM, PSX, PYPL, QCOM, REGN, ROP, ROST, RTX, RY, SBUX, SCCO, SCHW, SHOP, SHW, SNDK, SNOW, SNPS, SO, SPG, SPGI, SPOT, STX, SYK, T, TD, TEAM, TJX, TMO, TMUS, TRV, TSLA, TTD, TTWO, TXN, UBER, UNH, UNP, UPS, USB, V, VLO, VRSK, VRTX, VZ, WDAY, WDC, WELL, WFC, WMT, XEL, XOM, ZS
+| SONY | 0 | 0 P, RSI >= 50, Umkehr a |
+| TJX | 0 | 0 P, Tief 1, Umkehr a |

@@ -2,188 +2,224 @@
  "date": "2026-12-03",
  "ranks": {
   "turnaround": [
-   "GSK",
-   "SNPS",
-   "ABT",
-   "NVS",
-   "NXPI",
-   "CDW",
-   "CB",
-   "MCD",
    "SPGI",
-   "MO",
-   "PEP",
+   "BTI",
+   "MCK",
+   "LLY",
+   "BLK",
+   "TM",
+   "AMGN",
+   "CDW",
+   "SNPS",
+   "ROP",
+   "LOW",
    "HON",
-   "CL",
+   "LMT",
    "XEL",
-   "LOW"
+   "MMM"
   ],
   "momentum": [
+   "BIIB",
+   "ROP",
    "LLY",
-   "REGN",
-   "NET",
    "CDW",
-   "CB",
+   "AMGN",
    "PANW",
    "MMM",
    "PG",
-   "MCK",
-   "MA",
-   "TRV",
-   "CCEP",
-   "MO",
+   "EMR",
    "SPOT",
-   "CSX"
+   "CSX",
+   "ABNB",
+   "CCEP",
+   "SBUX",
+   "DIS"
   ],
   "value": [
+   "NEM",
    "TSM",
    "META",
    "MSFT",
    "MU",
-   "NEM",
    "VLO",
-   "TTE",
    "RIO",
    "ABNB",
+   "TTE",
    "CVX",
    "SCCO",
    "MNST",
    "BLK",
    "REGN",
-   "APP"
+   "PH"
   ]
  },
  "changes": {
   "turnaround": {
    "entries": [
     {
-     "ticker": "SNPS",
+     "ticker": "BTI",
      "rank": 2
     },
     {
-     "ticker": "ABT",
+     "ticker": "MCK",
      "rank": 3
     },
     {
-     "ticker": "NXPI",
+     "ticker": "LLY",
+     "rank": 4
+    },
+    {
+     "ticker": "BLK",
      "rank": 5
     },
     {
-     "ticker": "CB",
+     "ticker": "TM",
+     "rank": 6
+    },
+    {
+     "ticker": "AMGN",
      "rank": 7
     },
     {
-     "ticker": "MCD",
-     "rank": 8
+     "ticker": "ROP",
+     "rank": 10
     },
     {
-     "ticker": "PEP",
-     "rank": 11
-    },
-    {
-     "ticker": "CL",
+     "ticker": "LMT",
      "rank": 13
+    },
+    {
+     "ticker": "MMM",
+     "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "IBM",
+     "ticker": "GSK",
+     "old_rank": 1
+    },
+    {
+     "ticker": "ABT",
+     "old_rank": 3
+    },
+    {
+     "ticker": "NVS",
+     "old_rank": 4
+    },
+    {
+     "ticker": "NXPI",
      "old_rank": 5
     },
     {
-     "ticker": "TSLA",
-     "old_rank": 6
-    },
-    {
-     "ticker": "SONY",
+     "ticker": "CB",
      "old_rank": 7
     },
     {
-     "ticker": "FAST",
-     "old_rank": 9
+     "ticker": "MCD",
+     "old_rank": 8
     },
     {
-     "ticker": "DHR",
+     "ticker": "MO",
      "old_rank": 10
     },
     {
-     "ticker": "LMT",
-     "old_rank": 12
+     "ticker": "PEP",
+     "old_rank": 11
     },
     {
-     "ticker": "AEP",
-     "old_rank": 14
+     "ticker": "CL",
+     "old_rank": 13
     }
    ],
    "moves": [
     {
      "ticker": "SPGI",
+     "rank": 1,
+     "delta": 8
+    },
+    {
+     "ticker": "SNPS",
      "rank": 9,
-     "delta": -5
+     "delta": -7
     }
    ]
   },
   "momentum": {
    "entries": [
     {
-     "ticker": "NET",
-     "rank": 3
+     "ticker": "BIIB",
+     "rank": 1
     },
     {
-     "ticker": "CB",
+     "ticker": "ROP",
+     "rank": 2
+    },
+    {
+     "ticker": "AMGN",
      "rank": 5
     },
     {
-     "ticker": "MCK",
+     "ticker": "EMR",
      "rank": 9
     },
     {
-     "ticker": "TRV",
-     "rank": 11
+     "ticker": "ABNB",
+     "rank": 12
     },
     {
-     "ticker": "CCEP",
-     "rank": 12
+     "ticker": "SBUX",
+     "rank": 14
+    },
+    {
+     "ticker": "DIS",
+     "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "ROP",
-     "old_rank": 4
+     "ticker": "REGN",
+     "old_rank": 2
     },
     {
-     "ticker": "ABNB",
-     "old_rank": 6
+     "ticker": "NET",
+     "old_rank": 3
     },
     {
-     "ticker": "FAST",
+     "ticker": "CB",
+     "old_rank": 5
+    },
+    {
+     "ticker": "MCK",
      "old_rank": 9
     },
     {
-     "ticker": "GEHC",
+     "ticker": "MA",
      "old_rank": 10
     },
     {
-     "ticker": "EQNR",
-     "old_rank": 14
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "REGN",
-     "rank": 2,
-     "delta": 6
+     "ticker": "TRV",
+     "old_rank": 11
     },
     {
-     "ticker": "MA",
-     "rank": 10,
-     "delta": 5
+     "ticker": "MO",
+     "old_rank": 13
     }
-   ]
+   ],
+   "moves": []
   },
   "value": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "PH",
+     "rank": 15
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "APP",
+     "old_rank": 15
+    }
+   ],
    "moves": []
   },
   "analyst_flips": []

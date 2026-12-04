@@ -1101,7 +1101,6 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | BBVA (BBVA) | 2026-06-15 | aufwaerts | 20.24 | 0.632 | 1.581 | 123 |
 | BBVA (BBVA) | 2026-10-01 | abwaerts | 24.81 | 0.427 | 0.887 | 45 |
 | BBVA (BBVA) | 2026-10-07 | abwaerts | 24.22 | 0.432 | 1.032 | 41 |
-| BHP (BHP) | 2025-12-04 | aufwaerts | 43.04 | 1.034 | 1.882 | 253 |
 | BHP (BHP) | 2026-01-05 | aufwaerts | 45.76 | 0.349 | 0.524 | 234 |
 | BHP (BHP) | 2026-03-24 | aufwaerts | 47.11 | 1.199 | 4.012 | 179 |
 | BHP (BHP) | 2026-03-25 | aufwaerts | 49.06 | 0.526 | 1.712 | 178 |

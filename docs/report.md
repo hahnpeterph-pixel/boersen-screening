@@ -1,23 +1,233 @@
-# Boersen-Screening - 2026-12-03
+# Boersen-Screening - 2026-12-04
 
-_Stand: Schlusskurse vom 2026-12-03, aber 10 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-03T21:33:49+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-04, aber 220 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-04T05:49:20+00:00 UTC. 231 Werte ausgewertet._
 
-> **Standwarnung: 10 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-03.
+> **Standwarnung: 220 von 231 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-04.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
 > | Wert | letzte Kerze |
 > |---|---|
-> | BABA | 2026-12-02 |
-> | HDB | 2026-12-02 |
-> | IBN | 2026-12-02 |
-> | MFG | 2026-12-02 |
-> | MUFG | 2026-12-02 |
-> | SKHY | 2026-12-02 |
-> | SMFG | 2026-12-02 |
-> | SONY | 2026-12-02 |
-> | TM | 2026-12-02 |
-> | TSM | 2026-12-02 |
+> | SNDK | 2026-11-19 |
+> | ASML | 2026-12-02 |
+> | AZN | 2026-12-02 |
+> | BBVA | 2026-12-02 |
+> | BP | 2026-12-02 |
+> | BTI | 2026-12-02 |
+> | EQNR | 2026-12-02 |
+> | GSK | 2026-12-02 |
+> | HSBC | 2026-12-02 |
+> | ING | 2026-12-02 |
+> | NVO | 2026-12-02 |
+> | PBR | 2026-12-02 |
+> | RIO | 2026-12-02 |
+> | SHEL | 2026-12-02 |
+> | SNY | 2026-12-02 |
+> | TEAM | 2026-12-02 |
+> | TTE | 2026-12-02 |
+> | UL | 2026-12-02 |
+> | AAPL | 2026-12-03 |
+> | ABBV | 2026-12-03 |
+> | ABT | 2026-12-03 |
+> | ACN | 2026-12-03 |
+> | ADBE | 2026-12-03 |
+> | ADI | 2026-12-03 |
+> | ADP | 2026-12-03 |
+> | ADSK | 2026-12-03 |
+> | AEP | 2026-12-03 |
+> | AMAT | 2026-12-03 |
+> | AMD | 2026-12-03 |
+> | AMGN | 2026-12-03 |
+> | AMT | 2026-12-03 |
+> | AMZN | 2026-12-03 |
+> | ANET | 2026-12-03 |
+> | APH | 2026-12-03 |
+> | APP | 2026-12-03 |
+> | ARM | 2026-12-03 |
+> | AVGO | 2026-12-03 |
+> | AXON | 2026-12-03 |
+> | AXP | 2026-12-03 |
+> | BA | 2026-12-03 |
+> | BAC | 2026-12-03 |
+> | BIIB | 2026-12-03 |
+> | BKNG | 2026-12-03 |
+> | BKR | 2026-12-03 |
+> | BLK | 2026-12-03 |
+> | BMO | 2026-12-03 |
+> | BMY | 2026-12-03 |
+> | BNS | 2026-12-03 |
+> | BNY | 2026-12-03 |
+> | BRK-B | 2026-12-03 |
+> | C | 2026-12-03 |
+> | CAT | 2026-12-03 |
+> | CB | 2026-12-03 |
+> | CCEP | 2026-12-03 |
+> | CDNS | 2026-12-03 |
+> | CDW | 2026-12-03 |
+> | CEG | 2026-12-03 |
+> | CHTR | 2026-12-03 |
+> | CL | 2026-12-03 |
+> | CM | 2026-12-03 |
+> | CMCSA | 2026-12-03 |
+> | CNQ | 2026-12-03 |
+> | COF | 2026-12-03 |
+> | COP | 2026-12-03 |
+> | COST | 2026-12-03 |
+> | CPRT | 2026-12-03 |
+> | CRM | 2026-12-03 |
+> | CRWD | 2026-12-03 |
+> | CSCO | 2026-12-03 |
+> | CSGP | 2026-12-03 |
+> | CSX | 2026-12-03 |
+> | CTAS | 2026-12-03 |
+> | CTSH | 2026-12-03 |
+> | CVS | 2026-12-03 |
+> | CVX | 2026-12-03 |
+> | DASH | 2026-12-03 |
+> | DDOG | 2026-12-03 |
+> | DE | 2026-12-03 |
+> | DELL | 2026-12-03 |
+> | DHR | 2026-12-03 |
+> | DIS | 2026-12-03 |
+> | DUK | 2026-12-03 |
+> | DXCM | 2026-12-03 |
+> | EMR | 2026-12-03 |
+> | ENB | 2026-12-03 |
+> | EQIX | 2026-12-03 |
+> | ETN | 2026-12-03 |
+> | EXC | 2026-12-03 |
+> | FANG | 2026-12-03 |
+> | FAST | 2026-12-03 |
+> | FDX | 2026-12-03 |
+> | FTNT | 2026-12-03 |
+> | GD | 2026-12-03 |
+> | GE | 2026-12-03 |
+> | GEHC | 2026-12-03 |
+> | GEV | 2026-12-03 |
+> | GFS | 2026-12-03 |
+> | GILD | 2026-12-03 |
+> | GLW | 2026-12-03 |
+> | GM | 2026-12-03 |
+> | GOOG | 2026-12-03 |
+> | GOOGL | 2026-12-03 |
+> | GS | 2026-12-03 |
+> | HD | 2026-12-03 |
+> | HON | 2026-12-03 |
+> | IBM | 2026-12-03 |
+> | IDXX | 2026-12-03 |
+> | ILMN | 2026-12-03 |
+> | INTC | 2026-12-03 |
+> | INTU | 2026-12-03 |
+> | ISRG | 2026-12-03 |
+> | JNJ | 2026-12-03 |
+> | JPM | 2026-12-03 |
+> | KDP | 2026-12-03 |
+> | KHC | 2026-12-03 |
+> | KLAC | 2026-12-03 |
+> | KO | 2026-12-03 |
+> | LIN | 2026-12-03 |
+> | LLY | 2026-12-03 |
+> | LMT | 2026-12-03 |
+> | LOW | 2026-12-03 |
+> | LRCX | 2026-12-03 |
+> | LULU | 2026-12-03 |
+> | MA | 2026-12-03 |
+> | MAR | 2026-12-03 |
+> | MCD | 2026-12-03 |
+> | MCHP | 2026-12-03 |
+> | MCK | 2026-12-03 |
+> | MDB | 2026-12-03 |
+> | MDLZ | 2026-12-03 |
+> | MDT | 2026-12-03 |
+> | MELI | 2026-12-03 |
+> | META | 2026-12-03 |
+> | MMM | 2026-12-03 |
+> | MNST | 2026-12-03 |
+> | MO | 2026-12-03 |
+> | MPC | 2026-12-03 |
+> | MRK | 2026-12-03 |
+> | MRNA | 2026-12-03 |
+> | MRVL | 2026-12-03 |
+> | MS | 2026-12-03 |
+> | MSFT | 2026-12-03 |
+> | MSTR | 2026-12-03 |
+> | MU | 2026-12-03 |
+> | NEE | 2026-12-03 |
+> | NEM | 2026-12-03 |
+> | NET | 2026-12-03 |
+> | NFLX | 2026-12-03 |
+> | NKE | 2026-12-03 |
+> | NOW | 2026-12-03 |
+> | NVDA | 2026-12-03 |
+> | NVS | 2026-12-03 |
+> | NXPI | 2026-12-03 |
+> | ODFL | 2026-12-03 |
+> | ON | 2026-12-03 |
+> | ORCL | 2026-12-03 |
+> | ORLY | 2026-12-03 |
+> | PANW | 2026-12-03 |
+> | PAYX | 2026-12-03 |
+> | PCAR | 2026-12-03 |
+> | PDD | 2026-12-03 |
+> | PEP | 2026-12-03 |
+> | PFE | 2026-12-03 |
+> | PG | 2026-12-03 |
+> | PGR | 2026-12-03 |
+> | PH | 2026-12-03 |
+> | PLD | 2026-12-03 |
+> | PLTR | 2026-12-03 |
+> | PM | 2026-12-03 |
+> | PSX | 2026-12-03 |
+> | PYPL | 2026-12-03 |
+> | QCOM | 2026-12-03 |
+> | REGN | 2026-12-03 |
+> | ROP | 2026-12-03 |
+> | ROST | 2026-12-03 |
+> | RTX | 2026-12-03 |
+> | RY | 2026-12-03 |
+> | SAN | 2026-12-03 |
+> | SBUX | 2026-12-03 |
+> | SCCO | 2026-12-03 |
+> | SCHW | 2026-12-03 |
+> | SHOP | 2026-12-03 |
+> | SHW | 2026-12-03 |
+> | SNOW | 2026-12-03 |
+> | SNPS | 2026-12-03 |
+> | SO | 2026-12-03 |
+> | SPG | 2026-12-03 |
+> | SPGI | 2026-12-03 |
+> | SPOT | 2026-12-03 |
+> | STX | 2026-12-03 |
+> | SYK | 2026-12-03 |
+> | T | 2026-12-03 |
+> | TD | 2026-12-03 |
+> | TJX | 2026-12-03 |
+> | TMO | 2026-12-03 |
+> | TMUS | 2026-12-03 |
+> | TRV | 2026-12-03 |
+> | TSLA | 2026-12-03 |
+> | TTD | 2026-12-03 |
+> | TTWO | 2026-12-03 |
+> | TXN | 2026-12-03 |
+> | UBER | 2026-12-03 |
+> | UBS | 2026-12-03 |
+> | UNH | 2026-12-03 |
+> | UNP | 2026-12-03 |
+> | UPS | 2026-12-03 |
+> | USB | 2026-12-03 |
+> | V | 2026-12-03 |
+> | VLO | 2026-12-03 |
+> | VRSK | 2026-12-03 |
+> | VRTX | 2026-12-03 |
+> | VZ | 2026-12-03 |
+> | WDAY | 2026-12-03 |
+> | WDC | 2026-12-03 |
+> | WELL | 2026-12-03 |
+> | WFC | 2026-12-03 |
+> | WMT | 2026-12-03 |
+> | XEL | 2026-12-03 |
+> | XOM | 2026-12-03 |
+> | ZS | 2026-12-03 |
 
 ## 📖 Glossar (was die Spalten bedeuten)
 
@@ -30,14 +240,14 @@ _Stand: Schlusskurse vom 2026-12-03, aber 10 Werte haengen zurueck - siehe Stand
 
 ## 🎯 Analysten-Filter (Kursziel ≥15%, Kaufen-Anteil ≥75%)
 
-_Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei Gleichstand nach Kurspotenzial. Maximal 20 Treffer. Value-Trap-Ausschluesse gelten auch hier. RSI auf drei Zeitebenen, jeweils echt neu berechnet (nicht umgerechnet): Tag, Woche, Stunde. "k.A." bei Stunde heisst: fuer diesen Wert lagen keine verwertbaren Stundenkerzen vor._
+_Ueber alle 231 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei Gleichstand nach Kurspotenzial. Maximal 20 Treffer. Value-Trap-Ausschluesse gelten auch hier. RSI auf drei Zeitebenen, jeweils echt neu berechnet (nicht umgerechnet): Tag, Woche, Stunde. "k.A." bei Stunde heisst: fuer diesen Wert lagen keine verwertbaren Stundenkerzen vor._
 
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | MU | US5951121038 | Micron Technology, Inc. | NASDAQ | 761.10 | -37% | 100% (13 Banken, ≤120T) | 1520.00 (100% ueber Kurs) | 51 | 47 | 66 | keine in 30T |
-| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1291000.00 | -55% | 100% (5 Banken, ≤120T) | 2370412.72 (84% ueber Kurs) | 54 | 46 | 63 | keine in 30T |
+| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1260000.00 | -56% | 100% (5 Banken, ≤120T) | 2370412.72 (88% ueber Kurs) | 52 | 45 | 46 | keine in 30T |
 | 3 | LRCX | - | Lam Research Corporation | NASDAQ | 210.94 | -51% | 100% (7 Banken, ≤120T) | 350.00 (66% ueber Kurs) | 47 | 41 | 61 | 2026-11-09 B. Riley Securities: Rating bestaetigt: Buy |
-| 4 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2310.00 | -11% | 100% (5 Banken, ≤120T) | 3459.18 (50% ueber Kurs) | 54 | 51 | 65 | 2026-11-04 Bernstein: Rating bestaetigt: Outperform |
+| 4 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2255.00 | -13% | 100% (5 Banken, ≤120T) | 3459.18 (53% ueber Kurs) | 50 | 49 | 46 | 2026-11-04 Bernstein: Rating bestaetigt: Outperform |
 | 5 | ARM | US0420682058 | Arm Holdings plc | NASDAQ | 179.63 | -59% | 100% (7 Banken, ≤120T) | 260.00 (45% ueber Kurs) | 46 | 42 | 58 | 2026-11-06 UBS: Rating bestaetigt: Buy |
 | 6 | DDOG | US23804L1035 | Datadog, Inc. | NASDAQ | 190.53 | -35% | 100% (19 Banken, ≤120T) | 275.00 (44% ueber Kurs) | 49 | 46 | 62 | 2026-11-05 Citigroup: Rating bestaetigt: Buy |
 | 7 | CDNS | US1273871087 | Cadence Design Systems, Inc. | NASDAQ | 306.20 | -26% | 100% (4 Banken, ≤120T) | 420.00 (37% ueber Kurs) | 46 | 46 | 50 | keine in 30T |
@@ -145,6 +355,6 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 
 ---
 
-_Nicht auswertbar heute (3): ANT, HONA, SPCX_
+_Nicht auswertbar heute (4): ABNB, ANT, HONA, SPCX_
 
 _Automatisch erzeugte Kennzahlensortierung, keine Anlageberatung._

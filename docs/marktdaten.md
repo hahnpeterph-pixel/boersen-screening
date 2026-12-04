@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-03 21:34 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0821._
+_Erstellt 2026-12-04 05:49 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0844._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -34,18 +34,14 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | SAN (SAN) | 10.846 | - | - | ja | 48.9 |
 | TD (TD) | 112.47 | - | - | ja | 35.03 |
 | UBS (UBS) | 38.11 | - | - | ja | 45.09 |
-| PBR (PBR) | 46.58 | - | - | ja | 32.71 |
-| EQNR (EQNR) | 394.5 | - | - | ja | 47.65 |
-| BP (BP) | 5.695 | - | - | ja | 51.11 |
+| PBR (PBR) | 46.69 | - | - | ja | 32.98 |
+| EQNR (EQNR) | 393.5 | - | - | ja | 47.1 |
+| BP (BP) | 5.704 | - | - | ja | 51.61 |
 | APP (APP) | 400.83 | - | - | ja | 58.71 |
 | MSTR (MSTR) | 70.96 | - | - | ja | 27.37 |
-| Brent Oel (BZ=F) | 90.08 | - | - | ja | 37.88 |
-| WTI Oel (CL=F) | 84.24 | - | - | ja | 43.39 |
-| EUR/USD (EURUSD=X) | 1.0821 | - | - | ja | 23.76 |
-| EUR/JPY (EURJPY=X) | 174.03 | - | - | ja | 39.02 |
-| EUR/HKD (EURHKD=X) | 8.4736 | - | - | ja | 22.66 |
-| EUR/TWD (EURTWD=X) | 35.643 | - | - | ja | 47.02 |
-| EUR/KRW (EURKRW=X) | 1425.2 | - | - | ja | 34.24 |
+| Brent Oel (BZ=F) | 92.94 | - | - | ja | 42.04 |
+| WTI Oel (CL=F) | 84.36 | - | - | ja | 43.58 |
+| EUR/JPY (EURJPY=X) | 174.149 | - | - | ja | 39.68 |
 
 ---
 

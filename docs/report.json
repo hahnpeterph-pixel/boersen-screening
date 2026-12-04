@@ -1,22 +1,22 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "ranks": {
   "turnaround": [
    "SPGI",
-   "BTI",
-   "LLY",
-   "TM",
    "GSK",
+   "LLY",
    "CDW",
    "DHR",
    "SNPS",
-   "IBM",
+   "ROP",
    "HON",
+   "MCD",
    "LOW",
    "XEL",
    "LMT",
    "SO",
-   "UNP"
+   "UNP",
+   "DUK"
   ],
   "momentum": [
    "BIIB",
@@ -24,16 +24,16 @@
    "LLY",
    "CDW",
    "PANW",
-   "SNY",
+   "AMGN",
    "PG",
+   "IBN",
    "CCEP",
-   "MMM",
    "SPOT",
-   "EMR",
+   "MMM",
    "UNP",
+   "EMR",
    "DIS",
-   "SBUX",
-   "ABNB"
+   "EQNR"
   ],
   "value": [
    "NEM",
@@ -43,60 +43,44 @@
    "MU",
    "VLO",
    "RIO",
-   "ABNB",
    "CVX",
    "TTE",
    "SCCO",
    "MNST",
    "BLK",
    "REGN",
-   "PH"
+   "PH",
+   "V"
   ]
  },
  "changes": {
   "turnaround": {
    "entries": [
     {
-     "ticker": "GSK",
-     "rank": 5
-    },
-    {
-     "ticker": "DHR",
+     "ticker": "ROP",
      "rank": 7
     },
     {
-     "ticker": "IBM",
+     "ticker": "MCD",
      "rank": 9
     },
     {
-     "ticker": "SO",
-     "rank": 14
-    },
-    {
-     "ticker": "UNP",
+     "ticker": "DUK",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "MCK",
-     "old_rank": 3
+     "ticker": "BTI",
+     "old_rank": 2
     },
     {
-     "ticker": "BLK",
-     "old_rank": 5
+     "ticker": "TM",
+     "old_rank": 4
     },
     {
-     "ticker": "AMGN",
-     "old_rank": 7
-    },
-    {
-     "ticker": "ROP",
-     "old_rank": 10
-    },
-    {
-     "ticker": "MMM",
-     "old_rank": 15
+     "ticker": "IBM",
+     "old_rank": 9
     }
    ],
    "moves": []
@@ -104,35 +88,47 @@
   "momentum": {
    "entries": [
     {
-     "ticker": "SNY",
+     "ticker": "AMGN",
      "rank": 6
     },
     {
-     "ticker": "UNP",
-     "rank": 12
+     "ticker": "IBN",
+     "rank": 8
+    },
+    {
+     "ticker": "EQNR",
+     "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "AMGN",
-     "old_rank": 5
+     "ticker": "SNY",
+     "old_rank": 6
     },
     {
-     "ticker": "CSX",
-     "old_rank": 11
+     "ticker": "SBUX",
+     "old_rank": 14
+    },
+    {
+     "ticker": "ABNB",
+     "old_rank": 15
     }
    ],
-   "moves": [
-    {
-     "ticker": "CCEP",
-     "rank": 8,
-     "delta": 5
-    }
-   ]
+   "moves": []
   },
   "value": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "V",
+     "rank": 15
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "ABNB",
+     "old_rank": 8
+    }
+   ],
    "moves": []
   },
   "analyst_flips": []

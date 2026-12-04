@@ -1,6 +1,6 @@
 # Tiefs, Volumen und Kaufregel-Check
 
-_Erstellt 2026-12-03 21:33 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
+_Erstellt 2026-12-04 05:49 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
 
 ## Kaufregel
 
@@ -80,7 +80,7 @@ Umkehr = Hammer-Kerze ODER hoeheres Hoch als der Vortag. Die Spalte Schwelle ist
 | Wert | Kurs | Marke | Abstand | Tief | ATR | RSI | Schwelle | KO-Vorschlag | Einsatz | Signal | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | NVIDIA (NVDA) _Kandidat_ | 150,57 | 209,00 | -28,0 % | 146,10 | 12,85 | 39,2 | 64,6 (326 Faelle, 100,0 % der Serien) | 120,40 | **150,00 EUR** | Marke erreicht — CHART PRUEFEN | + |
-| Applied Materials (AMAT) _Kandidat_ | 344,08 | 465,00 | -26,0 % | 326,26 | 25,75 | 46,3 | 38,8 (47 Faelle, 13,7 % der Serien) | 274,77 | **150,00 EUR** | hoeheres Hoch + Marke erreicht — CHART PRUEFEN | + |
+| Applied Materials (AMAT) _Kandidat_ | 344,08 | 465,00 | -26,0 % | 326,26 | 25,75 | 46,3 | 38,8 (47 Faelle, 13,7 % der Serien) | 274,75 | **150,00 EUR** | hoeheres Hoch + Marke erreicht — CHART PRUEFEN | + |
 
 _Legende: `+` Signal da, `!` Signal da aber RSI zu hoch, `-` warten._
 
@@ -119,16 +119,16 @@ _'nach Trendtief' orientiert sich am juengsten Tief und laesst mehr Hebel zu. 'k
 | Take-Two (TTWO) | 03.12.2026 | 226,16 | 4,3 Mio. | 0,73x (duenn) | -1,2 % |
 | Take-Two (TTWO) | 20.11.2026 | 200,01 | 10,6 Mio. | 2,35x (Kapitulation) | -14,4 % |
 | Take-Two (TTWO) | 17.11.2026 | 201,66 | 6,3 Mio. | 1,79x (Kapitulation) | -13,5 % |
-| Meta Platforms (META) | 03.12.2026 | 625,00 | 10,0 Mio. | 0,60x (duenn) | 17,0 % |
+| Meta Platforms (META) | 03.12.2026 | 625,00 | 10,5 Mio. | 0,63x (duenn) | 17,0 % |
 | Meta Platforms (META) | 20.11.2026 | 558,68 | 25,7 Mio. | 1,22x (erhoeht) | 7,1 % |
 | Meta Platforms (META) | 12.11.2026 | 618,92 | 10,3 Mio. | 0,42x (duenn) | 16,2 % |
 | Micron (MU) | 25.11.2026 | 548,13 | 53,0 Mio. | 1,47x (erhoeht) | -56,9 % |
 | Micron (MU) | 20.11.2026 | 585,25 | 59,4 Mio. | 1,86x (Kapitulation) | -46,9 % |
 | Micron (MU) | 17.11.2026 | 666,88 | 33,5 Mio. | 1,09x | -28,9 % |
-| Microsoft (MSFT) | 03.12.2026 | 465,51 | 20,0 Mio. | 0,67x (duenn) | 25,2 % |
+| Microsoft (MSFT) | 03.12.2026 | 465,51 | 20,4 Mio. | 0,69x (duenn) | 25,2 % |
 | Microsoft (MSFT) | 25.11.2026 | 477,39 | 26,8 Mio. | 0,87x | 27,0 % |
 | Microsoft (MSFT) | 20.11.2026 | 481,03 | 47,2 Mio. | 1,67x (Kapitulation) | 27,6 % |
-| Microsoft II (MSFT) | 03.12.2026 | 465,51 | 20,0 Mio. | 0,67x (duenn) | -2,0 % |
+| Microsoft II (MSFT) | 03.12.2026 | 465,51 | 20,4 Mio. | 0,69x (duenn) | -2,0 % |
 | Microsoft II (MSFT) | 25.11.2026 | 477,39 | 26,8 Mio. | 0,87x | 0,5 % |
 | Microsoft II (MSFT) | 20.11.2026 | 481,03 | 47,2 Mio. | 1,67x (Kapitulation) | 1,3 % |
 | Oracle (ORCL) | 02.12.2026 | 104,28 | 24,4 Mio. | 0,65x (duenn) | -8,1 % |
@@ -142,9 +142,9 @@ _Diese Zeilen in die gelben Spalten uebertragen. Reihenfolge wie dort._
 | Ticker | Kurs | ATR(14) | RSI | Chart-Tief | Datum Tief | Vol. rel. |
 |---|---|---|---|---|---|---|
 | TTWO | 229,20 | 13,95 | 56,4 | 231,58 | 2026-08-20 | 0,73 |
-| META | 627,51 | 24,72 | 49,2 | 524,52 | 2026-07-30 | 0,60 |
+| META | 627,51 | 24,72 | 49,2 | 524,52 | 2026-07-30 | 0,63 |
 | MU | 761,10 | 67,04 | 50,8 | 915,18 | 2026-08-19 | 1,47 |
-| MSFT | 467,11 | 15,76 | 31,8 | 477,15 | 2026-08-18 | 0,67 |
+| MSFT | 467,11 | 15,76 | 31,8 | 477,15 | 2026-08-18 | 0,69 |
 | ORCL | 107,69 | 7,17 | 41,7 | 137,44 | 2026-08-19 | 0,65 |
 | NVDA | 150,57 | 12,85 | 39,2 | 146,10 | 2026-12-03 | - |
 | AMAT | 344,08 | 25,75 | 46,3 | 326,26 | 2026-12-02 | - |

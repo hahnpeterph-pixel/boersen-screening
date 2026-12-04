@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-04 05:49 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0844._
+_Erstellt 2026-12-04 11:02 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0844._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -34,9 +34,9 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | SAN (SAN) | 10.846 | - | - | ja | 48.9 |
 | TD (TD) | 112.47 | - | - | ja | 35.03 |
 | UBS (UBS) | 38.11 | - | - | ja | 45.09 |
-| PBR (PBR) | 46.69 | - | - | ja | 32.98 |
-| EQNR (EQNR) | 393.5 | - | - | ja | 47.1 |
-| BP (BP) | 5.704 | - | - | ja | 51.61 |
+| PBR (PBR) | 46.58 | - | - | ja | 32.71 |
+| EQNR (EQNR) | 394.5 | - | - | ja | 47.65 |
+| BP (BP) | 5.695 | - | - | ja | 51.11 |
 | APP (APP) | 400.83 | - | - | ja | 58.71 |
 | MSTR (MSTR) | 70.96 | - | - | ja | 27.37 |
 | Brent Oel (BZ=F) | 92.94 | - | - | ja | 42.04 |

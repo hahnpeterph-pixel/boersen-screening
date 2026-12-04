@@ -1,33 +1,18 @@
 # Boersen-Screening - 2026-12-04
 
-_Stand: Schlusskurse vom 2026-12-04, aber 220 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-04T05:49:20+00:00 UTC. 231 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-04, aber 203 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-04T11:02:30+00:00 UTC. 231 Werte ausgewertet._
 
-> **Standwarnung: 220 von 231 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-04.
+> **Standwarnung: 203 von 231 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-04.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
 > | Wert | letzte Kerze |
 > |---|---|
 > | SNDK | 2026-11-19 |
-> | ASML | 2026-12-02 |
-> | AZN | 2026-12-02 |
-> | BBVA | 2026-12-02 |
-> | BP | 2026-12-02 |
-> | BTI | 2026-12-02 |
-> | EQNR | 2026-12-02 |
-> | GSK | 2026-12-02 |
-> | HSBC | 2026-12-02 |
-> | ING | 2026-12-02 |
-> | NVO | 2026-12-02 |
-> | PBR | 2026-12-02 |
-> | RIO | 2026-12-02 |
-> | SHEL | 2026-12-02 |
-> | SNY | 2026-12-02 |
 > | TEAM | 2026-12-02 |
-> | TTE | 2026-12-02 |
-> | UL | 2026-12-02 |
 > | AAPL | 2026-12-03 |
 > | ABBV | 2026-12-03 |
+> | ABNB | 2026-12-03 |
 > | ABT | 2026-12-03 |
 > | ACN | 2026-12-03 |
 > | ADBE | 2026-12-03 |
@@ -159,7 +144,6 @@ _Stand: Schlusskurse vom 2026-12-04, aber 220 Werte haengen zurueck - siehe Stan
 > | NKE | 2026-12-03 |
 > | NOW | 2026-12-03 |
 > | NVDA | 2026-12-03 |
-> | NVS | 2026-12-03 |
 > | NXPI | 2026-12-03 |
 > | ODFL | 2026-12-03 |
 > | ON | 2026-12-03 |
@@ -167,6 +151,7 @@ _Stand: Schlusskurse vom 2026-12-04, aber 220 Werte haengen zurueck - siehe Stan
 > | ORLY | 2026-12-03 |
 > | PANW | 2026-12-03 |
 > | PAYX | 2026-12-03 |
+> | PBR | 2026-12-03 |
 > | PCAR | 2026-12-03 |
 > | PDD | 2026-12-03 |
 > | PEP | 2026-12-03 |
@@ -185,7 +170,6 @@ _Stand: Schlusskurse vom 2026-12-04, aber 220 Werte haengen zurueck - siehe Stan
 > | ROST | 2026-12-03 |
 > | RTX | 2026-12-03 |
 > | RY | 2026-12-03 |
-> | SAN | 2026-12-03 |
 > | SBUX | 2026-12-03 |
 > | SCCO | 2026-12-03 |
 > | SCHW | 2026-12-03 |
@@ -210,7 +194,6 @@ _Stand: Schlusskurse vom 2026-12-04, aber 220 Werte haengen zurueck - siehe Stan
 > | TTWO | 2026-12-03 |
 > | TXN | 2026-12-03 |
 > | UBER | 2026-12-03 |
-> | UBS | 2026-12-03 |
 > | UNH | 2026-12-03 |
 > | UNP | 2026-12-03 |
 > | UPS | 2026-12-03 |
@@ -245,9 +228,9 @@ _Ueber alle 231 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | MU | US5951121038 | Micron Technology, Inc. | NASDAQ | 761.10 | -37% | 100% (13 Banken, ≤120T) | 1520.00 (100% ueber Kurs) | 51 | 47 | 66 | keine in 30T |
-| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1260000.00 | -56% | 100% (5 Banken, ≤120T) | 2370412.72 (88% ueber Kurs) | 52 | 45 | 46 | keine in 30T |
+| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1253000.00 | -56% | 100% (5 Banken, ≤120T) | 2370412.72 (89% ueber Kurs) | 51 | 44 | 45 | keine in 30T |
 | 3 | LRCX | - | Lam Research Corporation | NASDAQ | 210.94 | -51% | 100% (7 Banken, ≤120T) | 350.00 (66% ueber Kurs) | 47 | 41 | 61 | 2026-11-09 B. Riley Securities: Rating bestaetigt: Buy |
-| 4 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2255.00 | -13% | 100% (5 Banken, ≤120T) | 3459.18 (53% ueber Kurs) | 50 | 49 | 46 | 2026-11-04 Bernstein: Rating bestaetigt: Outperform |
+| 4 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2260.00 | -13% | 100% (5 Banken, ≤120T) | 3459.18 (53% ueber Kurs) | 50 | 50 | 46 | 2026-11-04 Bernstein: Rating bestaetigt: Outperform |
 | 5 | ARM | US0420682058 | Arm Holdings plc | NASDAQ | 179.63 | -59% | 100% (7 Banken, ≤120T) | 260.00 (45% ueber Kurs) | 46 | 42 | 58 | 2026-11-06 UBS: Rating bestaetigt: Buy |
 | 6 | DDOG | US23804L1035 | Datadog, Inc. | NASDAQ | 190.53 | -35% | 100% (19 Banken, ≤120T) | 275.00 (44% ueber Kurs) | 49 | 46 | 62 | 2026-11-05 Citigroup: Rating bestaetigt: Buy |
 | 7 | CDNS | US1273871087 | Cadence Design Systems, Inc. | NASDAQ | 306.20 | -26% | 100% (4 Banken, ≤120T) | 420.00 (37% ueber Kurs) | 46 | 46 | 50 | keine in 30T |
@@ -355,6 +338,6 @@ _Ueber alle 231 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 
 ---
 
-_Nicht auswertbar heute (4): ABNB, ANT, HONA, SPCX_
+_Nicht auswertbar heute (4): ANT, AZN, HONA, SPCX_
 
 _Automatisch erzeugte Kennzahlensortierung, keine Anlageberatung._

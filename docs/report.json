@@ -3,11 +3,12 @@
  "ranks": {
   "turnaround": [
    "SPGI",
-   "GSK",
    "LLY",
    "CDW",
    "DHR",
    "SNPS",
+   "BTI",
+   "GSK",
    "ROP",
    "HON",
    "MCD",
@@ -15,8 +16,7 @@
    "XEL",
    "LMT",
    "SO",
-   "UNP",
-   "DUK"
+   "UNP"
   ],
   "momentum": [
    "BIIB",
@@ -25,15 +25,15 @@
    "CDW",
    "PANW",
    "AMGN",
-   "PG",
    "IBN",
+   "PG",
    "CCEP",
    "SPOT",
    "MMM",
    "UNP",
    "EMR",
    "DIS",
-   "EQNR"
+   "SBUX"
   ],
   "value": [
    "NEM",
@@ -43,74 +43,48 @@
    "MU",
    "VLO",
    "RIO",
+   "ABNB",
    "CVX",
    "TTE",
    "SCCO",
    "MNST",
    "BLK",
    "REGN",
-   "PH",
-   "V"
+   "PH"
   ]
  },
  "changes": {
   "turnaround": {
    "entries": [
     {
-     "ticker": "ROP",
-     "rank": 7
-    },
-    {
-     "ticker": "MCD",
-     "rank": 9
-    },
-    {
-     "ticker": "DUK",
-     "rank": 15
+     "ticker": "BTI",
+     "rank": 6
     }
    ],
    "exits": [
     {
-     "ticker": "BTI",
-     "old_rank": 2
-    },
-    {
-     "ticker": "TM",
-     "old_rank": 4
-    },
-    {
-     "ticker": "IBM",
-     "old_rank": 9
+     "ticker": "DUK",
+     "old_rank": 15
     }
    ],
-   "moves": []
+   "moves": [
+    {
+     "ticker": "GSK",
+     "rank": 7,
+     "delta": -5
+    }
+   ]
   },
   "momentum": {
    "entries": [
     {
-     "ticker": "AMGN",
-     "rank": 6
-    },
-    {
-     "ticker": "IBN",
-     "rank": 8
-    },
-    {
-     "ticker": "EQNR",
+     "ticker": "SBUX",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "SNY",
-     "old_rank": 6
-    },
-    {
-     "ticker": "SBUX",
-     "old_rank": 14
-    },
-    {
-     "ticker": "ABNB",
+     "ticker": "EQNR",
      "old_rank": 15
     }
    ],
@@ -119,14 +93,14 @@
   "value": {
    "entries": [
     {
-     "ticker": "V",
-     "rank": 15
+     "ticker": "ABNB",
+     "rank": 8
     }
    ],
    "exits": [
     {
-     "ticker": "ABNB",
-     "old_rank": 8
+     "ticker": "V",
+     "old_rank": 15
     }
    ],
    "moves": []

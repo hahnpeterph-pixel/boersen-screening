@@ -1,14 +1,14 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "ranks": {
   "turnaround": [
    "SPGI",
+   "BTI",
    "LLY",
+   "GSK",
    "CDW",
    "DHR",
    "SNPS",
-   "BTI",
-   "GSK",
    "ROP",
    "HON",
    "MCD",
@@ -24,16 +24,16 @@
    "LLY",
    "CDW",
    "PANW",
-   "AMGN",
-   "IBN",
+   "SNY",
    "PG",
    "CCEP",
    "SPOT",
    "MMM",
+   "DIS",
    "UNP",
    "EMR",
-   "DIS",
-   "SBUX"
+   "SBUX",
+   "ABNB"
   ],
   "value": [
    "NEM",
@@ -44,8 +44,8 @@
    "VLO",
    "RIO",
    "ABNB",
-   "CVX",
    "TTE",
+   "CVX",
    "SCCO",
    "MNST",
    "BLK",
@@ -55,54 +55,36 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [
-    {
-     "ticker": "BTI",
-     "rank": 6
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "DUK",
-     "old_rank": 15
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "GSK",
-     "rank": 7,
-     "delta": -5
-    }
-   ]
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "momentum": {
    "entries": [
     {
-     "ticker": "SBUX",
+     "ticker": "SNY",
+     "rank": 6
+    },
+    {
+     "ticker": "ABNB",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "EQNR",
-     "old_rank": 15
+     "ticker": "AMGN",
+     "old_rank": 6
+    },
+    {
+     "ticker": "IBN",
+     "old_rank": 7
     }
    ],
    "moves": []
   },
   "value": {
-   "entries": [
-    {
-     "ticker": "ABNB",
-     "rank": 8
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "V",
-     "old_rank": 15
-    }
-   ],
+   "entries": [],
+   "exits": [],
    "moves": []
   },
   "analyst_flips": []

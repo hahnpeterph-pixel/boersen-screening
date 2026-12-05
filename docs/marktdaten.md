@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-05 03:39 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0813._
+_Erstellt 2026-12-05 07:56 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0813._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -72,9 +72,9 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | APP (APP) | 387.49 | - | - | ja | 54.85 |
 | GFS (GFS) | 38.59 | - | - | ja | 45.27 |
 | MSTR (MSTR) | 64.4 | - | - | ja | 25.01 |
-| Platin (PL=F) | 1362.5 | ja | ja | - | 38.45 |
-| Brent Oel (BZ=F) | 91.44 | - | - | ja | 39.58 |
-| WTI Oel (CL=F) | 83.07 | - | - | ja | 41.46 |
+| Brent Oel (BZ=F) | 91.63 | - | - | ja | 39.88 |
+| WTI Oel (CL=F) | 83.15 | - | - | ja | 41.58 |
+| Mais (ZC=F) | 444.5 | - | - | ja | 46.18 |
 | EUR/TWD (EURTWD=X) | 35.597 | - | ja | ja | 46.62 |
 
 ---

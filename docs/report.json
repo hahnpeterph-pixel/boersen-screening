@@ -55,166 +55,19 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [
-    {
-     "ticker": "NXPI",
-     "rank": 2
-    },
-    {
-     "ticker": "TSLA",
-     "rank": 5
-    },
-    {
-     "ticker": "TMO",
-     "rank": 6
-    },
-    {
-     "ticker": "IBM",
-     "rank": 8
-    },
-    {
-     "ticker": "SBUX",
-     "rank": 9
-    },
-    {
-     "ticker": "MCK",
-     "rank": 11
-    },
-    {
-     "ticker": "KO",
-     "rank": 12
-    },
-    {
-     "ticker": "ACN",
-     "rank": 13
-    },
-    {
-     "ticker": "NEE",
-     "rank": 14
-    },
-    {
-     "ticker": "EMR",
-     "rank": 15
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "LLY",
-     "old_rank": 3
-    },
-    {
-     "ticker": "CDW",
-     "old_rank": 5
-    },
-    {
-     "ticker": "DHR",
-     "old_rank": 6
-    },
-    {
-     "ticker": "SNPS",
-     "old_rank": 7
-    },
-    {
-     "ticker": "ROP",
-     "old_rank": 8
-    },
-    {
-     "ticker": "LOW",
-     "old_rank": 11
-    },
-    {
-     "ticker": "XEL",
-     "old_rank": 12
-    },
-    {
-     "ticker": "LMT",
-     "old_rank": 13
-    },
-    {
-     "ticker": "SO",
-     "old_rank": 14
-    },
-    {
-     "ticker": "UNP",
-     "old_rank": 15
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "MCD",
-     "rank": 3,
-     "delta": 7
-    },
-    {
-     "ticker": "GSK",
-     "rank": 10,
-     "delta": -6
-    }
-   ]
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "momentum": {
-   "entries": [
-    {
-     "ticker": "CRWD",
-     "rank": 2
-    },
-    {
-     "ticker": "AMGN",
-     "rank": 5
-    },
-    {
-     "ticker": "KO",
-     "rank": 7
-    },
-    {
-     "ticker": "IBN",
-     "rank": 8
-    },
-    {
-     "ticker": "FAST",
-     "rank": 13
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "PANW",
-     "old_rank": 5
-    },
-    {
-     "ticker": "SNY",
-     "old_rank": 6
-    },
-    {
-     "ticker": "PG",
-     "old_rank": 7
-    },
-    {
-     "ticker": "UNP",
-     "old_rank": 12
-    },
-    {
-     "ticker": "ABNB",
-     "old_rank": 15
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "SPOT",
-     "rank": 14,
-     "delta": -5
-    }
-   ]
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "value": {
    "entries": [],
    "exits": [],
-   "moves": [
-    {
-     "ticker": "META",
-     "rank": 8,
-     "delta": -5
-    }
-   ]
+   "moves": []
   },
   "analyst_flips": []
  }

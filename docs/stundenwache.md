@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-04 · 233 Werte mit Stundendaten · erstellt 2026-12-05 03:40 UTC
+Stand: 2026-12-04 · 233 Werte mit Stundendaten · erstellt 2026-12-05 07:57 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 3 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 2 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -51,7 +51,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | BIIB | 269.89 | 301.47 | 2.76 | 7 |
 | ZS | 247.9 | 296.94 | 2.51 | 7 |
 | NEM | 102.07 | 114.42 | 2.508 | 7 |
-| IBM | 248.94 | 270.54 | 2.391 | 7 |
+| IBM | 248.94 | 270.59 | 2.397 | 7 |
 | UPS | 113.24 | 119.08 | 2.236 | 7 |
 | RIO | 58.06 | 61.84 | 2.154 | 9 |
 | RTX | 197.71 | 206.26 | 2.006 | 7 |
@@ -64,7 +64,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | CM | 105.85 | 109.48 | 1.226 | 7 |
 | HON | 224.66 | 232.67 | 1.104 | 7 |
 | ACN | 245.13 | 256.69 | 1.069 | 7 |
-| NEE | 85.87 | 87.42 | 1.06 | 7 |
+| NEE | 85.87 | 87.4 | 1.046 | 7 |
 | CVS | 83.5 | 86.05 | 0.948 | 7 |
 | CCEP | 118.8 | 120.96 | 0.939 | 7 |
 | BMY | 63.42 | 64.88 | 0.871 | 7 |
@@ -84,11 +84,11 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | PM | 188.26 | 190.61 | 0.45 | 7 |
 | VZ | 48.02 | 48.445 | 0.411 | 7 |
 | CDW | 180.43 | 183.95 | 0.41 | 7 |
+| ADP | 317.42 | 319.91 | 0.393 | 7 |
 | SKHY | 1212000.0 | 1249000.0 | 0.387 | 6 |
 | FAST | 53.97 | 54.325 | 0.278 | 7 |
 | IBN | 1652.0 | 1663.0 | 0.271 | 7 |
 | UNP | 300.6 | 302.2 | 0.247 | 7 |
-| ADP | 317.42 | 318.93 | 0.238 | 6 |
 | COST | 1101.3 | 1105.14 | 0.211 | 7 |
 | SO | 95.5 | 95.81 | 0.21 | 7 |
 | REGN | 1013.73 | 1018.88 | 0.194 | 6 |

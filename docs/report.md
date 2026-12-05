@@ -1,6 +1,6 @@
 # Boersen-Screening - 2026-12-05
 
-_Stand: Schlusskurse vom 2026-12-04, aber 18 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-05T03:38:54+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-04, aber 18 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-05T07:56:18+00:00 UTC. 232 Werte ausgewertet._
 
 > **Standwarnung: 18 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-04.
 >

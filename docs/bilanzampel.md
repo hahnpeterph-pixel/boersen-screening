@@ -1,6 +1,6 @@
 # Bilanz-Ampel (Dotcom-Warnzeichen)
 
-Stand: 2026-11-29 18:17 UTC · woechentlich · reine Info, veraendert kein Ranking.
+Stand: 2026-12-05 07:51 UTC · woechentlich · reine Info, veraendert kein Ranking.
 
 Kriterien: Schulden zu Umsatz · Investitionen > Cashflow · Lager & Forderungen gegen Umsatz · Zinslast.
 

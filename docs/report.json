@@ -2,90 +2,219 @@
  "date": "2026-12-05",
  "ranks": {
   "turnaround": [
-   "SPGI",
    "BTI",
-   "LLY",
-   "GSK",
-   "CDW",
-   "DHR",
-   "SNPS",
-   "ROP",
-   "HON",
+   "NXPI",
    "MCD",
-   "LOW",
-   "XEL",
-   "LMT",
-   "SO",
-   "UNP"
+   "SPGI",
+   "TSLA",
+   "TMO",
+   "HON",
+   "IBM",
+   "SBUX",
+   "GSK",
+   "MCK",
+   "KO",
+   "ACN",
+   "NEE",
+   "EMR"
   ],
   "momentum": [
    "BIIB",
+   "CRWD",
    "ROP",
    "LLY",
+   "AMGN",
    "CDW",
-   "PANW",
-   "SNY",
-   "PG",
-   "CCEP",
-   "SPOT",
-   "MMM",
-   "DIS",
-   "UNP",
+   "KO",
+   "IBN",
    "EMR",
+   "CCEP",
    "SBUX",
-   "ABNB"
+   "MMM",
+   "FAST",
+   "SPOT",
+   "DIS"
   ],
   "value": [
    "NEM",
    "TSM",
-   "META",
    "MSFT",
    "MU",
    "VLO",
-   "RIO",
    "ABNB",
+   "RIO",
+   "META",
    "TTE",
    "CVX",
    "SCCO",
-   "MNST",
    "BLK",
    "REGN",
+   "MNST",
    "PH"
   ]
  },
  "changes": {
   "turnaround": {
-   "entries": [],
-   "exits": [],
-   "moves": []
-  },
-  "momentum": {
    "entries": [
     {
-     "ticker": "SNY",
+     "ticker": "NXPI",
+     "rank": 2
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 5
+    },
+    {
+     "ticker": "TMO",
      "rank": 6
     },
     {
-     "ticker": "ABNB",
+     "ticker": "IBM",
+     "rank": 8
+    },
+    {
+     "ticker": "SBUX",
+     "rank": 9
+    },
+    {
+     "ticker": "MCK",
+     "rank": 11
+    },
+    {
+     "ticker": "KO",
+     "rank": 12
+    },
+    {
+     "ticker": "ACN",
+     "rank": 13
+    },
+    {
+     "ticker": "NEE",
+     "rank": 14
+    },
+    {
+     "ticker": "EMR",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "AMGN",
+     "ticker": "LLY",
+     "old_rank": 3
+    },
+    {
+     "ticker": "CDW",
+     "old_rank": 5
+    },
+    {
+     "ticker": "DHR",
      "old_rank": 6
     },
     {
-     "ticker": "IBN",
+     "ticker": "SNPS",
      "old_rank": 7
+    },
+    {
+     "ticker": "ROP",
+     "old_rank": 8
+    },
+    {
+     "ticker": "LOW",
+     "old_rank": 11
+    },
+    {
+     "ticker": "XEL",
+     "old_rank": 12
+    },
+    {
+     "ticker": "LMT",
+     "old_rank": 13
+    },
+    {
+     "ticker": "SO",
+     "old_rank": 14
+    },
+    {
+     "ticker": "UNP",
+     "old_rank": 15
     }
    ],
-   "moves": []
+   "moves": [
+    {
+     "ticker": "MCD",
+     "rank": 3,
+     "delta": 7
+    },
+    {
+     "ticker": "GSK",
+     "rank": 10,
+     "delta": -6
+    }
+   ]
+  },
+  "momentum": {
+   "entries": [
+    {
+     "ticker": "CRWD",
+     "rank": 2
+    },
+    {
+     "ticker": "AMGN",
+     "rank": 5
+    },
+    {
+     "ticker": "KO",
+     "rank": 7
+    },
+    {
+     "ticker": "IBN",
+     "rank": 8
+    },
+    {
+     "ticker": "FAST",
+     "rank": 13
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "PANW",
+     "old_rank": 5
+    },
+    {
+     "ticker": "SNY",
+     "old_rank": 6
+    },
+    {
+     "ticker": "PG",
+     "old_rank": 7
+    },
+    {
+     "ticker": "UNP",
+     "old_rank": 12
+    },
+    {
+     "ticker": "ABNB",
+     "old_rank": 15
+    }
+   ],
+   "moves": [
+    {
+     "ticker": "SPOT",
+     "rank": 14,
+     "delta": -5
+    }
+   ]
   },
   "value": {
    "entries": [],
    "exits": [],
-   "moves": []
+   "moves": [
+    {
+     "ticker": "META",
+     "rank": 8,
+     "delta": -5
+    }
+   ]
   },
   "analyst_flips": []
  }

@@ -2,38 +2,38 @@
  "date": "2026-12-08",
  "ranks": {
   "turnaround": [
-   "ORLY",
-   "LOW",
    "HON",
+   "ORLY",
    "MCD",
-   "ABT",
    "EXC",
-   "CTSH",
+   "HD",
+   "ABT",
    "PGR",
-   "GE",
-   "BTI",
-   "KDP",
-   "AEP",
-   "ACN",
+   "ISRG",
    "AMT",
-   "XEL"
+   "SPGI",
+   "UPS",
+   "ABBV",
+   "CTSH",
+   "CHTR",
+   "CSGP"
   ],
   "momentum": [
-   "PANW",
-   "BIIB",
+   "CRWD",
    "NET",
-   "ADP",
-   "LLY",
+   "BIIB",
+   "ROP",
+   "TRV",
    "AMGN",
+   "ABBV",
    "V",
    "MA",
-   "TRV",
-   "MMM",
-   "WELL",
+   "SPOT",
+   "DIS",
    "COST",
-   "CSX",
-   "KO",
-   "CCEP"
+   "WELL",
+   "CCEP",
+   "MO"
   ],
   "value": [
    "NEM",
@@ -48,25 +48,154 @@
    "BHP",
    "EQNR",
    "BLK",
+   "APP",
    "REGN",
-   "MNST",
-   "PH"
+   "MNST"
   ]
  },
  "changes": {
   "turnaround": {
-   "entries": [],
-   "exits": [],
-   "moves": []
+   "entries": [
+    {
+     "ticker": "HD",
+     "rank": 5
+    },
+    {
+     "ticker": "ISRG",
+     "rank": 8
+    },
+    {
+     "ticker": "SPGI",
+     "rank": 10
+    },
+    {
+     "ticker": "UPS",
+     "rank": 11
+    },
+    {
+     "ticker": "ABBV",
+     "rank": 12
+    },
+    {
+     "ticker": "CHTR",
+     "rank": 14
+    },
+    {
+     "ticker": "CSGP",
+     "rank": 15
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "LOW",
+     "old_rank": 2
+    },
+    {
+     "ticker": "GE",
+     "old_rank": 9
+    },
+    {
+     "ticker": "BTI",
+     "old_rank": 10
+    },
+    {
+     "ticker": "KDP",
+     "old_rank": 11
+    },
+    {
+     "ticker": "AEP",
+     "old_rank": 12
+    },
+    {
+     "ticker": "ACN",
+     "old_rank": 13
+    },
+    {
+     "ticker": "XEL",
+     "old_rank": 15
+    }
+   ],
+   "moves": [
+    {
+     "ticker": "AMT",
+     "rank": 9,
+     "delta": 5
+    },
+    {
+     "ticker": "CTSH",
+     "rank": 13,
+     "delta": -6
+    }
+   ]
   },
   "momentum": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "CRWD",
+     "rank": 1
+    },
+    {
+     "ticker": "ROP",
+     "rank": 4
+    },
+    {
+     "ticker": "ABBV",
+     "rank": 7
+    },
+    {
+     "ticker": "SPOT",
+     "rank": 10
+    },
+    {
+     "ticker": "DIS",
+     "rank": 11
+    },
+    {
+     "ticker": "MO",
+     "rank": 15
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "PANW",
+     "old_rank": 1
+    },
+    {
+     "ticker": "ADP",
+     "old_rank": 4
+    },
+    {
+     "ticker": "LLY",
+     "old_rank": 5
+    },
+    {
+     "ticker": "MMM",
+     "old_rank": 10
+    },
+    {
+     "ticker": "CSX",
+     "old_rank": 13
+    },
+    {
+     "ticker": "KO",
+     "old_rank": 14
+    }
+   ],
    "moves": []
   },
   "value": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "APP",
+     "rank": 13
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "PH",
+     "old_rank": 15
+    }
+   ],
    "moves": []
   },
   "analyst_flips": []

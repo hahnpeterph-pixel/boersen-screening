@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-08 07:40 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0822._
+_Erstellt 2026-12-08 16:27 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0822._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -16,7 +16,7 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | AEP (AEP) | 128.36 | - | - | ja | 52.3 |
 | AMGN (AMGN) | 481.26 | - | - | ja | 60.72 |
 | ARM (ARM) | 153.85 | - | - | ja | 37.96 |
-| AZN (AZN) | 145.21 | - | - | ja | 67.58 |
+| AZN (AZN) | 144.98 | - | - | ja | 66.85 |
 | BA (BA) | 164.99 | - | - | ja | 41.21 |
 | BIIB (BIIB) | 294.99 | - | - | ja | 67.33 |
 | BKR (BKR) | 47.68 | - | ja | ja | 43.14 |
@@ -104,12 +104,13 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | TSM (TSM) | 2140.0 | - | - | ja | 42.19 |
 | SPCX (SPCX) | 128.2 | - | - | ja | 41.62 |
 | SKHY (SKHY) | 1234000.0 | - | - | ja | 49.24 |
-| HSBC (HSBC) | 12.626 | - | - | ja | 42.52 |
+| HSBC (HSBC) | 12.612 | - | - | ja | 42.29 |
 | RY (RY) | 188.07 | - | - | ja | 40.65 |
 | MUFG (MUFG) | 3228.0 | - | - | ja | 45.26 |
 | TD (TD) | 111.69 | - | - | ja | 33.85 |
 | NVO (NVO) | 282.75 | - | - | ja | 57.57 |
 | SMFG (SMFG) | 3074.0 | - | - | ja | 45.39 |
+| UBS (UBS) | 37.59 | - | - | ja | 42.05 |
 | MFG (MFG) | 7755.0 | - | - | ja | 47.75 |
 | BMO (BMO) | 159.26 | - | - | ja | 41.08 |
 | BNS (BNS) | 82.96 | - | - | ja | 29.97 |

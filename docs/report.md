@@ -1,233 +1,21 @@
 # Boersen-Screening - 2026-12-08
 
-_Stand: Schlusskurse vom 2026-12-08, aber 220 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-08T07:40:26+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-08, aber 8 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-08T16:26:55+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 220 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-08.
+> **Standwarnung: 8 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-08.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
 > | Wert | letzte Kerze |
 > |---|---|
-> | ASML | 2026-12-04 |
-> | BBVA | 2026-12-04 |
-> | BP | 2026-12-04 |
-> | BTI | 2026-12-04 |
-> | EQNR | 2026-12-04 |
-> | GSK | 2026-12-04 |
-> | HSBC | 2026-12-04 |
-> | ING | 2026-12-04 |
-> | NVO | 2026-12-04 |
-> | PBR | 2026-12-04 |
-> | RIO | 2026-12-04 |
-> | SAN | 2026-12-04 |
-> | SHEL | 2026-12-04 |
-> | SNY | 2026-12-04 |
-> | TTE | 2026-12-04 |
-> | UBS | 2026-12-04 |
-> | UL | 2026-12-04 |
-> | AAPL | 2026-12-07 |
-> | ABBV | 2026-12-07 |
-> | ABNB | 2026-12-07 |
-> | ABT | 2026-12-07 |
-> | ACN | 2026-12-07 |
-> | ADBE | 2026-12-07 |
-> | ADI | 2026-12-07 |
-> | ADP | 2026-12-07 |
-> | ADSK | 2026-12-07 |
-> | AEP | 2026-12-07 |
-> | AMAT | 2026-12-07 |
-> | AMD | 2026-12-07 |
-> | AMGN | 2026-12-07 |
-> | AMT | 2026-12-07 |
-> | AMZN | 2026-12-07 |
-> | ANET | 2026-12-07 |
-> | APH | 2026-12-07 |
-> | APP | 2026-12-07 |
-> | ARM | 2026-12-07 |
-> | AVGO | 2026-12-07 |
-> | AXON | 2026-12-07 |
-> | AXP | 2026-12-07 |
-> | BA | 2026-12-07 |
-> | BAC | 2026-12-07 |
-> | BIIB | 2026-12-07 |
-> | BKNG | 2026-12-07 |
-> | BKR | 2026-12-07 |
-> | BLK | 2026-12-07 |
-> | BMO | 2026-12-07 |
-> | BMY | 2026-12-07 |
-> | BNS | 2026-12-07 |
-> | BNY | 2026-12-07 |
-> | BRK-B | 2026-12-07 |
-> | C | 2026-12-07 |
-> | CAT | 2026-12-07 |
-> | CB | 2026-12-07 |
-> | CCEP | 2026-12-07 |
-> | CDNS | 2026-12-07 |
-> | CDW | 2026-12-07 |
-> | CEG | 2026-12-07 |
-> | CHTR | 2026-12-07 |
-> | CL | 2026-12-07 |
-> | CM | 2026-12-07 |
-> | CMCSA | 2026-12-07 |
-> | CNQ | 2026-12-07 |
-> | COF | 2026-12-07 |
-> | COP | 2026-12-07 |
-> | COST | 2026-12-07 |
-> | CPRT | 2026-12-07 |
-> | CRM | 2026-12-07 |
-> | CRWD | 2026-12-07 |
-> | CSCO | 2026-12-07 |
-> | CSGP | 2026-12-07 |
-> | CSX | 2026-12-07 |
-> | CTAS | 2026-12-07 |
-> | CTSH | 2026-12-07 |
-> | CVS | 2026-12-07 |
-> | CVX | 2026-12-07 |
-> | DASH | 2026-12-07 |
-> | DDOG | 2026-12-07 |
-> | DE | 2026-12-07 |
-> | DELL | 2026-12-07 |
-> | DHR | 2026-12-07 |
-> | DIS | 2026-12-07 |
-> | DUK | 2026-12-07 |
-> | DXCM | 2026-12-07 |
-> | EMR | 2026-12-07 |
-> | ENB | 2026-12-07 |
-> | EQIX | 2026-12-07 |
-> | ETN | 2026-12-07 |
-> | EXC | 2026-12-07 |
-> | FANG | 2026-12-07 |
-> | FAST | 2026-12-07 |
-> | FDX | 2026-12-07 |
-> | FTNT | 2026-12-07 |
-> | GD | 2026-12-07 |
-> | GE | 2026-12-07 |
-> | GEHC | 2026-12-07 |
-> | GEV | 2026-12-07 |
-> | GFS | 2026-12-07 |
-> | GILD | 2026-12-07 |
-> | GLW | 2026-12-07 |
-> | GM | 2026-12-07 |
-> | GOOG | 2026-12-07 |
-> | GOOGL | 2026-12-07 |
-> | GS | 2026-12-07 |
-> | HD | 2026-12-07 |
-> | HON | 2026-12-07 |
-> | IBM | 2026-12-07 |
-> | IDXX | 2026-12-07 |
-> | ILMN | 2026-12-07 |
-> | INTC | 2026-12-07 |
-> | INTU | 2026-12-07 |
-> | ISRG | 2026-12-07 |
-> | JNJ | 2026-12-07 |
-> | JPM | 2026-12-07 |
-> | KDP | 2026-12-07 |
-> | KHC | 2026-12-07 |
-> | KLAC | 2026-12-07 |
-> | KO | 2026-12-07 |
-> | LIN | 2026-12-07 |
-> | LLY | 2026-12-07 |
-> | LMT | 2026-12-07 |
-> | LOW | 2026-12-07 |
-> | LRCX | 2026-12-07 |
-> | LULU | 2026-12-07 |
-> | MA | 2026-12-07 |
-> | MAR | 2026-12-07 |
-> | MCD | 2026-12-07 |
-> | MCHP | 2026-12-07 |
-> | MCK | 2026-12-07 |
-> | MDB | 2026-12-07 |
-> | MDLZ | 2026-12-07 |
-> | MDT | 2026-12-07 |
-> | MELI | 2026-12-07 |
-> | META | 2026-12-07 |
-> | MMM | 2026-12-07 |
-> | MNST | 2026-12-07 |
-> | MO | 2026-12-07 |
-> | MPC | 2026-12-07 |
-> | MRK | 2026-12-07 |
-> | MRNA | 2026-12-07 |
-> | MRVL | 2026-12-07 |
-> | MS | 2026-12-07 |
-> | MSFT | 2026-12-07 |
-> | MSTR | 2026-12-07 |
-> | MU | 2026-12-07 |
-> | NEE | 2026-12-07 |
-> | NEM | 2026-12-07 |
-> | NET | 2026-12-07 |
-> | NFLX | 2026-12-07 |
-> | NKE | 2026-12-07 |
-> | NOW | 2026-12-07 |
-> | NVDA | 2026-12-07 |
-> | NVS | 2026-12-07 |
-> | NXPI | 2026-12-07 |
-> | ODFL | 2026-12-07 |
-> | ON | 2026-12-07 |
-> | ORCL | 2026-12-07 |
-> | ORLY | 2026-12-07 |
-> | PANW | 2026-12-07 |
-> | PAYX | 2026-12-07 |
-> | PCAR | 2026-12-07 |
-> | PDD | 2026-12-07 |
-> | PEP | 2026-12-07 |
-> | PFE | 2026-12-07 |
-> | PG | 2026-12-07 |
-> | PGR | 2026-12-07 |
-> | PH | 2026-12-07 |
-> | PLD | 2026-12-07 |
-> | PLTR | 2026-12-07 |
-> | PM | 2026-12-07 |
-> | PSX | 2026-12-07 |
-> | PYPL | 2026-12-07 |
-> | QCOM | 2026-12-07 |
-> | REGN | 2026-12-07 |
-> | ROP | 2026-12-07 |
-> | ROST | 2026-12-07 |
-> | RTX | 2026-12-07 |
-> | RY | 2026-12-07 |
-> | SBUX | 2026-12-07 |
-> | SCCO | 2026-12-07 |
-> | SCHW | 2026-12-07 |
-> | SHOP | 2026-12-07 |
-> | SHW | 2026-12-07 |
-> | SNDK | 2026-12-07 |
-> | SNOW | 2026-12-07 |
-> | SNPS | 2026-12-07 |
-> | SO | 2026-12-07 |
-> | SPG | 2026-12-07 |
-> | SPGI | 2026-12-07 |
-> | SPOT | 2026-12-07 |
-> | STX | 2026-12-07 |
-> | SYK | 2026-12-07 |
-> | T | 2026-12-07 |
-> | TD | 2026-12-07 |
-> | TEAM | 2026-12-07 |
-> | TJX | 2026-12-07 |
-> | TMO | 2026-12-07 |
-> | TMUS | 2026-12-07 |
-> | TRV | 2026-12-07 |
-> | TSLA | 2026-12-07 |
-> | TTD | 2026-12-07 |
-> | TTWO | 2026-12-07 |
-> | TXN | 2026-12-07 |
-> | UBER | 2026-12-07 |
-> | UNH | 2026-12-07 |
-> | UNP | 2026-12-07 |
-> | UPS | 2026-12-07 |
-> | USB | 2026-12-07 |
-> | V | 2026-12-07 |
-> | VLO | 2026-12-07 |
-> | VRSK | 2026-12-07 |
-> | VRTX | 2026-12-07 |
-> | VZ | 2026-12-07 |
-> | WDAY | 2026-12-07 |
-> | WDC | 2026-12-07 |
-> | WELL | 2026-12-07 |
-> | WFC | 2026-12-07 |
-> | WMT | 2026-12-07 |
-> | XEL | 2026-12-07 |
-> | XOM | 2026-12-07 |
-> | ZS | 2026-12-07 |
+> | BABA | 2026-12-07 |
+> | MFG | 2026-12-07 |
+> | MUFG | 2026-12-07 |
+> | SKHY | 2026-12-07 |
+> | SMFG | 2026-12-07 |
+> | SONY | 2026-12-07 |
+> | TM | 2026-12-07 |
+> | TSM | 2026-12-07 |
 
 ## 📖 Glossar (was die Spalten bedeuten)
 
@@ -244,26 +32,26 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | MU | US5951121038 | Micron Technology, Inc. | NASDAQ | 678.12 | -44% | 100% (13 Banken, ≤120T) | 1500.00 (121% ueber Kurs) | 44 | 44 | 39 | keine in 30T |
-| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1270000.00 | -56% | 100% (5 Banken, ≤120T) | 2474532.80 (95% ueber Kurs) | 52 | 45 | 49 | keine in 30T |
-| 3 | LRCX | - | Lam Research Corporation | NASDAQ | 190.42 | -56% | 100% (7 Banken, ≤120T) | 350.00 (84% ueber Kurs) | 41 | 38 | 40 | 2026-11-09 B. Riley Securities: Rating bestaetigt: Buy |
-| 4 | ARM | US0420682058 | Arm Holdings plc | NASDAQ | 153.85 | -65% | 100% (7 Banken, ≤120T) | 260.00 (69% ueber Kurs) | 38 | 38 | 31 | keine in 30T |
-| 5 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2130.00 | -18% | 100% (5 Banken, ≤120T) | 3516.43 (65% ueber Kurs) | 42 | 45 | 33 | keine in 30T |
-| 6 | DDOG | US23804L1035 | Datadog, Inc. | NASDAQ | 174.64 | -40% | 100% (19 Banken, ≤120T) | 275.00 (58% ueber Kurs) | 42 | 43 | 36 | keine in 30T |
-| 7 | CDNS | US1273871087 | Cadence Design Systems, Inc. | NASDAQ | 290.14 | -30% | 100% (4 Banken, ≤120T) | 420.00 (45% ueber Kurs) | 40 | 43 | 39 | keine in 30T |
-| 8 | ETN | - | Eaton Corporation, PLC | Watchlist | 328.21 | -28% | 100% (6 Banken, ≤120T) | 473.00 (44% ueber Kurs) | 42 | 38 | 30 | 2026-11-10 Evercore ISI Group: Rating bestaetigt: Outperform |
-| 9 | CEG | - | Constellation Energy Corporatio | NASDAQ | 243.23 | -39% | 100% (7 Banken, ≤120T) | 346.00 (42% ueber Kurs) | 44 | 45 | 38 | keine in 30T |
-| 10 | MSFT | - | Microsoft Corporation | NASDAQ/DOW | 458.57 | -17% | 100% (22 Banken, ≤120T) | 630.00 (37% ueber Kurs) | 33 | 45 | 47 | keine in 30T |
-| 11 | CVS | US1266501006 | CVS Health Corporation | SP100 | 83.77 | -23% | 100% (6 Banken, ≤120T) | 109.00 (30% ueber Kurs) | 47 | 45 | 41 | 2026-11-12 Wells Fargo: Rating bestaetigt: Overweight |
-| 12 | ADI | US0326541051 | Analog Devices, Inc. | NASDAQ | 339.26 | -23% | 100% (10 Banken, ≤120T) | 437.50 (29% ueber Kurs) | 42 | 43 | 36 | keine in 30T |
-| 13 | ANET | US0404132054 | Arista Networks, Inc. | Watchlist | 191.20 | -12% | 100% (13 Banken, ≤120T) | 245.00 (28% ueber Kurs) | 52 | 54 | 45 | keine in 30T |
-| 14 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 232.03 | -12% | 100% (11 Banken, ≤120T) | 294.00 (27% ueber Kurs) | 58 | 54 | 50 | 2026-11-10 UBS: Rating bestaetigt: Buy |
-| 15 | GM | - | General Motors Company | SP100 | 84.35 | -8% | 100% (8 Banken, ≤120T) | 102.50 (22% ueber Kurs) | 52 | 53 | 56 | keine in 30T |
-| 16 | BLK | US09290D1019 | BlackRock, Inc. | SP100 | 1134.03 | -8% | 100% (9 Banken, ≤120T) | 1352.50 (19% ueber Kurs) | 44 | 53 | 39 | keine in 30T |
-| 17 | AMAT | US0382221051 | Applied Materials, Inc. | NASDAQ | 312.06 | -57% | 94% (17 Banken, ≤120T) | 570.00 (83% ueber Kurs) | 40 | 38 | 38 | 2026-11-09 B. Riley Securities: Rating bestaetigt: Buy |
-| 18 | AVGO | CA11134P1009 | Broadcom Inc. | NASDAQ | 310.22 | -35% | 94% (16 Banken, ≤120T) | 515.00 (66% ueber Kurs) | 44 | 43 | 36 | keine in 30T |
-| 19 | TEAM | - | Atlassian Corporation | NASDAQ | 133.37 | -71% | 94% (16 Banken, ≤120T) | 206.61 (55% ueber Kurs) | 29 | 45 | 31 | 2026-11-09 Citigroup: Rating bestaetigt: Buy |
-| 20 | AMZN | - | Amazon.com, Inc. | NASDAQ/DOW | 255.26 | -10% | 94% (17 Banken, ≤120T) | 328.00 (28% ueber Kurs) | 49 | 52 | 48 | keine in 30T |
+| 1 | MU | US5951121038 | Micron Technology, Inc. | NASDAQ | 662.00 | -45% | 100% (13 Banken, ≤120T) | 1500.00 (127% ueber Kurs) | 43 | 43 | 34 | keine in 30T |
+| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1234000.00 | -57% | 100% (5 Banken, ≤120T) | 2474532.80 (100% ueber Kurs) | 50 | 44 | 49 | keine in 30T |
+| 3 | LRCX | - | Lam Research Corporation | NASDAQ | 186.23 | -57% | 100% (7 Banken, ≤120T) | 350.00 (88% ueber Kurs) | 40 | 37 | 35 | 2026-11-09 B. Riley Securities: Rating bestaetigt: Buy |
+| 4 | ARM | US0420682058 | Arm Holdings plc | NASDAQ | 149.98 | -66% | 100% (7 Banken, ≤120T) | 260.00 (73% ueber Kurs) | 37 | 38 | 27 | keine in 30T |
+| 5 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2140.00 | -17% | 100% (5 Banken, ≤120T) | 3516.43 (64% ueber Kurs) | 42 | 45 | 33 | keine in 30T |
+| 6 | ETN | - | Eaton Corporation, PLC | Watchlist | 321.08 | -30% | 100% (6 Banken, ≤120T) | 473.00 (47% ueber Kurs) | 40 | 37 | 24 | 2026-11-10 Evercore ISI Group: Rating bestaetigt: Outperform |
+| 7 | CEG | - | Constellation Energy Corporatio | NASDAQ | 237.90 | -41% | 100% (7 Banken, ≤120T) | 346.00 (45% ueber Kurs) | 42 | 44 | 31 | keine in 30T |
+| 8 | DDOG | US23804L1035 | Datadog, Inc. | NASDAQ | 191.65 | -35% | 100% (19 Banken, ≤120T) | 275.00 (44% ueber Kurs) | 50 | 46 | 62 | keine in 30T |
+| 9 | CDNS | US1273871087 | Cadence Design Systems, Inc. | NASDAQ | 300.42 | -28% | 100% (4 Banken, ≤120T) | 420.00 (40% ueber Kurs) | 46 | 45 | 55 | keine in 30T |
+| 10 | MSFT | - | Microsoft Corporation | NASDAQ/DOW | 467.77 | -16% | 100% (22 Banken, ≤120T) | 630.00 (35% ueber Kurs) | 38 | 47 | 58 | keine in 30T |
+| 11 | CVS | US1266501006 | CVS Health Corporation | SP100 | 83.64 | -23% | 100% (6 Banken, ≤120T) | 109.00 (30% ueber Kurs) | 47 | 45 | 41 | 2026-11-12 Wells Fargo: Rating bestaetigt: Overweight |
+| 12 | ADI | US0326541051 | Analog Devices, Inc. | NASDAQ | 338.95 | -23% | 100% (10 Banken, ≤120T) | 437.50 (29% ueber Kurs) | 42 | 43 | 36 | keine in 30T |
+| 13 | ANET | US0404132054 | Arista Networks, Inc. | Watchlist | 193.81 | -11% | 100% (13 Banken, ≤120T) | 245.00 (26% ueber Kurs) | 54 | 55 | 52 | keine in 30T |
+| 14 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 236.03 | -10% | 100% (11 Banken, ≤120T) | 294.00 (25% ueber Kurs) | 60 | 56 | 61 | 2026-11-10 UBS: Rating bestaetigt: Buy |
+| 15 | GM | - | General Motors Company | SP100 | 83.49 | -10% | 100% (8 Banken, ≤120T) | 102.50 (23% ueber Kurs) | 50 | 52 | 47 | keine in 30T |
+| 16 | BLK | US09290D1019 | BlackRock, Inc. | SP100 | 1115.46 | -9% | 100% (9 Banken, ≤120T) | 1352.50 (21% ueber Kurs) | 40 | 51 | 29 | keine in 30T |
+| 17 | AMT | - | American Tower Corporation (REI | SP100 | 185.70 | -28% | 100% (7 Banken, ≤120T) | 217.00 (17% ueber Kurs) | 52 | 55 | 47 | keine in 30T |
+| 18 | AMAT | US0382221051 | Applied Materials, Inc. | NASDAQ | 314.29 | -56% | 94% (17 Banken, ≤120T) | 570.00 (81% ueber Kurs) | 41 | 38 | 42 | 2026-11-09 B. Riley Securities: Rating bestaetigt: Buy |
+| 19 | AVGO | CA11134P1009 | Broadcom Inc. | NASDAQ | 306.17 | -36% | 94% (16 Banken, ≤120T) | 515.00 (68% ueber Kurs) | 43 | 42 | 32 | keine in 30T |
+| 20 | TEAM | - | Atlassian Corporation | NASDAQ | 137.56 | -70% | 94% (16 Banken, ≤120T) | 206.61 (50% ueber Kurs) | 34 | 46 | 48 | 2026-11-09 Citigroup: Rating bestaetigt: Buy |
 
 
 ## 🧭 Analysten-Einstufungen (Filtertreffer, letzte 30 Tage)
@@ -274,7 +62,7 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 **AMAT** (Applied Materials, Inc., NASDAQ)
 - 2026-11-09: B. Riley Securities – Bestaetigung (Buy → Buy)
 
-**AMZN** (Amazon.com, Inc., NASDAQ/DOW)
+**AMT** (American Tower Corporation (REI, SP100)
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **ANET** (Arista Networks, Inc., Watchlist)

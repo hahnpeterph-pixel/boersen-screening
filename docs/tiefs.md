@@ -1,6 +1,6 @@
 # Tiefs, Volumen und Kaufregel-Check
 
-_Erstellt 2026-12-08 07:40 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
+_Erstellt 2026-12-08 16:27 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
 
 ## Kaufregel
 
@@ -23,9 +23,9 @@ _Als juengstes Tief zaehlt auch das Tief des zuletzt abgeschlossenen Tages, sofe
 | Take-Two (TTWO) | 228,82 | 231,58 (20.08., Chart) | 183,86 (30.10.) | 0,2 x ATR | erfuellt | zu knapp | !! |
 | Meta Platforms (META) | 518,85 | 524,52 (30.07., Chart) | 558,68 (20.11.) | 0,2 x ATR | erfuellt | zu knapp | !! |
 | Micron (MU) | 859,80 | 915,18 (19.08., Chart) | 548,13 (25.11.) | 0,8 x ATR | erfuellt | zu knapp | !! |
-| Microsoft (MSFT) | 348,28 | 477,15 (18.08., Chart) | 446,13 (04.12.) | 7,9 x ATR | erfuellt | OK | + |
+| Microsoft (MSFT) | 348,28 | 477,15 (18.08., Chart) | 446,13 (04.12.) | 8,1 x ATR | erfuellt | OK | + |
 | Microsoft II (MSFT) | 474,89 | 477,15 (18.08., Chart) | 446,13 (04.12.) | 0,1 x ATR | erfuellt | zu knapp | !! |
-| Oracle (ORCL) | 112,72 | 137,44 (19.08., Chart) | 92,27 (07.12.) | 3,3 x ATR | erfuellt | OK | + |
+| Oracle (ORCL) | 112,72 | 137,44 (19.08., Chart) | 92,27 (07.12.) | 3,5 x ATR | erfuellt | OK | + |
 | Gold (Spot) (XAUUSD=X) | 4.171,71 | KEINE KURSDATEN | | | - | k.A. | - |
 
 _Legende: `+` erfuellt (ab 2,0 x ATR), `!` knapp, `!!` zu knapp (unter 1,0 x ATR), `X` Regelbruch._
@@ -36,35 +36,31 @@ Nur fuer Positionen mit `typ: Bestand`. RSI(14) nach Wilder-Glaettung; ab 70 gil
 
 | Wert | RSI | Umkehrkerze | Urteil | |
 |---|---|---|---|---|
-| Take-Two (TTWO) | 57,9 | nein | unauffaellig | + |
-| Meta Platforms (META) | 55,1 | nein | unauffaellig | + |
-| Micron (MU) | 43,9 | ja | VERKAUFSSIGNAL (Umkehrkerze) | X |
-| Microsoft (MSFT) | 32,5 | nein | unauffaellig | + |
-| Microsoft II (MSFT) | 32,5 | nein | unauffaellig | + |
-| Oracle (ORCL) | 33,7 | nein | unauffaellig | + |
+| Take-Two (TTWO) | 60,1 | nein | beobachten | ! |
+| Meta Platforms (META) | 56,9 | nein | unauffaellig | + |
+| Micron (MU) | 42,6 | nein | unauffaellig | + |
+| Microsoft (MSFT) | 37,7 | nein | unauffaellig | + |
+| Microsoft II (MSFT) | 37,7 | nein | unauffaellig | + |
+| Oracle (ORCL) | 33,4 | nein | unauffaellig | + |
 | Gold (Spot) (XAUUSD=X) | k.A. | k.A. | k.A. | - |
 
 _Legende: `+` unauffaellig, `!` beobachten (ab 60 RSI), `!!` ueberkauft (ab 70 RSI), `X` Umkehrkerze — reines Warnsignal, kein automatischer Verkauf._
 
 ## Kaufsignal — bitte pruefen
 
-- **NVIDIA**: Marke erreicht — CHART PRUEFEN. Kurs 130,87, Marke 209,00.
-- **Applied Materials**: Marke erreicht — CHART PRUEFEN. Kurs 312,06, Marke 465,00.
-
-## Verkaufssignal — bitte pruefen
-
-- **Micron**: Umkehrkerze — VERKAUFSSIGNAL (Umkehrkerze).
+- **NVIDIA**: hoeheres Hoch + Marke erreicht — CHART PRUEFEN. Kurs 129,16, Marke 209,00.
+- **Applied Materials**: hoeheres Hoch + Marke erreicht — CHART PRUEFEN. Kurs 314,49, Marke 465,00.
 
 ## Achtung
 
-- **Take-Two**: Die KO-Schwelle 228,82 liegt nur 0,21 x ATR unter dem Tief 231,58 vom 20.08.2026. Nach Regel 2 bedeutet das reduzierten Einsatz, kein Ausschluss.
-- **Take-Two**: Der Kurs 232,03 steht nur 0,25 x ATR ueber dem KO 228,82. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
-- **Meta Platforms**: Die KO-Schwelle 518,85 liegt nur 0,22 x ATR unter dem Tief 524,52 vom 30.07.2026. Nach Regel 2 bedeutet das reduzierten Einsatz, kein Ausschluss.
-- **Micron**: Die KO-Schwelle 859,80 liegt nur 0,81 x ATR unter dem Tief 915,18 vom 19.08.2026. Nach Regel 2 bedeutet das reduzierten Einsatz, kein Ausschluss.
-- **Micron**: Der Kurs 678,12 steht nur -2,66 x ATR ueber dem KO 859,80. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
+- **Take-Two**: Die KO-Schwelle 228,82 liegt nur 0,23 x ATR unter dem Tief 231,58 vom 20.08.2026. Nach Regel 2 bedeutet das reduzierten Einsatz, kein Ausschluss.
+- **Take-Two**: Der Kurs 235,81 steht nur 0,58 x ATR ueber dem KO 228,82. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
+- **Meta Platforms**: Die KO-Schwelle 518,85 liegt nur 0,21 x ATR unter dem Tief 524,52 vom 30.07.2026. Nach Regel 2 bedeutet das reduzierten Einsatz, kein Ausschluss.
+- **Micron**: Die KO-Schwelle 859,80 liegt nur 0,84 x ATR unter dem Tief 915,18 vom 19.08.2026. Nach Regel 2 bedeutet das reduzierten Einsatz, kein Ausschluss.
+- **Micron**: Der Kurs 661,76 steht nur -2,99 x ATR ueber dem KO 859,80. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
 - **Microsoft II**: Die KO-Schwelle 474,89 liegt nur 0,14 x ATR unter dem Tief 477,15 vom 18.08.2026. Nach Regel 2 bedeutet das reduzierten Einsatz, kein Ausschluss.
-- **Microsoft II**: Der Kurs 458,57 steht nur -1,00 x ATR ueber dem KO 474,89. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
-- **Oracle**: Der Kurs 94,80 steht nur -2,43 x ATR ueber dem KO 112,72. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
+- **Microsoft II**: Der Kurs 467,57 steht nur -0,46 x ATR ueber dem KO 474,89. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
+- **Oracle**: Der Kurs 94,26 steht nur -2,60 x ATR ueber dem KO 112,72. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
 
 ## Ohne Befund
 
@@ -76,8 +72,8 @@ Umkehr = Hammer-Kerze ODER hoeheres Hoch als der Vortag. Die Spalte Schwelle ist
 
 | Wert | Kurs | Marke | Abstand | Tief | ATR | RSI | Schwelle | KO-Vorschlag | Einsatz | Signal | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| NVIDIA (NVDA) _Kandidat_ | 130,87 | 209,00 | -37,4 % | 126,54 | 13,31 | 31,8 | 64,6 (327 Faelle, 100,0 % der Serien) | 99,91 | **150,00 EUR** | Marke erreicht — CHART PRUEFEN | + |
-| Applied Materials (AMAT) _Kandidat_ | 312,06 | 465,00 | -32,9 % | 304,03 | 25,02 | 40,0 | 38,8 (47 Faelle, 13,7 % der Serien) | 254,00 | **150,00 EUR** | Marke erreicht — CHART PRUEFEN | + |
+| NVIDIA (NVDA) _Kandidat_ | 129,16 | 209,00 | -38,2 % | 126,54 | 13,05 | 31,2 | 51,1 (111 Faelle, 33,9 % der Serien) | 100,44 | **150,00 EUR** | hoeheres Hoch + Marke erreicht — CHART PRUEFEN | + |
+| Applied Materials (AMAT) _Kandidat_ | 314,49 | 465,00 | -32,4 % | 304,03 | 24,59 | 40,7 | 38,8 (47 Faelle, 13,7 % der Serien) | 254,85 | **150,00 EUR** | hoeheres Hoch + Marke erreicht — CHART PRUEFEN | + |
 
 _Legende: `+` Signal da, `!` Signal da aber RSI zu hoch, `-` warten._
 
@@ -85,12 +81,12 @@ _Legende: `+` Signal da, `!` Signal da aber RSI zu hoch, `-` warten._
 
 | Wert | Bezugstief | Puffer | Faktor | Einsatz | Hinweis |
 |---|---|---|---|---|---|
-| Take-Two (TTWO) | 231,58 (20.08., Chart) | 0,21 x ATR | 0,11 | **60,73 EUR** | kaufbar |
-| Meta Platforms (META) | 524,52 (30.07., Chart) | 0,22 x ATR | 0,11 | **60,83 EUR** | kaufbar |
-| Micron (MU) | 915,18 (19.08., Chart) | 0,81 x ATR | 0,41 | **90,50 EUR** | kaufbar |
-| Microsoft (MSFT) | 477,15 (18.08., Chart) | 7,91 x ATR | 1,00 | **150,00 EUR** | kaufbar |
-| Microsoft II (MSFT) | 477,15 (18.08., Chart) | 0,14 x ATR | 0,07 | **56,94 EUR** | kaufbar |
-| Oracle (ORCL) | 137,44 (19.08., Chart) | 3,35 x ATR | 1,00 | **150,00 EUR** | kaufbar |
+| Take-Two (TTWO) | 231,58 (20.08., Chart) | 0,23 x ATR | 0,12 | **61,50 EUR** | kaufbar |
+| Meta Platforms (META) | 524,52 (30.07., Chart) | 0,21 x ATR | 0,11 | **60,69 EUR** | kaufbar |
+| Micron (MU) | 915,18 (19.08., Chart) | 0,84 x ATR | 0,42 | **91,81 EUR** | kaufbar |
+| Microsoft (MSFT) | 477,15 (18.08., Chart) | 8,09 x ATR | 1,00 | **150,00 EUR** | kaufbar |
+| Microsoft II (MSFT) | 477,15 (18.08., Chart) | 0,14 x ATR | 0,07 | **57,09 EUR** | kaufbar |
+| Oracle (ORCL) | 137,44 (19.08., Chart) | 3,48 x ATR | 1,00 | **150,00 EUR** | kaufbar |
 
 _Einsatz inklusive Ordergebuehr. Das tiefste Tief des Fensters steht in der Tabelle oben weiterhin zur Einordnung, geht aber nicht in die Bewertung ein._
 
@@ -100,12 +96,12 @@ Tief minus 2,0 x ATR. Die Hebelangabe ist das, was sich bei diesem KO rechnerisc
 
 | Wert | Kurs | ATR | nach Trendtief | Hebel | konservativ | Hebel |
 |---|---|---|---|---|---|---|
-| Take-Two (TTWO) | 232,03 | 12,86 | 200,44 | 7,3x | 158,14 | 3,1x |
-| Meta Platforms (META) | 650,60 | 26,18 | 570,09 | 8,1x | 506,32 | 4,5x |
-| Micron (MU) | 678,12 | 68,37 | 517,14 | 4,2x | 411,39 | 2,5x |
-| Microsoft (MSFT) | 458,57 | 16,29 | 413,56 | 10,2x | 413,56 | 10,2x |
-| Microsoft II (MSFT) | 458,57 | 16,29 | 413,56 | 10,2x | 413,56 | 10,2x |
-| Oracle (ORCL) | 94,80 | 7,38 | 77,50 | 5,5x | 77,50 | 5,5x |
+| Take-Two (TTWO) | 235,81 | 12,00 | 202,17 | 7,0x | 159,87 | 3,1x |
+| Meta Platforms (META) | 658,20 | 26,52 | 569,42 | 7,4x | 505,65 | 4,3x |
+| Micron (MU) | 661,76 | 66,23 | 521,42 | 4,7x | 415,67 | 2,7x |
+| Microsoft (MSFT) | 467,57 | 15,93 | 414,27 | 8,8x | 414,27 | 8,8x |
+| Microsoft II (MSFT) | 467,57 | 15,93 | 414,27 | 8,8x | 414,27 | 8,8x |
+| Oracle (ORCL) | 94,26 | 7,10 | 78,07 | 5,8x | 78,07 | 5,8x |
 
 _'nach Trendtief' orientiert sich am juengsten Tief und laesst mehr Hebel zu. 'konservativ' orientiert sich am tiefsten Tief des Fensters und ueberlebt auch einen Rueckfall dorthin._
 
@@ -138,13 +134,13 @@ _Diese Zeilen in die gelben Spalten uebertragen. Reihenfolge wie dort._
 
 | Ticker | Kurs | ATR(14) | RSI | Chart-Tief | Datum Tief | Vol. rel. |
 |---|---|---|---|---|---|---|
-| TTWO | 232,03 | 12,86 | 57,9 | 231,58 | 2026-08-20 | 0,73 |
-| META | 650,60 | 26,18 | 55,1 | 524,52 | 2026-07-30 | 0,87 |
-| MU | 678,12 | 68,37 | 43,9 | 915,18 | 2026-08-19 | 0,84 |
-| MSFT | 458,57 | 16,29 | 32,5 | 477,15 | 2026-08-18 | 1,00 |
-| ORCL | 94,80 | 7,38 | 33,7 | 137,44 | 2026-08-19 | 1,28 |
-| NVDA | 130,87 | 13,31 | 31,8 | 126,54 | 2026-12-07 | - |
-| AMAT | 312,06 | 25,02 | 40,0 | 304,03 | 2026-12-07 | - |
+| TTWO | 235,81 | 12,00 | 60,1 | 231,58 | 2026-08-20 | 0,73 |
+| META | 658,20 | 26,52 | 56,9 | 524,52 | 2026-07-30 | 0,87 |
+| MU | 661,76 | 66,23 | 42,6 | 915,18 | 2026-08-19 | 0,84 |
+| MSFT | 467,57 | 15,93 | 37,7 | 477,15 | 2026-08-18 | 1,00 |
+| ORCL | 94,26 | 7,10 | 33,4 | 137,44 | 2026-08-19 | 1,28 |
+| NVDA | 129,16 | 13,05 | 31,2 | 126,54 | 2026-12-07 | - |
+| AMAT | 314,49 | 24,59 | 40,7 | 304,03 | 2026-12-07 | - |
 
 ---
 

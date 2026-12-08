@@ -1,6 +1,6 @@
 # Indizes
 
-Stand Abruf: 08.12.2026 06:26 UTC
+Stand Abruf: 08.12.2026 07:43 UTC
 
 **Marktlage S&P 500:** VIX 23,3 unruhig · Fear & Greed 32 Angst – Risiko für einen Rückgang um 4 % in den nächsten 2 Wochen: **erhöht (28 von 100, sonst 11)**
 

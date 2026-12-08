@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated": "2026-12-08T06:23:37+00:00",
+ "generated": "2026-12-08T07:40:26+00:00",
  "ranks": {
   "turnaround": [
    "ORLY",
@@ -89,8 +89,8 @@
    "EQIX",
    "LIN",
    "NEM",
-   "TJX",
    "TM",
+   "TJX",
    "TMO",
    "CSX",
    "MCK",
@@ -201,7 +201,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.382700923181468,
     "pct_above_sma100": 4.912628453758305,
-    "pct_above_sma200": 13.817701387480351,
+    "pct_above_sma200": 13.817701246069646,
     "sma50_slope": 2.66,
     "sma200_slope": 2.93,
     "higher_low": true,
@@ -1039,8 +1039,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -12.83833258621091,
-    "pct_above_sma100": -10.78188116393839,
-    "pct_above_sma200": -9.892481424473154,
+    "pct_above_sma100": -10.78188159354877,
+    "pct_above_sma200": -9.892481716618807,
     "sma50_slope": -0.01,
     "sma200_slope": 1.26,
     "higher_low": false,
@@ -1305,7 +1305,7 @@
     "above_sma200": true,
     "pct_above_sma50": 9.016585360940832,
     "pct_above_sma100": 13.90745965672826,
-    "pct_above_sma200": 29.51283440654453,
+    "pct_above_sma200": 29.512834326701622,
     "sma50_slope": 5.45,
     "sma200_slope": 3.48,
     "higher_low": true,
@@ -1841,7 +1841,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.026369445936993,
     "pct_above_sma100": 2.80006831153059,
-    "pct_above_sma200": 0.9136377329398204,
+    "pct_above_sma200": 0.9136376118827894,
     "sma50_slope": 2.26,
     "sma200_slope": 0.69,
     "higher_low": true,
@@ -2108,8 +2108,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -22.19739320300117,
-    "pct_above_sma100": -29.900328698496725,
-    "pct_above_sma200": -29.892038681333577,
+    "pct_above_sma100": -29.900328506274366,
+    "pct_above_sma200": -29.89203872940054,
     "sma50_slope": -9.7,
     "sma200_slope": 0.22,
     "higher_low": false,
@@ -3748,8 +3748,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -11.88321575948451,
-    "pct_above_sma100": -14.50017017112314,
-    "pct_above_sma200": -11.619644362427229,
+    "pct_above_sma100": -14.500170243379085,
+    "pct_above_sma200": -11.619644401030548,
     "sma50_slope": -5.41,
     "sma200_slope": 0.43,
     "higher_low": false,
@@ -4542,39 +4542,39 @@
   },
   "AZN": {
    "name": "AstraZeneca PLC",
-   "stand": "2026-12-04",
+   "stand": "2026-12-08",
    "isin": "GB0009895292",
    "index": "NASDAQ",
    "sector": "Healthcare",
    "country": "United Kingdom",
    "exchange": "NYQ",
    "metrics": {
-    "last": 145.68,
-    "dd_ath": -6.3,
-    "days_since_ath": 280,
-    "range_pos": 76.2,
+    "last": 144.98,
+    "dd_ath": -6.7,
+    "days_since_ath": 284,
+    "range_pos": 74.4,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 10.470089358836688,
-    "pct_above_sma100": 14.831772418547118,
-    "pct_above_sma200": 8.829340763885218,
-    "sma50_slope": 5.7,
-    "sma200_slope": -0.33,
+    "pct_above_sma50": 9.605818225803997,
+    "pct_above_sma100": 14.108668166642735,
+    "pct_above_sma200": 8.34060466299098,
+    "sma50_slope": 5.67,
+    "sma200_slope": -0.38,
     "higher_low": true,
     "higher_low_pct": 11.4,
-    "rsi14": 69.1,
+    "rsi14": 66.9,
     "rsi_min60": 38.1,
-    "rsi_week": 62.2,
+    "rsi_week": 61.4,
     "perf": {
-     "m1": 3.7,
-     "m3": 22.7,
-     "m6": 8.2,
-     "m12": 7.2
+     "m1": 4.1,
+     "m3": 24.4,
+     "m6": 6.8,
+     "m12": 6.8
     },
-    "rs6": 18.3,
-    "vol_pressure_5d": 1.09,
-    "vol_breakout": 0.67
+    "rs6": 16.8,
+    "vol_pressure_5d": 4.27,
+    "vol_breakout": 0.0
    },
    "flags": [],
    "earnings_in": null,
@@ -4614,7 +4614,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 166.46,
-    "upside_pct": 14.3,
+    "upside_pct": 14.8,
     "fresh": null,
     "n_analysts": 12,
     "empfehlung": "kaufen",
@@ -4627,9 +4627,9 @@
     }
    },
    "scores": {
-    "turnaround": 66.2,
-    "momentum": 70.3,
-    "value": 78.3
+    "turnaround": 65.2,
+    "momentum": 65.5,
+    "value": 78.4
    },
    "why": {
     "turnaround": [
@@ -4639,14 +4639,14 @@
      "Kaufdruck der letzten 5 Tage bestaetigt die Wende"
     ],
     "momentum": [
-     "relative Staerke +18% vs. Index",
+     "relative Staerke +17% vs. Index",
      "ueber 50- und 200-Tage-Linie",
      "Kaufdruck der letzten 5 Tage bestaetigt die Staerke"
     ],
     "value": [
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
-     "14% Abstand zum Kursziel"
+     "15% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -4661,7 +4661,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+10.5% darueber 50T-Linie"
+      "detail": "+9.6% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -4677,47 +4677,47 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 0.5,
+      "points": 1.9,
       "max": 15,
-      "detail": "RSI 69"
+      "detail": "RSI 67"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.67x Ø20T)"
+      "detail": "keine Daten"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 0.0,
+      "points": 0.3,
       "max": 10,
-      "detail": "76% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "74% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 17.2,
+      "points": 14.5,
       "max": 20,
-      "detail": "ausgeglichen (1.09x)"
+      "detail": "mehr Kaeufer als Verkaeufer (4.27x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 21.7,
+      "points": 20.3,
       "max": 28,
-      "detail": "+18% staerker/schwaecher als der Index"
+      "detail": "+17% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+10.5% darueber 50T-Linie"
+      "detail": "+9.6% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+8.8% darueber 200T-Linie"
+      "detail": "+8.3% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -4729,25 +4729,25 @@
       "label": "200T-Linie im Aufwaertstrend",
       "points": 0.0,
       "max": 10,
-      "detail": "-0.3% Veraenderung der Linie in 21 Tagen"
+      "detail": "-0.4% Veraenderung der Linie in 21 Tagen"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 8.1,
+      "points": 7.2,
       "max": 15,
-      "detail": "76% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "74% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.67x Ø20T)"
+      "detail": "keine Daten"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 15.5,
+      "points": 13.0,
       "max": 18,
-      "detail": "ausgeglichen (1.09x)"
+      "detail": "mehr Kaeufer als Verkaeufer (4.27x)"
      }
     ],
     "value": [
@@ -4807,9 +4807,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 3.6,
+      "points": 3.7,
       "max": 5,
-      "detail": "14%"
+      "detail": "15%"
      }
     ]
    }
@@ -5372,8 +5372,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -8.13607656562435,
-    "pct_above_sma100": -14.996663563077695,
-    "pct_above_sma200": -18.701234082453965,
+    "pct_above_sma100": -14.996663794313857,
+    "pct_above_sma200": -18.70123387093383,
     "sma50_slope": -8.38,
     "sma200_slope": -1.69,
     "higher_low": false,
@@ -6168,7 +6168,7 @@
     "above_sma200": true,
     "pct_above_sma50": 16.651077736912967,
     "pct_above_sma100": 23.03971367529467,
-    "pct_above_sma200": 34.50861636638876,
+    "pct_above_sma200": 34.5086161788815,
     "sma50_slope": 6.52,
     "sma200_slope": 3.29,
     "higher_low": true,
@@ -6435,7 +6435,7 @@
     "above_sma200": false,
     "pct_above_sma50": -7.5845788121607915,
     "pct_above_sma100": -8.993683822402387,
-    "pct_above_sma200": -11.789906636878023,
+    "pct_above_sma200": -11.789906880945267,
     "sma50_slope": -2.38,
     "sma200_slope": -0.71,
     "higher_low": false,
@@ -6996,7 +6996,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.91888107619243,
     "pct_above_sma100": 5.286729829619308,
-    "pct_above_sma200": 1.0080569373352555,
+    "pct_above_sma200": 1.0080570533525401,
     "sma50_slope": 1.61,
     "sma200_slope": -1.69,
     "higher_low": true,
@@ -7263,9 +7263,9 @@
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 9.530347471177357,
-    "pct_above_sma100": 14.917284444574364,
-    "pct_above_sma200": 14.724559309403507,
+    "pct_above_sma50": 9.530347738237598,
+    "pct_above_sma100": 14.917284297586653,
+    "pct_above_sma200": 14.724559162908402,
     "sma50_slope": 8.23,
     "sma200_slope": 1.33,
     "higher_low": true,
@@ -8085,7 +8085,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.617684611152263,
     "pct_above_sma100": 2.081607467112545,
-    "pct_above_sma200": 7.235873721239794,
+    "pct_above_sma200": 7.235873562645301,
     "sma50_slope": -3.55,
     "sma200_slope": 1.97,
     "higher_low": false,
@@ -8617,8 +8617,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 3.640572954832,
-    "pct_above_sma100": 3.9125260073318735,
-    "pct_above_sma200": 10.224758803367262,
+    "pct_above_sma100": 3.9125258479263625,
+    "pct_above_sma200": 10.224759027567409,
     "sma50_slope": 2.49,
     "sma200_slope": 2.63,
     "higher_low": true,
@@ -8888,7 +8888,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.9467456150482843,
     "pct_above_sma100": 5.448373710452348,
-    "pct_above_sma200": 13.976343204808895,
+    "pct_above_sma200": 13.976342844636402,
     "sma50_slope": 4.83,
     "sma200_slope": 1.64,
     "higher_low": true,
@@ -10224,7 +10224,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.570166468017733,
     "pct_above_sma100": 4.782718666635843,
-    "pct_above_sma200": 2.506360410437769,
+    "pct_above_sma200": 2.5063604540443096,
     "sma50_slope": 3.14,
     "sma200_slope": 0.42,
     "higher_low": true,
@@ -10490,8 +10490,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -4.03570432411815,
-    "pct_above_sma100": -6.4542057716099555,
-    "pct_above_sma200": -5.121599943580901,
+    "pct_above_sma100": -6.45420584572155,
+    "pct_above_sma200": -5.121599981699965,
     "sma50_slope": -3.44,
     "sma200_slope": 0.97,
     "higher_low": false,
@@ -10772,7 +10772,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.5507313641469844,
     "pct_above_sma100": 4.6711353921292,
-    "pct_above_sma200": 10.84734196749495,
+    "pct_above_sma200": 10.847342232606326,
     "sma50_slope": 3.55,
     "sma200_slope": 1.88,
     "higher_low": true,
@@ -11308,7 +11308,7 @@
     "above_sma200": true,
     "pct_above_sma50": 11.106873894067991,
     "pct_above_sma100": 16.857132504136786,
-    "pct_above_sma200": 20.29292657739521,
+    "pct_above_sma200": 20.29292611875895,
     "sma50_slope": 9.43,
     "sma200_slope": 0.37,
     "higher_low": true,
@@ -11845,7 +11845,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.83945430621693,
     "pct_above_sma100": 14.388220260245422,
-    "pct_above_sma200": 21.674808667612822,
+    "pct_above_sma200": 21.674808960823675,
     "sma50_slope": 6.15,
     "sma200_slope": 1.94,
     "higher_low": true,
@@ -12110,8 +12110,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -7.521585687626042,
-    "pct_above_sma100": -12.440698188142163,
-    "pct_above_sma200": -14.694654275816122,
+    "pct_above_sma100": -12.440698023365048,
+    "pct_above_sma200": -14.694653923909605,
     "sma50_slope": -6.81,
     "sma200_slope": -1.21,
     "higher_low": false,
@@ -12371,7 +12371,7 @@
     "above_sma200": false,
     "pct_above_sma50": -7.176069315508505,
     "pct_above_sma100": -11.984960174378845,
-    "pct_above_sma200": -14.159094401111073,
+    "pct_above_sma200": -14.159094283887619,
     "sma50_slope": -6.81,
     "sma200_slope": -1.1,
     "higher_low": false,
@@ -12634,7 +12634,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.22791157679523,
     "pct_above_sma100": 4.33756580245408,
-    "pct_above_sma200": 1.35533014449154,
+    "pct_above_sma200": 1.3553300083334108,
     "sma50_slope": 3.48,
     "sma200_slope": -0.67,
     "higher_low": true,
@@ -13442,7 +13442,7 @@
     "above_sma200": false,
     "pct_above_sma50": -11.897578796723607,
     "pct_above_sma100": -13.62130533689303,
-    "pct_above_sma200": -19.090824926540762,
+    "pct_above_sma200": -19.09082441573261,
     "sma50_slope": -2.22,
     "sma200_slope": -4.15,
     "higher_low": true,
@@ -13983,7 +13983,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.2188127139694638,
     "pct_above_sma100": 6.466974182577245,
-    "pct_above_sma200": 13.475131475289137,
+    "pct_above_sma200": 13.475131439981226,
     "sma50_slope": 4.83,
     "sma200_slope": 2.6,
     "higher_low": true,
@@ -14253,8 +14253,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 7.726665217212125,
-    "pct_above_sma100": 6.0190438346431785,
-    "pct_above_sma200": 10.463143221702698,
+    "pct_above_sma100": 6.019044085094949,
+    "pct_above_sma200": 10.46314362953571,
     "sma50_slope": 1.05,
     "sma200_slope": 1.02,
     "higher_low": true,
@@ -14519,7 +14519,7 @@
     "above_sma200": false,
     "pct_above_sma50": -13.274571109869449,
     "pct_above_sma100": -19.930400591857644,
-    "pct_above_sma200": -22.68246035760687,
+    "pct_above_sma200": -22.682460390142577,
     "sma50_slope": -7.41,
     "sma200_slope": -0.04,
     "higher_low": false,
@@ -14783,8 +14783,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 3.3173874326168695,
-    "pct_above_sma100": 5.8185916839427865,
-    "pct_above_sma200": 5.020905961350963,
+    "pct_above_sma100": 5.818591618498692,
+    "pct_above_sma200": 5.020905671275799,
     "sma50_slope": 4.22,
     "sma200_slope": 1.22,
     "higher_low": true,
@@ -15053,8 +15053,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -23.31958762085903,
-    "pct_above_sma100": -31.022859503792542,
-    "pct_above_sma200": -32.18474191452883,
+    "pct_above_sma100": -31.02285958004396,
+    "pct_above_sma200": -32.184741767120386,
     "sma50_slope": -12.5,
     "sma200_slope": -0.84,
     "higher_low": false,
@@ -15868,8 +15868,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -12.629723988537178,
-    "pct_above_sma100": -16.22606578762189,
-    "pct_above_sma200": -21.224732338926,
+    "pct_above_sma100": -16.22606569920769,
+    "pct_above_sma200": -21.224732280292578,
     "sma50_slope": -6.63,
     "sma200_slope": -1.93,
     "higher_low": false,
@@ -16699,7 +16699,7 @@
     "above_sma200": true,
     "pct_above_sma50": -1.370717219533224,
     "pct_above_sma100": 2.0579560199655678,
-    "pct_above_sma200": 3.8446670524244553,
+    "pct_above_sma200": 3.844667254756362,
     "sma50_slope": -2.24,
     "sma200_slope": -0.73,
     "higher_low": true,
@@ -17238,7 +17238,7 @@
     "above_sma200": false,
     "pct_above_sma50": -26.76742330595919,
     "pct_above_sma100": -30.280148892183146,
-    "pct_above_sma200": -23.523150112272706,
+    "pct_above_sma200": -23.52314992978165,
     "sma50_slope": -14.49,
     "sma200_slope": 3.7,
     "higher_low": false,
@@ -17512,7 +17512,7 @@
     "above_sma200": true,
     "pct_above_sma50": -10.92573017889129,
     "pct_above_sma100": -7.294517530701439,
-    "pct_above_sma200": 2.8471072630751992,
+    "pct_above_sma200": 2.84710736866447,
     "sma50_slope": -0.16,
     "sma200_slope": 1.8,
     "higher_low": false,
@@ -19151,8 +19151,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -0.7995363758683038,
-    "pct_above_sma100": -7.037326020697321,
-    "pct_above_sma200": -11.684576751631859,
+    "pct_above_sma100": -7.037325871111532,
+    "pct_above_sma200": -11.684576582877003,
     "sma50_slope": -1.54,
     "sma200_slope": -0.66,
     "higher_low": false,
@@ -20225,7 +20225,7 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 4.5098873849327425,
-    "pct_above_sma100": 1.7137345590399367,
+    "pct_above_sma100": 1.7137344909487595,
     "pct_above_sma200": 11.928686674339929,
     "sma50_slope": -0.16,
     "sma200_slope": 1.98,
@@ -21044,7 +21044,7 @@
     "above_sma200": false,
     "pct_above_sma50": 2.2499390081312187,
     "pct_above_sma100": 1.9710340762042255,
-    "pct_above_sma200": -2.2590270146353064,
+    "pct_above_sma200": -2.2590268557848625,
     "sma50_slope": 2.16,
     "sma200_slope": -0.93,
     "higher_low": true,
@@ -21576,8 +21576,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 1.8679952593061433,
-    "pct_above_sma100": 2.0709472973519327,
-    "pct_above_sma200": 13.372994753591572,
+    "pct_above_sma100": 2.0709472286393638,
+    "pct_above_sma200": 13.372994626433998,
     "sma50_slope": 3.33,
     "sma200_slope": 2.57,
     "higher_low": true,
@@ -21855,8 +21855,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -9.221986372170809,
-    "pct_above_sma100": -8.404040853435468,
-    "pct_above_sma200": -8.325520297256638,
+    "pct_above_sma100": -8.40404093553545,
+    "pct_above_sma200": -8.325520071094438,
     "sma50_slope": -2.98,
     "sma200_slope": 1.45,
     "higher_low": true,
@@ -22396,7 +22396,7 @@
     "above_sma200": true,
     "pct_above_sma50": 12.792514791773657,
     "pct_above_sma100": 18.852620138891886,
-    "pct_above_sma200": 29.564838041445164,
+    "pct_above_sma200": 29.56483798913334,
     "sma50_slope": 8.91,
     "sma200_slope": 3.48,
     "higher_low": true,
@@ -22663,7 +22663,7 @@
     "above_sma200": false,
     "pct_above_sma50": -13.506853775758943,
     "pct_above_sma100": -15.384582692635751,
-    "pct_above_sma200": -12.906641965269383,
+    "pct_above_sma200": -12.90664178880686,
     "sma50_slope": -1.45,
     "sma200_slope": 1.36,
     "higher_low": false,
@@ -22936,7 +22936,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.017891756176309,
     "pct_above_sma100": 6.843828237437277,
-    "pct_above_sma200": 8.908769198258648,
+    "pct_above_sma200": 8.908769115419801,
     "sma50_slope": 3.56,
     "sma200_slope": 1.43,
     "higher_low": true,
@@ -23749,8 +23749,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": 4.848607368813385,
-    "pct_above_sma100": -0.08093000611393286,
-    "pct_above_sma200": -6.532526965467611,
+    "pct_above_sma100": -0.08093054738598227,
+    "pct_above_sma200": -6.532527439098301,
     "sma50_slope": -1.68,
     "sma200_slope": -1.59,
     "higher_low": true,
@@ -24864,8 +24864,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -4.929703186894718,
-    "pct_above_sma100": -1.670105137371014,
-    "pct_above_sma200": 2.655107805843504,
+    "pct_above_sma100": -1.670104922236737,
+    "pct_above_sma200": 2.655107835153081,
     "sma50_slope": 3.84,
     "sma200_slope": 2.86,
     "higher_low": true,
@@ -25133,7 +25133,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.307937801008,
     "pct_above_sma100": 6.858403386406331,
-    "pct_above_sma200": 8.652292719014355,
+    "pct_above_sma200": 8.652292763496483,
     "sma50_slope": 5.17,
     "sma200_slope": 0.61,
     "higher_low": true,
@@ -25938,7 +25938,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.081447510511538,
     "pct_above_sma100": 5.128672329577277,
-    "pct_above_sma200": 3.767914521113913,
+    "pct_above_sma200": 3.767914368812053,
     "sma50_slope": 3.92,
     "sma200_slope": 0.68,
     "higher_low": true,
@@ -26474,7 +26474,7 @@
     "above_sma200": false,
     "pct_above_sma50": -1.8541320242517423,
     "pct_above_sma100": -4.396299877764442,
-    "pct_above_sma200": -3.6476692611102757,
+    "pct_above_sma200": -3.64766962854306,
     "sma50_slope": -0.45,
     "sma200_slope": -1.08,
     "higher_low": true,
@@ -27003,8 +27003,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -15.46405879722068,
-    "pct_above_sma100": -24.541438775010704,
-    "pct_above_sma200": -28.82693857978008,
+    "pct_above_sma100": -24.541438836664064,
+    "pct_above_sma200": -28.82693860720472,
     "sma50_slope": -12.13,
     "sma200_slope": -1.66,
     "higher_low": false,
@@ -27274,7 +27274,7 @@
     "above_sma200": false,
     "pct_above_sma50": -17.759416802172822,
     "pct_above_sma100": -16.664052387339456,
-    "pct_above_sma200": -8.684438685285588,
+    "pct_above_sma200": -8.684438367566539,
     "sma50_slope": -8.46,
     "sma200_slope": -0.12,
     "higher_low": false,
@@ -28081,7 +28081,7 @@
     "above_sma200": false,
     "pct_above_sma50": -8.327607073537369,
     "pct_above_sma100": -14.99543593699828,
-    "pct_above_sma200": -14.631592632009605,
+    "pct_above_sma200": -14.631592659758185,
     "sma50_slope": -5.67,
     "sma200_slope": -0.62,
     "higher_low": false,
@@ -28890,8 +28890,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 0.5127705840822783,
-    "pct_above_sma100": 1.19174082737048,
-    "pct_above_sma200": 7.23449525167561,
+    "pct_above_sma100": 1.1917405357679378,
+    "pct_above_sma200": 7.234494924206625,
     "sma50_slope": 0.78,
     "sma200_slope": 1.75,
     "higher_low": true,
@@ -29158,7 +29158,7 @@
     "above_sma200": false,
     "pct_above_sma50": -5.154693424742085,
     "pct_above_sma100": -7.888707069388145,
-    "pct_above_sma200": -2.7050452197975305,
+    "pct_above_sma200": -2.705044990360461,
     "sma50_slope": -2.65,
     "sma200_slope": 0.7,
     "higher_low": false,
@@ -29421,8 +29421,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 3.700495508722379,
-    "pct_above_sma100": 7.35580495399093,
-    "pct_above_sma200": 15.074654100390305,
+    "pct_above_sma100": 7.35580522780499,
+    "pct_above_sma200": 15.07465446742815,
     "sma50_slope": 4.0,
     "sma200_slope": 2.63,
     "higher_low": true,
@@ -29689,8 +29689,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 10.37769117040581,
-    "pct_above_sma100": 9.923569512597897,
-    "pct_above_sma200": 3.685963968960282,
+    "pct_above_sma100": 9.923569772216801,
+    "pct_above_sma200": 3.6859641422033462,
     "sma50_slope": 4.21,
     "sma200_slope": -1.34,
     "higher_low": true,
@@ -30232,7 +30232,7 @@
     "above_sma200": true,
     "pct_above_sma50": -0.742434950841131,
     "pct_above_sma100": 0.7978360386165839,
-    "pct_above_sma200": 10.57425801468257,
+    "pct_above_sma200": 10.574257916868458,
     "sma50_slope": -1.4,
     "sma200_slope": 2.26,
     "higher_low": true,
@@ -30498,7 +30498,7 @@
     "above_sma200": false,
     "pct_above_sma50": -5.586315138779019,
     "pct_above_sma100": -9.036066797207166,
-    "pct_above_sma200": -18.138644021240403,
+    "pct_above_sma200": -18.138643983856127,
     "sma50_slope": -0.72,
     "sma200_slope": -5.66,
     "higher_low": false,
@@ -30771,7 +30771,7 @@
     "above_sma200": true,
     "pct_above_sma50": 9.237219573291288,
     "pct_above_sma100": 15.263485636957409,
-    "pct_above_sma200": 18.365581350687734,
+    "pct_above_sma200": 18.365582378659774,
     "sma50_slope": 7.0,
     "sma200_slope": 1.3,
     "higher_low": true,
@@ -31037,8 +31037,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 5.998949345238258,
-    "pct_above_sma100": 6.389595056147157,
-    "pct_above_sma200": 8.973807752982399,
+    "pct_above_sma100": 6.389595343790022,
+    "pct_above_sma200": 8.973807702684677,
     "sma50_slope": 3.35,
     "sma200_slope": -0.09,
     "higher_low": true,
@@ -31305,7 +31305,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.742406784825004,
     "pct_above_sma100": 7.293901040009643,
-    "pct_above_sma200": 19.29697872372511,
+    "pct_above_sma200": 19.29697893624638,
     "sma50_slope": 3.36,
     "sma200_slope": 3.37,
     "higher_low": true,
@@ -31572,7 +31572,7 @@
     "above_sma200": false,
     "pct_above_sma50": -6.018772445090748,
     "pct_above_sma100": -7.6266878122058674,
-    "pct_above_sma200": -2.3400253022013207,
+    "pct_above_sma200": -2.3400253427842244,
     "sma50_slope": -1.57,
     "sma200_slope": 2.3,
     "higher_low": false,
@@ -32117,7 +32117,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.029864769654415,
     "pct_above_sma100": 4.916061632840862,
-    "pct_above_sma200": 5.8050072436711675,
+    "pct_above_sma200": 5.805007375150195,
     "sma50_slope": -1.46,
     "sma200_slope": 0.76,
     "higher_low": true,
@@ -32382,7 +32382,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.0743991440823635,
     "pct_above_sma100": 9.299005869913945,
-    "pct_above_sma200": 5.880174155191309,
+    "pct_above_sma200": 5.880174053142895,
     "sma50_slope": 7.39,
     "sma200_slope": 0.32,
     "higher_low": true,
@@ -32948,7 +32948,7 @@
     "above_sma200": true,
     "pct_above_sma50": -4.846515470630253,
     "pct_above_sma100": -4.9848436376322525,
-    "pct_above_sma200": 0.494828163021821,
+    "pct_above_sma200": 0.49482818831756425,
     "sma50_slope": -1.46,
     "sma200_slope": 0.67,
     "higher_low": false,
@@ -33203,32 +33203,32 @@
    "country": "China",
    "exchange": "NYQ",
    "metrics": {
-    "last": 85.95,
-    "dd_ath": -71.8,
+    "last": 85.85,
+    "dd_ath": -71.9,
     "days_since_ath": 2232,
-    "range_pos": 5.8,
+    "range_pos": 5.7,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -11.159120619830409,
-    "pct_above_sma100": -18.91127222028589,
-    "pct_above_sma200": -25.1372144851867,
-    "sma50_slope": -8.58,
+    "pct_above_sma50": -11.260648036375587,
+    "pct_above_sma100": -19.004850724044186,
+    "pct_above_sma200": -25.22398790355855,
+    "sma50_slope": -8.59,
     "sma200_slope": -6.27,
     "higher_low": false,
     "higher_low_pct": -17.0,
-    "rsi14": 42.2,
+    "rsi14": 42.0,
     "rsi_min60": 25.2,
     "rsi_week": 37.0,
     "perf": {
-     "m1": -17.8,
-     "m3": -21.5,
-     "m6": -26.5,
-     "m12": -44.4
+     "m1": -17.9,
+     "m3": -21.6,
+     "m6": -26.6,
+     "m12": -44.5
     },
     "rs6": -16.5,
-    "vol_pressure_5d": 0.48,
-    "vol_breakout": 0.29
+    "vol_pressure_5d": 0.51,
+    "vol_breakout": 0.35
    },
    "flags": [
     "200-Tage-Linie faellt steil"
@@ -33270,7 +33270,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 156.53,
-    "upside_pct": 82.1,
+    "upside_pct": 82.3,
     "fresh": null,
     "n_analysts": 40,
     "empfehlung": "klar kaufen",
@@ -33283,7 +33283,7 @@
     }
    },
    "scores": {
-    "turnaround": 15.8,
+    "turnaround": 15.7,
     "momentum": 0.0,
     "value": 57.4
    },
@@ -33313,7 +33313,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-11.2% darunter 50T-Linie"
+      "detail": "-11.3% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -33337,11 +33337,11 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.29x Ø20T)"
+      "detail": "unterdurchschnittlich (0.35x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 0.8,
+      "points": 0.7,
       "max": 10,
       "detail": "6% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -33349,7 +33349,7 @@
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.48x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.51x)"
      }
     ],
     "momentum": [
@@ -33363,13 +33363,13 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-11.2% darunter 50T-Linie"
+      "detail": "-11.3% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-25.1% darunter 200T-Linie"
+      "detail": "-25.2% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -33393,13 +33393,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.29x Ø20T)"
+      "detail": "unterdurchschnittlich (0.35x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.48x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.51x)"
      }
     ],
     "value": [
@@ -33755,7 +33755,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.5315513518873161,
     "pct_above_sma100": -2.740196264165118,
-    "pct_above_sma200": 0.6229784361078572,
+    "pct_above_sma200": 0.6229784693468909,
     "sma50_slope": -3.91,
     "sma200_slope": 1.0,
     "higher_low": false,
@@ -34026,8 +34026,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -4.1538420983181386,
-    "pct_above_sma100": -6.68769705077934,
-    "pct_above_sma200": -1.3456714849698237,
+    "pct_above_sma100": -6.687697134203385,
+    "pct_above_sma200": -1.3456720444657289,
     "sma50_slope": -1.89,
     "sma200_slope": 1.65,
     "higher_low": false,
@@ -34290,7 +34290,7 @@
     "above_sma200": false,
     "pct_above_sma50": -7.730820397485971,
     "pct_above_sma100": -7.635775206499462,
-    "pct_above_sma200": -0.02960631457673557,
+    "pct_above_sma200": -0.029606452442165754,
     "sma50_slope": -2.23,
     "sma200_slope": 1.65,
     "higher_low": false,
@@ -34553,8 +34553,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": -2.1769092963327075,
-    "pct_above_sma100": 1.1690631504445825,
-    "pct_above_sma200": 3.7642133789169474,
+    "pct_above_sma100": 1.169062819620681,
+    "pct_above_sma200": 3.764213639927405,
     "sma50_slope": 0.42,
     "sma200_slope": 1.78,
     "higher_low": true,
@@ -34824,9 +34824,9 @@
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 5.564456270332663,
+    "pct_above_sma50": 5.564456270332685,
     "pct_above_sma100": 7.220045084807469,
-    "pct_above_sma200": 5.685989790757517,
+    "pct_above_sma200": 5.685989907592814,
     "sma50_slope": 3.67,
     "sma200_slope": 0.3,
     "higher_low": true,
@@ -35099,7 +35099,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.119132389586789,
     "pct_above_sma100": 7.4995032427421116,
-    "pct_above_sma200": 11.321580638337124,
+    "pct_above_sma200": 11.321581038050631,
     "sma50_slope": 4.11,
     "sma200_slope": 1.7,
     "higher_low": true,
@@ -35366,7 +35366,7 @@
     "above_sma200": false,
     "pct_above_sma50": -2.340425161336601,
     "pct_above_sma100": -4.299999686377709,
-    "pct_above_sma200": -0.7494793811244405,
+    "pct_above_sma200": -0.7494794845482211,
     "sma50_slope": -1.6,
     "sma200_slope": 1.45,
     "higher_low": false,
@@ -35630,7 +35630,7 @@
     "above_sma200": true,
     "pct_above_sma50": -5.233910825213838,
     "pct_above_sma100": -3.7049828388864503,
-    "pct_above_sma200": 0.7313768724687364,
+    "pct_above_sma200": 0.7313770783570872,
     "sma50_slope": -2.23,
     "sma200_slope": 2.0,
     "higher_low": false,
@@ -35893,8 +35893,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -21.639359982875874,
-    "pct_above_sma100": -25.86619738102909,
-    "pct_above_sma200": -6.721700054304314,
+    "pct_above_sma100": -25.86619743122335,
+    "pct_above_sma200": -6.721699845705354,
     "sma50_slope": -15.48,
     "sma200_slope": 6.41,
     "higher_low": false,
@@ -36158,8 +36158,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": 3.1247229655069653,
-    "pct_above_sma100": -0.36250313457969474,
-    "pct_above_sma200": -4.3260662164743335,
+    "pct_above_sma100": -0.36250344711036275,
+    "pct_above_sma200": -4.326066288514441,
     "sma50_slope": -0.89,
     "sma200_slope": -0.09,
     "higher_low": true,
@@ -36422,8 +36422,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -0.03309803328269689,
-    "pct_above_sma100": -1.4592759128631672,
-    "pct_above_sma200": -1.475729474562304,
+    "pct_above_sma100": -1.4592761480839322,
+    "pct_above_sma200": -1.4757292982056414,
     "sma50_slope": -0.34,
     "sma200_slope": 1.76,
     "higher_low": true,
@@ -36689,7 +36689,7 @@
     "above_sma200": true,
     "pct_above_sma50": -3.938122216545903,
     "pct_above_sma100": -1.8091526441457284,
-    "pct_above_sma200": 6.471953634189176,
+    "pct_above_sma200": 6.4719532799985435,
     "sma50_slope": -1.46,
     "sma200_slope": 3.96,
     "higher_low": true,
@@ -36961,7 +36961,7 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -12.459605975048028,
-    "pct_above_sma100": -17.164835979876926,
+    "pct_above_sma100": -17.16483585227485,
     "pct_above_sma200": -16.43653085550224,
     "sma50_slope": -7.2,
     "sma200_slope": -0.56,
@@ -37234,8 +37234,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -15.691953613518372,
-    "pct_above_sma100": -23.30185859593411,
-    "pct_above_sma200": -30.79282707748865,
+    "pct_above_sma100": -23.301858344501525,
+    "pct_above_sma200": -30.79282690689108,
     "sma50_slope": -11.87,
     "sma200_slope": -0.47,
     "higher_low": false,
@@ -37779,32 +37779,32 @@
    "country": "India",
    "exchange": "NYQ",
    "metrics": {
-    "last": 873.55,
-    "dd_ath": -12.3,
+    "last": 872.3,
+    "dd_ath": -12.5,
     "days_since_ath": 496,
-    "range_pos": 62.2,
+    "range_pos": 61.8,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 14.444760329649299,
-    "pct_above_sma100": 16.735831812531423,
-    "pct_above_sma200": 13.453437559230697,
+    "pct_above_sma50": 14.284739575304473,
+    "pct_above_sma100": 16.57073674751959,
+    "pct_above_sma200": 13.292011809808413,
     "sma50_slope": 6.95,
     "sma200_slope": -1.0,
     "higher_low": false,
     "higher_low_pct": -1.0,
-    "rsi14": 70.3,
+    "rsi14": 70.0,
     "rsi_min60": 29.4,
-    "rsi_week": 67.7,
+    "rsi_week": 67.6,
     "perf": {
-     "m1": 14.9,
-     "m3": 23.6,
-     "m6": 18.9,
-     "m12": -12.0
+     "m1": 14.8,
+     "m3": 23.4,
+     "m6": 18.7,
+     "m12": -12.2
     },
-    "rs6": 28.9,
-    "vol_pressure_5d": 3.84,
-    "vol_breakout": 0.27
+    "rs6": 28.8,
+    "vol_pressure_5d": 4.01,
+    "vol_breakout": 0.36
    },
    "flags": [],
    "earnings_in": null,
@@ -37844,7 +37844,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 991.31,
-    "upside_pct": 13.5,
+    "upside_pct": 13.6,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "kaufen",
@@ -37857,8 +37857,8 @@
     }
    },
    "scores": {
-    "turnaround": 50.0,
-    "momentum": 68.1,
+    "turnaround": 49.7,
+    "momentum": 67.5,
     "value": 46.2
    },
    "why": {
@@ -37874,7 +37874,7 @@
     ],
     "value": [
      "Umsatzwachstum 81%",
-     "13% Abstand zum Kursziel"
+     "14% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -37889,7 +37889,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+14.4% darueber 50T-Linie"
+      "detail": "+14.3% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37913,19 +37913,19 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.27x Ø20T)"
+      "detail": "unterdurchschnittlich (0.36x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 6.4,
+      "points": 6.6,
       "max": 10,
       "detail": "62% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 15.6,
+      "points": 15.1,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (3.84x)"
+      "detail": "mehr Kaeufer als Verkaeufer (4.01x)"
      }
     ],
     "momentum": [
@@ -37939,13 +37939,13 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+14.4% darueber 50T-Linie"
+      "detail": "+14.3% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+13.5% darueber 200T-Linie"
+      "detail": "+13.3% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37961,7 +37961,7 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 1.1,
+      "points": 0.9,
       "max": 15,
       "detail": "62% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -37969,13 +37969,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.27x Ø20T)"
+      "detail": "unterdurchschnittlich (0.36x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 14.0,
+      "points": 13.6,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (3.84x)"
+      "detail": "mehr Kaeufer als Verkaeufer (4.01x)"
      }
     ],
     "value": [
@@ -38037,7 +38037,7 @@
       "label": "Kursziel-Abstand",
       "points": 3.4,
       "max": 5,
-      "detail": "13%"
+      "detail": "14%"
      }
     ]
    }
@@ -38058,9 +38058,9 @@
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -5.183174100046884,
+    "pct_above_sma50": -5.18317410004685,
     "pct_above_sma100": -11.257450514390744,
-    "pct_above_sma200": -8.098195110252393,
+    "pct_above_sma200": -8.098195150582498,
     "sma50_slope": -6.7,
     "sma200_slope": 0.1,
     "higher_low": false,
@@ -38318,32 +38318,32 @@
    "country": "India",
    "exchange": "NYQ",
    "metrics": {
-    "last": 1667.9,
-    "dd_ath": -1.0,
+    "last": 1664.0,
+    "dd_ath": -1.3,
     "days_since_ath": 8,
-    "range_pos": 96.5,
+    "range_pos": 95.7,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 13.196920828073978,
-    "pct_above_sma100": 15.556183104408717,
-    "pct_above_sma200": 21.459991727632822,
+    "pct_above_sma50": 12.938212893011203,
+    "pct_above_sma100": 15.289095045877632,
+    "pct_above_sma200": 21.177704509676907,
     "sma50_slope": 6.56,
     "sma200_slope": 1.84,
     "higher_low": true,
     "higher_low_pct": 6.6,
-    "rsi14": 64.5,
+    "rsi14": 64.1,
     "rsi_min60": 22.9,
-    "rsi_week": 74.0,
+    "rsi_week": 73.8,
     "perf": {
-     "m1": 11.2,
-     "m3": 16.6,
-     "m6": 33.3,
-     "m12": 20.8
+     "m1": 10.9,
+     "m3": 16.4,
+     "m6": 33.0,
+     "m12": 20.5
     },
-    "rs6": 43.3,
-    "vol_pressure_5d": 1.32,
-    "vol_breakout": 0.28
+    "rs6": 43.0,
+    "vol_pressure_5d": 1.4,
+    "vol_breakout": 0.39
    },
    "flags": [],
    "earnings_in": null,
@@ -38383,7 +38383,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 1748.24,
-    "upside_pct": 4.8,
+    "upside_pct": 5.1,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "klar kaufen",
@@ -38396,9 +38396,9 @@
     }
    },
    "scores": {
-    "turnaround": 72.8,
+    "turnaround": 73.0,
     "momentum": 90.6,
-    "value": 57.9
+    "value": 58.0
    },
    "why": {
     "turnaround": [
@@ -38429,7 +38429,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+13.2% darueber 50T-Linie"
+      "detail": "+12.9% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -38445,7 +38445,7 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 6.3,
+      "points": 6.5,
       "max": 15,
       "detail": "RSI 64, aus Ueberverkauft"
      },
@@ -38453,7 +38453,7 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.28x Ø20T)"
+      "detail": "unterdurchschnittlich (0.39x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
@@ -38465,7 +38465,7 @@
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 20.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (1.32x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.40x)"
      }
     ],
     "momentum": [
@@ -38479,13 +38479,13 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+13.2% darueber 50T-Linie"
+      "detail": "+12.9% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+21.5% darueber 200T-Linie"
+      "detail": "+21.2% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -38509,13 +38509,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.28x Ø20T)"
+      "detail": "unterdurchschnittlich (0.39x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 18.0,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (1.32x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.40x)"
      }
     ],
     "value": [
@@ -38575,7 +38575,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 1.2,
+      "points": 1.3,
       "max": 5,
       "detail": "5%"
      }
@@ -38867,7 +38867,7 @@
     "above_sma200": true,
     "pct_above_sma50": -5.6991973638597315,
     "pct_above_sma100": -8.024834703163176,
-    "pct_above_sma200": 0.7112711873656252,
+    "pct_above_sma200": 0.711271257713908,
     "sma50_slope": -4.41,
     "sma200_slope": 1.63,
     "higher_low": false,
@@ -39677,32 +39677,32 @@
    "country": "Japan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 7937.0,
-    "dd_ath": -10.4,
+    "last": 7951.0,
+    "dd_ath": -10.2,
     "days_since_ath": 63,
-    "range_pos": 75.2,
+    "range_pos": 75.6,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": true,
-    "pct_above_sma50": -0.5478117281530581,
-    "pct_above_sma100": -2.738231048896589,
-    "pct_above_sma200": 5.1324058651116555,
+    "pct_above_sma50": -0.37588421220111634,
+    "pct_above_sma100": -2.5683434540949124,
+    "pct_above_sma200": 5.316871490850894,
     "sma50_slope": -2.85,
     "sma200_slope": 1.54,
     "higher_low": false,
     "higher_low_pct": -3.8,
-    "rsi14": 51.1,
+    "rsi14": 51.3,
     "rsi_min60": 34.7,
-    "rsi_week": 52.0,
+    "rsi_week": 52.2,
     "perf": {
-     "m1": 10.3,
-     "m3": -7.4,
-     "m6": 5.2,
-     "m12": 57.3
+     "m1": 10.4,
+     "m3": -7.2,
+     "m6": 5.4,
+     "m12": 57.6
     },
-    "rs6": 15.2,
-    "vol_pressure_5d": 0.59,
-    "vol_breakout": 0.73
+    "rs6": 15.4,
+    "vol_pressure_5d": 0.65,
+    "vol_breakout": 0.91
    },
    "flags": [],
    "earnings_in": null,
@@ -39742,7 +39742,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 9351.19,
-    "upside_pct": 17.8,
+    "upside_pct": 17.6,
     "fresh": null,
     "n_analysts": 2,
     "empfehlung": "keine Angabe",
@@ -39755,9 +39755,9 @@
     }
    },
    "scores": {
-    "turnaround": 18.4,
-    "momentum": 44.5,
-    "value": 63.5
+    "turnaround": 20.9,
+    "momentum": 47.2,
+    "value": 63.4
    },
    "why": {
     "turnaround": [
@@ -39784,9 +39784,9 @@
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 4.1,
+      "points": 4.4,
       "max": 10,
-      "detail": "-0.5% darunter 50T-Linie"
+      "detail": "-0.4% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -39802,7 +39802,7 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 14.3,
+      "points": 14.2,
       "max": 15,
       "detail": "RSI 51, aus Ueberverkauft"
      },
@@ -39810,39 +39810,39 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.73x Ø20T)"
+      "detail": "unterdurchschnittlich (0.91x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 10,
-      "detail": "75% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "76% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 0.0,
+      "points": 2.3,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.59x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.65x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 18.9,
+      "points": 19.0,
       "max": 28,
       "detail": "+15% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 4.1,
+      "points": 4.4,
       "max": 10,
-      "detail": "-0.5% darunter 50T-Linie"
+      "detail": "-0.4% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+5.1% darueber 200T-Linie"
+      "detail": "+5.3% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -39858,21 +39858,21 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 7.6,
+      "points": 7.8,
       "max": 15,
-      "detail": "75% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "76% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.73x Ø20T)"
+      "detail": "unterdurchschnittlich (0.91x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 0.0,
+      "points": 2.1,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.59x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.65x)"
      }
     ],
     "value": [
@@ -39932,7 +39932,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 4.5,
+      "points": 4.4,
       "max": 5,
       "detail": "18%"
      }
@@ -39956,8 +39956,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -10.656499498502313,
-    "pct_above_sma100": -3.7745630063380053,
-    "pct_above_sma200": 18.141024368650505,
+    "pct_above_sma100": -3.774562853719876,
+    "pct_above_sma200": 18.141024311137265,
     "sma50_slope": -1.45,
     "sma200_slope": 6.48,
     "higher_low": true,
@@ -40500,32 +40500,32 @@
    "country": "Japan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 3253.0,
-    "dd_ath": -13.3,
+    "last": 3257.0,
+    "dd_ath": -13.1,
     "days_since_ath": 134,
-    "range_pos": 65.7,
+    "range_pos": 65.9,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": true,
-    "pct_above_sma50": -4.22329646161379,
-    "pct_above_sma100": -6.651038213588567,
-    "pct_above_sma200": 1.855033185048005,
+    "pct_above_sma50": -4.107784804085246,
+    "pct_above_sma100": -6.537325951150708,
+    "pct_above_sma200": 1.9796389965565764,
     "sma50_slope": -3.75,
-    "sma200_slope": 1.58,
+    "sma200_slope": 1.59,
     "higher_low": false,
     "higher_low_pct": -8.2,
-    "rsi14": 47.0,
+    "rsi14": 47.2,
     "rsi_min60": 31.6,
-    "rsi_week": 48.7,
+    "rsi_week": 48.8,
     "perf": {
-     "m1": 0.9,
-     "m3": -10.5,
-     "m6": 5.1,
-     "m12": 40.8
+     "m1": 1.0,
+     "m3": -10.4,
+     "m6": 5.2,
+     "m12": 41.0
     },
-    "rs6": 15.1,
-    "vol_pressure_5d": 1.58,
-    "vol_breakout": 0.54
+    "rs6": 15.2,
+    "vol_pressure_5d": 1.71,
+    "vol_breakout": 0.76
    },
    "flags": [],
    "earnings_in": null,
@@ -40565,7 +40565,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 3828.07,
-    "upside_pct": 17.7,
+    "upside_pct": 17.5,
     "fresh": null,
     "n_analysts": 2,
     "empfehlung": "kaufen",
@@ -40578,8 +40578,8 @@
     }
    },
    "scores": {
-    "turnaround": 39.6,
-    "momentum": 51.8,
+    "turnaround": 39.5,
+    "momentum": 52.2,
     "value": 46.8
    },
    "why": {
@@ -40608,7 +40608,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-4.2% darunter 50T-Linie"
+      "detail": "-4.1% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -40632,11 +40632,11 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.54x Ø20T)"
+      "detail": "unterdurchschnittlich (0.76x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 4.6,
+      "points": 4.5,
       "max": 10,
       "detail": "66% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -40644,13 +40644,13 @@
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 20.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (1.58x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.71x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 18.8,
+      "points": 18.9,
       "max": 28,
       "detail": "+15% staerker/schwaecher als der Index"
      },
@@ -40658,13 +40658,13 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-4.2% darunter 50T-Linie"
+      "detail": "-4.1% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 8.1,
+      "points": 8.3,
       "max": 10,
-      "detail": "+1.9% darueber 200T-Linie"
+      "detail": "+2.0% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -40680,7 +40680,7 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 2.9,
+      "points": 3.0,
       "max": 15,
       "detail": "66% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -40688,13 +40688,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.54x Ø20T)"
+      "detail": "unterdurchschnittlich (0.76x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 18.0,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (1.58x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.71x)"
      }
     ],
     "value": [
@@ -40779,7 +40779,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.3498758808757385,
     "pct_above_sma100": -0.9367832363018525,
-    "pct_above_sma200": 1.7194620076750322,
+    "pct_above_sma200": 1.7194621479882155,
     "sma50_slope": -5.43,
     "sma200_slope": -1.03,
     "higher_low": true,
@@ -41855,7 +41855,7 @@
     "above_sma200": false,
     "pct_above_sma50": -23.768559534068444,
     "pct_above_sma100": -28.74301489848853,
-    "pct_above_sma200": -36.7329326150803,
+    "pct_above_sma200": -36.73293271172062,
     "sma50_slope": -10.41,
     "sma200_slope": -2.96,
     "higher_low": false,
@@ -42120,7 +42120,7 @@
     "above_sma200": false,
     "pct_above_sma50": -14.723234656162488,
     "pct_above_sma100": -9.114029303965088,
-    "pct_above_sma200": -3.7065869871961254,
+    "pct_above_sma200": -3.7065869120815,
     "sma50_slope": -2.35,
     "sma200_slope": 2.55,
     "higher_low": true,
@@ -42393,7 +42393,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.6485844336815658,
     "pct_above_sma100": 4.308359513808013,
-    "pct_above_sma200": 7.8858589226989295,
+    "pct_above_sma200": 7.885858612827978,
     "sma50_slope": 3.12,
     "sma200_slope": 1.29,
     "higher_low": true,
@@ -42660,7 +42660,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.151646426625752,
     "pct_above_sma100": -1.3404398398623951,
-    "pct_above_sma200": 0.7048689908151662,
+    "pct_above_sma200": 0.7048687623009586,
     "sma50_slope": -0.74,
     "sma200_slope": -0.3,
     "higher_low": false,
@@ -42936,7 +42936,7 @@
     "above_sma200": false,
     "pct_above_sma50": -0.3376006867152337,
     "pct_above_sma100": -4.597374273978261,
-    "pct_above_sma200": -6.042638881382667,
+    "pct_above_sma200": -6.04263925089853,
     "sma50_slope": -2.53,
     "sma200_slope": -0.32,
     "higher_low": false,
@@ -43200,7 +43200,7 @@
     "above_sma200": true,
     "pct_above_sma50": -5.108762108715492,
     "pct_above_sma100": 0.5235983562493329,
-    "pct_above_sma200": 19.23808092358619,
+    "pct_above_sma200": 19.238080706771065,
     "sma50_slope": -1.19,
     "sma200_slope": 5.09,
     "higher_low": true,
@@ -43467,7 +43467,7 @@
     "above_sma200": false,
     "pct_above_sma50": -3.4704342031578905,
     "pct_above_sma100": -9.823134639470332,
-    "pct_above_sma200": -12.586551748642494,
+    "pct_above_sma200": -12.586551778872712,
     "sma50_slope": -8.08,
     "sma200_slope": -1.41,
     "higher_low": false,
@@ -43737,8 +43737,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -4.067129556444282,
-    "pct_above_sma100": -6.58098190844979,
-    "pct_above_sma200": -1.3060633786571185,
+    "pct_above_sma100": -6.5809820500621345,
+    "pct_above_sma200": -1.3060635367132978,
     "sma50_slope": -2.18,
     "sma200_slope": 1.38,
     "higher_low": false,
@@ -44001,7 +44001,7 @@
     "above_sma200": false,
     "pct_above_sma50": -4.993334790136306,
     "pct_above_sma100": -9.879624245005258,
-    "pct_above_sma200": -4.577743215064977,
+    "pct_above_sma200": -4.577743092691911,
     "sma50_slope": -5.99,
     "sma200_slope": 0.37,
     "higher_low": false,
@@ -44544,7 +44544,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.0017948800197675752,
     "pct_above_sma100": 4.933023637809564,
-    "pct_above_sma200": 10.722664917465675,
+    "pct_above_sma200": 10.72266507677606,
     "sma50_slope": 1.52,
     "sma200_slope": 2.52,
     "higher_low": true,
@@ -45076,32 +45076,32 @@
    "country": "South Korea",
    "exchange": "NMS",
    "metrics": {
-    "last": 1255000.0,
-    "dd_ath": -56.2,
+    "last": 1270000.0,
+    "dd_ath": -55.6,
     "days_since_ath": 169,
-    "range_pos": 31.4,
+    "range_pos": 32.0,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -5.115107967075638,
-    "pct_above_sma100": -15.897072983296635,
-    "pct_above_sma200": -17.430529649267157,
-    "sma50_slope": -14.16,
+    "pct_above_sma50": -4.002799338841944,
+    "pct_above_sma100": -14.900413048057837,
+    "pct_above_sma200": -16.447766393533758,
+    "sma50_slope": -14.14,
     "sma200_slope": 2.51,
     "higher_low": false,
     "higher_low_pct": -15.8,
-    "rsi14": 51.6,
+    "rsi14": 52.5,
     "rsi_min60": 24.6,
-    "rsi_week": 44.4,
+    "rsi_week": 44.9,
     "perf": {
-     "m1": 12.6,
-     "m3": -22.3,
-     "m6": -38.2,
-     "m12": 144.9
+     "m1": 14.0,
+     "m3": -21.4,
+     "m6": -37.4,
+     "m12": 147.8
     },
-    "rs6": -28.1,
-    "vol_pressure_5d": 1.14,
-    "vol_breakout": 0.7
+    "rs6": -27.4,
+    "vol_pressure_5d": 1.21,
+    "vol_breakout": 0.86
    },
    "flags": [],
    "earnings_in": null,
@@ -45141,7 +45141,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 2474532.8,
-    "upside_pct": 97.2,
+    "upside_pct": 94.8,
     "fresh": null,
     "n_analysts": 14,
     "empfehlung": "klar kaufen",
@@ -45154,8 +45154,8 @@
     }
    },
    "scores": {
-    "turnaround": 42.5,
-    "momentum": 23.0,
+    "turnaround": 43.5,
+    "momentum": 24.3,
     "value": 75.0
    },
    "why": {
@@ -45170,7 +45170,7 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "Umsatzwachstum 328%",
-     "97% Abstand zum Kursziel"
+     "95% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -45185,7 +45185,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-5.1% darunter 50T-Linie"
+      "detail": "-4.0% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -45197,11 +45197,11 @@
       "label": "50T-Linie im Aufwaertstrend",
       "points": 0.0,
       "max": 10,
-      "detail": "-14.2% Veraenderung der Linie in 21 Tagen"
+      "detail": "-14.1% Veraenderung der Linie in 21 Tagen"
      },
      {
       "label": "RSI-Erholung",
-      "points": 14.0,
+      "points": 13.5,
       "max": 15,
       "detail": "RSI 52, aus Ueberverkauft"
      },
@@ -45209,19 +45209,19 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.70x Ø20T)"
+      "detail": "unterdurchschnittlich (0.86x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "31% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "32% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 18.5,
+      "points": 20.0,
       "max": 20,
-      "detail": "ausgeglichen (1.14x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.21x)"
      }
     ],
     "momentum": [
@@ -45229,19 +45229,19 @@
       "label": "Rel. Staerke 6M",
       "points": 0.0,
       "max": 28,
-      "detail": "-28% staerker/schwaecher als der Index"
+      "detail": "-27% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-5.1% darunter 50T-Linie"
+      "detail": "-4.0% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-17.4% darunter 200T-Linie"
+      "detail": "-16.4% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -45259,19 +45259,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "31% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "32% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.70x Ø20T)"
+      "detail": "unterdurchschnittlich (0.86x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 16.7,
+      "points": 18.0,
       "max": 18,
-      "detail": "ausgeglichen (1.14x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.21x)"
      }
     ],
     "value": [
@@ -45333,7 +45333,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "97%"
+      "detail": "95%"
      }
     ]
    }
@@ -45347,32 +45347,32 @@
    "country": "Japan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 3107.0,
-    "dd_ath": -12.6,
+    "last": 3111.0,
+    "dd_ath": -12.5,
     "days_since_ath": 134,
-    "range_pos": 67.8,
+    "range_pos": 68.1,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": true,
-    "pct_above_sma50": -3.08917406380268,
-    "pct_above_sma100": -5.683694233492986,
-    "pct_above_sma200": 1.082749358817181,
+    "pct_above_sma50": -2.9668308220613837,
+    "pct_above_sma100": -5.563416647655317,
+    "pct_above_sma200": 1.2122262932924954,
     "sma50_slope": -3.23,
     "sma200_slope": 1.38,
     "higher_low": false,
     "higher_low_pct": -5.7,
-    "rsi14": 47.8,
+    "rsi14": 48.1,
     "rsi_min60": 34.6,
-    "rsi_week": 48.9,
+    "rsi_week": 49.0,
     "perf": {
-     "m1": 3.3,
-     "m3": -9.6,
-     "m6": 2.5,
-     "m12": 43.9
+     "m1": 3.4,
+     "m3": -9.4,
+     "m6": 2.7,
+     "m12": 44.1
     },
-    "rs6": 12.6,
-    "vol_pressure_5d": 1.51,
-    "vol_breakout": 0.7
+    "rs6": 12.7,
+    "vol_pressure_5d": 1.67,
+    "vol_breakout": 0.98
    },
    "flags": [],
    "earnings_in": null,
@@ -45426,7 +45426,7 @@
    },
    "scores": {
     "turnaround": 38.6,
-    "momentum": 48.5,
+    "momentum": 49.0,
     "value": 29.1
    },
    "why": {
@@ -45449,9 +45449,9 @@
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 0.0,
+      "points": 0.1,
       "max": 10,
-      "detail": "-3.1% darunter 50T-Linie"
+      "detail": "-3.0% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -45475,11 +45475,11 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.70x Ø20T)"
+      "detail": "unterdurchschnittlich (0.98x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 3.6,
+      "points": 3.5,
       "max": 10,
       "detail": "68% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -45487,27 +45487,27 @@
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 20.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (1.51x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.67x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 16.4,
+      "points": 16.5,
       "max": 28,
       "detail": "+13% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 0.0,
+      "points": 0.1,
       "max": 10,
-      "detail": "-3.1% darunter 50T-Linie"
+      "detail": "-3.0% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 6.8,
+      "points": 7.0,
       "max": 10,
-      "detail": "+1.1% darueber 200T-Linie"
+      "detail": "+1.2% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -45523,7 +45523,7 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 3.9,
+      "points": 4.0,
       "max": 15,
       "detail": "68% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -45531,13 +45531,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.70x Ø20T)"
+      "detail": "unterdurchschnittlich (0.98x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 18.0,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (1.51x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.67x)"
      }
     ],
     "value": [
@@ -46419,32 +46419,32 @@
    "country": "Japan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 4175.0,
-    "dd_ath": -10.4,
+    "last": 4186.0,
+    "dd_ath": -10.2,
     "days_since_ath": 389,
-    "range_pos": 74.5,
+    "range_pos": 75.3,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 2.4364629643929714,
-    "pct_above_sma100": 7.76738975838831,
-    "pct_above_sma200": 15.472372528734567,
-    "sma50_slope": 5.59,
+    "pct_above_sma50": 2.7008118063611697,
+    "pct_above_sma100": 8.048259890247532,
+    "pct_above_sma200": 15.774849956203818,
+    "sma50_slope": 5.6,
     "sma200_slope": 2.19,
     "higher_low": true,
     "higher_low_pct": 11.7,
-    "rsi14": 46.1,
+    "rsi14": 46.7,
     "rsi_min60": 41.2,
-    "rsi_week": 58.2,
+    "rsi_week": 58.5,
     "perf": {
-     "m1": 0.8,
-     "m3": 7.0,
-     "m6": 15.9,
-     "m12": -6.6
+     "m1": 1.1,
+     "m3": 7.3,
+     "m6": 16.2,
+     "m12": -6.3
     },
-    "rs6": 26.0,
-    "vol_pressure_5d": 0.26,
-    "vol_breakout": 0.44
+    "rs6": 26.3,
+    "vol_pressure_5d": 0.24,
+    "vol_breakout": 0.68
    },
    "flags": [],
    "earnings_in": null,
@@ -46484,7 +46484,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 5376.5,
-    "upside_pct": 28.8,
+    "upside_pct": 28.4,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "keine Angabe",
@@ -46497,8 +46497,8 @@
     }
    },
    "scores": {
-    "turnaround": 59.9,
-    "momentum": 64.8,
+    "turnaround": 60.1,
+    "momentum": 65.6,
     "value": 58.9
    },
    "why": {
@@ -46517,7 +46517,7 @@
     "value": [
      "positiver Free Cashflow",
      "Umsatzwachstum 10%",
-     "29% Abstand zum Kursziel"
+     "28% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -46530,9 +46530,9 @@
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 9.1,
+      "points": 9.5,
       "max": 10,
-      "detail": "+2.4% darueber 50T-Linie"
+      "detail": "+2.7% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -46550,25 +46550,25 @@
       "label": "RSI-Erholung",
       "points": 12.0,
       "max": 15,
-      "detail": "RSI 46"
+      "detail": "RSI 47"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.44x Ø20T)"
+      "detail": "unterdurchschnittlich (0.68x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 0.2,
+      "points": 0.0,
       "max": 10,
-      "detail": "74% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "75% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.26x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.24x)"
      }
     ],
     "momentum": [
@@ -46580,15 +46580,15 @@
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 9.1,
+      "points": 9.5,
       "max": 10,
-      "detail": "+2.4% darueber 50T-Linie"
+      "detail": "+2.7% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+15.5% darueber 200T-Linie"
+      "detail": "+15.8% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -46604,21 +46604,21 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 7.2,
+      "points": 7.6,
       "max": 15,
-      "detail": "74% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "75% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.44x Ø20T)"
+      "detail": "unterdurchschnittlich (0.68x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.26x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.24x)"
      }
     ],
     "value": [
@@ -46680,7 +46680,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "29%"
+      "detail": "28%"
      }
     ]
    }
@@ -46703,7 +46703,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.603184397785068,
     "pct_above_sma100": 10.296538144758948,
-    "pct_above_sma200": 14.014423780282304,
+    "pct_above_sma200": 14.014423279526866,
     "sma50_slope": 4.07,
     "sma200_slope": 0.68,
     "higher_low": true,
@@ -48041,7 +48041,7 @@
     "above_sma200": false,
     "pct_above_sma50": -1.1918439258241431,
     "pct_above_sma100": -2.4600313271599505,
-    "pct_above_sma200": -7.47366718882615,
+    "pct_above_sma200": -7.4736668081680335,
     "sma50_slope": 2.67,
     "sma200_slope": -0.89,
     "higher_low": true,
@@ -48314,32 +48314,32 @@
    "country": "Japan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 3417.0,
-    "dd_ath": -10.6,
+    "last": 3419.0,
+    "dd_ath": -10.5,
     "days_since_ath": 281,
-    "range_pos": 65.8,
+    "range_pos": 65.9,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 7.036834086382182,
-    "pct_above_sma100": 11.071179841744328,
-    "pct_above_sma200": 10.749167352100987,
+    "pct_above_sma50": 7.098141750930309,
+    "pct_above_sma100": 11.135468273165694,
+    "pct_above_sma200": 10.813630823629715,
     "sma50_slope": 5.25,
     "sma200_slope": -0.25,
     "higher_low": true,
     "higher_low_pct": 6.0,
-    "rsi14": 56.4,
+    "rsi14": 56.6,
     "rsi_min60": 38.8,
-    "rsi_week": 63.0,
+    "rsi_week": 63.2,
     "perf": {
      "m1": 2.4,
-     "m3": 10.9,
-     "m6": 20.6,
+     "m3": 11.0,
+     "m6": 20.7,
      "m12": 13.9
     },
-    "rs6": 30.7,
-    "vol_pressure_5d": 2.63,
-    "vol_breakout": 0.48
+    "rs6": 30.8,
+    "vol_pressure_5d": 2.19,
+    "vol_breakout": 0.73
    },
    "flags": [],
    "earnings_in": null,
@@ -48387,7 +48387,7 @@
    "revision_note": "Analysten ↓1 in 30T (Freedom Broker, 2026-11-12)",
    "target": {
     "target_abs": 3770.77,
-    "upside_pct": 10.4,
+    "upside_pct": 10.3,
     "fresh": false,
     "n_analysts": 4,
     "empfehlung": "keine Angabe",
@@ -48400,8 +48400,8 @@
     }
    },
    "scores": {
-    "turnaround": 78.5,
-    "momentum": 73.4,
+    "turnaround": 78.7,
+    "momentum": 74.0,
     "value": 39.8
    },
    "why": {
@@ -48433,7 +48433,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+7.0% darueber 50T-Linie"
+      "detail": "+7.1% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48449,27 +48449,27 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 8.2,
+      "points": 8.0,
       "max": 15,
-      "detail": "RSI 56"
+      "detail": "RSI 57"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.48x Ø20T)"
+      "detail": "unterdurchschnittlich (0.73x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 4.6,
+      "points": 4.5,
       "max": 10,
       "detail": "66% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 19.5,
+      "points": 20.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (2.63x)"
+      "detail": "mehr Kaeufer als Verkaeufer (2.19x)"
      }
     ],
     "momentum": [
@@ -48483,13 +48483,13 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+7.0% darueber 50T-Linie"
+      "detail": "+7.1% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+10.7% darueber 200T-Linie"
+      "detail": "+10.8% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48505,7 +48505,7 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 2.9,
+      "points": 3.0,
       "max": 15,
       "detail": "66% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -48513,13 +48513,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.48x Ø20T)"
+      "detail": "unterdurchschnittlich (0.73x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 17.5,
+      "points": 18.0,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (2.63x)"
+      "detail": "mehr Kaeufer als Verkaeufer (2.19x)"
      }
     ],
     "value": [
@@ -48604,7 +48604,7 @@
     "above_sma200": false,
     "pct_above_sma50": -8.841907044423515,
     "pct_above_sma100": -9.783929104021327,
-    "pct_above_sma200": -5.133619761900466,
+    "pct_above_sma200": -5.133619787688892,
     "sma50_slope": -3.47,
     "sma200_slope": 2.14,
     "higher_low": false,
@@ -49418,8 +49418,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 5.162851275543345,
-    "pct_above_sma100": 7.068489663774868,
-    "pct_above_sma200": 10.319571183758391,
+    "pct_above_sma100": 7.068489773357678,
+    "pct_above_sma200": 10.319571241927772,
     "sma50_slope": 2.43,
     "sma200_slope": -0.43,
     "higher_low": true,
@@ -49959,8 +49959,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -13.63111078047149,
-    "pct_above_sma100": -27.076131157834148,
-    "pct_above_sma200": -29.38405018413952,
+    "pct_above_sma100": -27.076130940601406,
+    "pct_above_sma200": -29.384050298720897,
     "sma50_slope": -14.89,
     "sma200_slope": 0.63,
     "higher_low": false,
@@ -50222,7 +50222,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.9670799344551115,
     "pct_above_sma100": 7.39025383713845,
-    "pct_above_sma200": 13.838830872199527,
+    "pct_above_sma200": 13.838830833348691,
     "sma50_slope": 2.12,
     "sma200_slope": 2.43,
     "higher_low": true,
@@ -50513,7 +50513,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.9560626740506404,
     "pct_above_sma100": 7.313612432325178,
-    "pct_above_sma200": 18.880680067364473,
+    "pct_above_sma200": 18.880679992841685,
     "sma50_slope": 4.77,
     "sma200_slope": 3.04,
     "higher_low": true,
@@ -51053,7 +51053,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.834458180794556,
     "pct_above_sma100": 22.13626336259267,
-    "pct_above_sma200": 31.82372719178259,
+    "pct_above_sma200": 31.823727245252954,
     "sma50_slope": 10.84,
     "sma200_slope": 0.18,
     "higher_low": true,
@@ -51586,8 +51586,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -7.782951117357506,
-    "pct_above_sma100": -16.42435176633823,
-    "pct_above_sma200": -13.443070262729684,
+    "pct_above_sma100": -16.424351651833557,
+    "pct_above_sma200": -13.443070539073588,
     "sma50_slope": -7.97,
     "sma200_slope": -0.7,
     "higher_low": false,
@@ -51849,7 +51849,7 @@
     "above_sma200": true,
     "pct_above_sma50": -0.33529831335783467,
     "pct_above_sma100": 1.1579233627061036,
-    "pct_above_sma200": 6.30980199504223,
+    "pct_above_sma200": 6.3098021471117205,
     "sma50_slope": 3.04,
     "sma200_slope": 0.92,
     "higher_low": true,
@@ -52117,7 +52117,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.480240856241614,
     "pct_above_sma100": 3.484993086450716,
-    "pct_above_sma200": 8.41112575761478,
+    "pct_above_sma200": 8.411125445737945,
     "sma50_slope": -1.13,
     "sma200_slope": 0.95,
     "higher_low": true,
@@ -52382,8 +52382,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -1.9205774043323243,
-    "pct_above_sma100": -5.639889488484428,
-    "pct_above_sma200": 1.130624307728012,
+    "pct_above_sma100": -5.63988958310222,
+    "pct_above_sma200": 1.1306244164109192,
     "sma50_slope": -2.23,
     "sma200_slope": 2.14,
     "higher_low": true,
@@ -52913,7 +52913,7 @@
     "above_sma200": false,
     "pct_above_sma50": -5.489243876121019,
     "pct_above_sma100": -9.667439952161349,
-    "pct_above_sma200": -8.402340591203428,
+    "pct_above_sma200": -8.40234095225475,
     "sma50_slope": -4.94,
     "sma200_slope": 0.31,
     "higher_low": false,
@@ -53442,8 +53442,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -8.495293078799138,
-    "pct_above_sma100": -12.246839133792719,
-    "pct_above_sma200": -9.346632485354222,
+    "pct_above_sma100": -12.246839001574772,
+    "pct_above_sma200": -9.346632308976899,
     "sma50_slope": -4.22,
     "sma200_slope": -1.37,
     "higher_low": false,
@@ -53704,8 +53704,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": -1.3505210705166637,
-    "pct_above_sma100": 3.099744469899157,
-    "pct_above_sma200": 9.668699104286471,
+    "pct_above_sma100": 3.099744768028301,
+    "pct_above_sma200": 9.668699239218359,
     "sma50_slope": 1.36,
     "sma200_slope": 2.79,
     "higher_low": true,
@@ -53994,8 +53994,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -3.522138163550459,
-    "pct_above_sma100": -8.525096798357357,
-    "pct_above_sma200": -5.530386881900762,
+    "pct_above_sma100": -8.525096874566218,
+    "pct_above_sma200": -5.5303869225409645,
     "sma50_slope": -3.41,
     "sma200_slope": 1.03,
     "higher_low": false,
@@ -54267,7 +54267,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.7869749752860367,
     "pct_above_sma100": 2.088599239112554,
-    "pct_above_sma200": 7.526434702528162,
+    "pct_above_sma200": 7.526434382354319,
     "sma50_slope": -1.54,
     "sma200_slope": 1.45,
     "higher_low": true,
@@ -54536,7 +54536,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.5574956996588405,
     "pct_above_sma100": 7.758192594539337,
-    "pct_above_sma200": 15.798974654280062,
+    "pct_above_sma200": 15.79897474198313,
     "sma50_slope": 3.37,
     "sma200_slope": 0.59,
     "higher_low": true,
@@ -55070,7 +55070,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.49166637089368415,
     "pct_above_sma100": 3.7635482837723666,
-    "pct_above_sma200": 10.412172376667584,
+    "pct_above_sma200": 10.412172091521988,
     "sma50_slope": 3.15,
     "sma200_slope": 0.94,
     "higher_low": true,
@@ -55347,7 +55347,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.8970563231301076,
     "pct_above_sma100": -0.4950527371622604,
-    "pct_above_sma200": 0.20712273944516468,
+    "pct_above_sma200": 0.20712264032136662,
     "sma50_slope": 1.24,
     "sma200_slope": 1.22,
     "higher_low": true,
@@ -55615,7 +55615,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.003158759503147,
     "pct_above_sma100": 3.027510596799843,
-    "pct_above_sma200": 5.432298005277558,
+    "pct_above_sma200": 5.432298096341781,
     "sma50_slope": 0.77,
     "sma200_slope": 0.36,
     "higher_low": true,
@@ -55883,7 +55883,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.086551252962979,
     "pct_above_sma100": 0.6803242969128931,
-    "pct_above_sma200": 2.6671934609762804,
+    "pct_above_sma200": 2.6671932675532473,
     "sma50_slope": 0.67,
     "sma200_slope": 0.56,
     "higher_low": true,
@@ -56151,7 +56151,7 @@
     "above_sma200": false,
     "pct_above_sma50": -15.046669385673827,
     "pct_above_sma100": -20.207389136208043,
-    "pct_above_sma200": -22.93041254752053,
+    "pct_above_sma200": -22.93041242360683,
     "sma50_slope": -6.73,
     "sma200_slope": 0.12,
     "higher_low": false,
@@ -56429,8 +56429,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 1.7476918555728416,
-    "pct_above_sma100": 0.4288826408898938,
-    "pct_above_sma200": 4.661611065742854,
+    "pct_above_sma100": 0.42888200230255524,
+    "pct_above_sma200": 4.661610818046369,
     "sma50_slope": -0.31,
     "sma200_slope": 0.26,
     "higher_low": true,
@@ -56694,8 +56694,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 8.706080954222738,
-    "pct_above_sma100": 14.768006609246932,
-    "pct_above_sma200": 26.013355459675267,
+    "pct_above_sma100": 14.768006384139776,
+    "pct_above_sma200": 26.01335515437071,
     "sma50_slope": 8.36,
     "sma200_slope": 3.39,
     "higher_low": true,
@@ -56973,7 +56973,7 @@
     "above_sma200": true,
     "pct_above_sma50": 8.373948503127826,
     "pct_above_sma100": 10.178253988552388,
-    "pct_above_sma200": 10.588718709046873,
+    "pct_above_sma200": 10.588718739231417,
     "sma50_slope": 4.71,
     "sma200_slope": -0.31,
     "higher_low": true,
@@ -57241,7 +57241,7 @@
     "above_sma200": true,
     "pct_above_sma50": 11.071643700157496,
     "pct_above_sma100": 12.244301408753145,
-    "pct_above_sma200": 7.125140454842138,
+    "pct_above_sma200": 7.125140342281555,
     "sma50_slope": 7.06,
     "sma200_slope": -1.9,
     "higher_low": true,
@@ -57525,7 +57525,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.7595534483407835,
     "pct_above_sma100": 12.995743137732507,
-    "pct_above_sma200": 22.710754691387503,
+    "pct_above_sma200": 22.71075513419456,
     "sma50_slope": 5.64,
     "sma200_slope": 2.3,
     "higher_low": true,
@@ -57809,7 +57809,7 @@
     "above_sma200": true,
     "pct_above_sma50": -1.3299251255633582,
     "pct_above_sma100": 2.2281913589664804,
-    "pct_above_sma200": 8.091002440340379,
+    "pct_above_sma200": 8.091002345632269,
     "sma50_slope": 3.21,
     "sma200_slope": 0.02,
     "higher_low": true,
@@ -58075,7 +58075,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.408702112341547,
     "pct_above_sma100": 11.16744211109082,
-    "pct_above_sma200": 14.464292626210163,
+    "pct_above_sma200": 14.46429259466484,
     "sma50_slope": 4.64,
     "sma200_slope": 2.23,
     "higher_low": true,
@@ -58605,8 +58605,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 6.432306909230401,
-    "pct_above_sma100": 5.4221021372125255,
-    "pct_above_sma200": 1.5583769918493973,
+    "pct_above_sma100": 5.422101942356239,
+    "pct_above_sma200": 1.5583769014318793,
     "sma50_slope": 2.32,
     "sma200_slope": -0.21,
     "higher_low": true,
@@ -59134,8 +59134,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 0.8159526009024143,
-    "pct_above_sma100": 4.711246034255723,
-    "pct_above_sma200": 9.581892713366113,
+    "pct_above_sma100": 4.711245817315701,
+    "pct_above_sma200": 9.581892634168998,
     "sma50_slope": 1.23,
     "sma200_slope": 1.16,
     "higher_low": true,
@@ -59666,7 +59666,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.105273039897273,
     "pct_above_sma100": 1.6134017946485724,
-    "pct_above_sma200": 4.812010997259342,
+    "pct_above_sma200": 4.812011492316359,
     "sma50_slope": 0.3,
     "sma200_slope": 0.07,
     "higher_low": true,
@@ -59933,8 +59933,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -1.7618738919395138,
-    "pct_above_sma100": -8.337418707610667,
-    "pct_above_sma200": -4.91480192317929,
+    "pct_above_sma100": -8.337418567035225,
+    "pct_above_sma200": -4.914801847544592,
     "sma50_slope": -5.41,
     "sma200_slope": -0.7,
     "higher_low": false,
@@ -60197,8 +60197,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 5.308861721472713,
-    "pct_above_sma100": 6.027335703244718,
-    "pct_above_sma200": 4.359344554858802,
+    "pct_above_sma100": 6.027335882826157,
+    "pct_above_sma200": 4.359344641846619,
     "sma50_slope": 3.72,
     "sma200_slope": 0.69,
     "higher_low": true,
@@ -60462,7 +60462,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.984833706888071,
     "pct_above_sma100": 6.474664578085765,
-    "pct_above_sma200": 10.779634360249224,
+    "pct_above_sma200": 10.779634116783242,
     "sma50_slope": 4.84,
     "sma200_slope": 2.17,
     "higher_low": true,
@@ -60745,7 +60745,7 @@
     "above_sma200": false,
     "pct_above_sma50": 1.6151891740835866,
     "pct_above_sma100": -2.4149245695405663,
-    "pct_above_sma200": -4.62357626535721,
+    "pct_above_sma200": -4.62357577459006,
     "sma50_slope": -4.94,
     "sma200_slope": -1.32,
     "higher_low": false,
@@ -61010,7 +61010,7 @@
     "above_sma200": true,
     "pct_above_sma50": 3.3875663664070466,
     "pct_above_sma100": 9.9766885410137,
-    "pct_above_sma200": 25.234265922974707,
+    "pct_above_sma200": 25.234266159136688,
     "sma50_slope": 3.84,
     "sma200_slope": 2.55,
     "higher_low": true,
@@ -61543,8 +61543,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 2.8355761050112838,
-    "pct_above_sma100": 2.894021640600286,
-    "pct_above_sma200": 8.976527571635785,
+    "pct_above_sma100": 2.8940215326320073,
+    "pct_above_sma200": 8.976527208304264,
     "sma50_slope": 1.99,
     "sma200_slope": 1.98,
     "higher_low": true,
@@ -61813,8 +61813,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 11.744883098246772,
-    "pct_above_sma100": 12.819699879470647,
-    "pct_above_sma200": 14.150732855333171,
+    "pct_above_sma100": 12.819699544813613,
+    "pct_above_sma200": 14.150732255782984,
     "sma50_slope": 5.59,
     "sma200_slope": 0.5,
     "higher_low": true,
@@ -62081,7 +62081,7 @@
     "above_sma200": false,
     "pct_above_sma50": -4.14372170840549,
     "pct_above_sma100": -6.952129280865127,
-    "pct_above_sma200": -2.4563105732501422,
+    "pct_above_sma200": -2.4563103470063297,
     "sma50_slope": -1.38,
     "sma200_slope": 0.4,
     "higher_low": false,
@@ -62604,7 +62604,7 @@
     "above_sma200": true,
     "pct_above_sma50": -3.591192169704638,
     "pct_above_sma100": -0.582135046209098,
-    "pct_above_sma200": 4.227381625801119,
+    "pct_above_sma200": 4.22738172802839,
     "sma50_slope": 0.25,
     "sma200_slope": 1.36,
     "higher_low": true,

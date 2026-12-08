@@ -1,15 +1,14 @@
 # Boersen-Screening - 2026-12-08
 
-_Stand: Schlusskurse vom 2026-12-08, aber 221 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-08T06:23:37+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-08, aber 220 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-08T07:40:26+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 221 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-08.
+> **Standwarnung: 220 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-08.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
 > | Wert | letzte Kerze |
 > |---|---|
 > | ASML | 2026-12-04 |
-> | AZN | 2026-12-04 |
 > | BBVA | 2026-12-04 |
 > | BP | 2026-12-04 |
 > | BTI | 2026-12-04 |
@@ -246,7 +245,7 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | MU | US5951121038 | Micron Technology, Inc. | NASDAQ | 678.12 | -44% | 100% (13 Banken, ≤120T) | 1500.00 (121% ueber Kurs) | 44 | 44 | 39 | keine in 30T |
-| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1255000.00 | -56% | 100% (5 Banken, ≤120T) | 2474532.80 (97% ueber Kurs) | 52 | 44 | 49 | keine in 30T |
+| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1270000.00 | -56% | 100% (5 Banken, ≤120T) | 2474532.80 (95% ueber Kurs) | 52 | 45 | 49 | keine in 30T |
 | 3 | LRCX | - | Lam Research Corporation | NASDAQ | 190.42 | -56% | 100% (7 Banken, ≤120T) | 350.00 (84% ueber Kurs) | 41 | 38 | 40 | 2026-11-09 B. Riley Securities: Rating bestaetigt: Buy |
 | 4 | ARM | US0420682058 | Arm Holdings plc | NASDAQ | 153.85 | -65% | 100% (7 Banken, ≤120T) | 260.00 (69% ueber Kurs) | 38 | 38 | 31 | keine in 30T |
 | 5 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2130.00 | -18% | 100% (5 Banken, ≤120T) | 3516.43 (65% ueber Kurs) | 42 | 45 | 33 | keine in 30T |

@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-07 · 233 Werte mit Stundendaten · erstellt 2026-12-08 06:25 UTC
+Stand: 2026-12-07 · 233 Werte mit Stundendaten · erstellt 2026-12-08 07:42 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 8 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 3, 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 5 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 4, 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -65,6 +65,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | BMY | 63.42 | 64.69 | 0.788 | 7 |
 | VZ | 48.02 | 48.735 | 0.677 | 7 |
 | WELL | 251.26 | 254.5 | 0.593 | 7 |
+| ADP | 317.42 | 320.55 | 0.486 | 7 |
 | VRTX | 536.27 | 546.17 | 0.484 | 7 |
 | CHTR | 156.56 | 160.05 | 0.437 | 3 |
 | CDW | 180.43 | 184.12 | 0.435 | 7 |
@@ -72,8 +73,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | SHOP | 143.665 | 147.07 | 0.391 | 7 |
 | GILD | 171.7 | 173.31 | 0.383 | 7 |
 | DIS | 131.64 | 132.94 | 0.37 | 7 |
-| ADP | 317.42 | 319.76 | 0.364 | 6 |
-| IBN | 1652.0 | 1666.2 | 0.351 | 3 |
+| IBN | 1652.0 | 1665.1 | 0.324 | 4 |
 | AMT | 187.35 | 188.855 | 0.32 | 7 |
 | SPGI | 472.45 | 475.36 | 0.255 | 7 |
 | SPOT | 636.04 | 639.26 | 0.166 | 7 |

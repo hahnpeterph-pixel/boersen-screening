@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-07 · 233 Werte mit Stundendaten · erstellt 2026-12-08 05:25 UTC
+Stand: 2026-12-07 · 233 Werte mit Stundendaten · erstellt 2026-12-08 06:25 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 14 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 2, 4, 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 8 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 3, 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -41,7 +41,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | AMGN | 476.24 | 481.26 | 0.38 | 0 |
 | SNPS | 391.86 | 400.05 | 0.421 | 0 |
 | LRCX | 183.4 | 190.43 | 0.429 | 0 |
-| TSLA | 357.7 | 368.075 | 0.473 | 0 |
+| TSLA | 357.7 | 368.08 | 0.473 | 0 |
 | PH | 929.74 | 948.19 | 0.699 | 0 |
 
 ## Swing-Hoch ueberwunden (33)
@@ -56,8 +56,8 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | RIO | 58.06 | 61.27 | 1.886 | 9 |
 | NVS | 130.0 | 133.72 | 1.531 | 9 |
 | CCEP | 118.8 | 122.24 | 1.507 | 7 |
-| BHP | 56.14 | 58.25 | 1.435 | 6 |
 | GSK | 19.525 | 20.07 | 1.348 | 9 |
+| BHP | 56.14 | 58.1 | 1.333 | 7 |
 | DASH | 170.69 | 180.59 | 1.295 | 7 |
 | MO | 77.1 | 79.215 | 1.207 | 7 |
 | PG | 174.04 | 176.77 | 1.058 | 7 |
@@ -65,7 +65,6 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | BMY | 63.42 | 64.69 | 0.788 | 7 |
 | VZ | 48.02 | 48.735 | 0.677 | 7 |
 | WELL | 251.26 | 254.5 | 0.593 | 7 |
-| IBN | 1652.0 | 1675.7 | 0.586 | 2 |
 | VRTX | 536.27 | 546.17 | 0.484 | 7 |
 | CHTR | 156.56 | 160.05 | 0.437 | 3 |
 | CDW | 180.43 | 184.12 | 0.435 | 7 |
@@ -74,10 +73,11 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | GILD | 171.7 | 173.31 | 0.383 | 7 |
 | DIS | 131.64 | 132.94 | 0.37 | 7 |
 | ADP | 317.42 | 319.76 | 0.364 | 6 |
+| IBN | 1652.0 | 1666.2 | 0.351 | 3 |
 | AMT | 187.35 | 188.855 | 0.32 | 7 |
 | SPGI | 472.45 | 475.36 | 0.255 | 7 |
 | SPOT | 636.04 | 639.26 | 0.166 | 7 |
-| DHR | 232.47 | 233.28 | 0.141 | 7 |
+| DHR | 232.47 | 233.29 | 0.142 | 7 |
 | LLY | 1423.5 | 1428.55 | 0.13 | 3 |
 | CVS | 83.5 | 83.76 | 0.094 | 7 |
 | CSGP | 33.22 | 33.25 | 0.02 | 7 |

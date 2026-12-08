@@ -1,6 +1,6 @@
 # Marktstimmung
 
-Stand Abruf: 08.12.2026 05:26 UTC
+Stand Abruf: 08.12.2026 06:26 UTC
 
 **Stimmung: VIX 23,3 (unruhig, 5T +1,3, 07.12.) · DAX-Schwankung gemessen 20,5 (unruhig, 5T -2,2, 07.12.) · Fear & Greed 32 (Angst, Vortag 0, 08.12.)**
 

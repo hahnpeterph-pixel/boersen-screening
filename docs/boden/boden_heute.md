@@ -1,55 +1,77 @@
-# Boden-Screening 2026-12-04 (Stand 2026-12-05 07:58 UTC)
+# Boden-Screening 2026-12-07 (Stand 2026-12-08 05:26 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
-## Kandidaten (0)
+## Kandidaten (2)
 
-_Keine._
+| Wert | Tief | RSI | Anker | KO-Marke | Analysten |
+|---|---|---|---|---|---|
+| MSFT | 6 | 32 | 2.25 | 409.48 | 100 % |
+| PLD | 2 | 50 | 3.00 | 115.25 | 83 % |
 
-## Weitere Pruefttage (43)
+## Weitere Pruefttage (62)
 
 | Wert | Punkte | Grund |
 |---|---|---|
-| RIO | 2 | RSI >= 50 |
-| AAPL | 1 | 1 P |
-| ABBV | 1 | 1 P, Tief 1, RSI >= 50 |
-| ABT | 1 | 1 P |
-| ADSK | 1 | 1 P |
-| AMGN | 1 | 1 P, RSI >= 50 |
-| AXP | 1 | 1 P |
-| BABA | 1 | 1 P |
-| BTI | 1 | 1 P, RSI >= 50 |
-| DXCM | 1 | 1 P, Tief 1, Umkehr a |
-| GILD | 1 | 1 P, Tief 1, RSI >= 50 |
-| HDB | 1 | 1 P, RSI >= 50 |
-| IBN | 1 | 1 P, Tief 1, RSI >= 50 |
-| JNJ | 1 | 1 P |
-| LLY | 1 | 1 P, Tief 1, RSI >= 50 |
-| MDB | 1 | 1 P, Tief 1, Umkehr a |
-| MDT | 1 | 1 P |
-| META | 1 | 1 P, Tief 1 |
-| MMM | 1 | 1 P, Tief 1, RSI >= 50 |
-| MRK | 1 | 1 P, RSI >= 50 |
-| MRNA | 1 | 1 P, Tief 1, RSI >= 50 |
-| NEM | 1 | 1 P, RSI >= 50 |
-| ORLY | 1 | 1 P, Tief 1 |
-| PFE | 1 | 1 P, RSI >= 50 |
+| CPRT | 2 | Tief 1 |
+| AAPL | 1 | 1 P, RSI >= 50 |
+| ABNB | 1 | 1 P, Tief 1, RSI >= 50 |
+| ABT | 1 | 1 P, RSI >= 50 |
+| APP | 1 | 1 P, Tief 1, RSI >= 50 |
+| BHP | 1 | 1 P, Tief 1, RSI >= 50 |
+| BKR | 1 | 1 P, Tief 1 |
+| BP | 1 | 1 P, Tief 1, RSI >= 50 |
+| CB | 1 | 1 P, Tief 1, RSI >= 50 |
+| CCEP | 1 | 1 P, Tief 1, RSI >= 50 |
+| CHTR | 1 | 1 P, Tief 1, RSI >= 50 |
+| CL | 1 | 1 P, Tief 1, RSI >= 50 |
+| CNQ | 1 | 1 P |
+| COP | 1 | 1 P, Tief 1 |
+| CVS | 1 | 1 P |
+| CVX | 1 | 1 P, Tief 1 |
+| DASH | 1 | 1 P, Tief 1, RSI >= 50 |
+| DIS | 1 | 1 P, Tief 1, RSI >= 50 |
+| DUK | 1 | 1 P, Tief 1, RSI >= 50 |
+| ENB | 1 | 1 P, Tief 1, RSI >= 50 |
+| GSK | 1 | 1 P, Tief 1, RSI >= 50 |
+| IBM | 1 | 1 P, RSI >= 50 |
+| MA | 1 | 1 P, Tief 1, RSI >= 50 |
+| MAR | 1 | 1 P, RSI >= 50 |
+| MCD | 1 | 1 P, Tief 1, RSI >= 50 |
+| META | 1 | 1 P, Tief 1, RSI >= 50 |
+| MSTR | 1 | 1 P, Umkehr a |
+| NVDA | 1 | 1 P, Umkehr a |
+| NVS | 1 | 1 P, RSI >= 50 |
+| ORCL | 1 | 1 P, Umkehr a |
+| PAYX | 1 | 1 P, RSI >= 50 |
+| PDD | 1 | 1 P, Tief 1, RSI >= 50 |
+| PGR | 1 | 1 P, Tief 1 |
+| PYPL | 1 | 1 P, Tief 1, RSI >= 50 |
+| ROP | 1 | 1 P, Tief 1, RSI >= 50 |
+| SCHW | 1 | 1 P |
+| SHEL | 1 | 1 P, Tief 1, RSI >= 50 |
+| SPG | 1 | 1 P, Tief 1, RSI >= 50 |
+| SPOT | 1 | 1 P, Tief 1, RSI >= 50 |
 | T | 1 | 1 P, Tief 1, RSI >= 50 |
-| TM | 1 | 1 P, RSI >= 50 |
-| TMO | 1 | 1 P, Tief 1, RSI >= 50 |
-| VRSK | 1 | 1 P, Tief 1, RSI >= 50 |
-| VRTX | 1 | 1 P, Tief 1, RSI >= 50 |
+| TTE | 1 | 1 P, Tief 1, RSI >= 50 |
+| UL | 1 | 1 P, Tief 1, RSI >= 50 |
+| UNP | 1 | 1 P, RSI >= 50 |
+| V | 1 | 1 P, Tief 1, RSI >= 50 |
+| VLO | 1 | 1 P |
+| AMAT | 0 | 0 P, Umkehr a |
+| AMD | 0 | 0 P, Tief 1, Umkehr a |
 | ANET | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| ASML | 0 | 0 P, Umkehr a |
-| EQNR | 0 | 0 P, Umkehr a |
-| FANG | 0 | 0 P, Tief 1, Umkehr a |
-| HSBC | 0 | 0 P, Tief 1, Umkehr a |
-| MELI | 0 | 0 P, Umkehr a |
-| MPC | 0 | 0 P, Umkehr a |
-| MU | 0 | 0 P, Tief 1, Umkehr a |
-| NET | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| PSX | 0 | 0 P, Umkehr a |
-| SCCO | 0 | 0 P, Tief 1, Umkehr a |
-| SNOW | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-| WDC | 0 | 0 P, Tief 1, Umkehr a |
-| XOM | 0 | 0 P, Umkehr a |
+| AVGO | 0 | 0 P, Umkehr a |
+| BABA | 0 | 0 P, Umkehr a |
+| CDNS | 0 | 0 P, Umkehr a |
+| CEG | 0 | 0 P, Tief 1, Umkehr a |
+| CMCSA | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| DELL | 0 | 0 P, Tief 1, Umkehr a |
+| GEV | 0 | 0 P, Tief 1, Umkehr a |
+| GLW | 0 | 0 P, Tief 1, Umkehr a |
+| ING | 0 | 0 P, Tief 1, Umkehr a |
+| MRVL | 0 | 0 P, Tief 1, Umkehr a |
+| PH | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| PLTR | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| SAN | 0 | 0 P, Tief 1, Umkehr a |
+| UBS | 0 | 0 P, Umkehr a |

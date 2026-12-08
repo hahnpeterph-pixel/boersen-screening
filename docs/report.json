@@ -1,52 +1,52 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-08",
  "ranks": {
   "turnaround": [
-   "BTI",
-   "NXPI",
-   "MCD",
-   "SPGI",
-   "TSLA",
-   "TMO",
+   "ORLY",
+   "LOW",
    "HON",
-   "IBM",
-   "SBUX",
-   "GSK",
-   "MCK",
-   "KO",
+   "MCD",
+   "ABT",
+   "EXC",
+   "CTSH",
+   "PGR",
+   "GE",
+   "BTI",
+   "KDP",
+   "AEP",
    "ACN",
-   "NEE",
-   "EMR"
+   "AMT",
+   "XEL"
   ],
   "momentum": [
+   "PANW",
    "BIIB",
-   "CRWD",
-   "ROP",
+   "NET",
+   "ADP",
    "LLY",
    "AMGN",
-   "CDW",
-   "KO",
-   "IBN",
-   "EMR",
-   "CCEP",
-   "SBUX",
+   "V",
+   "MA",
+   "TRV",
    "MMM",
-   "FAST",
-   "SPOT",
-   "DIS"
+   "WELL",
+   "COST",
+   "CSX",
+   "KO",
+   "CCEP"
   ],
   "value": [
    "NEM",
-   "TSM",
+   "META",
    "MSFT",
    "MU",
+   "SNDK",
    "VLO",
-   "ABNB",
    "RIO",
-   "META",
+   "ABNB",
    "TTE",
-   "CVX",
-   "SCCO",
+   "BHP",
+   "EQNR",
    "BLK",
    "REGN",
    "MNST",
@@ -55,19 +55,232 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [],
-   "exits": [],
-   "moves": []
+   "entries": [
+    {
+     "ticker": "ORLY",
+     "rank": 1
+    },
+    {
+     "ticker": "LOW",
+     "rank": 2
+    },
+    {
+     "ticker": "ABT",
+     "rank": 5
+    },
+    {
+     "ticker": "EXC",
+     "rank": 6
+    },
+    {
+     "ticker": "CTSH",
+     "rank": 7
+    },
+    {
+     "ticker": "PGR",
+     "rank": 8
+    },
+    {
+     "ticker": "GE",
+     "rank": 9
+    },
+    {
+     "ticker": "KDP",
+     "rank": 11
+    },
+    {
+     "ticker": "AEP",
+     "rank": 12
+    },
+    {
+     "ticker": "AMT",
+     "rank": 14
+    },
+    {
+     "ticker": "XEL",
+     "rank": 15
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "NXPI",
+     "old_rank": 2
+    },
+    {
+     "ticker": "SPGI",
+     "old_rank": 4
+    },
+    {
+     "ticker": "TSLA",
+     "old_rank": 5
+    },
+    {
+     "ticker": "TMO",
+     "old_rank": 6
+    },
+    {
+     "ticker": "IBM",
+     "old_rank": 8
+    },
+    {
+     "ticker": "SBUX",
+     "old_rank": 9
+    },
+    {
+     "ticker": "GSK",
+     "old_rank": 10
+    },
+    {
+     "ticker": "MCK",
+     "old_rank": 11
+    },
+    {
+     "ticker": "KO",
+     "old_rank": 12
+    },
+    {
+     "ticker": "NEE",
+     "old_rank": 14
+    },
+    {
+     "ticker": "EMR",
+     "old_rank": 15
+    }
+   ],
+   "moves": [
+    {
+     "ticker": "BTI",
+     "rank": 10,
+     "delta": -9
+    }
+   ]
   },
   "momentum": {
-   "entries": [],
-   "exits": [],
-   "moves": []
+   "entries": [
+    {
+     "ticker": "PANW",
+     "rank": 1
+    },
+    {
+     "ticker": "NET",
+     "rank": 3
+    },
+    {
+     "ticker": "ADP",
+     "rank": 4
+    },
+    {
+     "ticker": "V",
+     "rank": 7
+    },
+    {
+     "ticker": "MA",
+     "rank": 8
+    },
+    {
+     "ticker": "TRV",
+     "rank": 9
+    },
+    {
+     "ticker": "WELL",
+     "rank": 11
+    },
+    {
+     "ticker": "COST",
+     "rank": 12
+    },
+    {
+     "ticker": "CSX",
+     "rank": 13
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "CRWD",
+     "old_rank": 2
+    },
+    {
+     "ticker": "ROP",
+     "old_rank": 3
+    },
+    {
+     "ticker": "CDW",
+     "old_rank": 6
+    },
+    {
+     "ticker": "IBN",
+     "old_rank": 8
+    },
+    {
+     "ticker": "EMR",
+     "old_rank": 9
+    },
+    {
+     "ticker": "SBUX",
+     "old_rank": 11
+    },
+    {
+     "ticker": "FAST",
+     "old_rank": 13
+    },
+    {
+     "ticker": "SPOT",
+     "old_rank": 14
+    },
+    {
+     "ticker": "DIS",
+     "old_rank": 15
+    }
+   ],
+   "moves": [
+    {
+     "ticker": "KO",
+     "rank": 14,
+     "delta": -7
+    },
+    {
+     "ticker": "CCEP",
+     "rank": 15,
+     "delta": -5
+    }
+   ]
   },
   "value": {
-   "entries": [],
-   "exits": [],
-   "moves": []
+   "entries": [
+    {
+     "ticker": "SNDK",
+     "rank": 5
+    },
+    {
+     "ticker": "BHP",
+     "rank": 10
+    },
+    {
+     "ticker": "EQNR",
+     "rank": 11
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "TSM",
+     "old_rank": 2
+    },
+    {
+     "ticker": "CVX",
+     "old_rank": 10
+    },
+    {
+     "ticker": "SCCO",
+     "old_rank": 11
+    }
+   ],
+   "moves": [
+    {
+     "ticker": "META",
+     "rank": 2,
+     "delta": 6
+    }
+   ]
   },
   "analyst_flips": []
  }

@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-08 · 233 Werte mit Stundendaten · erstellt 2026-12-09 06:46 UTC
+Stand: 2026-12-09 · 233 Werte mit Stundendaten · erstellt 2026-12-09 18:49 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 6 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 4, 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 206 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -13,71 +13,56 @@ Lesart der Urteile:
 - **angetestet** - nur mit dem Docht beruehrt, kein Schluss dahinter
 - **unklar** - Stunden- und Tagesreihe passen nicht zusammen, siehe unten
 
-## Tief gebrochen (0)
+## Tief gebrochen (1)
 
-Keine.
+Schluss unter dem juengsten Swing-Tief. Die Sequenz ist gerissen.
+
+| Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
+|---|---|---|---|---|
+| NEE | 84.595 | 84.58 | -0.01 | 1 |
 
 ## Tief zurueckerobert (0)
 
 Keine.
 
-## Tief angetestet (20)
+## Tief angetestet (4)
 
 Docht bis unter die Marke, kein Stundenschluss darunter.
 
 | Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
 |---|---|---|---|---|
-| ADI | 336.85 | 338.12 | 0.053 | 0 |
-| ORLY | 89.85 | 90.07 | 0.099 | 0 |
-| ON | 61.7 | 62.22 | 0.117 | 0 |
-| XEL | 79.57 | 79.75 | 0.149 | 0 |
-| TJX | 136.18 | 136.87 | 0.153 | 0 |
-| PCAR | 109.77 | 110.47 | 0.205 | 0 |
-| ODFL | 173.04 | 174.48 | 0.22 | 0 |
-| GM | 82.86 | 83.705 | 0.309 | 0 |
-| SCCO | 146.2 | 148.45 | 0.323 | 0 |
-| AMT | 185.21 | 186.82 | 0.364 | 0 |
-| COP | 135.47 | 136.75 | 0.379 | 0 |
-| SYK | 301.7 | 305.72 | 0.408 | 0 |
-| GS | 791.25 | 805.89 | 0.514 | 0 |
-| SHOP | 146.202 | 150.84 | 0.543 | 0 |
-| PLD | 126.72 | 128.08 | 0.61 | 0 |
-| SPGI | 471.55 | 478.53 | 0.661 | 0 |
-| BLK | 1112.38 | 1134.5 | 0.712 | 0 |
-| WDAY | 169.63 | 176.39 | 0.829 | 0 |
-| AXP | 302.41 | 309.88 | 1.042 | 0 |
-| SCHW | 89.34 | 94.16 | 2.055 | 0 |
+| LLY | 1406.79 | 1415.86 | 0.243 | 0 |
+| TTE | 80.53 | 80.88 | 0.268 | 0 |
+| TRV | 404.01 | 406.74 | 0.376 | 0 |
+| VLO | 340.43 | 345.0785 | 0.424 | 0 |
 
-## Swing-Hoch ueberwunden (26)
+## Swing-Hoch ueberwunden (23)
 
 | Wert | Hoch | Schluss | Abstand (ATR) | Stunden darueber |
 |---|---|---|---|---|
-| FTNT | 139.03 | 184.55 | 4.519 | 7 |
-| CSCO | 97.24 | 117.01 | 4.281 | 7 |
-| IBM | 248.94 | 286.22 | 3.68 | 7 |
-| PANW | 367.24 | 471.09 | 3.6 | 7 |
-| CHTR | 156.56 | 178.36 | 2.355 | 7 |
-| UL | 49.355 | 51.335 | 2.092 | 9 |
-| RIO | 58.06 | 61.26 | 2.04 | 9 |
-| GSK | 19.525 | 20.3 | 1.873 | 9 |
-| REGN | 1013.73 | 1059.0 | 1.634 | 7 |
-| CCEP | 118.8 | 122.36 | 1.519 | 7 |
-| CMCSA | 26.19 | 27.32 | 1.372 | 7 |
-| AXON | 371.63 | 397.52 | 1.174 | 7 |
-| CSGP | 33.22 | 34.58 | 0.871 | 7 |
-| ADP | 317.42 | 322.7 | 0.841 | 6 |
-| VRSK | 206.66 | 210.8 | 0.615 | 7 |
-| DHR | 232.47 | 235.59 | 0.548 | 7 |
-| SPOT | 636.04 | 646.43 | 0.54 | 7 |
-| DIS | 131.64 | 133.07 | 0.457 | 7 |
-| CDW | 180.43 | 184.06 | 0.428 | 7 |
-| IBN | 1652.0 | 1667.5 | 0.386 | 4 |
-| MAR | 429.39 | 432.09 | 0.339 | 5 |
-| AAPL | 352.31 | 354.03 | 0.23 | 4 |
-| TMO | 710.0 | 713.92 | 0.213 | 7 |
-| META | 655.75 | 660.37 | 0.174 | 7 |
-| ABT | 107.58 | 107.69 | 0.037 | 7 |
-| MCK | 1083.6801 | 1084.28 | 0.026 | 6 |
+| CSCO | 97.24 | 119.77 | 4.878 | 5 |
+| FTNT | 139.03 | 177.52 | 3.843 | 5 |
+| IBM | 248.94 | 284.36 | 3.433 | 5 |
+| CHTR | 156.56 | 180.98 | 2.535 | 5 |
+| RIO | 58.06 | 61.81 | 2.35 | 9 |
+| UL | 49.355 | 50.86 | 1.671 | 9 |
+| REGN | 1013.73 | 1055.3 | 1.51 | 5 |
+| AXON | 371.63 | 402.22 | 1.368 | 5 |
+| GSK | 19.525 | 19.99 | 1.131 | 9 |
+| CMCSA | 26.19 | 27.105 | 1.096 | 5 |
+| CCEP | 118.8 | 121.195 | 1.021 | 5 |
+| SPOT | 636.04 | 649.67 | 0.716 | 5 |
+| VRSK | 206.66 | 210.755 | 0.622 | 5 |
+| SNPS | 433.8 | 447.1 | 0.593 | 5 |
+| CSGP | 33.22 | 34.085 | 0.557 | 5 |
+| ABNB | 185.76 | 188.72 | 0.518 | 5 |
+| DIS | 131.64 | 132.68 | 0.374 | 5 |
+| PLTR | 184.885 | 187.89 | 0.322 | 5 |
+| CDW | 180.43 | 182.715 | 0.282 | 5 |
+| BKNG | 153.27 | 154.73 | 0.28 | 5 |
+| IBN | 1652.0 | 1659.8 | 0.191 | 7 |
+| GE | 341.97 | 343.58 | 0.165 | 5 |
+| V | 438.12 | 439.39 | 0.151 | 5 |
 
 ## Reihen unstimmig - kein Urteil (0)
 

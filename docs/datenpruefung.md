@@ -1,4 +1,4 @@
-# Datenpruefung (Kurse bis 2026-12-08)
+# Datenpruefung (Kurse bis 2026-12-09)
 
 **FEHLER - 1 Befunde bei Aktien, vor der Auswertung klaeren**
 

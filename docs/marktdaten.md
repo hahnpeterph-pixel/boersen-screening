@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-09 04:03 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0871._
+_Erstellt 2026-12-09 06:45 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0871._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -66,7 +66,8 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | SONY (SONY) | 4186.0 | - | - | ja | 46.67 |
 | PBR (PBR) | 45.71 | - | - | ja | 32.25 |
 | BP (BP) | 5.678 | - | - | ja | 49.99 |
-| Brent Oel (BZ=F) | 88.49 | - | - | ja | 35.06 |
+| Palladium (PA=F) | 923.9 | - | - | ja | 35.83 |
+| Mais (ZC=F) | 437.0 | - | - | ja | 40.18 |
 
 ---
 

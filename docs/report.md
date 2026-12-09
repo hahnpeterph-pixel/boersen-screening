@@ -1,6 +1,6 @@
 # Boersen-Screening - 2026-12-09
 
-_Stand: Schlusskurse vom 2026-12-09, aber 221 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-09T04:03:03+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-09, aber 221 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-09T06:45:22+00:00 UTC. 232 Werte ausgewertet._
 
 > **Standwarnung: 221 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-09.
 >
@@ -246,21 +246,21 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | MU | US5951121038 | Micron Technology, Inc. | NASDAQ | 665.15 | -45% | 100% (13 Banken, ≤120T) | 1500.00 (126% ueber Kurs) | 43 | 43 | 37 | keine in 30T |
-| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1242000.00 | -57% | 100% (5 Banken, ≤120T) | 2474532.80 (99% ueber Kurs) | 50 | 44 | 47 | keine in 30T |
+| 2 | SKHY | AR0272347318 | SK hynix Inc. | Watchlist | 1228000.00 | -57% | 100% (5 Banken, ≤120T) | 2435616.44 (98% ueber Kurs) | 50 | 44 | 46 | keine in 30T |
 | 3 | LRCX | - | Lam Research Corporation | NASDAQ | 188.97 | -56% | 100% (7 Banken, ≤120T) | 350.00 (85% ueber Kurs) | 40 | 38 | 42 | 2026-11-09 B. Riley Securities: Rating bestaetigt: Buy |
-| 4 | ARM | US0420682058 | Arm Holdings plc | NASDAQ | 153.43 | -65% | 100% (7 Banken, ≤120T) | 260.00 (70% ueber Kurs) | 38 | 38 | 36 | keine in 30T |
-| 5 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2115.00 | -18% | 100% (5 Banken, ≤120T) | 3516.43 (66% ueber Kurs) | 41 | 44 | 33 | keine in 30T |
+| 4 | ARM | US0420682058 | Arm Holdings plc | NASDAQ | 153.43 | -65% | 100% (7 Banken, ≤120T) | 265.00 (73% ueber Kurs) | 38 | 38 | 36 | keine in 30T |
+| 5 | TSM | US8740391003 | Taiwan Semiconductor Manufactur | Watchlist | 2120.00 | -18% | 100% (5 Banken, ≤120T) | 3532.76 (67% ueber Kurs) | 41 | 45 | 33 | keine in 30T |
 | 6 | DDOG | US23804L1035 | Datadog, Inc. | NASDAQ | 188.88 | -36% | 100% (19 Banken, ≤120T) | 275.00 (46% ueber Kurs) | 49 | 45 | 56 | keine in 30T |
 | 7 | CEG | - | Constellation Energy Corporatio | NASDAQ | 240.12 | -40% | 100% (7 Banken, ≤120T) | 346.00 (44% ueber Kurs) | 43 | 44 | 38 | keine in 30T |
-| 8 | ETN | - | Eaton Corporation, PLC | Watchlist | 329.02 | -28% | 100% (6 Banken, ≤120T) | 473.00 (44% ueber Kurs) | 43 | 38 | 41 | 2026-11-10 Evercore ISI Group: Rating bestaetigt: Outperform |
+| 8 | ETN | - | Eaton Corporation, PLC | Watchlist | 329.02 | -28% | 100% (6 Banken, ≤120T) | 470.00 (43% ueber Kurs) | 43 | 38 | 41 | 2026-11-10 Evercore ISI Group: Rating bestaetigt: Outperform |
 | 9 | CDNS | US1273871087 | Cadence Design Systems, Inc. | NASDAQ | 307.00 | -26% | 100% (4 Banken, ≤120T) | 420.00 (37% ueber Kurs) | 49 | 47 | 62 | keine in 30T |
 | 10 | MSFT | - | Microsoft Corporation | NASDAQ/DOW | 476.88 | -14% | 100% (22 Banken, ≤120T) | 630.00 (32% ueber Kurs) | 42 | 49 | 66 | keine in 30T |
 | 11 | CVS | US1266501006 | CVS Health Corporation | SP100 | 83.31 | -24% | 100% (6 Banken, ≤120T) | 109.00 (31% ueber Kurs) | 46 | 44 | 40 | 2026-11-12 Wells Fargo: Rating bestaetigt: Overweight |
 | 12 | ADI | US0326541051 | Analog Devices, Inc. | NASDAQ | 338.20 | -24% | 100% (10 Banken, ≤120T) | 437.50 (29% ueber Kurs) | 42 | 43 | 37 | keine in 30T |
 | 13 | ANET | US0404132054 | Arista Networks, Inc. | Watchlist | 193.62 | -11% | 100% (13 Banken, ≤120T) | 245.00 (26% ueber Kurs) | 54 | 55 | 50 | keine in 30T |
-| 14 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 237.24 | -10% | 100% (11 Banken, ≤120T) | 294.00 (24% ueber Kurs) | 61 | 56 | 61 | 2026-11-10 UBS: Rating bestaetigt: Buy |
+| 14 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 237.24 | -10% | 100% (5 Banken, ≤120T) | 294.00 (24% ueber Kurs) | 61 | 56 | 61 | 2026-11-10 UBS: Rating bestaetigt: Buy |
 | 15 | GM | - | General Motors Company | SP100 | 83.71 | -9% | 100% (8 Banken, ≤120T) | 102.50 (22% ueber Kurs) | 50 | 52 | 50 | keine in 30T |
-| 16 | BLK | US09290D1019 | BlackRock, Inc. | SP100 | 1135.08 | -7% | 100% (9 Banken, ≤120T) | 1352.50 (19% ueber Kurs) | 46 | 53 | 47 | keine in 30T |
+| 16 | BLK | US09290D1019 | BlackRock, Inc. | SP100 | 1135.08 | -7% | 100% (9 Banken, ≤120T) | 1377.50 (21% ueber Kurs) | 46 | 53 | 47 | keine in 30T |
 | 17 | AMT | - | American Tower Corporation (REI | SP100 | 186.76 | -27% | 100% (7 Banken, ≤120T) | 217.00 (16% ueber Kurs) | 53 | 56 | 52 | keine in 30T |
 | 18 | AMAT | US0382221051 | Applied Materials, Inc. | NASDAQ | 316.38 | -56% | 94% (17 Banken, ≤120T) | 570.00 (80% ueber Kurs) | 41 | 38 | 44 | 2026-11-09 B. Riley Securities: Rating bestaetigt: Buy |
 | 19 | AVGO | CA11134P1009 | Broadcom Inc. | NASDAQ | 312.04 | -35% | 94% (16 Banken, ≤120T) | 515.00 (65% ueber Kurs) | 45 | 43 | 43 | keine in 30T |

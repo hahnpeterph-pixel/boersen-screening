@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-08 · 233 Werte mit Stundendaten · erstellt 2026-12-09 04:04 UTC
+Stand: 2026-12-08 · 233 Werte mit Stundendaten · erstellt 2026-12-09 06:46 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 12 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 1, 3, 4, 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 6 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 4, 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -34,9 +34,9 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | TJX | 136.18 | 136.87 | 0.153 | 0 |
 | PCAR | 109.77 | 110.47 | 0.205 | 0 |
 | ODFL | 173.04 | 174.48 | 0.22 | 0 |
-| GM | 82.86 | 83.7 | 0.307 | 0 |
+| GM | 82.86 | 83.705 | 0.309 | 0 |
 | SCCO | 146.2 | 148.45 | 0.323 | 0 |
-| AMT | 185.21 | 186.81 | 0.362 | 0 |
+| AMT | 185.21 | 186.82 | 0.364 | 0 |
 | COP | 135.47 | 136.75 | 0.379 | 0 |
 | SYK | 301.7 | 305.72 | 0.408 | 0 |
 | GS | 791.25 | 805.89 | 0.514 | 0 |
@@ -63,15 +63,15 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | REGN | 1013.73 | 1059.0 | 1.634 | 7 |
 | CCEP | 118.8 | 122.36 | 1.519 | 7 |
 | CMCSA | 26.19 | 27.32 | 1.372 | 7 |
-| AXON | 371.63 | 397.45 | 1.17 | 7 |
+| AXON | 371.63 | 397.52 | 1.174 | 7 |
 | CSGP | 33.22 | 34.58 | 0.871 | 7 |
 | ADP | 317.42 | 322.7 | 0.841 | 6 |
 | VRSK | 206.66 | 210.8 | 0.615 | 7 |
 | DHR | 232.47 | 235.59 | 0.548 | 7 |
 | SPOT | 636.04 | 646.43 | 0.54 | 7 |
-| IBN | 1652.0 | 1672.0 | 0.498 | 1 |
 | DIS | 131.64 | 133.07 | 0.457 | 7 |
 | CDW | 180.43 | 184.06 | 0.428 | 7 |
+| IBN | 1652.0 | 1667.5 | 0.386 | 4 |
 | MAR | 429.39 | 432.09 | 0.339 | 5 |
 | AAPL | 352.31 | 354.03 | 0.23 | 4 |
 | TMO | 710.0 | 713.92 | 0.213 | 7 |

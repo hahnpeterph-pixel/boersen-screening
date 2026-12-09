@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-09T04:03:03+00:00",
+ "generated": "2026-12-09T06:45:22+00:00",
  "ranks": {
   "turnaround": [
    "EXC",
@@ -27,8 +27,8 @@
    "FTNT",
    "TRV",
    "ABBV",
-   "V",
    "IBN",
+   "V",
    "MMM",
    "COST",
    "SPOT",
@@ -47,8 +47,8 @@
    "ABNB",
    "TTE",
    "BHP",
-   "EQNR",
    "BLK",
+   "MPC",
    "MNST",
    "REGN",
    "APP"
@@ -105,8 +105,8 @@
    "FTNT",
    "TRV",
    "ABBV",
-   "V",
    "IBN",
+   "V",
    "MMM",
    "COST",
    "SPOT",
@@ -150,8 +150,8 @@
    "ABNB",
    "TTE",
    "BHP",
-   "EQNR",
    "BLK",
+   "MPC",
    "MNST",
    "REGN",
    "APP",
@@ -201,7 +201,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.6196023822927073,
     "pct_above_sma100": 6.224114761389354,
-    "pct_above_sma200": 15.146608747375234,
+    "pct_above_sma200": 15.146608575948296,
     "sma50_slope": 2.57,
     "sma200_slope": 2.9,
     "higher_low": true,
@@ -238,15 +238,15 @@
      }
     ],
     "consensus": {
-     "kaufen_pct": 55,
-     "halten_pct": 30,
-     "verkaufen_pct": 15,
-     "total": 20,
+     "kaufen_pct": 58,
+     "halten_pct": 32,
+     "verkaufen_pct": 11,
+     "total": 19,
      "unclassified": 0
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 349.46,
+     "current": 354.05,
      "high": 425.0,
      "low": 250.0,
      "mean": 348.62158,
@@ -264,10 +264,10 @@
     "n_analysts": 38,
     "empfehlung": "kaufen",
     "rec_breakdown": {
-     "kaufen_pct": 55,
-     "halten_pct": 30,
-     "verkaufen_pct": 15,
-     "total": 20,
+     "kaufen_pct": 58,
+     "halten_pct": 32,
+     "verkaufen_pct": 11,
+     "total": 19,
      "unclassified": 0
     }
    },
@@ -523,18 +523,18 @@
      }
     ],
     "consensus": {
-     "kaufen_pct": 68,
-     "halten_pct": 32,
+     "kaufen_pct": 71,
+     "halten_pct": 29,
      "verkaufen_pct": 0,
-     "total": 25,
+     "total": 24,
      "unclassified": 1
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 184.18,
+     "current": 185.76,
      "high": 245.0,
      "low": 164.0,
-     "mean": 207.1295,
+     "mean": 206.9295,
      "median": 210.0
     },
     "konsens_firmen": [],
@@ -549,10 +549,10 @@
     "n_analysts": 39,
     "empfehlung": "kaufen",
     "rec_breakdown": {
-     "kaufen_pct": 68,
-     "halten_pct": 32,
+     "kaufen_pct": 71,
+     "halten_pct": 29,
      "verkaufen_pct": 0,
-     "total": 25,
+     "total": 24,
      "unclassified": 1
     }
    },
@@ -810,7 +810,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 214.91,
+     "current": 220.58,
      "high": 373.0,
      "low": 140.0,
      "mean": 262.51575,
@@ -1035,8 +1035,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -12.859977030484215,
-    "pct_above_sma100": -10.979066376027625,
-    "pct_above_sma200": -10.158869826989115,
+    "pct_above_sma100": -10.979065946973588,
+    "pct_above_sma200": -10.1588692807433,
     "sma50_slope": -0.47,
     "sma200_slope": 1.12,
     "higher_low": false,
@@ -1073,7 +1073,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 339.26,
+     "current": 338.2,
      "high": 575.0,
      "low": 323.0,
      "mean": 441.34375,
@@ -1301,7 +1301,7 @@
     "above_sma200": true,
     "pct_above_sma50": 8.963665648884845,
     "pct_above_sma100": 14.040284710265949,
-    "pct_above_sma200": 29.66185554450447,
+    "pct_above_sma200": 29.66185558437482,
     "sma50_slope": 5.75,
     "sma200_slope": 3.62,
     "higher_low": true,
@@ -1338,7 +1338,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 320.56,
+     "current": 321.71,
      "high": 365.0,
      "low": 250.0,
      "mean": 308.17648,
@@ -1605,7 +1605,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 237.82,
+     "current": 240.1,
      "high": 370.0,
      "low": 215.0,
      "mean": 307.68854,
@@ -1835,8 +1835,8 @@
     "above_sma100": true,
     "above_sma200": false,
     "pct_above_sma50": 0.1601108323254108,
-    "pct_above_sma100": 1.0942393389064664,
-    "pct_above_sma200": -0.7809978101926518,
+    "pct_above_sma100": 1.0942394624863905,
+    "pct_above_sma200": -0.7809976613954217,
     "sma50_slope": 2.31,
     "sma200_slope": 0.62,
     "higher_low": true,
@@ -1873,11 +1873,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 128.36,
+     "current": 126.19,
      "high": 154.0,
      "low": 126.0,
-     "mean": 142.02274,
-     "median": 141.25
+     "mean": 142.38635,
+     "median": 143.5
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -1885,8 +1885,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 141.25,
-    "upside_pct": 11.9,
+    "target_abs": 143.5,
+    "upside_pct": 13.7,
     "fresh": null,
     "n_analysts": 22,
     "empfehlung": "kaufen",
@@ -1901,7 +1901,7 @@
    "scores": {
     "turnaround": 64.0,
     "momentum": 29.7,
-    "value": 49.7
+    "value": 50.1
    },
    "why": {
     "turnaround": [
@@ -1917,7 +1917,7 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "Umsatzwachstum 14%",
-     "12% Abstand zum Kursziel"
+     "14% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -2078,9 +2078,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 3.0,
+      "points": 3.4,
       "max": 5,
-      "detail": "12%"
+      "detail": "14%"
      }
     ]
    }
@@ -2148,7 +2148,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 312.06,
+     "current": 316.38,
      "high": 900.0,
      "low": 370.0,
      "mean": 557.4286,
@@ -2442,7 +2442,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 428.69,
+     "current": 418.96,
      "high": 1250.0,
      "low": 500.0,
      "mean": 646.82446,
@@ -2672,7 +2672,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.941523661005689,
     "pct_above_sma100": 13.469071684560753,
-    "pct_above_sma200": 25.035739652435176,
+    "pct_above_sma200": 25.035739553268677,
     "sma50_slope": 5.96,
     "sma200_slope": 2.95,
     "higher_low": true,
@@ -2717,7 +2717,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 481.26,
+     "current": 481.12,
      "high": 550.0,
      "low": 230.0,
      "mean": 444.21234,
@@ -2985,11 +2985,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 255.26,
+     "current": 259.43,
      "high": 405.0,
      "low": 230.0,
-     "mean": 326.67368,
-     "median": 328.0
+     "mean": 326.64624,
+     "median": 326.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -2997,8 +2997,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 328.0,
-    "upside_pct": 26.4,
+    "target_abs": 326.0,
+    "upside_pct": 25.7,
     "fresh": null,
     "n_analysts": 60,
     "empfehlung": "klar kaufen",
@@ -3251,11 +3251,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 389.04,
+     "current": 433.38,
      "high": 655.0,
      "low": 347.0,
-     "mean": 463.82532,
-     "median": 465.5
+     "mean": 466.43668,
+     "median": 469.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -3263,8 +3263,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 465.5,
-    "upside_pct": 7.4,
+    "target_abs": 469.0,
+    "upside_pct": 8.2,
     "fresh": null,
     "n_analysts": 31,
     "empfehlung": "kaufen",
@@ -3279,7 +3279,7 @@
    "scores": {
     "turnaround": 66.5,
     "momentum": 47.0,
-    "value": 82.5
+    "value": 82.7
    },
    "why": {
     "turnaround": [
@@ -3294,7 +3294,8 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
-     "Umsatzwachstum 56%"
+     "Umsatzwachstum 56%",
+     "8% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -3455,9 +3456,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 1.9,
+      "points": 2.1,
       "max": 5,
-      "detail": "7%"
+      "detail": "8%"
      }
     ]
    }
@@ -3517,11 +3518,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 153.85,
+     "current": 153.43,
      "high": 500.0,
      "low": 125.0,
-     "mean": 267.41953,
-     "median": 260.0
+     "mean": 269.105,
+     "median": 265.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -3529,8 +3530,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 260.0,
-    "upside_pct": 69.5,
+    "target_abs": 265.0,
+    "upside_pct": 72.7,
     "fresh": null,
     "n_analysts": 41,
     "empfehlung": "keine Angabe",
@@ -3560,7 +3561,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 27%",
-     "69% Abstand zum Kursziel"
+     "73% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -3723,7 +3724,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "69%"
+      "detail": "73%"
      }
     ]
    }
@@ -3745,8 +3746,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -12.377404585664198,
-    "pct_above_sma100": -15.185802041855057,
-    "pct_above_sma200": -12.488335498750391,
+    "pct_above_sma100": -15.185801970032188,
+    "pct_above_sma200": -12.488335345822188,
     "sma50_slope": -5.7,
     "sma200_slope": 0.36,
     "higher_low": false,
@@ -3783,26 +3784,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 1219.0,
-     "high": 2611.1056,
-     "low": 768.2509,
-     "mean": 1899.8241,
-     "median": 1969.9016
+     "current": 1222.2,
+     "high": 2624.4106,
+     "low": 772.1655,
+     "mean": 1909.5047,
+     "median": 1979.9391
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.914088,
-     "tag": "2026-12-07",
+     "faktor": 0.919245,
+     "tag": "2026-12-08",
      "quelle": "ASML.AS",
      "waehrung": "EUR"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 1969.9,
-    "upside_pct": 61.1,
+    "target_abs": 1979.94,
+    "upside_pct": 61.9,
     "fresh": null,
     "n_analysts": 16,
     "empfehlung": "klar kaufen",
@@ -3831,7 +3832,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 55%",
-     "61% Abstand zum Kursziel"
+     "62% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -3994,7 +3995,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "61%"
+      "detail": "62%"
      }
     ]
    }
@@ -4054,7 +4055,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 310.22,
+     "current": 312.04,
      "high": 660.0,
      "low": 398.4699,
      "mean": 516.62103,
@@ -4329,7 +4330,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 380.47,
+     "current": 397.42,
      "high": 700.0,
      "low": 380.0,
      "mean": 527.2105,
@@ -4553,7 +4554,7 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 9.605818225803997,
-    "pct_above_sma100": 14.108668166642758,
+    "pct_above_sma100": 14.108668166642735,
     "pct_above_sma200": 8.34060466299098,
     "sma50_slope": 5.67,
     "sma200_slope": -0.38,
@@ -4591,26 +4592,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 145.21,
-     "high": 184.1014,
-     "low": 121.2001,
-     "mean": 160.5812,
-     "median": 166.4584
+     "current": 145.38,
+     "high": 185.4337,
+     "low": 122.0772,
+     "mean": 161.7432,
+     "median": 167.6629
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.767089,
-     "tag": "2026-12-07",
+     "faktor": 0.77264,
+     "tag": "2026-12-08",
      "quelle": "AZN.L",
      "waehrung": "GBP"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 166.46,
-    "upside_pct": 14.8,
+    "target_abs": 167.66,
+    "upside_pct": 15.6,
     "fresh": null,
     "n_analysts": 12,
     "empfehlung": "kaufen",
@@ -4625,7 +4626,7 @@
    "scores": {
     "turnaround": 70.7,
     "momentum": 68.9,
-    "value": 78.4
+    "value": 78.6
    },
    "why": {
     "turnaround": [
@@ -4642,7 +4643,7 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
-     "15% Abstand zum Kursziel"
+     "16% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -4803,9 +4804,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 3.7,
+      "points": 3.9,
       "max": 5,
-      "detail": "15%"
+      "detail": "16%"
      }
     ]
    }
@@ -4873,7 +4874,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 294.99,
+     "current": 300.06,
      "high": 374.0,
      "low": 175.0,
      "mean": 283.13312,
@@ -5105,7 +5106,7 @@
     "above_sma200": false,
     "pct_above_sma50": -3.089078972303716,
     "pct_above_sma100": -12.7014579775234,
-    "pct_above_sma200": -12.142347659870477,
+    "pct_above_sma200": -12.142347582034052,
     "sma50_slope": -5.7,
     "sma200_slope": -1.55,
     "higher_low": false,
@@ -5134,15 +5135,15 @@
     "last_date": null,
     "actions": [],
     "consensus": {
-     "kaufen_pct": 79,
-     "halten_pct": 21,
+     "kaufen_pct": 78,
+     "halten_pct": 22,
      "verkaufen_pct": 0,
-     "total": 19,
+     "total": 18,
      "unclassified": 0
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 148.69,
+     "current": 151.32,
      "high": 267.0,
      "low": 150.0,
      "mean": 214.4857,
@@ -5160,10 +5161,10 @@
     "n_analysts": 34,
     "empfehlung": "kaufen",
     "rec_breakdown": {
-     "kaufen_pct": 79,
-     "halten_pct": 21,
+     "kaufen_pct": 78,
+     "halten_pct": 22,
      "verkaufen_pct": 0,
-     "total": 19,
+     "total": 18,
      "unclassified": 0
     }
    },
@@ -5369,7 +5370,7 @@
     "above_sma200": false,
     "pct_above_sma50": -6.89956165996114,
     "pct_above_sma100": -14.02872895838848,
-    "pct_above_sma200": -17.77929239431556,
+    "pct_above_sma200": -17.77929228722135,
     "sma50_slope": -8.24,
     "sma200_slope": -1.77,
     "higher_low": false,
@@ -5406,7 +5407,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 47.68,
+     "current": 48.16,
      "high": 85.0,
      "low": 51.0,
      "mean": 69.29167,
@@ -5633,7 +5634,7 @@
     "above_sma200": true,
     "pct_above_sma50": 9.695691011370911,
     "pct_above_sma100": 13.208631586624996,
-    "pct_above_sma200": 20.062545603833737,
+    "pct_above_sma200": 20.062545469045958,
     "sma50_slope": 5.86,
     "sma200_slope": 2.29,
     "higher_low": true,
@@ -5670,11 +5671,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 122.21,
-     "high": 130.26834,
-     "low": 96.04128,
-     "mean": 116.98145,
-     "median": 118.25639
+     "current": 122.39,
+     "high": 130.19762,
+     "low": 95.98914,
+     "mean": 116.91794,
+     "median": 118.192184
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -5682,7 +5683,7 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 118.26,
+    "target_abs": 118.19,
     "upside_pct": -3.4,
     "fresh": null,
     "n_analysts": 12,
@@ -5935,7 +5936,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 290.14,
+     "current": 307.0,
      "high": 470.0,
      "low": 300.0,
      "mean": 411.36792,
@@ -6163,8 +6164,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 15.934277470716452,
-    "pct_above_sma100": 22.699145516832164,
-    "pct_above_sma200": 34.292197513607704,
+    "pct_above_sma100": 22.69914539209832,
+    "pct_above_sma200": 34.29219762567117,
     "sma50_slope": 7.01,
     "sma200_slope": 3.38,
     "higher_low": true,
@@ -6201,7 +6202,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 184.04,
+     "current": 184.17,
      "high": 205.0,
      "low": 164.0,
      "mean": 187.22221,
@@ -6431,7 +6432,7 @@
     "above_sma200": false,
     "pct_above_sma50": -8.62796166493479,
     "pct_above_sma100": -10.11864426185708,
-    "pct_above_sma200": -12.835695341052379,
+    "pct_above_sma200": -12.835695196211772,
     "sma50_slope": -2.52,
     "sma200_slope": -0.79,
     "higher_low": false,
@@ -6468,7 +6469,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 243.23,
+     "current": 240.12,
      "high": 399.0,
      "low": 240.0,
      "mean": 337.8626,
@@ -6761,7 +6762,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 160.02,
+     "current": 178.39,
      "high": 345.0,
      "low": 73.0,
      "mean": 157.72221,
@@ -6992,7 +6993,7 @@
     "above_sma200": true,
     "pct_above_sma50": 16.555597984174565,
     "pct_above_sma100": 14.098351766320437,
-    "pct_above_sma200": 9.706981812697668,
+    "pct_above_sma200": 9.706981896755252,
     "sma50_slope": 2.31,
     "sma200_slope": -1.68,
     "higher_low": true,
@@ -7029,11 +7030,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 25.16,
+     "current": 27.31,
      "high": 42.0,
      "low": 17.0,
-     "mean": 28.06818,
-     "median": 27.25
+     "mean": 28.32609,
+     "median": 27.5
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -7041,8 +7042,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 27.25,
-    "upside_pct": -0.2,
+    "target_abs": 27.5,
+    "upside_pct": 0.7,
     "fresh": null,
     "n_analysts": 22,
     "empfehlung": "halten",
@@ -7057,7 +7058,7 @@
    "scores": {
     "turnaround": 78.2,
     "momentum": 76.6,
-    "value": 59.4
+    "value": 59.6
    },
    "why": {
     "turnaround": [
@@ -7234,9 +7235,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 0.0,
+      "points": 0.2,
       "max": 5,
-      "detail": "-0%"
+      "detail": "1%"
      }
     ]
    }
@@ -7257,9 +7258,9 @@
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 8.035874507845264,
-    "pct_above_sma100": 13.571837773950746,
-    "pct_above_sma200": 13.509658111304024,
+    "pct_above_sma50": 8.035874770268459,
+    "pct_above_sma100": 13.571837701449162,
+    "pct_above_sma200": 13.509657387081786,
     "sma50_slope": 8.36,
     "sma200_slope": 1.35,
     "higher_low": true,
@@ -7304,11 +7305,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 1096.73,
+     "current": 1085.86,
      "high": 1315.0,
      "low": 770.0,
-     "mean": 1099.75,
-     "median": 1115.0
+     "mean": 1104.1945,
+     "median": 1132.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -7316,8 +7317,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 1115.0,
-    "upside_pct": 2.7,
+    "target_abs": 1132.0,
+    "upside_pct": 4.2,
     "fresh": false,
     "n_analysts": 36,
     "empfehlung": "keine Angabe",
@@ -7332,7 +7333,7 @@
    "scores": {
     "turnaround": 73.6,
     "momentum": 88.3,
-    "value": 68.3
+    "value": 68.7
    },
    "why": {
     "turnaround": [
@@ -7510,9 +7511,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 0.7,
+      "points": 1.1,
       "max": 5,
-      "detail": "3%"
+      "detail": "4%"
      }
     ]
    }
@@ -7574,7 +7575,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 28.61,
+     "current": 29.68,
      "high": 55.0,
      "low": 23.0,
      "mean": 38.45455,
@@ -7848,11 +7849,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 245.47,
+     "current": 257.23,
      "high": 320.0,
      "low": 174.0,
-     "mean": 253.61064,
-     "median": 254.0
+     "mean": 254.11874,
+     "median": 254.5
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -7860,8 +7861,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 254.0,
-    "upside_pct": -1.3,
+    "target_abs": 254.5,
+    "upside_pct": -1.1,
     "fresh": false,
     "n_analysts": 48,
     "empfehlung": "kaufen",
@@ -8079,7 +8080,7 @@
     "above_sma200": true,
     "pct_above_sma50": 11.471190768335626,
     "pct_above_sma100": 7.904088922216657,
-    "pct_above_sma200": 13.18896765022377,
+    "pct_above_sma200": 13.188967775528226,
     "sma50_slope": -3.16,
     "sma200_slope": 2.05,
     "higher_low": false,
@@ -8116,7 +8117,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 110.64,
+     "current": 117.01,
      "high": 160.0,
      "low": 109.0,
      "mean": 129.04167,
@@ -8380,7 +8381,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 33.24,
+     "current": 34.59,
      "high": 50.0,
      "low": 26.0,
      "mean": 35.66667,
@@ -8608,8 +8609,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 1.666564707375695,
-    "pct_above_sma100": 2.096609523972681,
-    "pct_above_sma200": 8.19786808534213,
+    "pct_above_sma100": 2.0966096805828727,
+    "pct_above_sma200": 8.197867513708012,
     "sma50_slope": 2.69,
     "sma200_slope": 2.57,
     "higher_low": true,
@@ -8646,7 +8647,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 51.68,
+     "current": 50.78,
      "high": 60.0,
      "low": 32.0,
      "mean": 53.80739,
@@ -8914,7 +8915,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 220.14,
+     "current": 221.75,
      "high": 250.0,
      "low": 181.0,
      "mean": 218.4375,
@@ -9146,7 +9147,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.271591037916032,
     "pct_above_sma100": 7.042363453746403,
-    "pct_above_sma200": 13.554012125636739,
+    "pct_above_sma200": 13.554012163886098,
     "sma50_slope": 1.19,
     "sma200_slope": -1.77,
     "higher_low": true,
@@ -9183,7 +9184,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 63.88,
+     "current": 64.3,
      "high": 84.0,
      "low": 47.0,
      "mean": 69.424,
@@ -9442,18 +9443,18 @@
     "last_date": null,
     "actions": [],
     "consensus": {
-     "kaufen_pct": 69,
-     "halten_pct": 31,
+     "kaufen_pct": 75,
+     "halten_pct": 25,
      "verkaufen_pct": 0,
-     "total": 13,
+     "total": 12,
      "unclassified": 0
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 180.59,
+     "current": 174.04,
      "high": 340.0,
-     "low": 200.0,
-     "mean": 250.39105,
+     "low": 185.0,
+     "mean": 248.71436,
      "median": 250.0
     },
     "konsens_firmen": [],
@@ -9468,10 +9469,10 @@
     "n_analysts": 38,
     "empfehlung": "klar kaufen",
     "rec_breakdown": {
-     "kaufen_pct": 69,
-     "halten_pct": 31,
+     "kaufen_pct": 75,
+     "halten_pct": 25,
      "verkaufen_pct": 0,
-     "total": 13,
+     "total": 12,
      "unclassified": 0
     }
    },
@@ -9714,7 +9715,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 174.64,
+     "current": 188.88,
      "high": 330.0,
      "low": 168.75,
      "mean": 268.23645,
@@ -9980,7 +9981,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 76.23,
+     "current": 78.05,
      "high": 115.0,
      "low": 78.0,
      "mean": 97.15385,
@@ -10208,7 +10209,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.929526126478499,
     "pct_above_sma100": 3.39335676146566,
-    "pct_above_sma200": 1.1585229269890807,
+    "pct_above_sma200": 1.1585230130662039,
     "sma50_slope": 3.29,
     "sma200_slope": 0.38,
     "higher_low": true,
@@ -10245,11 +10246,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 45.96,
+     "current": 45.35,
      "high": 58.0,
      "low": 44.0,
-     "mean": 48.05882,
-     "median": 47.0
+     "mean": 48.23529,
+     "median": 48.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -10257,8 +10258,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 47.0,
-    "upside_pct": 3.6,
+    "target_abs": 48.0,
+    "upside_pct": 5.8,
     "fresh": null,
     "n_analysts": 17,
     "empfehlung": "halten",
@@ -10273,7 +10274,7 @@
    "scores": {
     "turnaround": 89.9,
     "momentum": 55.3,
-    "value": 46.1
+    "value": 46.7
    },
    "why": {
     "turnaround": [
@@ -10450,9 +10451,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 0.9,
+      "points": 1.5,
       "max": 5,
-      "detail": "4%"
+      "detail": "6%"
      }
     ]
    }
@@ -10475,7 +10476,7 @@
     "above_sma200": false,
     "pct_above_sma50": -3.515545356609051,
     "pct_above_sma100": -5.91737422551355,
-    "pct_above_sma200": -4.665498163367476,
+    "pct_above_sma200": -4.665497971912869,
     "sma50_slope": -3.28,
     "sma200_slope": 0.93,
     "higher_low": false,
@@ -10519,15 +10520,15 @@
      }
     ],
     "consensus": {
-     "kaufen_pct": 73,
-     "halten_pct": 27,
+     "kaufen_pct": 70,
+     "halten_pct": 30,
      "verkaufen_pct": 0,
-     "total": 11,
+     "total": 10,
      "unclassified": 0
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 180.17,
+     "current": 181.09,
      "high": 266.0,
      "low": 185.0,
      "mean": 237.41379,
@@ -10545,10 +10546,10 @@
     "n_analysts": 29,
     "empfehlung": "kaufen",
     "rec_breakdown": {
-     "kaufen_pct": 73,
-     "halten_pct": 27,
+     "kaufen_pct": 70,
+     "halten_pct": 30,
      "verkaufen_pct": 0,
-     "total": 11,
+     "total": 10,
      "unclassified": 0
     }
    },
@@ -10793,11 +10794,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 53.04,
+     "current": 52.89,
      "high": 60.0,
      "low": 39.9,
-     "mean": 50.45385,
-     "median": 51.0
+     "mean": 50.76154,
+     "median": 52.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -10805,8 +10806,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 51.0,
-    "upside_pct": -3.6,
+    "target_abs": 52.0,
+    "upside_pct": -1.7,
     "fresh": null,
     "n_analysts": 13,
     "empfehlung": "halten",
@@ -11002,7 +11003,7 @@
       "label": "Kursziel-Abstand",
       "points": 0.0,
       "max": 5,
-      "detail": "-4%"
+      "detail": "-2%"
      }
     ]
    }
@@ -11062,7 +11063,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 168.39,
+     "current": 184.555,
      "high": 240.0,
      "low": 110.0,
      "mean": 149.14243,
@@ -11337,7 +11338,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 84.25,
+     "current": 82.74,
      "high": 100.43,
      "low": 75.0,
      "mean": 89.25857,
@@ -11567,7 +11568,7 @@
     "above_sma200": false,
     "pct_above_sma50": -13.425237786584542,
     "pct_above_sma100": -18.781902230101977,
-    "pct_above_sma200": -31.402410454673337,
+    "pct_above_sma200": -31.40241081570614,
     "sma50_slope": -5.78,
     "sma200_slope": -1.01,
     "higher_low": false,
@@ -11604,7 +11605,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 36.39,
+     "current": 37.29,
      "high": 140.0,
      "low": 38.0,
      "mean": 64.31818,
@@ -11829,7 +11830,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.580935760891093,
     "pct_above_sma100": 13.027781579264342,
-    "pct_above_sma200": 20.426997678439275,
+    "pct_above_sma200": 20.426997775090694,
     "sma50_slope": 6.06,
     "sma200_slope": 1.9,
     "higher_low": true,
@@ -11866,7 +11867,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 173.35,
+     "current": 171.72,
      "high": 200.0,
      "low": 131.0,
      "mean": 175.92308,
@@ -12094,8 +12095,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -8.447317379558383,
-    "pct_above_sma100": -13.474434661399604,
-    "pct_above_sma200": -15.833286358548804,
+    "pct_above_sma100": -13.474434906141951,
+    "pct_above_sma200": -15.833286667322088,
     "sma50_slope": -6.84,
     "sma200_slope": -1.19,
     "higher_low": false,
@@ -12132,7 +12133,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 283.98,
+     "current": 280.06,
      "high": 460.0,
      "low": 320.0,
      "mean": 389.2,
@@ -12395,10 +12396,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 287.75,
+     "current": 284.55,
      "high": 500.0,
      "low": 300.0,
-     "mean": 394.38742,
+     "mean": 392.67126,
      "median": 390.0
     },
     "konsens_firmen": [],
@@ -12620,7 +12621,7 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 5.689236595974645,
-    "pct_above_sma100": 4.9563157187823,
+    "pct_above_sma100": 4.956315791327914,
     "pct_above_sma200": 2.0363411191388625,
     "sma50_slope": 3.56,
     "sma200_slope": -0.71,
@@ -12658,10 +12659,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 230.245,
+     "current": 231.7,
      "high": 290.0,
      "low": 186.0,
-     "mean": 255.43478,
+     "mean": 255.8261,
      "median": 256.0
     },
     "konsens_firmen": [],
@@ -12925,7 +12926,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 718.38,
+     "current": 722.32,
      "high": 810.0,
      "low": 470.0,
      "mean": 724.6667,
@@ -13201,7 +13202,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 55.64,
+     "current": 55.35,
      "high": 160.0,
      "low": 60.0,
      "mean": 89.2093,
@@ -13475,7 +13476,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 273.77,
+     "current": 283.0,
      "high": 670.0,
      "low": 270.0,
      "mean": 356.20844,
@@ -13741,7 +13742,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 419.33,
+     "current": 423.17,
      "high": 685.0,
      "low": 324.0,
      "mean": 487.71805,
@@ -14008,7 +14009,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 34.78,
+     "current": 34.59,
      "high": 42.0,
      "low": 32.0,
      "mean": 38.775,
@@ -14241,8 +14242,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 6.10894772306827,
-    "pct_above_sma100": 4.603808262902143,
-    "pct_above_sma200": 8.944986913257269,
+    "pct_above_sma100": 4.60380809818135,
+    "pct_above_sma200": 8.944986734580574,
     "sma50_slope": 1.3,
     "sma200_slope": 1.02,
     "higher_low": true,
@@ -14279,7 +14280,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 25.68,
+     "current": 25.34,
      "high": 41.0,
      "low": 20.0,
      "mean": 25.17647,
@@ -14508,7 +14509,7 @@
     "above_sma200": false,
     "pct_above_sma50": -13.036201985566064,
     "pct_above_sma100": -19.86710765022066,
-    "pct_above_sma200": -22.923671761549414,
+    "pct_above_sma200": -22.923671826432958,
     "sma50_slope": -7.72,
     "sma200_slope": -0.06,
     "higher_low": false,
@@ -14545,7 +14546,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 140.18,
+     "current": 139.71,
      "high": 275.0,
      "low": 145.0,
      "mean": 215.0,
@@ -14773,7 +14774,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.1862924908360837,
     "pct_above_sma100": 4.8381781051606065,
-    "pct_above_sma200": 4.036788834680016,
+    "pct_above_sma200": 4.036788738919017,
     "sma50_slope": 4.27,
     "sma200_slope": 1.17,
     "higher_low": true,
@@ -14805,12 +14806,12 @@
      "kaufen_pct": 100,
      "halten_pct": 0,
      "verkaufen_pct": 0,
-     "total": 7,
+     "total": 6,
      "unclassified": 0
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 522.16,
+     "current": 517.4,
      "high": 601.0,
      "low": 420.0,
      "mean": 557.2,
@@ -14831,7 +14832,7 @@
      "kaufen_pct": 100,
      "halten_pct": 0,
      "verkaufen_pct": 0,
-     "total": 7,
+     "total": 6,
      "unclassified": 0
     }
    },
@@ -15041,7 +15042,7 @@
     "above_sma200": false,
     "pct_above_sma50": -23.129619141990066,
     "pct_above_sma100": -31.240500344447973,
-    "pct_above_sma200": -32.63852543159853,
+    "pct_above_sma200": -32.638525248400676,
     "sma50_slope": -12.89,
     "sma200_slope": -0.94,
     "higher_low": false,
@@ -15086,7 +15087,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 190.42,
+     "current": 188.965,
      "high": 500.0,
      "low": 248.0,
      "mean": 357.4,
@@ -15362,7 +15363,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 96.89,
+     "current": 96.12,
      "high": 255.0,
      "low": 44.0,
      "mean": 104.22759,
@@ -15589,7 +15590,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.973600072436682,
     "pct_above_sma100": 14.933794839269442,
-    "pct_above_sma200": 17.94064624946008,
+    "pct_above_sma200": 17.94064595473024,
     "sma50_slope": 9.05,
     "sma200_slope": 2.49,
     "higher_low": true,
@@ -15626,7 +15627,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 425.82,
+     "current": 432.09,
      "high": 479.0,
      "low": 302.0,
      "mean": 425.23077,
@@ -15855,8 +15856,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -14.998046995098358,
-    "pct_above_sma100": -18.698779384558883,
-    "pct_above_sma200": -23.69217852757921,
+    "pct_above_sma100": -18.698779470615957,
+    "pct_above_sma200": -23.692178736058665,
     "sma50_slope": -6.85,
     "sma200_slope": -1.96,
     "higher_low": false,
@@ -15908,7 +15909,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 60.56,
+     "current": 58.6,
      "high": 120.0,
      "low": 62.0,
      "mean": 85.08,
@@ -16136,7 +16137,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.3230016542822325,
     "pct_above_sma100": 6.558590312106971,
-    "pct_above_sma200": 10.42184199020857,
+    "pct_above_sma200": 10.421841920797226,
     "sma50_slope": 3.72,
     "sma200_slope": 1.44,
     "higher_low": true,
@@ -16173,10 +16174,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 66.4,
+     "current": 67.01,
      "high": 77.0,
      "low": 56.0,
-     "mean": 70.63636,
+     "mean": 70.90909,
      "median": 72.0
     },
     "konsens_firmen": [],
@@ -16458,10 +16459,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 1467.1,
+     "current": 1479.13,
      "high": 2700.0,
      "low": 1600.0,
-     "mean": 2148.913,
+     "mean": 2129.6824,
      "median": 2100.0
     },
     "konsens_firmen": [],
@@ -16685,7 +16686,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.3155753822974505,
     "pct_above_sma100": 3.6051984330479403,
-    "pct_above_sma200": 5.42296043415984,
+    "pct_above_sma200": 5.422960382818309,
     "sma50_slope": -2.59,
     "sma200_slope": -0.7,
     "higher_low": true,
@@ -16722,10 +16723,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 650.6,
+     "current": 660.62,
      "high": 1050.0,
      "low": 685.0,
-     "mean": 844.2607,
+     "mean": 842.9173,
      "median": 850.0
     },
     "konsens_firmen": [],
@@ -16998,7 +16999,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 45.19,
+     "current": 43.91,
      "high": 57.0,
      "low": 37.0,
      "mean": 50.33333,
@@ -17227,7 +17228,7 @@
     "above_sma200": false,
     "pct_above_sma50": -25.95087214491979,
     "pct_above_sma100": -30.103130297024215,
-    "pct_above_sma200": -23.618968690631903,
+    "pct_above_sma200": -23.618968645148186,
     "sma50_slope": -14.93,
     "sma200_slope": 3.68,
     "higher_low": false,
@@ -17272,10 +17273,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 146.71,
+     "current": 146.79,
      "high": 370.0,
      "low": 145.0,
-     "mean": 256.04712,
+     "mean": 254.33054,
      "median": 250.0
     },
     "konsens_firmen": [],
@@ -17538,10 +17539,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 458.57,
+     "current": 476.88,
      "high": 870.0,
      "low": 440.0,
-     "mean": 636.17645,
+     "mean": 636.5469,
      "median": 630.0
     },
     "konsens_firmen": [],
@@ -17815,7 +17816,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 65.07,
+     "current": 64.4,
      "high": 435.0,
      "low": 165.0,
      "mean": 233.26666,
@@ -18039,7 +18040,7 @@
     "above_sma200": false,
     "pct_above_sma50": -20.75851247681475,
     "pct_above_sma100": -25.471849036801466,
-    "pct_above_sma200": -15.568354725070233,
+    "pct_above_sma200": -15.568355052140404,
     "sma50_slope": -12.34,
     "sma200_slope": 3.9,
     "higher_low": false,
@@ -18076,10 +18077,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 678.12,
+     "current": 665.15,
      "high": 3000.0,
      "low": 361.0,
-     "mean": 1472.8,
+     "mean": 1461.6888,
      "median": 1500.0
     },
     "konsens_firmen": [],
@@ -18344,11 +18345,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 58.98,
+     "current": 59.46,
      "high": 126.0,
      "low": 57.0,
-     "mean": 84.54884,
-     "median": 82.0
+     "mean": 84.10455,
+     "median": 81.5
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -18356,8 +18357,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 82.0,
-    "upside_pct": 37.9,
+    "target_abs": 81.5,
+    "upside_pct": 37.1,
     "fresh": null,
     "n_analysts": 43,
     "empfehlung": "kaufen",
@@ -18386,7 +18387,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 12%",
-     "38% Abstand zum Kursziel"
+     "37% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -18549,7 +18550,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "38%"
+      "detail": "37%"
      }
     ]
    }
@@ -18571,8 +18572,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -31.855436015347927,
-    "pct_above_sma100": -36.114616254869716,
-    "pct_above_sma200": -35.27089315616503,
+    "pct_above_sma100": -36.11461639873927,
+    "pct_above_sma200": -35.270893328475616,
     "sma50_slope": -12.84,
     "sma200_slope": -1.67,
     "higher_low": false,
@@ -18645,7 +18646,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 130.87,
+     "current": 129.86,
      "high": 369.0,
      "low": 130.0,
      "mean": 236.59035,
@@ -18873,7 +18874,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.649044160450975,
     "pct_above_sma100": 5.6091720608040685,
-    "pct_above_sma200": 2.6621166048569567,
+    "pct_above_sma200": 2.6621165102865163,
     "sma50_slope": 5.06,
     "sma200_slope": 1.13,
     "higher_low": true,
@@ -18910,7 +18911,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 258.26,
+     "current": 255.08,
      "high": 400.0,
      "low": 175.0,
      "mean": 300.89285,
@@ -19141,8 +19142,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -1.800569028521759,
-    "pct_above_sma100": -7.711713698198153,
-    "pct_above_sma200": -12.556218762589744,
+    "pct_above_sma100": -7.711713847159174,
+    "pct_above_sma200": -12.556218662290286,
     "sma50_slope": -1.26,
     "sma200_slope": -0.69,
     "higher_low": false,
@@ -19179,10 +19180,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 176.31,
+     "current": 174.49,
      "high": 245.0,
      "low": 158.0,
-     "mean": 212.85715,
+     "mean": 212.80952,
      "median": 212.0
     },
     "konsens_firmen": [],
@@ -19441,7 +19442,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 63.94,
+     "current": 62.22,
      "high": 125.0,
      "low": 70.0,
      "mean": 94.48,
@@ -19706,7 +19707,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 92.32,
+     "current": 90.07,
      "high": 122.0,
      "low": 91.0,
      "mean": 106.40741,
@@ -19982,7 +19983,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 455.14,
+     "current": 471.11,
      "high": 525.0,
      "low": 190.0,
      "mean": 418.88403,
@@ -20212,7 +20213,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.073280922437927,
     "pct_above_sma100": 1.5751999319782994,
-    "pct_above_sma200": 11.644279333306674,
+    "pct_above_sma200": 11.644279169064585,
     "sma50_slope": 0.35,
     "sma200_slope": 2.07,
     "higher_low": true,
@@ -20249,11 +20250,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 115.92,
+     "current": 115.8,
      "high": 150.0,
      "low": 96.0,
-     "mean": 116.875,
-     "median": 113.0
+     "mean": 117.5,
+     "median": 114.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -20261,8 +20262,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 113.0,
-    "upside_pct": -2.4,
+    "target_abs": 114.0,
+    "upside_pct": -1.6,
     "fresh": null,
     "n_analysts": 16,
     "empfehlung": "halten",
@@ -20524,7 +20525,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 111.46,
+     "current": 110.5,
      "high": 150.0,
      "low": 113.0,
      "mean": 125.60125,
@@ -20798,11 +20799,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 86.68,
-     "high": 152.0227,
-     "low": 85.00389,
-     "mean": 113.57805,
-     "median": 110.01647
+     "current": 89.15,
+     "high": 152.2554,
+     "low": 85.13401,
+     "mean": 113.7519,
+     "median": 110.184875
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -20810,8 +20811,8 @@
    },
    "revision_note": "Analysten ↓1 in 30T (Morgan Stanley, 2026-11-09)",
    "target": {
-    "target_abs": 110.02,
-    "upside_pct": 23.4,
+    "target_abs": 110.18,
+    "upside_pct": 23.6,
     "fresh": false,
     "n_analysts": 33,
     "empfehlung": "kaufen",
@@ -20842,7 +20843,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Analysten zuletzt netto 1x herabgestuft (30 Tage)",
-     "23% Abstand zum Kursziel"
+     "24% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -21005,7 +21006,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "23%"
+      "detail": "24%"
      }
     ]
    }
@@ -21027,8 +21028,8 @@
     "above_sma100": true,
     "above_sma200": false,
     "pct_above_sma50": 1.690872742489935,
-    "pct_above_sma100": 1.5420249045127177,
-    "pct_above_sma200": -2.564752753497135,
+    "pct_above_sma100": 1.5420244454899645,
+    "pct_above_sma200": -2.5647535459547344,
     "sma50_slope": 2.28,
     "sma200_slope": -1.02,
     "higher_low": true,
@@ -21065,7 +21066,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 137.65,
+     "current": 137.1,
      "high": 165.0,
      "low": 106.0,
      "mean": 141.36365,
@@ -21331,7 +21332,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 177.56,
+     "current": 184.42,
      "high": 274.0,
      "low": 80.0,
      "mean": 223.06032,
@@ -21560,7 +21561,7 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 0.4775227381791147,
-    "pct_above_sma100": 0.7680290986250782,
+    "pct_above_sma100": 0.7680290307995108,
     "pct_above_sma200": 11.793648244981725,
     "sma50_slope": 3.19,
     "sma200_slope": 2.66,
@@ -21608,7 +21609,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 57.84,
+     "current": 57.11,
      "high": 80.0,
      "low": 36.0,
      "mean": 57.07714,
@@ -21839,8 +21840,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -8.456669319052956,
-    "pct_above_sma100": -7.880262248200875,
-    "pct_above_sma200": -7.9248267115556,
+    "pct_above_sma100": -7.88026216556732,
+    "pct_above_sma200": -7.924826938578078,
     "sma50_slope": -3.41,
     "sma200_slope": 1.45,
     "higher_low": false,
@@ -21885,7 +21886,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 155.93,
+     "current": 156.7,
      "high": 305.0,
      "low": 100.0,
      "mean": 185.42857,
@@ -22112,7 +22113,7 @@
     "above_sma200": true,
     "pct_above_sma50": 21.15965037819125,
     "pct_above_sma100": 28.354955468662467,
-    "pct_above_sma200": 39.24599071131387,
+    "pct_above_sma200": 39.24599099030024,
     "sma50_slope": 8.58,
     "sma200_slope": 2.74,
     "higher_low": true,
@@ -22149,7 +22150,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 1035.23,
+     "current": 1060.48,
      "high": 1175.0,
      "low": 812.0,
      "mean": 1000.69464,
@@ -22379,7 +22380,7 @@
     "above_sma200": true,
     "pct_above_sma50": 11.386877357663462,
     "pct_above_sma100": 17.73766381259163,
-    "pct_above_sma200": 28.475960693099434,
+    "pct_above_sma200": 28.475960848400874,
     "sma50_slope": 9.33,
     "sma200_slope": 3.6,
     "higher_low": true,
@@ -22416,7 +22417,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 489.66,
+     "current": 486.53,
      "high": 550.0,
      "low": 335.0,
      "mean": 469.17786,
@@ -22646,7 +22647,7 @@
     "above_sma200": false,
     "pct_above_sma50": -13.918302575061992,
     "pct_above_sma100": -15.96092530466403,
-    "pct_above_sma200": -13.630189196742448,
+    "pct_above_sma200": -13.630189430628858,
     "sma50_slope": -1.89,
     "sma200_slope": 1.23,
     "higher_low": false,
@@ -22691,10 +22692,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 196.77,
+     "current": 194.67,
      "high": 307.0,
      "low": 187.0,
-     "mean": 265.10526,
+     "mean": 264.8421,
      "median": 275.0
     },
     "konsens_firmen": [],
@@ -22918,8 +22919,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 6.054354083953628,
-    "pct_above_sma100": 6.124557827209021,
-    "pct_above_sma200": 8.137794413898614,
+    "pct_above_sma100": 6.124557985524004,
+    "pct_above_sma200": 8.137794742655814,
     "sma50_slope": 3.81,
     "sma200_slope": 1.44,
     "higher_low": true,
@@ -22956,7 +22957,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 109.24,
+     "current": 108.55,
      "high": 141.0,
      "low": 82.0,
      "mean": 111.58065,
@@ -23224,7 +23225,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 399.9,
+     "current": 419.81,
      "high": 700.0,
      "low": 475.0,
      "mean": 596.196,
@@ -23506,7 +23507,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 133.37,
+     "current": 139.53,
      "high": 480.0,
      "low": 150.0,
      "mean": 218.47562,
@@ -23736,8 +23737,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": 2.6562001242296907,
-    "pct_above_sma100": -2.0267204219710733,
-    "pct_above_sma200": -8.360516689720221,
+    "pct_above_sma100": -2.0267199790488744,
+    "pct_above_sma200": -8.360516185963608,
     "sma50_slope": -1.52,
     "sma200_slope": -1.68,
     "higher_low": true,
@@ -23774,7 +23775,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 168.87,
+     "current": 165.34,
      "high": 296.0,
      "low": 156.0,
      "mean": 222.0,
@@ -24038,11 +24039,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 368.12,
+     "current": 364.7,
      "high": 600.0,
      "low": 128.11,
-     "mean": 420.5134,
-     "median": 442.0
+     "mean": 411.44025,
+     "median": 440.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -24050,8 +24051,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 442.0,
-    "upside_pct": 21.2,
+    "target_abs": 440.0,
+    "upside_pct": 20.6,
     "fresh": null,
     "n_analysts": 41,
     "empfehlung": "kaufen",
@@ -24335,15 +24336,15 @@
      }
     ],
     "consensus": {
-     "kaufen_pct": 12,
-     "halten_pct": 76,
-     "verkaufen_pct": 12,
-     "total": 17,
+     "kaufen_pct": 13,
+     "halten_pct": 80,
+     "verkaufen_pct": 7,
+     "total": 15,
      "unclassified": 0
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 14.19,
+     "current": 15.35,
      "high": 20.0,
      "low": 8.0,
      "mean": 15.08333,
@@ -24361,10 +24362,10 @@
     "n_analysts": 30,
     "empfehlung": "halten",
     "rec_breakdown": {
-     "kaufen_pct": 12,
-     "halten_pct": 76,
-     "verkaufen_pct": 12,
-     "total": 17,
+     "kaufen_pct": 13,
+     "halten_pct": 80,
+     "verkaufen_pct": 7,
+     "total": 15,
      "unclassified": 0
     }
    },
@@ -24618,12 +24619,12 @@
      "kaufen_pct": 100,
      "halten_pct": 0,
      "verkaufen_pct": 0,
-     "total": 11,
+     "total": 5,
      "unclassified": 0
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 232.03,
+     "current": 237.24,
      "high": 350.0,
      "low": 170.0,
      "mean": 288.67572,
@@ -24644,7 +24645,7 @@
      "kaufen_pct": 100,
      "halten_pct": 0,
      "verkaufen_pct": 0,
-     "total": 11,
+     "total": 5,
      "unclassified": 0
     }
    },
@@ -24851,8 +24852,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -4.279829801925306,
-    "pct_above_sma100": -0.9855033029111171,
-    "pct_above_sma200": 3.236066376182145,
+    "pct_above_sma100": -0.9855035195822759,
+    "pct_above_sma200": 3.236066729493592,
     "sma50_slope": 3.54,
     "sma200_slope": 2.76,
     "higher_low": true,
@@ -24889,7 +24890,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 274.31,
+     "current": 276.17,
      "high": 422.0,
      "low": 278.0,
      "mean": 342.2414,
@@ -25157,11 +25158,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 202.48,
+     "current": 210.9,
      "high": 265.0,
      "low": 195.0,
-     "mean": 234.24667,
-     "median": 232.5
+     "mean": 234.69112,
+     "median": 236.5
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -25169,8 +25170,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 232.5,
-    "upside_pct": 10.2,
+    "target_abs": 236.5,
+    "upside_pct": 12.1,
     "fresh": null,
     "n_analysts": 18,
     "empfehlung": "kaufen",
@@ -25185,7 +25186,7 @@
    "scores": {
     "turnaround": 83.4,
     "momentum": 86.9,
-    "value": 56.3
+    "value": 56.7
    },
    "why": {
     "turnaround": [
@@ -25202,7 +25203,7 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
-     "10% Abstand zum Kursziel"
+     "12% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -25363,9 +25364,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 2.6,
+      "points": 3.0,
       "max": 5,
-      "detail": "10%"
+      "detail": "12%"
      }
     ]
    }
@@ -25425,7 +25426,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 546.05,
+     "current": 540.0,
      "high": 725.0,
      "low": 350.0,
      "mean": 595.7857,
@@ -25694,7 +25695,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 171.19,
+     "current": 176.4,
      "high": 275.0,
      "low": 92.0,
      "mean": 200.68568,
@@ -25924,7 +25925,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.3542217648037544,
     "pct_above_sma100": 3.638342375709791,
-    "pct_above_sma200": 2.329711890769781,
+    "pct_above_sma200": 2.329711840700721,
     "sma50_slope": 4.08,
     "sma200_slope": 0.62,
     "higher_low": true,
@@ -25961,7 +25962,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 80.91,
+     "current": 79.78,
      "high": 103.0,
      "low": 76.0,
      "mean": 90.86842,
@@ -26228,7 +26229,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 273.85,
+     "current": 287.36,
      "high": 340.0,
      "low": 170.0,
      "mean": 259.08563,
@@ -26459,7 +26460,7 @@
     "above_sma200": false,
     "pct_above_sma50": -1.4209199350323387,
     "pct_above_sma100": -3.8145414675271216,
-    "pct_above_sma200": -3.1818541441894554,
+    "pct_above_sma200": -3.1818542365039892,
     "sma50_slope": -0.37,
     "sma200_slope": -1.04,
     "higher_low": true,
@@ -26496,7 +26497,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 308.43,
+     "current": 309.88,
      "high": 425.0,
      "low": 329.0,
      "mean": 364.33167,
@@ -26763,10 +26764,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 164.99,
+     "current": 163.92,
      "high": 305.0,
      "low": 153.0,
-     "mean": 232.88889,
+     "mean": 233.07407,
      "median": 235.0
     },
     "konsens_firmen": [],
@@ -26989,7 +26990,7 @@
     "above_sma200": false,
     "pct_above_sma50": -14.857350333841325,
     "pct_above_sma100": -24.26275123399647,
-    "pct_above_sma200": -28.778821170525127,
+    "pct_above_sma200": -28.778821060621627,
     "sma50_slope": -12.34,
     "sma200_slope": -1.76,
     "higher_low": false,
@@ -27034,7 +27035,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 563.69,
+     "current": 563.4,
      "high": 1027.0,
      "low": 575.0,
      "mean": 807.2604,
@@ -27262,7 +27263,7 @@
     "above_sma200": false,
     "pct_above_sma50": -15.976164201953026,
     "pct_above_sma100": -15.248721701746714,
-    "pct_above_sma200": -7.09328829353958,
+    "pct_above_sma200": -7.093288149894006,
     "sma50_slope": -8.52,
     "sma200_slope": -0.08,
     "higher_low": false,
@@ -27299,10 +27300,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 180.21,
+     "current": 183.38,
      "high": 475.0,
      "low": 165.0,
-     "mean": 252.6686,
+     "mean": 251.40059,
      "median": 250.0
     },
     "konsens_firmen": [],
@@ -27525,8 +27526,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": -1.1161904114190713,
-    "pct_above_sma100": 2.652298366904682,
-    "pct_above_sma200": 8.848862071600427,
+    "pct_above_sma100": 2.652298442588097,
+    "pct_above_sma200": 8.84886224179322,
     "sma50_slope": 0.73,
     "sma200_slope": 2.01,
     "higher_low": true,
@@ -27571,7 +27572,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 212.02,
+     "current": 212.45,
      "high": 272.0,
      "low": 202.0,
      "mean": 243.45833,
@@ -27836,7 +27837,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 132.94,
+     "current": 133.07,
      "high": 144.0,
      "low": 86.0,
      "mean": 131.34355,
@@ -28067,7 +28068,7 @@
     "above_sma200": false,
     "pct_above_sma50": -7.565323729017049,
     "pct_above_sma100": -14.268701595841016,
-    "pct_above_sma200": -14.096677140761049,
+    "pct_above_sma200": -14.096677196626207,
     "sma50_slope": -5.64,
     "sma200_slope": -0.65,
     "higher_low": false,
@@ -28104,10 +28105,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 801.5,
+     "current": 806.23,
      "high": 1250.0,
      "low": 730.0,
-     "mean": 1022.6667,
+     "mean": 1013.8571,
      "median": 1000.0
     },
     "konsens_firmen": [],
@@ -28327,8 +28328,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 7.164679742863944,
-    "pct_above_sma100": 7.602414118432277,
-    "pct_above_sma200": 7.109968996481131,
+    "pct_above_sma100": 7.6024143212512385,
+    "pct_above_sma200": 7.10996914720623,
     "sma50_slope": 5.67,
     "sma200_slope": -0.72,
     "higher_low": true,
@@ -28380,7 +28381,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 352.2,
+     "current": 348.43,
      "high": 420.0,
      "low": 310.0,
      "mean": 375.65625,
@@ -28611,7 +28612,7 @@
     "above_sma200": true,
     "pct_above_sma50": 18.74357024145712,
     "pct_above_sma100": 21.840244509502327,
-    "pct_above_sma200": 18.586703787248425,
+    "pct_above_sma200": 18.586703524823168,
     "sma50_slope": 2.41,
     "sma200_slope": -1.13,
     "higher_low": true,
@@ -28648,10 +28649,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 268.08,
+     "current": 286.19,
      "high": 300.0,
      "low": 174.0,
-     "mean": 260.18707,
+     "mean": 261.43707,
      "median": 267.0
     },
     "konsens_firmen": [],
@@ -28876,8 +28877,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 0.5073247777380496,
-    "pct_above_sma100": 1.0992697515605387,
-    "pct_above_sma200": 7.148377723904509,
+    "pct_above_sma100": 1.0992699844772469,
+    "pct_above_sma200": 7.148378083636064,
     "sma50_slope": 0.66,
     "sma200_slope": 1.67,
     "higher_low": true,
@@ -28914,7 +28915,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 267.91,
+     "current": 267.84,
      "high": 320.0,
      "low": 190.0,
      "mean": 279.93817,
@@ -29142,7 +29143,7 @@
     "above_sma200": false,
     "pct_above_sma50": -6.001453009396885,
     "pct_above_sma100": -8.765302785468377,
-    "pct_above_sma200": -3.7366109297210515,
+    "pct_above_sma200": -3.7366108843328916,
     "sma50_slope": -2.71,
     "sma200_slope": 0.65,
     "higher_low": false,
@@ -29179,10 +29180,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 314.78,
+     "current": 311.53,
      "high": 425.0,
      "low": 312.0,
-     "mean": 373.125,
+     "mean": 372.91666,
      "median": 371.0
     },
     "konsens_firmen": [],
@@ -29405,8 +29406,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 4.232465919961248,
-    "pct_above_sma100": 7.949455083844659,
-    "pct_above_sma200": 15.795057751889985,
+    "pct_above_sma100": 7.9494552670615,
+    "pct_above_sma200": 15.795057541073486,
     "sma50_slope": 4.07,
     "sma200_slope": 2.59,
     "higher_low": true,
@@ -29443,10 +29444,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 96.34,
+     "current": 97.05,
      "high": 112.0,
      "low": 88.0,
-     "mean": 99.96,
+     "mean": 100.32,
      "median": 100.0
     },
     "konsens_firmen": [],
@@ -29671,8 +29672,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 9.660166409801807,
-    "pct_above_sma100": 9.562827830516119,
-    "pct_above_sma200": 3.5034491184674277,
+    "pct_above_sma100": 9.562827701229581,
+    "pct_above_sma200": 3.503448945395049,
     "sma50_slope": 4.47,
     "sma200_slope": -1.38,
     "higher_low": true,
@@ -29709,7 +29710,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 284.07,
+     "current": 283.35,
      "high": 360.0,
      "low": 230.0,
      "mean": 297.9655,
@@ -29938,7 +29939,7 @@
     "above_sma200": true,
     "pct_above_sma50": 8.302197700724069,
     "pct_above_sma100": 9.634345745384309,
-    "pct_above_sma200": 17.66589473727813,
+    "pct_above_sma200": 17.6658952889047,
     "sma50_slope": 4.89,
     "sma200_slope": 1.58,
     "higher_low": true,
@@ -29983,7 +29984,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 191.08,
+     "current": 191.49,
      "high": 230.0,
      "low": 125.0,
      "mean": 193.89647,
@@ -30214,7 +30215,7 @@
     "above_sma200": true,
     "pct_above_sma50": -0.12025442737509939,
     "pct_above_sma100": 1.2395720323794546,
-    "pct_above_sma200": 11.095886558745448,
+    "pct_above_sma200": 11.0958863950954,
     "sma50_slope": -1.48,
     "sma200_slope": 2.18,
     "higher_low": true,
@@ -30251,7 +30252,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 143.05,
+     "current": 143.85,
      "high": 186.0,
      "low": 105.0,
      "mean": 161.56346,
@@ -30479,8 +30480,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -4.9777381431313605,
-    "pct_above_sma100": -8.324916070533195,
-    "pct_above_sma200": -17.422821720209157,
+    "pct_above_sma100": -8.32491625703662,
+    "pct_above_sma200": -17.422822174177444,
     "sma50_slope": -0.84,
     "sma200_slope": -5.71,
     "higher_low": false,
@@ -30527,10 +30528,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 34.19,
+     "current": 34.38,
      "high": 60.0,
      "low": 19.0,
-     "mean": 36.52632,
+     "mean": 36.5,
      "median": 34.4
     },
     "konsens_firmen": [],
@@ -30790,11 +30791,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 176.77,
+     "current": 177.08,
      "high": 197.0,
      "low": 151.0,
-     "mean": 177.95651,
-     "median": 181.0
+     "mean": 178.56522,
+     "median": 185.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -30802,8 +30803,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 181.0,
-    "upside_pct": 2.2,
+    "target_abs": 185.0,
+    "upside_pct": 4.5,
     "fresh": null,
     "n_analysts": 23,
     "empfehlung": "kaufen",
@@ -30818,7 +30819,7 @@
    "scores": {
     "turnaround": 58.6,
     "momentum": 76.6,
-    "value": 70.2
+    "value": 70.7
    },
    "why": {
     "turnaround": [
@@ -30993,9 +30994,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 0.6,
+      "points": 1.1,
       "max": 5,
-      "detail": "2%"
+      "detail": "4%"
      }
     ]
    }
@@ -31017,8 +31018,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 4.232643627290011,
-    "pct_above_sma100": 4.679456300314944,
-    "pct_above_sma200": 7.311017433528533,
+    "pct_above_sma100": 4.6794565831259405,
+    "pct_above_sma200": 7.311017928876917,
     "sma50_slope": 3.41,
     "sma200_slope": -0.11,
     "higher_low": true,
@@ -31055,7 +31056,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 360.26,
+     "current": 354.73,
      "high": 420.0,
      "low": 329.0,
      "mean": 373.83334,
@@ -31286,7 +31287,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.4407647126231575,
     "pct_above_sma100": 7.118859199091743,
-    "pct_above_sma200": 19.044793483590716,
+    "pct_above_sma200": 19.044793430655016,
     "sma50_slope": 3.46,
     "sma200_slope": 3.35,
     "higher_low": true,
@@ -31323,7 +31324,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 408.73,
+     "current": 408.5,
      "high": 460.0,
      "low": 262.0,
      "mean": 376.625,
@@ -31553,7 +31554,7 @@
     "above_sma200": false,
     "pct_above_sma50": -5.1690428165435005,
     "pct_above_sma100": -6.716833998026384,
-    "pct_above_sma200": -1.6442994681919343,
+    "pct_above_sma200": -1.6442993865440902,
     "sma50_slope": -1.68,
     "sma200_slope": 2.35,
     "higher_low": false,
@@ -31590,7 +31591,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 358.6,
+     "current": 361.58,
      "high": 531.0,
      "low": 354.03,
      "mean": 473.69345,
@@ -31817,7 +31818,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.4730201991834555,
     "pct_above_sma100": 12.99217081842119,
-    "pct_above_sma200": 23.62862448188867,
+    "pct_above_sma200": 23.6286250149901,
     "sma50_slope": 5.47,
     "sma200_slope": 2.92,
     "higher_low": true,
@@ -31869,7 +31870,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 433.56,
+     "current": 437.47,
      "high": 500.0,
      "low": 358.0,
      "mean": 456.97263,
@@ -32101,7 +32102,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.56611632286448,
     "pct_above_sma100": 5.444980167565161,
-    "pct_above_sma200": 6.4592511802073815,
+    "pct_above_sma200": 6.4592509156705,
     "sma50_slope": -1.18,
     "sma200_slope": 0.68,
     "higher_low": true,
@@ -32138,7 +32139,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 48.72,
+     "current": 49.03,
      "high": 56.0,
      "low": 44.0,
      "mean": 50.22727,
@@ -32364,7 +32365,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.259352706289121,
     "pct_above_sma100": 9.694230168570627,
-    "pct_above_sma200": 6.371257685745491,
+    "pct_above_sma200": 6.3712578224336625,
     "sma50_slope": 7.28,
     "sma200_slope": 0.29,
     "higher_low": true,
@@ -32430,7 +32431,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 125.72,
+     "current": 126.31,
      "high": 155.0,
      "low": 81.0,
      "mean": 136.80489,
@@ -32698,10 +32699,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 191.2,
+     "current": 193.62,
      "high": 305.0,
      "low": 201.73,
-     "mean": 248.61214,
+     "mean": 249.30179,
      "median": 245.0
     },
     "konsens_firmen": [],
@@ -32930,7 +32931,7 @@
     "above_sma200": true,
     "pct_above_sma50": -3.662216740512647,
     "pct_above_sma100": -4.004232147893905,
-    "pct_above_sma200": 1.527727589000949,
+    "pct_above_sma200": 1.5277276656509242,
     "sma50_slope": -1.7,
     "sma200_slope": 0.65,
     "higher_low": false,
@@ -32967,7 +32968,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 76.15,
+     "current": 76.95,
      "high": 130.0,
      "low": 85.0,
      "mean": 105.78947,
@@ -33186,32 +33187,32 @@
    "country": "China",
    "exchange": "NYQ",
    "metrics": {
-    "last": 85.0,
-    "dd_ath": -72.1,
+    "last": 85.7,
+    "dd_ath": -71.9,
     "days_since_ath": 2233,
-    "range_pos": 4.8,
+    "range_pos": 5.6,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -11.724080576307427,
-    "pct_above_sma100": -19.56508364112762,
-    "pct_above_sma200": -25.737058537522707,
-    "sma50_slope": -8.78,
+    "pct_above_sma50": -11.01004428016521,
+    "pct_above_sma100": -18.90805288471561,
+    "pct_above_sma200": -25.127773536020836,
+    "sma50_slope": -8.77,
     "sma200_slope": -6.3,
     "higher_low": false,
     "higher_low_pct": -17.0,
-    "rsi14": 40.6,
+    "rsi14": 41.7,
     "rsi_min60": 25.2,
-    "rsi_week": 36.3,
+    "rsi_week": 36.8,
     "perf": {
-     "m1": -16.3,
-     "m3": -22.6,
-     "m6": -25.1,
-     "m12": -43.5
+     "m1": -15.6,
+     "m3": -21.9,
+     "m6": -24.5,
+     "m12": -43.0
     },
-    "rs6": -16.9,
-    "vol_pressure_5d": 0.68,
-    "vol_breakout": 0.17
+    "rs6": -16.3,
+    "vol_pressure_5d": 0.65,
+    "vol_breakout": 0.24
    },
    "flags": [
     "200-Tage-Linie faellt steil"
@@ -33234,26 +33235,26 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 84.55,
-     "high": 200.5478,
-     "low": 76.21,
-     "mean": 153.8947,
-     "median": 156.5251
+     "current": 85.8,
+     "high": 202.2797,
+     "low": 76.8681,
+     "mean": 155.2208,
+     "median": 157.8768
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.978135,
-     "tag": "2026-12-07",
+     "faktor": 0.986774,
+     "tag": "2026-12-08",
      "quelle": "9988.HK",
      "waehrung": "HKD"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 156.53,
-    "upside_pct": 84.1,
+    "target_abs": 157.88,
+    "upside_pct": 84.2,
     "fresh": null,
     "n_analysts": 40,
     "empfehlung": "klar kaufen",
@@ -33266,8 +33267,8 @@
     }
    },
    "scores": {
-    "turnaround": 18.6,
-    "momentum": 3.3,
+    "turnaround": 17.9,
+    "momentum": 2.1,
     "value": 57.4
    },
    "why": {
@@ -33296,7 +33297,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-11.7% darunter 50T-Linie"
+      "detail": "-11.0% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -33314,25 +33315,25 @@
       "label": "RSI-Erholung",
       "points": 15.0,
       "max": 15,
-      "detail": "RSI 41, aus Ueberverkauft"
+      "detail": "RSI 42, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.17x Ø20T)"
+      "detail": "unterdurchschnittlich (0.24x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 0.0,
+      "points": 0.6,
       "max": 10,
-      "detail": "5% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "6% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 3.6,
+      "points": 2.3,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.68x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.65x)"
      }
     ],
     "momentum": [
@@ -33340,19 +33341,19 @@
       "label": "Rel. Staerke 6M",
       "points": 0.0,
       "max": 28,
-      "detail": "-17% staerker/schwaecher als der Index"
+      "detail": "-16% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-11.7% darunter 50T-Linie"
+      "detail": "-11.0% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-25.7% darunter 200T-Linie"
+      "detail": "-25.1% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -33370,19 +33371,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "5% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "6% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.17x Ø20T)"
+      "detail": "unterdurchschnittlich (0.24x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 3.3,
+      "points": 2.1,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.68x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.65x)"
      }
     ],
     "value": [
@@ -33504,26 +33505,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 21.97,
-     "high": 27.5083,
-     "low": 23.4738,
-     "mean": 25.702,
-     "median": 26.1238
+     "current": 21.89,
+     "high": 27.3853,
+     "low": 23.3688,
+     "mean": 25.587,
+     "median": 26.0069
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.916945,
-     "tag": "2026-12-07",
+     "faktor": 0.912844,
+     "tag": "2026-12-08",
      "quelle": "BBVA.MC",
      "waehrung": "EUR"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 26.12,
-    "upside_pct": 19.4,
+    "target_abs": 26.01,
+    "upside_pct": 18.9,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "halten",
@@ -33538,7 +33539,7 @@
    "scores": {
     "turnaround": 42.2,
     "momentum": 53.2,
-    "value": 67.2
+    "value": 67.1
    },
    "why": {
     "turnaround": [
@@ -33713,7 +33714,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 4.8,
+      "points": 4.7,
       "max": 5,
       "detail": "19%"
      }
@@ -33729,16 +33730,16 @@
    "country": "Australia",
    "exchange": "NYQ",
    "metrics": {
-    "last": 57.81,
+    "last": 57.8,
     "dd_ath": -12.7,
     "days_since_ath": 106,
     "range_pos": 64.5,
     "above_sma50": true,
     "above_sma100": false,
     "above_sma200": true,
-    "pct_above_sma50": 0.13406857737887634,
-    "pct_above_sma100": -3.214725497205473,
-    "pct_above_sma200": 0.10588657232688536,
+    "pct_above_sma50": 0.11709054545556707,
+    "pct_above_sma100": -3.2313089895569136,
+    "pct_above_sma200": 0.08865318901214447,
     "sma50_slope": -3.92,
     "sma200_slope": 0.91,
     "higher_low": false,
@@ -33747,14 +33748,14 @@
     "rsi_min60": 30.4,
     "rsi_week": 50.6,
     "perf": {
-     "m1": -3.4,
+     "m1": -3.5,
      "m3": -5.0,
      "m6": -9.4,
-     "m12": 33.5
+     "m12": 33.4
     },
     "rs6": -1.2,
-    "vol_pressure_5d": 1.94,
-    "vol_breakout": 0.33
+    "vol_pressure_5d": 1.46,
+    "vol_breakout": 0.8
    },
    "flags": [],
    "earnings_in": null,
@@ -33775,26 +33776,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 57.85,
-     "high": 69.2769,
-     "low": 51.0061,
-     "mean": 58.3017,
-     "median": 55.0028
+     "current": 58.1,
+     "high": 69.3572,
+     "low": 51.0652,
+     "mean": 58.4963,
+     "median": 55.2571
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.761284,
-     "tag": "2026-12-07",
+     "faktor": 0.762167,
+     "tag": "2026-12-08",
      "quelle": "BHP.AX",
      "waehrung": "AUD"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 55.0,
-    "upside_pct": -4.9,
+    "target_abs": 55.26,
+    "upside_pct": -4.4,
     "fresh": null,
     "n_analysts": 6,
     "empfehlung": "halten",
@@ -33808,7 +33809,7 @@
    },
    "scores": {
     "turnaround": 42.1,
-    "momentum": 36.4,
+    "momentum": 36.3,
     "value": 84.8
    },
    "why": {
@@ -33863,7 +33864,7 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.33x Ø20T)"
+      "detail": "unterdurchschnittlich (0.80x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
@@ -33875,7 +33876,7 @@
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 20.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (1.94x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.46x)"
      }
     ],
     "momentum": [
@@ -33893,7 +33894,7 @@
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 5.2,
+      "points": 5.1,
       "max": 10,
       "detail": "+0.1% darueber 200T-Linie"
      },
@@ -33919,13 +33920,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.33x Ø20T)"
+      "detail": "unterdurchschnittlich (0.80x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 18.0,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (1.94x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.46x)"
      }
     ],
     "value": [
@@ -33987,7 +33988,7 @@
       "label": "Kursziel-Abstand",
       "points": 0.0,
       "max": 5,
-      "detail": "-5%"
+      "detail": "-4%"
      }
     ]
    }
@@ -34010,7 +34011,7 @@
     "above_sma200": false,
     "pct_above_sma50": -3.7406523062648467,
     "pct_above_sma100": -6.292440860496573,
-    "pct_above_sma200": -1.1051188245847499,
+    "pct_above_sma200": -1.1051194785051233,
     "sma50_slope": -2.05,
     "sma200_slope": 1.59,
     "higher_low": false,
@@ -34047,11 +34048,11 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 159.26,
-     "high": 182.90128,
-     "low": 147.5818,
-     "mean": 166.66106,
-     "median": 169.5001
+     "current": 159.75,
+     "high": 183.15286,
+     "low": 147.78479,
+     "mean": 166.8903,
+     "median": 169.73325
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -34059,8 +34060,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 169.5,
-    "upside_pct": 6.1,
+    "target_abs": 169.73,
+    "upside_pct": 6.2,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "halten",
@@ -34075,7 +34076,7 @@
    "scores": {
     "turnaround": 35.2,
     "momentum": 28.8,
-    "value": 49.6
+    "value": 49.7
    },
    "why": {
     "turnaround": [
@@ -34247,7 +34248,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 1.5,
+      "points": 1.6,
       "max": 5,
       "detail": "6%"
      }
@@ -34272,7 +34273,7 @@
     "above_sma200": true,
     "pct_above_sma50": -6.857372790011862,
     "pct_above_sma100": -6.882032679457472,
-    "pct_above_sma200": 0.6694826732448922,
+    "pct_above_sma200": 0.669482395751464,
     "sma50_slope": -2.45,
     "sma200_slope": 1.58,
     "higher_low": false,
@@ -34309,11 +34310,11 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 82.96,
-     "high": 99.478485,
-     "low": 75.7949,
-     "mean": 89.747185,
-     "median": 93.96818
+     "current": 83.59,
+     "high": 99.597855,
+     "low": 75.88585,
+     "mean": 89.85487,
+     "median": 94.08093
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -34321,8 +34322,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 93.97,
-    "upside_pct": 12.4,
+    "target_abs": 94.08,
+    "upside_pct": 12.6,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "halten",
@@ -34350,7 +34351,7 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "Umsatzwachstum 12%",
-     "12% Abstand zum Kursziel"
+     "13% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -34513,7 +34514,7 @@
       "label": "Kursziel-Abstand",
       "points": 3.1,
       "max": 5,
-      "detail": "12%"
+      "detail": "13%"
      }
     ]
    }
@@ -34536,7 +34537,7 @@
     "above_sma200": true,
     "pct_above_sma50": -1.374909257432111,
     "pct_above_sma100": 1.927357639453553,
-    "pct_above_sma200": 4.550168189409276,
+    "pct_above_sma200": 4.550168452162362,
     "sma50_slope": 0.3,
     "sma200_slope": 1.76,
     "higher_low": true,
@@ -34573,26 +34574,26 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 5.713,
-     "high": 9.3739,
-     "low": 5.5254,
-     "mean": 7.1495,
-     "median": 7.0674
+     "current": 5.678,
+     "high": 9.2831,
+     "low": 5.4719,
+     "mean": 7.0803,
+     "median": 6.9989
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.128498,
-     "tag": "2026-12-07",
+     "faktor": 0.127252,
+     "tag": "2026-12-08",
      "quelle": "BP.L",
      "waehrung": "GBP"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 7.07,
-    "upside_pct": 23.8,
+    "target_abs": 7.0,
+    "upside_pct": 22.6,
     "fresh": null,
     "n_analysts": 19,
     "empfehlung": "kaufen",
@@ -34622,7 +34623,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 41%",
-     "24% Abstand zum Kursziel"
+     "23% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -34785,7 +34786,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "24%"
+      "detail": "23%"
      }
     ]
    }
@@ -34806,9 +34807,9 @@
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 5.241646790102128,
+    "pct_above_sma50": 5.24164679010215,
     "pct_above_sma100": 7.106504909669864,
-    "pct_above_sma200": 5.564668536708295,
+    "pct_above_sma200": 5.564668244977833,
     "sma50_slope": 3.71,
     "sma200_slope": 0.29,
     "higher_low": true,
@@ -34845,26 +34846,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 46.72,
-     "high": 57.8122,
-     "low": 48.5623,
-     "mean": 54.2407,
-     "median": 55.1143
+     "current": 46.16,
+     "high": 57.604,
+     "low": 48.3874,
+     "mean": 54.0454,
+     "median": 54.9158
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.77083,
-     "tag": "2026-12-07",
+     "faktor": 0.768053,
+     "tag": "2026-12-08",
      "quelle": "BATS.L",
      "waehrung": "GBP"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 55.11,
-    "upside_pct": 18.2,
+    "target_abs": 54.92,
+    "upside_pct": 17.8,
     "fresh": null,
     "n_analysts": 6,
     "empfehlung": "keine Angabe",
@@ -34879,7 +34880,7 @@
    "scores": {
     "turnaround": 61.2,
     "momentum": 45.7,
-    "value": 72.4
+    "value": 72.3
    },
    "why": {
     "turnaround": [
@@ -35056,7 +35057,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 4.5,
+      "points": 4.4,
       "max": 5,
       "detail": "18%"
      }
@@ -35118,7 +35119,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 378.46,
+     "current": 378.93,
      "high": 425.0,
      "low": 314.0,
      "mean": 375.6087,
@@ -35346,7 +35347,7 @@
     "above_sma200": true,
     "pct_above_sma50": -1.3801236343241374,
     "pct_above_sma100": -3.3073718315132394,
-    "pct_above_sma200": 0.12915488272282616,
+    "pct_above_sma200": 0.12915498700050154,
     "sma50_slope": -1.7,
     "sma200_slope": 1.39,
     "higher_low": false,
@@ -35383,11 +35384,11 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 109.0,
-     "high": 124.549194,
-     "low": 105.943,
-     "mean": 117.6776,
-     "median": 122.540634
+     "current": 110.03,
+     "high": 124.732765,
+     "low": 106.099144,
+     "mean": 117.85104,
+     "median": 122.721245
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -35395,8 +35396,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 122.54,
-    "upside_pct": 11.4,
+    "target_abs": 122.72,
+    "upside_pct": 11.5,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "kaufen",
@@ -35411,7 +35412,7 @@
    "scores": {
     "turnaround": 36.8,
     "momentum": 38.2,
-    "value": 61.7
+    "value": 61.8
    },
    "why": {
     "turnaround": [
@@ -35424,7 +35425,7 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "Umsatzwachstum 17%",
-     "11% Abstand zum Kursziel"
+     "12% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -35585,9 +35586,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 2.8,
+      "points": 2.9,
       "max": 5,
-      "detail": "11%"
+      "detail": "12%"
      }
     ]
    }
@@ -35610,7 +35611,7 @@
     "above_sma200": true,
     "pct_above_sma50": -4.619406639204337,
     "pct_above_sma100": -3.1657364783613917,
-    "pct_above_sma200": 1.3075294437348894,
+    "pct_above_sma200": 1.3075293195772053,
     "sma50_slope": -2.22,
     "sma200_slope": 1.92,
     "higher_low": false,
@@ -35647,11 +35648,11 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 47.0,
-     "high": 56.20826,
-     "low": 43.45114,
-     "mean": 48.741493,
-     "median": 47.65329
+     "current": 47.3,
+     "high": 56.29031,
+     "low": 43.514572,
+     "mean": 48.812645,
+     "median": 47.72285
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -35659,8 +35660,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 47.65,
-    "upside_pct": 0.7,
+    "target_abs": 47.72,
+    "upside_pct": 0.9,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "kaufen",
@@ -35874,7 +35875,7 @@
     "above_sma200": false,
     "pct_above_sma50": -19.03632821332114,
     "pct_above_sma100": -24.03498996981428,
-    "pct_above_sma200": -4.827310240707128,
+    "pct_above_sma200": -4.827310190189693,
     "sma50_slope": -15.91,
     "sma200_slope": 6.37,
     "higher_low": false,
@@ -35911,7 +35912,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 334.14,
+     "current": 341.99,
      "high": 700.0,
      "low": 325.0,
      "mean": 477.24,
@@ -36138,8 +36139,8 @@
     "above_sma100": true,
     "above_sma200": false,
     "pct_above_sma50": 3.529441838160907,
-    "pct_above_sma100": 0.26357715862246334,
-    "pct_above_sma200": -3.837538592338108,
+    "pct_above_sma100": 0.26357739480600273,
+    "pct_above_sma200": -3.8375386647572007,
     "sma50_slope": -0.67,
     "sma200_slope": -0.12,
     "higher_low": true,
@@ -36176,11 +36177,11 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 48.47,
-     "high": 58.86352,
-     "low": 44.716373,
-     "mean": 50.571327,
-     "median": 47.975277
+     "current": 48.71,
+     "high": 58.96104,
+     "low": 44.790455,
+     "mean": 50.655113,
+     "median": 48.05476
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -36188,8 +36189,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 47.98,
-    "upside_pct": -1.5,
+    "target_abs": 48.05,
+    "upside_pct": -1.3,
     "fresh": null,
     "n_analysts": 5,
     "empfehlung": "kaufen",
@@ -36380,7 +36381,7 @@
       "label": "Kursziel-Abstand",
       "points": 0.0,
       "max": 5,
-      "detail": "-2%"
+      "detail": "-1%"
      }
     ]
    }
@@ -36403,7 +36404,7 @@
     "above_sma200": false,
     "pct_above_sma50": -1.4261145947387477,
     "pct_above_sma100": -2.8407525638715514,
-    "pct_above_sma200": -2.9043611449287687,
+    "pct_above_sma200": -2.9043613186715,
     "sma50_slope": -0.39,
     "sma200_slope": 1.65,
     "higher_low": true,
@@ -36440,11 +36441,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 1007.85,
+     "current": 993.56,
      "high": 1380.0,
      "low": 1100.0,
-     "mean": 1234.875,
-     "median": 1230.0
+     "mean": 1235.1613,
+     "median": 1235.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -36452,8 +36453,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 1230.0,
-    "upside_pct": 23.8,
+    "target_abs": 1235.0,
+    "upside_pct": 24.3,
     "fresh": null,
     "n_analysts": 32,
     "empfehlung": "klar kaufen",
@@ -36666,7 +36667,7 @@
     "above_sma200": true,
     "pct_above_sma50": -2.920086468544758,
     "pct_above_sma100": -0.9146137964789691,
-    "pct_above_sma200": 7.373472374519241,
+    "pct_above_sma200": 7.373471705962631,
     "sma50_slope": -1.43,
     "sma200_slope": 3.94,
     "higher_low": true,
@@ -36703,26 +36704,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 394.7,
-     "high": 509.7417,
-     "low": 332.8313,
-     "mean": 411.363,
-     "median": 409.7923
+     "current": 390.8,
+     "high": 481.7409,
+     "low": 327.3872,
+     "mean": 401.8253,
+     "median": 403.0893
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 9.994935,
-     "tag": "2026-12-07",
+     "faktor": 9.831446,
+     "tag": "2026-12-08",
      "quelle": "EQNR.OL",
      "waehrung": "NOK"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 409.79,
-    "upside_pct": 3.8,
+    "target_abs": 403.09,
+    "upside_pct": 2.1,
     "fresh": null,
     "n_analysts": 7,
     "empfehlung": "halten",
@@ -36737,7 +36738,7 @@
    "scores": {
     "turnaround": 55.7,
     "momentum": 72.8,
-    "value": 84.3
+    "value": 83.8
    },
    "why": {
     "turnaround": [
@@ -36914,9 +36915,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 1.0,
+      "points": 0.5,
       "max": 5,
-      "detail": "4%"
+      "detail": "2%"
      }
     ]
    }
@@ -36938,8 +36939,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -11.767863574382275,
-    "pct_above_sma100": -16.81603365535549,
-    "pct_above_sma200": -16.199443050766227,
+    "pct_above_sma100": -16.81603371953657,
+    "pct_above_sma200": -16.199443083334273,
     "sma50_slope": -7.51,
     "sma200_slope": -0.64,
     "higher_low": false,
@@ -36984,11 +36985,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 328.21,
+     "current": 329.02,
      "high": 556.0,
      "low": 333.0,
-     "mean": 457.44443,
-     "median": 473.0
+     "mean": 456.84616,
+     "median": 470.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -36996,8 +36997,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 473.0,
-    "upside_pct": 43.8,
+    "target_abs": 470.0,
+    "upside_pct": 42.8,
     "fresh": false,
     "n_analysts": 27,
     "empfehlung": "kaufen",
@@ -37026,7 +37027,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 28%",
-     "44% Abstand zum Kursziel"
+     "43% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -37189,7 +37190,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "44%"
+      "detail": "43%"
      }
     ]
    }
@@ -37211,8 +37212,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -15.296857867209123,
-    "pct_above_sma100": -23.221876936508746,
-    "pct_above_sma200": -30.87107132033564,
+    "pct_above_sma100": -23.221876683961995,
+    "pct_above_sma200": -30.87107121796947,
     "sma50_slope": -12.09,
     "sma200_slope": -0.66,
     "higher_low": false,
@@ -37264,7 +37265,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 107.1,
+     "current": 106.85,
      "high": 220.0,
      "low": 120.0,
      "mean": 171.88889,
@@ -37492,8 +37493,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 7.2279045498334415,
-    "pct_above_sma100": 6.691784772964127,
-    "pct_above_sma200": 3.483532222308927,
+    "pct_above_sma100": 6.691784772964149,
+    "pct_above_sma200": 3.483532124413391,
     "sma50_slope": 1.34,
     "sma200_slope": -0.91,
     "higher_low": true,
@@ -37530,26 +37531,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 20.07,
-     "high": 26.919,
-     "low": 18.8433,
-     "mean": 22.1197,
-     "median": 21.5352
+     "current": 20.3,
+     "high": 27.1183,
+     "low": 18.9828,
+     "mean": 22.2835,
+     "median": 21.6947
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.384556,
-     "tag": "2026-12-07",
+     "faktor": 0.387405,
+     "tag": "2026-12-08",
      "quelle": "GSK.L",
      "waehrung": "GBP"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 21.54,
-    "upside_pct": 7.5,
+    "target_abs": 21.69,
+    "upside_pct": 8.3,
     "fresh": null,
     "n_analysts": 9,
     "empfehlung": "halten",
@@ -37564,7 +37565,7 @@
    "scores": {
     "turnaround": 63.3,
     "momentum": 45.1,
-    "value": 71.8
+    "value": 72.0
    },
    "why": {
     "turnaround": [
@@ -37577,7 +37578,8 @@
     ],
     "value": [
      "erwartetes KGV unter aktuellem",
-     "positiver Free Cashflow"
+     "positiver Free Cashflow",
+     "8% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -37738,7 +37740,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 1.9,
+      "points": 2.1,
       "max": 5,
       "detail": "8%"
      }
@@ -37754,32 +37756,32 @@
    "country": "India",
    "exchange": "NYQ",
    "metrics": {
-    "last": 865.55,
-    "dd_ath": -13.1,
+    "last": 863.6,
+    "dd_ath": -13.3,
     "days_since_ath": 497,
-    "range_pos": 60.4,
+    "range_pos": 59.8,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 12.999917607710398,
-    "pct_above_sma100": 15.5934641900779,
-    "pct_above_sma200": 12.433624467288794,
+    "pct_above_sma50": 12.751079003086874,
+    "pct_above_sma100": 15.336045329294045,
+    "pct_above_sma200": 12.181741655103995,
     "sma50_slope": 7.11,
     "sma200_slope": -0.94,
     "higher_low": false,
     "higher_low_pct": -1.0,
-    "rsi14": 67.0,
+    "rsi14": 66.1,
     "rsi_min60": 34.6,
-    "rsi_week": 66.8,
+    "rsi_week": 66.5,
     "perf": {
-     "m1": 9.8,
-     "m3": 21.5,
-     "m6": 19.1,
-     "m12": -12.7
+     "m1": 9.6,
+     "m3": 21.3,
+     "m6": 18.8,
+     "m12": -12.9
     },
-    "rs6": 27.3,
-    "vol_pressure_5d": 43.43,
-    "vol_breakout": 0.06
+    "rs6": 27.1,
+    "vol_pressure_5d": 12.34,
+    "vol_breakout": 0.22
    },
    "flags": [],
    "earnings_in": null,
@@ -37800,26 +37802,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 869.0,
-     "high": 1098.0695,
-     "low": 799.1506,
-     "mean": 969.9614,
-     "median": 991.3127
+     "current": 870.9,
+     "high": 1096.2378,
+     "low": 797.8175,
+     "mean": 968.3434,
+     "median": 989.6591
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 30.501931,
-     "tag": "2026-12-07",
+     "faktor": 30.451049,
+     "tag": "2026-12-08",
      "quelle": "HDFCBANK.NS",
      "waehrung": "INR"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 991.31,
-    "upside_pct": 14.5,
+    "target_abs": 989.66,
+    "upside_pct": 14.6,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "kaufen",
@@ -37832,8 +37834,8 @@
     }
    },
    "scores": {
-    "turnaround": 48.1,
-    "momentum": 63.1,
+    "turnaround": 48.9,
+    "momentum": 62.9,
     "value": 46.4
    },
    "why": {
@@ -37862,7 +37864,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+13.0% darueber 50T-Linie"
+      "detail": "+12.8% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37878,19 +37880,19 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 4.8,
+      "points": 5.3,
       "max": 15,
-      "detail": "RSI 67, aus Ueberverkauft"
+      "detail": "RSI 66, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.06x Ø20T)"
+      "detail": "unterdurchschnittlich (0.22x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 7.3,
+      "points": 7.6,
       "max": 10,
       "detail": "60% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -37898,7 +37900,7 @@
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 11.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (43.43x)"
+      "detail": "mehr Kaeufer als Verkaeufer (12.34x)"
      }
     ],
     "momentum": [
@@ -37912,13 +37914,13 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+13.0% darueber 50T-Linie"
+      "detail": "+12.8% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+12.4% darueber 200T-Linie"
+      "detail": "+12.2% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37934,7 +37936,7 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 0.2,
+      "points": 0.0,
       "max": 15,
       "detail": "60% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -37942,13 +37944,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.06x Ø20T)"
+      "detail": "unterdurchschnittlich (0.22x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 9.9,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (43.43x)"
+      "detail": "mehr Kaeufer als Verkaeufer (12.34x)"
      }
     ],
     "value": [
@@ -38031,10 +38033,10 @@
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -6.0888324319924525,
-    "pct_above_sma100": -12.297178859466683,
-    "pct_above_sma200": -9.311280980444947,
-    "sma50_slope": -6.8,
+    "pct_above_sma50": -6.089749202498429,
+    "pct_above_sma100": -12.298397407969574,
+    "pct_above_sma200": -9.3127002106142,
+    "sma50_slope": -6.81,
     "sma200_slope": 0.05,
     "higher_low": false,
     "higher_low_pct": -10.0,
@@ -38070,26 +38072,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 12.626,
-     "high": 17.2257,
-     "low": 13.8359,
-     "mean": 15.8369,
-     "median": 16.4493
+     "current": 12.472,
+     "high": 17.1156,
+     "low": 13.7475,
+     "mean": 15.7357,
+     "median": 16.3442
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.153732,
-     "tag": "2026-12-07",
+     "faktor": 0.15275,
+     "tag": "2026-12-08",
      "quelle": "HSBA.L",
      "waehrung": "GBP"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 16.45,
-    "upside_pct": 30.4,
+    "target_abs": 16.34,
+    "upside_pct": 29.6,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "keine Angabe",
@@ -38292,32 +38294,32 @@
    "country": "India",
    "exchange": "NYQ",
    "metrics": {
-    "last": 1671.8,
-    "dd_ath": -0.8,
+    "last": 1668.1,
+    "dd_ath": -1.0,
     "days_since_ath": 9,
-    "range_pos": 97.3,
+    "range_pos": 96.5,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 13.455601373979098,
-    "pct_above_sma100": 15.823256729719803,
-    "pct_above_sma200": 21.742270928520057,
-    "sma50_slope": 6.57,
+    "pct_above_sma50": 13.210183841460044,
+    "pct_above_sma100": 15.569876109282266,
+    "pct_above_sma200": 21.474464154322458,
+    "sma50_slope": 6.56,
     "sma200_slope": 1.84,
     "higher_low": true,
     "higher_low_pct": 6.6,
-    "rsi14": 64.9,
+    "rsi14": 64.6,
     "rsi_min60": 22.9,
-    "rsi_week": 74.2,
+    "rsi_week": 74.0,
     "perf": {
-     "m1": 11.5,
-     "m3": 16.9,
-     "m6": 33.6,
-     "m12": 21.1
+     "m1": 11.2,
+     "m3": 16.7,
+     "m6": 33.3,
+     "m12": 20.8
     },
-    "rs6": 41.8,
-    "vol_pressure_5d": 1.17,
-    "vol_breakout": 0.09
+    "rs6": 41.5,
+    "vol_pressure_5d": 1.3,
+    "vol_breakout": 0.26
    },
    "flags": [],
    "earnings_in": null,
@@ -38338,26 +38340,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 1652.1999,
-     "high": 1991.6687,
-     "low": 1593.335,
-     "mean": 1770.3722,
-     "median": 1748.2426
+     "current": 1665.2,
+     "high": 1977.6722,
+     "low": 1582.1377,
+     "mean": 1757.9308,
+     "median": 1735.9567
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 44.259305,
-     "tag": "2026-12-07",
+     "faktor": 43.948271,
+     "tag": "2026-12-08",
      "quelle": "ICICIBANK.NS",
      "waehrung": "INR"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 1748.24,
-    "upside_pct": 4.6,
+    "target_abs": 1735.96,
+    "upside_pct": 4.1,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "klar kaufen",
@@ -38370,9 +38372,9 @@
     }
    },
    "scores": {
-    "turnaround": 71.9,
-    "momentum": 89.9,
-    "value": 57.8
+    "turnaround": 72.7,
+    "momentum": 90.6,
+    "value": 57.7
    },
    "why": {
     "turnaround": [
@@ -38403,7 +38405,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+13.5% darueber 50T-Linie"
+      "detail": "+13.2% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -38419,7 +38421,7 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 6.1,
+      "points": 6.2,
       "max": 15,
       "detail": "RSI 65, aus Ueberverkauft"
      },
@@ -38427,19 +38429,19 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.09x Ø20T)"
+      "detail": "unterdurchschnittlich (0.26x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 10,
-      "detail": "97% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "96% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 19.3,
+      "points": 20.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (1.17x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.30x)"
      }
     ],
     "momentum": [
@@ -38453,13 +38455,13 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+13.5% darueber 50T-Linie"
+      "detail": "+13.2% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+21.7% darueber 200T-Linie"
+      "detail": "+21.5% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -38477,19 +38479,19 @@
       "label": "Position 52W-Spanne",
       "points": 15.0,
       "max": 15,
-      "detail": "97% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "96% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.09x Ø20T)"
+      "detail": "unterdurchschnittlich (0.26x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 17.3,
+      "points": 18.0,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (1.17x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.30x)"
      }
     ],
     "value": [
@@ -38549,9 +38551,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 1.1,
+      "points": 1.0,
       "max": 5,
-      "detail": "5%"
+      "detail": "4%"
      }
     ]
    }
@@ -38611,7 +38613,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 212.25,
+     "current": 215.36,
      "high": 365.0,
      "low": 165.0,
      "mean": 256.95,
@@ -38841,7 +38843,7 @@
     "above_sma200": true,
     "pct_above_sma50": -5.229487546015454,
     "pct_above_sma100": -7.824512849873589,
-    "pct_above_sma200": 0.8456440982820501,
+    "pct_above_sma200": 0.8456441686774063,
     "sma50_slope": -4.63,
     "sma200_slope": 1.59,
     "higher_low": false,
@@ -38878,26 +38880,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 27.535,
-     "high": 39.375,
-     "low": 29.3023,
-     "mean": 33.5755,
-     "median": 32.0494
+     "current": 27.5,
+     "high": 39.2466,
+     "low": 29.2068,
+     "mean": 33.4661,
+     "median": 31.9449
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.915697,
-     "tag": "2026-12-07",
+     "faktor": 0.912712,
+     "tag": "2026-12-08",
      "quelle": "INGA.AS",
      "waehrung": "EUR"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 32.05,
-    "upside_pct": 16.3,
+    "target_abs": 31.94,
+    "upside_pct": 15.9,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "keine Angabe",
@@ -38912,7 +38914,7 @@
    "scores": {
     "turnaround": 43.1,
     "momentum": 47.8,
-    "value": 55.0
+    "value": 54.9
    },
    "why": {
     "turnaround": [
@@ -39086,7 +39088,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 4.1,
+      "points": 4.0,
       "max": 5,
       "detail": "16%"
      }
@@ -39111,7 +39113,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.8928697575733056,
     "pct_above_sma100": 14.945946788363162,
-    "pct_above_sma200": 22.53541661667773,
+    "pct_above_sma200": 22.535416658932906,
     "sma50_slope": 7.9,
     "sma200_slope": 2.06,
     "higher_low": true,
@@ -39156,7 +39158,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 1080.1,
+     "current": 1084.41,
      "high": 1260.0,
      "low": 965.0,
      "mean": 1174.2858,
@@ -39432,11 +39434,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 257.13,
+     "current": 268.58,
      "high": 560.0,
      "low": 300.0,
-     "mean": 413.69724,
-     "median": 402.5
+     "mean": 410.8946,
+     "median": 400.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -39444,8 +39446,8 @@
    },
    "revision_note": "Analysten ↑1 in 30T (BTIG, 2026-11-10)",
    "target": {
-    "target_abs": 402.5,
-    "upside_pct": 49.9,
+    "target_abs": 400.0,
+    "upside_pct": 48.9,
     "fresh": false,
     "n_analysts": 37,
     "empfehlung": "kaufen",
@@ -39475,7 +39477,7 @@
      "positiver Free Cashflow",
      "Umsatzwachstum 30%",
      "Analysten zuletzt netto 1x hochgestuft (30 Tage)",
-     "50% Abstand zum Kursziel"
+     "49% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -39638,7 +39640,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "50%"
+      "detail": "49%"
      }
     ]
    }
@@ -39652,32 +39654,32 @@
    "country": "Japan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 7654.0,
-    "dd_ath": -13.6,
+    "last": 7643.0,
+    "dd_ath": -13.7,
     "days_since_ath": 64,
-    "range_pos": 65.8,
+    "range_pos": 65.5,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": true,
-    "pct_above_sma50": -3.8867234589729183,
-    "pct_above_sma100": -6.1435406218189215,
-    "pct_above_sma200": 1.3852503089736956,
+    "pct_above_sma50": -4.022201850991425,
+    "pct_above_sma100": -6.27716289907807,
+    "pct_above_sma200": 1.2402813510167698,
     "sma50_slope": -3.01,
     "sma200_slope": 1.45,
     "higher_low": false,
     "higher_low_pct": -3.1,
-    "rsi14": 46.2,
+    "rsi14": 46.1,
     "rsi_min60": 34.7,
-    "rsi_week": 49.0,
+    "rsi_week": 48.9,
     "perf": {
-     "m1": 1.1,
-     "m3": -11.3,
-     "m6": 1.3,
-     "m12": 48.8
+     "m1": 1.0,
+     "m3": -11.5,
+     "m6": 1.1,
+     "m12": 48.6
     },
-    "rs6": 9.5,
-    "vol_pressure_5d": 0.79,
-    "vol_breakout": 0.44
+    "rs6": 9.4,
+    "vol_pressure_5d": 0.7,
+    "vol_breakout": 0.72
    },
    "flags": [],
    "earnings_in": null,
@@ -39698,26 +39700,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 7755.0003,
-     "high": 10505.3815,
-     "low": 8196.9951,
-     "mean": 9351.1883,
-     "median": 9351.1883
+     "current": 7951.0003,
+     "high": 10541.4942,
+     "low": 8225.1727,
+     "mean": 9383.3335,
+     "median": 9383.3335
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 803.626975,
-     "tag": "2026-12-07",
+     "faktor": 806.38948,
+     "tag": "2026-12-08",
      "quelle": "8411.T",
      "waehrung": "JPY"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 9351.19,
-    "upside_pct": 22.2,
+    "target_abs": 9383.33,
+    "upside_pct": 22.8,
     "fresh": null,
     "n_analysts": 2,
     "empfehlung": "keine Angabe",
@@ -39730,19 +39732,22 @@
     }
    },
    "scores": {
-    "turnaround": 27.5,
-    "momentum": 34.4,
+    "turnaround": 24.2,
+    "momentum": 30.9,
     "value": 64.0
    },
    "why": {
     "turnaround": [
-     "RSI erholt sich aus dem ueberverkauften Bereich"
+     "RSI erholt sich aus dem ueberverkauften Bereich",
+     "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
     ],
-    "momentum": [],
+    "momentum": [
+     "aber: Verkaufsdruck diese Woche trotz Naehe zum Hoch"
+    ],
     "value": [
      "erwartetes KGV unter aktuellem",
      "Umsatzwachstum 18%",
-     "22% Abstand zum Kursziel"
+     "23% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -39757,7 +39762,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-3.9% darunter 50T-Linie"
+      "detail": "-4.0% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -39781,39 +39786,39 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.44x Ø20T)"
+      "detail": "unterdurchschnittlich (0.72x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 4.6,
+      "points": 4.8,
       "max": 10,
       "detail": "66% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 7.9,
+      "points": 4.4,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.79x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.70x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 13.5,
+      "points": 13.4,
       "max": 28,
-      "detail": "+10% staerker/schwaecher als der Index"
+      "detail": "+9% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-3.9% darunter 50T-Linie"
+      "detail": "-4.0% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 7.3,
+      "points": 7.1,
       "max": 10,
-      "detail": "+1.4% darueber 200T-Linie"
+      "detail": "+1.2% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -39829,7 +39834,7 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 2.9,
+      "points": 2.8,
       "max": 15,
       "detail": "66% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -39837,13 +39842,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.44x Ø20T)"
+      "detail": "unterdurchschnittlich (0.72x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 7.1,
+      "points": 4.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.79x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.70x)"
      }
     ],
     "value": [
@@ -39905,7 +39910,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "22%"
+      "detail": "23%"
      }
     ]
    }
@@ -39928,7 +39933,7 @@
     "above_sma200": true,
     "pct_above_sma50": -12.528853183382537,
     "pct_above_sma100": -6.035614690855551,
-    "pct_above_sma200": 15.204157054364554,
+    "pct_above_sma200": 15.204157026399102,
     "sma50_slope": -1.67,
     "sma200_slope": 6.38,
     "higher_low": true,
@@ -39965,7 +39970,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 370.3,
+     "current": 362.08,
      "high": 564.0,
      "low": 236.0,
      "mean": 439.35294,
@@ -40250,7 +40255,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 258.39,
+     "current": 256.68,
      "high": 305.0,
      "low": 45.0,
      "mean": 166.36842,
@@ -40471,32 +40476,32 @@
    "country": "Japan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 3176.0,
-    "dd_ath": -15.3,
+    "last": 3170.0,
+    "dd_ath": -15.5,
     "days_since_ath": 135,
-    "range_pos": 59.3,
+    "range_pos": 58.9,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -6.221949260641557,
-    "pct_above_sma100": -8.798793879259426,
-    "pct_above_sma200": -0.5858044163753351,
+    "pct_above_sma50": -6.395795192818754,
+    "pct_above_sma100": -8.969519944429305,
+    "pct_above_sma200": -0.7726829282085679,
     "sma50_slope": -4.0,
     "sma200_slope": 1.51,
     "higher_low": false,
     "higher_low_pct": -8.2,
-    "rsi14": 42.8,
+    "rsi14": 42.5,
     "rsi_min60": 31.6,
-    "rsi_week": 46.8,
+    "rsi_week": 46.7,
     "perf": {
-     "m1": -5.6,
-     "m3": -14.3,
-     "m6": 1.5,
-     "m12": 37.9
+     "m1": -5.8,
+     "m3": -14.5,
+     "m6": 1.3,
+     "m12": 37.7
     },
-    "rs6": 9.8,
-    "vol_pressure_5d": 0.8,
-    "vol_breakout": 0.45
+    "rs6": 9.6,
+    "vol_pressure_5d": 0.72,
+    "vol_breakout": 0.7
    },
    "flags": [],
    "earnings_in": null,
@@ -40517,25 +40522,25 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 3227.9999,
-     "high": 4273.4997,
-     "low": 3382.6346,
-     "mean": 3828.0663,
-     "median": 3828.0663
+     "current": 3257.0,
+     "high": 4265.0704,
+     "low": 3375.9624,
+     "mean": 3820.5156,
+     "median": 3820.5156
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 161.077837,
-     "tag": "2026-12-07",
+     "faktor": 160.760117,
+     "tag": "2026-12-08",
      "quelle": "8306.T",
      "waehrung": "JPY"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 3828.07,
+    "target_abs": 3820.52,
     "upside_pct": 20.5,
     "fresh": null,
     "n_analysts": 2,
@@ -40549,15 +40554,18 @@
     }
    },
    "scores": {
-    "turnaround": 31.2,
-    "momentum": 29.1,
+    "turnaround": 28.4,
+    "momentum": 25.8,
     "value": 42.4
    },
    "why": {
     "turnaround": [
-     "RSI erholt sich aus dem ueberverkauften Bereich"
+     "RSI erholt sich aus dem ueberverkauften Bereich",
+     "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
     ],
-    "momentum": [],
+    "momentum": [
+     "aber: Verkaufsdruck diese Woche trotz Naehe zum Hoch"
+    ],
     "value": [
      "Umsatzwachstum 21%",
      "21% Abstand zum Kursziel"
@@ -40575,7 +40583,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-6.2% darunter 50T-Linie"
+      "detail": "-6.4% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -40593,31 +40601,31 @@
       "label": "RSI-Erholung",
       "points": 15.0,
       "max": 15,
-      "detail": "RSI 43, aus Ueberverkauft"
+      "detail": "RSI 42, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.45x Ø20T)"
+      "detail": "unterdurchschnittlich (0.70x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 7.9,
+      "points": 8.1,
       "max": 10,
       "detail": "59% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 8.3,
+      "points": 5.3,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.80x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.72x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 13.8,
+      "points": 13.6,
       "max": 28,
       "detail": "+10% staerker/schwaecher als der Index"
      },
@@ -40625,13 +40633,13 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-6.2% darunter 50T-Linie"
+      "detail": "-6.4% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 4.0,
+      "points": 3.7,
       "max": 10,
-      "detail": "-0.6% darunter 200T-Linie"
+      "detail": "-0.8% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -40655,13 +40663,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.45x Ø20T)"
+      "detail": "unterdurchschnittlich (0.70x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 7.5,
+      "points": 4.7,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.80x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.72x)"
      }
     ],
     "value": [
@@ -40746,7 +40754,7 @@
     "above_sma200": true,
     "pct_above_sma50": -0.6068742500876412,
     "pct_above_sma100": -2.1482657220441626,
-    "pct_above_sma200": 0.7244035813656957,
+    "pct_above_sma200": 0.7244036856266067,
     "sma50_slope": -5.46,
     "sma200_slope": -1.09,
     "higher_low": false,
@@ -40783,7 +40791,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 112.52,
+     "current": 111.36,
      "high": 165.0,
      "low": 70.0,
      "mean": 132.52,
@@ -41041,15 +41049,15 @@
     "last_date": null,
     "actions": [],
     "consensus": {
-     "kaufen_pct": 72,
-     "halten_pct": 22,
+     "kaufen_pct": 75,
+     "halten_pct": 19,
      "verkaufen_pct": 6,
-     "total": 18,
+     "total": 16,
      "unclassified": 1
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 362.3,
+     "current": 376.0,
      "high": 430.0,
      "low": 190.0,
      "mean": 346.35938,
@@ -41067,10 +41075,10 @@
     "n_analysts": 32,
     "empfehlung": "kaufen",
     "rec_breakdown": {
-     "kaufen_pct": 72,
-     "halten_pct": 22,
+     "kaufen_pct": 75,
+     "halten_pct": 19,
      "verkaufen_pct": 6,
-     "total": 18,
+     "total": 16,
      "unclassified": 1
     }
    },
@@ -41278,7 +41286,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.054979024786933,
     "pct_above_sma100": 0.8811207782904562,
-    "pct_above_sma200": 2.750854535116032,
+    "pct_above_sma200": 2.7508545920915672,
     "sma50_slope": -0.14,
     "sma200_slope": -1.72,
     "higher_low": true,
@@ -41315,25 +41323,25 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 282.75,
-     "high": 437.8224,
-     "low": 269.429,
-     "mean": 309.1059,
-     "median": 298.29
+     "current": 281.8,
+     "high": 437.9048,
+     "low": 269.4797,
+     "mean": 309.164,
+     "median": 298.3462
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 6.911513,
-     "tag": "2026-12-07",
+     "faktor": 6.917034,
+     "tag": "2026-12-08",
      "quelle": "NOVO-B.CO",
      "waehrung": "DKK"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 298.29,
+    "target_abs": 298.35,
     "upside_pct": 5.5,
     "fresh": null,
     "n_analysts": 13,
@@ -41526,7 +41534,7 @@
       "label": "Kursziel-Abstand",
       "points": 1.4,
       "max": 5,
-      "detail": "5%"
+      "detail": "6%"
      }
     ]
    }
@@ -41586,26 +41594,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 133.54,
-     "high": 157.326,
-     "low": 110.5534,
-     "mean": 133.5995,
-     "median": 134.7901
+     "current": 133.56,
+     "high": 158.135,
+     "low": 111.1219,
+     "mean": 134.2866,
+     "median": 135.4833
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.850411,
-     "tag": "2026-12-07",
+     "faktor": 0.854784,
+     "tag": "2026-12-08",
      "quelle": "NOVN.SW",
      "waehrung": "CHF"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 134.79,
-    "upside_pct": 0.9,
+    "target_abs": 135.48,
+    "upside_pct": 1.4,
     "fresh": null,
     "n_analysts": 10,
     "empfehlung": "halten",
@@ -41620,7 +41628,7 @@
    "scores": {
     "turnaround": 66.4,
     "momentum": 75.9,
-    "value": 70.3
+    "value": 70.5
    },
    "why": {
     "turnaround": [
@@ -41796,7 +41804,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 0.2,
+      "points": 0.4,
       "max": 5,
       "detail": "1%"
      }
@@ -41821,7 +41829,7 @@
     "above_sma200": false,
     "pct_above_sma50": -21.413244387002596,
     "pct_above_sma100": -26.795802645720645,
-    "pct_above_sma200": -35.05218898818476,
+    "pct_above_sma200": -35.05218918688274,
     "sma50_slope": -10.52,
     "sma200_slope": -2.92,
     "higher_low": false,
@@ -41860,10 +41868,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 94.8,
+     "current": 97.18,
      "high": 400.0,
-     "low": 110.0,
-     "mean": 236.184,
+     "low": 100.0,
+     "mean": 233.059,
      "median": 225.0
     },
     "konsens_firmen": [],
@@ -42087,7 +42095,7 @@
     "above_sma200": false,
     "pct_above_sma50": -13.919882590274202,
     "pct_above_sma100": -8.55240814143624,
-    "pct_above_sma200": -3.145594582628708,
+    "pct_above_sma200": -3.145594543900243,
     "sma50_slope": -2.78,
     "sma200_slope": 2.45,
     "higher_low": true,
@@ -42124,26 +42132,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 47.72,
-     "high": 77.4303,
-     "low": 47.3185,
-     "mean": 60.4772,
-     "median": 59.0764
+     "current": 45.71,
+     "high": 75.4844,
+     "low": 46.1294,
+     "mean": 58.9574,
+     "median": 57.5918
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 2.867789,
-     "tag": "2026-12-07",
+     "faktor": 2.795719,
+     "tag": "2026-12-08",
      "quelle": "PETR3.SA",
      "waehrung": "BRL"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 59.08,
-    "upside_pct": 27.9,
+    "target_abs": 57.59,
+    "upside_pct": 24.7,
     "fresh": null,
     "n_analysts": 13,
     "empfehlung": "kaufen",
@@ -42174,7 +42182,7 @@
     "value": [
      "positiver Free Cashflow",
      "Umsatzwachstum 32%",
-     "28% Abstand zum Kursziel"
+     "25% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -42337,7 +42345,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "28%"
+      "detail": "25%"
      }
     ]
    }
@@ -42360,7 +42368,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.4710573555945192,
     "pct_above_sma100": 5.245781865041055,
-    "pct_above_sma200": 8.900720628645509,
+    "pct_above_sma200": 8.900720511428517,
     "sma50_slope": 3.24,
     "sma200_slope": 1.3,
     "higher_low": true,
@@ -42397,7 +42405,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 229.26,
+     "current": 231.57,
      "high": 268.0,
      "low": 194.0,
      "mean": 234.2857,
@@ -42672,11 +42680,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 948.06,
+     "current": 945.82,
      "high": 1280.0,
      "low": 740.0,
-     "mean": 1141.2205,
-     "median": 1200.145
+     "mean": 1142.9316,
+     "median": 1200.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -42684,7 +42692,7 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 1200.14,
+    "target_abs": 1200.0,
     "upside_pct": 26.9,
     "fresh": false,
     "n_analysts": 24,
@@ -42902,7 +42910,7 @@
     "above_sma200": false,
     "pct_above_sma50": 0.11334011669508204,
     "pct_above_sma100": -4.083742956146974,
-    "pct_above_sma200": -5.649007524016836,
+    "pct_above_sma200": -5.649007895209801,
     "sma50_slope": -2.46,
     "sma200_slope": -0.38,
     "higher_low": false,
@@ -42939,7 +42947,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 127.59,
+     "current": 128.08,
      "high": 170.0,
      "low": 136.0,
      "mean": 152.07143,
@@ -43166,8 +43174,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -6.225333673017353,
-    "pct_above_sma100": -0.8669104467040945,
-    "pct_above_sma200": 17.523016235188017,
+    "pct_above_sma100": -0.8669106287530814,
+    "pct_above_sma200": 17.523016192545214,
     "sma50_slope": -1.29,
     "sma200_slope": 5.03,
     "higher_low": true,
@@ -43204,7 +43212,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 250.15,
+     "current": 247.11,
      "high": 346.0,
      "low": 188.0,
      "mean": 285.94736,
@@ -43432,7 +43440,7 @@
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -3.816889697692294,
+    "pct_above_sma50": -3.816889697692283,
     "pct_above_sma100": -10.32987257810083,
     "pct_above_sma200": -13.08990596770544,
     "sma50_slope": -8.01,
@@ -43471,26 +43479,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 61.27,
-     "high": 89.6971,
-     "low": 66.3145,
-     "mean": 80.7226,
-     "median": 83.1231
+     "current": 61.26,
+     "high": 89.5368,
+     "low": 66.196,
+     "mean": 80.5783,
+     "median": 82.9746
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.766642,
-     "tag": "2026-12-07",
+     "faktor": 0.765272,
+     "tag": "2026-12-08",
      "quelle": "RIO.L",
      "waehrung": "GBP"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 83.12,
-    "upside_pct": 35.6,
+    "target_abs": 82.97,
+    "upside_pct": 35.3,
     "fresh": null,
     "n_analysts": 8,
     "empfehlung": "kaufen",
@@ -43519,7 +43527,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 16%",
-     "36% Abstand zum Kursziel"
+     "35% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -43682,7 +43690,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "36%"
+      "detail": "35%"
      }
     ]
    }
@@ -43705,7 +43713,7 @@
     "above_sma200": false,
     "pct_above_sma50": -3.237068204289806,
     "pct_above_sma100": -5.761577195210322,
-    "pct_above_sma200": -0.6133658304108836,
+    "pct_above_sma200": -0.613365591801196,
     "sma50_slope": -2.3,
     "sma200_slope": 1.34,
     "higher_low": false,
@@ -43742,11 +43750,11 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 188.07,
-     "high": 223.19482,
-     "low": 184.90262,
-     "mean": 206.03558,
-     "median": 210.00932
+     "current": 189.5,
+     "high": 223.51439,
+     "low": 185.16736,
+     "mean": 206.33058,
+     "median": 210.31001
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -43754,8 +43762,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 210.01,
-    "upside_pct": 10.8,
+    "target_abs": 210.31,
+    "upside_pct": 11.0,
     "fresh": null,
     "n_analysts": 2,
     "empfehlung": "kaufen",
@@ -44005,26 +44013,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 10.64,
-     "high": 14.3557,
-     "low": 11.9861,
-     "mean": 13.4214,
-     "median": 13.9224
+     "current": 10.612,
+     "high": 14.2316,
+     "low": 11.8825,
+     "mean": 13.3054,
+     "median": 13.802
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.92201,
-     "tag": "2026-12-07",
+     "faktor": 0.91404,
+     "tag": "2026-12-08",
      "quelle": "SAN.MC",
      "waehrung": "EUR"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 13.92,
-    "upside_pct": 31.2,
+    "target_abs": 13.8,
+    "upside_pct": 30.1,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "keine Angabe",
@@ -44051,7 +44059,7 @@
     ],
     "value": [
      "erwartetes KGV unter aktuellem",
-     "31% Abstand zum Kursziel"
+     "30% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -44214,7 +44222,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "31%"
+      "detail": "30%"
      }
     ]
    }
@@ -44284,7 +44292,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 148.69,
+     "current": 148.42,
      "high": 272.11557,
      "low": 143.47913,
      "mean": 175.77461,
@@ -44511,9 +44519,9 @@
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 1.288904987952133,
-    "pct_above_sma100": 6.201101361676664,
-    "pct_above_sma200": 12.100684050490251,
+    "pct_above_sma50": 1.2872939268644634,
+    "pct_above_sma100": 6.19897798646738,
+    "pct_above_sma200": 12.098204124995181,
     "sma50_slope": 1.4,
     "sma200_slope": 2.49,
     "higher_low": true,
@@ -44550,26 +44558,26 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 38.11,
-     "high": 49.6786,
-     "low": 38.8956,
-     "mean": 42.9752,
-     "median": 43.1318
+     "current": 38.0124,
+     "high": 49.2725,
+     "low": 38.5777,
+     "mean": 42.6239,
+     "median": 42.7792
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.385105,
-     "tag": "2026-12-07",
+     "faktor": 0.381957,
+     "tag": "2026-12-08",
      "quelle": "SHEL.L",
      "waehrung": "GBP"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 43.13,
-    "upside_pct": 13.2,
+    "target_abs": 42.78,
+    "upside_pct": 12.3,
     "fresh": null,
     "n_analysts": 15,
     "empfehlung": "kaufen",
@@ -44584,7 +44592,7 @@
    "scores": {
     "turnaround": 70.0,
     "momentum": 86.2,
-    "value": 74.6
+    "value": 74.4
    },
    "why": {
     "turnaround": [
@@ -44601,7 +44609,7 @@
     "value": [
      "positiver Free Cashflow",
      "Umsatzwachstum 36%",
-     "13% Abstand zum Kursziel"
+     "12% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -44762,9 +44770,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 3.3,
+      "points": 3.1,
       "max": 5,
-      "detail": "13%"
+      "detail": "12%"
      }
     ]
    }
@@ -44824,10 +44832,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 147.02,
+     "current": 150.85,
      "high": 220.0,
      "low": 120.0,
-     "mean": 176.77592,
+     "mean": 176.9604,
      "median": 180.0
     },
     "konsens_firmen": [],
@@ -45044,32 +45052,32 @@
    "country": "South Korea",
    "exchange": "NMS",
    "metrics": {
-    "last": 1242000.0,
-    "dd_ath": -56.6,
+    "last": 1228000.0,
+    "dd_ath": -57.1,
     "days_since_ath": 170,
-    "range_pos": 30.9,
+    "range_pos": 30.3,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -5.415160907712069,
-    "pct_above_sma100": -16.421414387610124,
-    "pct_above_sma200": -18.389943113839625,
-    "sma50_slope": -14.28,
-    "sma200_slope": 2.46,
+    "pct_above_sma50": -6.461388935697599,
+    "pct_above_sma100": -17.355737913490454,
+    "pct_above_sma200": -19.306151694724694,
+    "sma50_slope": -14.3,
+    "sma200_slope": 2.45,
     "higher_low": false,
     "higher_low_pct": -15.8,
-    "rsi14": 50.5,
+    "rsi14": 49.6,
     "rsi_min60": 24.6,
-    "rsi_week": 44.1,
+    "rsi_week": 43.7,
     "perf": {
-     "m1": 4.5,
-     "m3": -29.0,
-     "m6": -33.7,
-     "m12": 133.2
+     "m1": 3.3,
+     "m3": -29.8,
+     "m6": -34.5,
+     "m12": 130.6
     },
-    "rs6": -25.5,
-    "vol_pressure_5d": 0.68,
-    "vol_breakout": 0.29
+    "rs6": -26.3,
+    "vol_pressure_5d": 0.64,
+    "vol_breakout": 0.47
    },
    "flags": [],
    "earnings_in": null,
@@ -45090,26 +45098,26 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 1234000.0181,
-     "high": 3959252.4846,
-     "low": 1276858.9263,
-     "mean": 2480188.892,
-     "median": 2474532.8028
+     "current": 1270000.0,
+     "high": 3976516.6341,
+     "low": 1282426.6145,
+     "mean": 2446977.8434,
+     "median": 2435616.4384
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 9898.131211,
-     "tag": "2026-12-07",
+     "faktor": 9941.291585,
+     "tag": "2026-12-08",
      "quelle": "000660.KS",
      "waehrung": "KRW"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 2474532.8,
-    "upside_pct": 99.2,
+    "target_abs": 2435616.44,
+    "upside_pct": 98.3,
     "fresh": null,
     "n_analysts": 14,
     "empfehlung": "klar kaufen",
@@ -45122,8 +45130,8 @@
     }
    },
    "scores": {
-    "turnaround": 28.3,
-    "momentum": 9.5,
+    "turnaround": 26.9,
+    "momentum": 7.8,
     "value": 75.0
    },
    "why": {
@@ -45138,7 +45146,7 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "Umsatzwachstum 328%",
-     "99% Abstand zum Kursziel"
+     "98% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -45153,7 +45161,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-5.4% darunter 50T-Linie"
+      "detail": "-6.5% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -45169,7 +45177,7 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 14.7,
+      "points": 15.0,
       "max": 15,
       "detail": "RSI 50, aus Ueberverkauft"
      },
@@ -45177,19 +45185,19 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.29x Ø20T)"
+      "detail": "unterdurchschnittlich (0.47x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "31% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "30% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 3.6,
+      "points": 1.9,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.68x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.64x)"
      }
     ],
     "momentum": [
@@ -45203,13 +45211,13 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-5.4% darunter 50T-Linie"
+      "detail": "-6.5% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-18.4% darunter 200T-Linie"
+      "detail": "-19.3% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -45219,7 +45227,7 @@
      },
      {
       "label": "200T-Linie im Aufwaertstrend",
-      "points": 6.2,
+      "points": 6.1,
       "max": 10,
       "detail": "+2.5% Veraenderung der Linie in 21 Tagen"
      },
@@ -45227,19 +45235,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "31% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "30% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.29x Ø20T)"
+      "detail": "unterdurchschnittlich (0.47x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 3.3,
+      "points": 1.7,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.68x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.64x)"
      }
     ],
     "value": [
@@ -45301,7 +45309,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "99%"
+      "detail": "98%"
      }
     ]
    }
@@ -45315,32 +45323,32 @@
    "country": "Japan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 3046.0,
-    "dd_ath": -14.3,
+    "last": 3040.0,
+    "dd_ath": -14.5,
     "days_since_ath": 135,
-    "range_pos": 61.1,
+    "range_pos": 60.7,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -4.777982018481708,
-    "pct_above_sma100": -7.448809353685315,
-    "pct_above_sma200": -0.908010479525978,
-    "sma50_slope": -3.42,
+    "pct_above_sma50": -4.961984793917562,
+    "pct_above_sma100": -7.629432380694379,
+    "pct_above_sma200": -1.1022363312247596,
+    "sma50_slope": -3.43,
     "sma200_slope": 1.3,
     "higher_low": false,
     "higher_low_pct": -5.7,
-    "rsi14": 44.1,
+    "rsi14": 43.8,
     "rsi_min60": 34.6,
-    "rsi_week": 47.2,
+    "rsi_week": 47.0,
     "perf": {
-     "m1": -2.6,
-     "m3": -12.8,
-     "m6": 0.8,
-     "m12": 40.8
+     "m1": -2.8,
+     "m3": -13.0,
+     "m6": 0.6,
+     "m12": 40.5
     },
-    "rs6": 9.1,
-    "vol_pressure_5d": 0.94,
-    "vol_breakout": 0.35
+    "rs6": 8.9,
+    "vol_pressure_5d": 0.87,
+    "vol_breakout": 0.53
    },
    "flags": [],
    "earnings_in": null,
@@ -45361,26 +45369,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 3074.0,
-     "high": 2113.962,
-     "low": 2113.962,
-     "mean": 2113.962,
-     "median": 2113.962
+     "current": 3111.0001,
+     "high": 2118.142,
+     "low": 2118.142,
+     "mean": 2118.142,
+     "median": 2118.142
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 134.177216,
-     "tag": "2026-12-07",
+     "faktor": 134.442527,
+     "tag": "2026-12-08",
      "quelle": "8316.T",
      "waehrung": "JPY"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 2113.96,
-    "upside_pct": -30.6,
+    "target_abs": 2118.14,
+    "upside_pct": -30.3,
     "fresh": null,
     "n_analysts": 1,
     "empfehlung": "keine Angabe",
@@ -45393,17 +45401,15 @@
     }
    },
    "scores": {
-    "turnaround": 34.9,
-    "momentum": 32.2,
+    "turnaround": 32.8,
+    "momentum": 29.4,
     "value": 24.1
    },
    "why": {
     "turnaround": [
      "RSI erholt sich aus dem ueberverkauften Bereich"
     ],
-    "momentum": [
-     "Kaufdruck der letzten 5 Tage bestaetigt die Staerke"
-    ],
+    "momentum": [],
     "value": []
    },
    "breakdown": {
@@ -45418,7 +45424,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-4.8% darunter 50T-Linie"
+      "detail": "-5.0% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -45442,25 +45448,25 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.35x Ø20T)"
+      "detail": "unterdurchschnittlich (0.53x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 6.9,
+      "points": 7.1,
       "max": 10,
       "detail": "61% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 13.0,
+      "points": 10.7,
       "max": 20,
-      "detail": "ausgeglichen (0.94x)"
+      "detail": "ausgeglichen (0.87x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 13.2,
+      "points": 13.0,
       "max": 28,
       "detail": "+9% staerker/schwaecher als der Index"
      },
@@ -45468,13 +45474,13 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-4.8% darunter 50T-Linie"
+      "detail": "-5.0% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 3.5,
+      "points": 3.2,
       "max": 10,
-      "detail": "-0.9% darunter 200T-Linie"
+      "detail": "-1.1% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -45490,7 +45496,7 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 0.6,
+      "points": 0.4,
       "max": 15,
       "detail": "61% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -45498,13 +45504,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.35x Ø20T)"
+      "detail": "unterdurchschnittlich (0.53x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 11.7,
+      "points": 9.6,
       "max": 18,
-      "detail": "ausgeglichen (0.94x)"
+      "detail": "ausgeglichen (0.87x)"
      }
     ],
     "value": [
@@ -45566,7 +45572,7 @@
       "label": "Kursziel-Abstand",
       "points": 0.0,
       "max": 5,
-      "detail": "-31%"
+      "detail": "-30%"
      }
     ]
    }
@@ -45618,15 +45624,15 @@
     "last_date": null,
     "actions": [],
     "consensus": {
-     "kaufen_pct": 70,
-     "halten_pct": 30,
+     "kaufen_pct": 67,
+     "halten_pct": 33,
      "verkaufen_pct": 0,
-     "total": 10,
+     "total": 9,
      "unclassified": 0
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 90.83,
+     "current": 89.6,
      "high": 375.0,
      "low": 85.0,
      "mean": 236.0,
@@ -45644,10 +45650,10 @@
     "n_analysts": 24,
     "empfehlung": "klar kaufen",
     "rec_breakdown": {
-     "kaufen_pct": 70,
-     "halten_pct": 30,
+     "kaufen_pct": 67,
+     "halten_pct": 33,
      "verkaufen_pct": 0,
-     "total": 10,
+     "total": 9,
      "unclassified": 0
     }
    },
@@ -45890,11 +45896,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 282.53,
+     "current": 298.28,
      "high": 540.0,
      "low": 280.0,
-     "mean": 429.5002,
-     "median": 437.5
+     "mean": 430.14914,
+     "median": 440.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -45902,8 +45908,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 437.5,
-    "upside_pct": 46.7,
+    "target_abs": 440.0,
+    "upside_pct": 47.5,
     "fresh": null,
     "n_analysts": 47,
     "empfehlung": "klar kaufen",
@@ -45933,7 +45939,7 @@
     "value": [
      "positiver Free Cashflow",
      "Umsatzwachstum 35%",
-     "47% Abstand zum Kursziel"
+     "48% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -46096,7 +46102,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "47%"
+      "detail": "48%"
      }
     ]
    }
@@ -46156,26 +46162,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 99.02,
-     "high": 126.7133,
-     "low": 88.1484,
-     "mean": 113.8685,
-     "median": 115.6947
+     "current": 98.83,
+     "high": 126.941,
+     "low": 88.3068,
+     "mean": 114.0731,
+     "median": 115.9026
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 1.836424,
-     "tag": "2026-12-07",
+     "faktor": 1.839724,
+     "tag": "2026-12-08",
      "quelle": "SAN.PA",
      "waehrung": "EUR"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 115.69,
-    "upside_pct": 16.8,
+    "target_abs": 115.9,
+    "upside_pct": 17.0,
     "fresh": null,
     "n_analysts": 8,
     "empfehlung": "kaufen",
@@ -46190,7 +46196,7 @@
    "scores": {
     "turnaround": 63.4,
     "momentum": 85.8,
-    "value": 78.7
+    "value": 78.8
    },
    "why": {
     "turnaround": [
@@ -46369,7 +46375,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 4.2,
+      "points": 4.3,
       "max": 5,
       "detail": "17%"
      }
@@ -46385,32 +46391,32 @@
    "country": "Japan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 4186.0,
-    "dd_ath": -10.2,
+    "last": 4193.0,
+    "dd_ath": -10.0,
     "days_since_ath": 390,
-    "range_pos": 75.3,
+    "range_pos": 75.8,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 2.4526468565442716,
-    "pct_above_sma100": 7.81367157313646,
-    "pct_above_sma200": 15.676930786075927,
+    "pct_above_sma50": 2.6204560528447773,
+    "pct_above_sma100": 7.992015001245734,
+    "pct_above_sma200": 15.869249784113881,
     "sma50_slope": 5.62,
     "sma200_slope": 2.21,
     "higher_low": true,
     "higher_low_pct": 11.7,
-    "rsi14": 46.7,
+    "rsi14": 47.2,
     "rsi_min60": 41.2,
-    "rsi_week": 58.5,
+    "rsi_week": 58.8,
     "perf": {
-     "m1": -2.6,
-     "m3": 8.0,
-     "m6": 18.8,
-     "m12": -3.8
+     "m1": -2.4,
+     "m3": 8.2,
+     "m6": 19.0,
+     "m12": -3.6
     },
-    "rs6": 27.0,
-    "vol_pressure_5d": 0.29,
-    "vol_breakout": 0.41
+    "rs6": 27.2,
+    "vol_pressure_5d": 0.56,
+    "vol_breakout": 0.54
    },
    "flags": [],
    "earnings_in": null,
@@ -46431,26 +46437,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 4237.0001,
-     "high": 5456.7425,
-     "low": 4172.8031,
-     "mean": 5095.6345,
-     "median": 5376.4963
+     "current": 4186.0001,
+     "high": 5495.1352,
+     "low": 4202.1622,
+     "mean": 5131.4866,
+     "median": 5414.3244
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 160.492427,
-     "tag": "2026-12-07",
+     "faktor": 161.621624,
+     "tag": "2026-12-08",
      "quelle": "6758.T",
      "waehrung": "JPY"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 5376.5,
-    "upside_pct": 28.4,
+    "target_abs": 5414.32,
+    "upside_pct": 29.1,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "keine Angabe",
@@ -46463,8 +46469,8 @@
     }
    },
    "scores": {
-    "turnaround": 59.7,
-    "momentum": 65.2,
+    "turnaround": 60.0,
+    "momentum": 65.8,
     "value": 58.9
    },
    "why": {
@@ -46483,7 +46489,7 @@
     "value": [
      "positiver Free Cashflow",
      "Umsatzwachstum 10%",
-     "28% Abstand zum Kursziel"
+     "29% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -46496,9 +46502,9 @@
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 9.1,
+      "points": 9.4,
       "max": 10,
-      "detail": "+2.5% darueber 50T-Linie"
+      "detail": "+2.6% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -46522,19 +46528,19 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.41x Ø20T)"
+      "detail": "unterdurchschnittlich (0.54x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 10,
-      "detail": "75% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "76% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.29x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.56x)"
      }
     ],
     "momentum": [
@@ -46546,15 +46552,15 @@
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 9.1,
+      "points": 9.4,
       "max": 10,
-      "detail": "+2.5% darueber 50T-Linie"
+      "detail": "+2.6% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+15.7% darueber 200T-Linie"
+      "detail": "+15.9% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -46570,21 +46576,21 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 7.6,
+      "points": 7.9,
       "max": 15,
-      "detail": "75% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "76% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.41x Ø20T)"
+      "detail": "unterdurchschnittlich (0.54x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.29x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.56x)"
      }
     ],
     "value": [
@@ -46646,7 +46652,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "28%"
+      "detail": "29%"
      }
     ]
    }
@@ -46669,7 +46675,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.937477006124616,
     "pct_above_sma100": 10.981052132769209,
-    "pct_above_sma200": 14.664896625780543,
+    "pct_above_sma200": 14.664897086877193,
     "sma50_slope": 4.33,
     "sma200_slope": 0.84,
     "higher_low": true,
@@ -46706,11 +46712,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 475.33,
+     "current": 478.61,
      "high": 572.0,
      "low": 500.0,
-     "mean": 530.6667,
-     "median": 525.0
+     "mean": 533.1429,
+     "median": 532.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -46718,8 +46724,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 525.0,
-    "upside_pct": 9.7,
+    "target_abs": 532.0,
+    "upside_pct": 11.2,
     "fresh": null,
     "n_analysts": 21,
     "empfehlung": "klar kaufen",
@@ -46734,7 +46740,7 @@
    "scores": {
     "turnaround": 72.9,
     "momentum": 78.6,
-    "value": 73.3
+    "value": 73.7
    },
    "why": {
     "turnaround": [
@@ -46751,7 +46757,7 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
-     "10% Abstand zum Kursziel"
+     "11% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -46912,9 +46918,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 2.4,
+      "points": 2.8,
       "max": 5,
-      "detail": "10%"
+      "detail": "11%"
      }
     ]
    }
@@ -46974,11 +46980,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 639.6,
-     "high": 738.15106,
-     "low": 445.308,
-     "mean": 637.5472,
-     "median": 647.6329
+     "current": 646.42,
+     "high": 749.2671,
+     "low": 445.06622,
+     "mean": 640.0026,
+     "median": 651.31976
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -46986,8 +46992,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 647.63,
-    "upside_pct": 0.2,
+    "target_abs": 651.32,
+    "upside_pct": 0.8,
     "fresh": null,
     "n_analysts": 38,
     "empfehlung": "kaufen",
@@ -47002,7 +47008,7 @@
    "scores": {
     "turnaround": 68.3,
     "momentum": 88.2,
-    "value": 77.9
+    "value": 78.1
    },
    "why": {
     "turnaround": [
@@ -47181,9 +47187,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 0.0,
+      "points": 0.2,
       "max": 5,
-      "detail": "0%"
+      "detail": "1%"
      }
     ]
    }
@@ -47206,7 +47212,7 @@
     "above_sma200": false,
     "pct_above_sma50": -18.641219078793814,
     "pct_above_sma100": -30.723221676191535,
-    "pct_above_sma200": -27.50407756326464,
+    "pct_above_sma200": -27.504077578873154,
     "sma50_slope": -17.22,
     "sma200_slope": 1.58,
     "higher_low": false,
@@ -47243,7 +47249,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 509.63,
+     "current": 513.79,
      "high": 1588.0,
      "low": 520.0,
      "mean": 975.875,
@@ -47471,7 +47477,7 @@
     "above_sma200": false,
     "pct_above_sma50": 0.22055692945666117,
     "pct_above_sma100": -1.134456904912462,
-    "pct_above_sma200": -3.469728227015756,
+    "pct_above_sma200": -3.4697281805082247,
     "sma50_slope": 4.54,
     "sma200_slope": -1.38,
     "higher_low": true,
@@ -47516,7 +47522,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 313.87,
+     "current": 305.72,
      "high": 410.0,
      "low": 265.0,
      "mean": 338.2168,
@@ -47783,11 +47789,11 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 111.69,
-     "high": 131.54132,
-     "low": 106.95661,
-     "mean": 122.90507,
-     "median": 130.21729
+     "current": 113.38,
+     "high": 131.71396,
+     "low": 107.09699,
+     "mean": 123.066376,
+     "median": 130.3882
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -47795,8 +47801,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 130.22,
-    "upside_pct": 14.9,
+    "target_abs": 130.39,
+    "upside_pct": 15.0,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "kaufen",
@@ -47811,7 +47817,7 @@
    "scores": {
     "turnaround": 29.7,
     "momentum": 35.5,
-    "value": 56.9
+    "value": 57.0
    },
    "why": {
     "turnaround": [
@@ -47982,7 +47988,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 3.7,
+      "points": 3.8,
       "max": 5,
       "detail": "15%"
      }
@@ -48006,8 +48012,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -1.580063210709326,
-    "pct_above_sma100": -2.6296725272902166,
-    "pct_above_sma200": -7.683369643212224,
+    "pct_above_sma100": -2.6296727386853846,
+    "pct_above_sma200": -7.683368740612262,
     "sma50_slope": 2.73,
     "sma200_slope": -0.91,
     "higher_low": true,
@@ -48059,10 +48065,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 137.27,
+     "current": 136.87,
      "high": 190.0,
-     "low": 135.0,
-     "mean": 165.4,
+     "low": 130.0,
+     "mean": 165.15,
      "median": 170.0
     },
     "konsens_firmen": [],
@@ -48280,32 +48286,32 @@
    "country": "Japan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 3379.0,
-    "dd_ath": -11.6,
+    "last": 3373.0,
+    "dd_ath": -11.7,
     "days_since_ath": 282,
-    "range_pos": 62.5,
+    "range_pos": 62.0,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 5.55449692145733,
-    "pct_above_sma100": 9.620301327535262,
-    "pct_above_sma200": 9.554561903371184,
+    "pct_above_sma50": 5.371016566335629,
+    "pct_above_sma100": 9.427781497959554,
+    "pct_above_sma200": 9.361092686315686,
     "sma50_slope": 5.27,
     "sma200_slope": -0.27,
     "higher_low": true,
     "higher_low_pct": 6.0,
-    "rsi14": 52.8,
+    "rsi14": 52.2,
     "rsi_min60": 38.8,
-    "rsi_week": 61.0,
+    "rsi_week": 60.7,
     "perf": {
-     "m1": -3.2,
-     "m3": 10.3,
-     "m6": 21.1,
-     "m12": 13.3
+     "m1": -3.4,
+     "m3": 10.1,
+     "m6": 20.9,
+     "m12": 13.1
     },
-    "rs6": 29.3,
-    "vol_pressure_5d": 3.03,
-    "vol_breakout": 0.36
+    "rs6": 29.1,
+    "vol_pressure_5d": 2.76,
+    "vol_breakout": 0.47
    },
    "flags": [],
    "earnings_in": null,
@@ -48334,26 +48340,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 3484.0,
-     "high": 4065.5505,
-     "low": 3695.955,
-     "mean": 3825.7637,
-     "median": 3770.7747
+     "current": 3419.0,
+     "high": 4090.8348,
+     "low": 3718.9407,
+     "mean": 3849.5567,
+     "median": 3794.2256
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 16.06937,
-     "tag": "2026-12-07",
+     "faktor": 16.169307,
+     "tag": "2026-12-08",
      "quelle": "7203.T",
      "waehrung": "JPY"
     }
    },
    "revision_note": "Analysten ↓1 in 30T (Freedom Broker, 2026-11-12)",
    "target": {
-    "target_abs": 3770.77,
-    "upside_pct": 11.6,
+    "target_abs": 3794.23,
+    "upside_pct": 12.5,
     "fresh": false,
     "n_analysts": 4,
     "empfehlung": "keine Angabe",
@@ -48366,9 +48372,9 @@
     }
    },
    "scores": {
-    "turnaround": 80.7,
-    "momentum": 70.4,
-    "value": 40.1
+    "turnaround": 82.4,
+    "momentum": 71.1,
+    "value": 40.3
    },
    "why": {
     "turnaround": [
@@ -48400,7 +48406,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+5.6% darueber 50T-Linie"
+      "detail": "+5.4% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48416,27 +48422,27 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 10.3,
+      "points": 10.7,
       "max": 15,
-      "detail": "RSI 53"
+      "detail": "RSI 52"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.36x Ø20T)"
+      "detail": "unterdurchschnittlich (0.47x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 6.2,
+      "points": 6.5,
       "max": 10,
       "detail": "62% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 18.0,
+      "points": 19.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (3.03x)"
+      "detail": "mehr Kaeufer als Verkaeufer (2.76x)"
      }
     ],
     "momentum": [
@@ -48450,13 +48456,13 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+5.6% darueber 50T-Linie"
+      "detail": "+5.4% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+9.6% darueber 200T-Linie"
+      "detail": "+9.4% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48472,7 +48478,7 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 1.2,
+      "points": 1.0,
       "max": 15,
       "detail": "62% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -48480,13 +48486,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.36x Ø20T)"
+      "detail": "unterdurchschnittlich (0.47x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 16.2,
+      "points": 17.1,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (3.03x)"
+      "detail": "mehr Kaeufer als Verkaeufer (2.76x)"
      }
     ],
     "value": [
@@ -48546,7 +48552,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 2.9,
+      "points": 3.1,
       "max": 5,
       "detail": "12%"
      }
@@ -48562,32 +48568,32 @@
    "country": "Taiwan",
    "exchange": "NYQ",
    "metrics": {
-    "last": 2115.0,
-    "dd_ath": -18.2,
+    "last": 2120.0,
+    "dd_ath": -18.0,
     "days_since_ath": 64,
-    "range_pos": 60.6,
+    "range_pos": 61.0,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -9.184593584954271,
-    "pct_above_sma100": -10.298496997216965,
-    "pct_above_sma200": -5.875202784938994,
-    "sma50_slope": -3.78,
+    "pct_above_sma50": -8.97380850150279,
+    "pct_above_sma100": -10.088343375635123,
+    "pct_above_sma200": -5.653735217414113,
+    "sma50_slope": -3.77,
     "sma200_slope": 2.06,
     "higher_low": false,
     "higher_low_pct": -9.0,
-    "rsi14": 40.7,
+    "rsi14": 41.0,
     "rsi_min60": 19.6,
-    "rsi_week": 44.5,
+    "rsi_week": 44.6,
     "perf": {
-     "m1": -7.4,
-     "m3": -12.0,
-     "m6": -10.1,
-     "m12": 55.7
+     "m1": -7.2,
+     "m3": -11.8,
+     "m6": -9.9,
+     "m12": 56.1
     },
-    "rs6": -1.8,
-    "vol_pressure_5d": 0.22,
-    "vol_breakout": 0.31
+    "rs6": -1.6,
+    "vol_pressure_5d": 0.2,
+    "vol_breakout": 0.63
    },
    "flags": [],
    "earnings_in": null,
@@ -48608,26 +48614,26 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 2140.0001,
-     "high": 6279.3429,
-     "low": 2762.9109,
-     "mean": 3705.3961,
-     "median": 3516.4321
+     "current": 2129.9999,
+     "high": 6308.494,
+     "low": 2775.7374,
+     "mean": 3722.5979,
+     "median": 3532.7566
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 6.279343,
-     "tag": "2026-12-07",
+     "faktor": 6.308494,
+     "tag": "2026-12-08",
      "quelle": "2330.TW",
      "waehrung": "TWD"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 3516.43,
-    "upside_pct": 66.3,
+    "target_abs": 3532.76,
+    "upside_pct": 66.6,
     "fresh": null,
     "n_analysts": 20,
     "empfehlung": "klar kaufen",
@@ -48640,8 +48646,8 @@
     }
    },
    "scores": {
-    "turnaround": 22.2,
-    "momentum": 8.5,
+    "turnaround": 22.0,
+    "momentum": 8.9,
     "value": 86.9
    },
    "why": {
@@ -48656,7 +48662,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 51%",
-     "66% Abstand zum Kursziel"
+     "67% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -48671,7 +48677,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-9.2% darunter 50T-Linie"
+      "detail": "-9.0% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48695,11 +48701,11 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.31x Ø20T)"
+      "detail": "unterdurchschnittlich (0.63x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 7.2,
+      "points": 7.0,
       "max": 10,
       "detail": "61% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -48707,13 +48713,13 @@
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.22x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.20x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 3.0,
+      "points": 3.2,
       "max": 28,
       "detail": "-2% staerker/schwaecher als der Index"
      },
@@ -48721,13 +48727,13 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-9.2% darunter 50T-Linie"
+      "detail": "-9.0% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-5.9% darunter 200T-Linie"
+      "detail": "-5.7% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48743,7 +48749,7 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 0.3,
+      "points": 0.5,
       "max": 15,
       "detail": "61% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -48751,13 +48757,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.31x Ø20T)"
+      "detail": "unterdurchschnittlich (0.63x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.22x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.20x)"
      }
     ],
     "value": [
@@ -48819,7 +48825,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "66%"
+      "detail": "67%"
      }
     ]
    }
@@ -48879,26 +48885,26 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 81.13,
-     "high": 100.1265,
-     "low": 83.5918,
-     "mean": 92.8237,
-     "median": 94.6149
+     "current": 80.69,
+     "high": 100.0365,
+     "low": 83.5167,
+     "mean": 93.1992,
+     "median": 95.9066
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.918591,
-     "tag": "2026-12-07",
+     "faktor": 0.917766,
+     "tag": "2026-12-08",
      "quelle": "TTE.PA",
      "waehrung": "EUR"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 94.61,
-    "upside_pct": 16.7,
+    "target_abs": 95.91,
+    "upside_pct": 18.3,
     "fresh": null,
     "n_analysts": 10,
     "empfehlung": "kaufen",
@@ -48913,7 +48919,7 @@
    "scores": {
     "turnaround": 67.8,
     "momentum": 80.6,
-    "value": 85.4
+    "value": 85.8
    },
    "why": {
     "turnaround": [
@@ -48931,7 +48937,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 41%",
-     "17% Abstand zum Kursziel"
+     "18% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -49092,9 +49098,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 4.2,
+      "points": 4.6,
       "max": 5,
-      "detail": "17%"
+      "detail": "18%"
      }
     ]
    }
@@ -49154,26 +49160,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 37.73,
-     "high": 53.5821,
-     "low": 43.6531,
-     "mean": 47.2481,
-     "median": 44.5091
+     "current": 37.66,
+     "high": 50.8071,
+     "low": 43.2581,
+     "mean": 46.0572,
+     "median": 44.1063
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.855944,
-     "tag": "2026-12-07",
+     "faktor": 0.848198,
+     "tag": "2026-12-08",
      "quelle": "UBSG.SW",
      "waehrung": "CHF"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 44.51,
-    "upside_pct": 18.2,
+    "target_abs": 44.11,
+    "upside_pct": 17.1,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "kaufen",
@@ -49188,7 +49194,7 @@
    "scores": {
     "turnaround": 24.2,
     "momentum": 14.7,
-    "value": 53.0
+    "value": 52.8
    },
    "why": {
     "turnaround": [
@@ -49201,7 +49207,7 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "Umsatzwachstum 12%",
-     "18% Abstand zum Kursziel"
+     "17% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -49362,9 +49368,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 4.5,
+      "points": 4.3,
       "max": 5,
-      "detail": "18%"
+      "detail": "17%"
      }
     ]
    }
@@ -49387,7 +49393,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.140450284064003,
     "pct_above_sma100": 8.17226932997932,
-    "pct_above_sma200": 11.607676227240681,
+    "pct_above_sma200": 11.607675932904415,
     "sma50_slope": 2.58,
     "sma200_slope": -0.47,
     "higher_low": true,
@@ -49424,26 +49430,26 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 51.83,
-     "high": 56.7617,
-     "low": 52.2981,
-     "mean": 55.0046,
-     "median": 55.4793
+     "current": 51.335,
+     "high": 56.7998,
+     "low": 52.3332,
+     "mean": 55.0415,
+     "median": 55.5166
     },
     "konsens_firmen": [],
     "merged_firmen": [],
     "merged_ziele": {},
     "umrechnung": {
-     "faktor": 0.766263,
-     "tag": "2026-12-07",
+     "faktor": 0.76711,
+     "tag": "2026-12-08",
      "quelle": "ULVR.L",
      "waehrung": "GBP"
     }
    },
    "revision_note": null,
    "target": {
-    "target_abs": 55.48,
-    "upside_pct": 7.4,
+    "target_abs": 55.52,
+    "upside_pct": 7.5,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "kaufen",
@@ -49458,7 +49464,7 @@
    "scores": {
     "turnaround": 68.8,
     "momentum": 80.1,
-    "value": 54.6
+    "value": 54.7
    },
    "why": {
     "turnaround": [
@@ -49634,7 +49640,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 1.8,
+      "points": 1.9,
       "max": 5,
       "detail": "7%"
      }
@@ -49658,8 +49664,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -9.949390812620473,
-    "pct_above_sma100": -5.299677755301813,
-    "pct_above_sma200": 13.61811253650609,
+    "pct_above_sma100": -5.299677913415124,
+    "pct_above_sma200": 13.618112621853795,
     "sma50_slope": -3.48,
     "sma200_slope": 5.45,
     "higher_low": true,
@@ -49696,7 +49702,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 350.93,
+     "current": 346.19,
      "high": 530.0,
      "low": 231.0,
      "mean": 406.5263,
@@ -49924,8 +49930,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -12.943373175220675,
-    "pct_above_sma100": -26.833438092129246,
-    "pct_above_sma200": -29.47275949014675,
+    "pct_above_sma100": -26.83343787322109,
+    "pct_above_sma200": -29.47275955370917,
     "sma50_slope": -14.94,
     "sma200_slope": 0.59,
     "higher_low": false,
@@ -49962,7 +49968,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 298.83,
+     "current": 298.52,
      "high": 900.0,
      "low": 300.0,
      "mean": 569.5,
@@ -50189,8 +50195,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 6.729701698143975,
-    "pct_above_sma100": 7.293875449388598,
-    "pct_above_sma200": 13.677019295816816,
+    "pct_above_sma100": 7.293875242243764,
+    "pct_above_sma200": 13.677019024537707,
     "sma50_slope": 2.22,
     "sma200_slope": 2.38,
     "higher_low": true,
@@ -50249,7 +50255,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 254.49,
+     "current": 254.4,
      "high": 292.0,
      "low": 230.0,
      "mean": 266.68182,
@@ -50480,7 +50486,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.3093806786303572,
     "pct_above_sma100": 7.733014474299327,
-    "pct_above_sma200": 19.350798952624125,
+    "pct_above_sma200": 19.35079887790838,
     "sma50_slope": 4.66,
     "sma200_slope": 3.01,
     "higher_low": true,
@@ -50509,18 +50515,18 @@
     "last_date": null,
     "actions": [],
     "consensus": {
-     "kaufen_pct": 82,
-     "halten_pct": 18,
+     "kaufen_pct": 81,
+     "halten_pct": 19,
      "verkaufen_pct": 0,
-     "total": 17,
+     "total": 16,
      "unclassified": 0
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 289.37,
+     "current": 290.91,
      "high": 350.0,
      "low": 237.0,
-     "mean": 317.14816,
+     "mean": 318.62964,
      "median": 322.0
     },
     "konsens_firmen": [],
@@ -50535,10 +50541,10 @@
     "n_analysts": 27,
     "empfehlung": "kaufen",
     "rec_breakdown": {
-     "kaufen_pct": 82,
-     "halten_pct": 18,
+     "kaufen_pct": 81,
+     "halten_pct": 19,
      "verkaufen_pct": 0,
-     "total": 17,
+     "total": 16,
      "unclassified": 0
     }
    },
@@ -50751,7 +50757,7 @@
     "above_sma200": true,
     "pct_above_sma50": 3.063872474346052,
     "pct_above_sma100": 2.1409721872082565,
-    "pct_above_sma200": 7.5273285955976155,
+    "pct_above_sma200": 7.527328513669462,
     "sma50_slope": 0.87,
     "sma200_slope": -0.24,
     "higher_low": true,
@@ -50788,7 +50794,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 106.47,
+     "current": 107.67,
      "high": 130.0,
      "low": 100.0,
      "mean": 119.24654,
@@ -51020,7 +51026,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.825116434384971,
     "pct_above_sma100": 23.44064927035092,
-    "pct_above_sma200": 33.749816169431355,
+    "pct_above_sma200": 33.74981635902778,
     "sma50_slope": 10.9,
     "sma200_slope": 0.38,
     "higher_low": true,
@@ -51057,7 +51063,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 247.95,
+     "current": 251.95,
      "high": 300.0,
      "low": 195.0,
      "mean": 243.7636,
@@ -51287,7 +51293,7 @@
     "above_sma200": true,
     "pct_above_sma50": 2.594750401044399,
     "pct_above_sma100": 5.748546334113591,
-    "pct_above_sma200": 6.209469487240238,
+    "pct_above_sma200": 6.209469579404536,
     "sma50_slope": 2.99,
     "sma200_slope": 0.58,
     "higher_low": true,
@@ -51324,7 +51330,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 188.84,
+     "current": 186.76,
      "high": 260.0,
      "low": 188.0,
      "mean": 217.125,
@@ -51554,7 +51560,7 @@
     "above_sma200": false,
     "pct_above_sma50": -7.469201272135706,
     "pct_above_sma100": -16.213581139242585,
-    "pct_above_sma200": -13.41581349771641,
+    "pct_above_sma200": -13.415813559164846,
     "sma50_slope": -7.9,
     "sma200_slope": -0.72,
     "higher_low": false,
@@ -51816,7 +51822,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.14108810790633974,
     "pct_above_sma100": 1.698543262063712,
-    "pct_above_sma200": 6.904952951167376,
+    "pct_above_sma200": 6.904953074075126,
     "sma50_slope": 3.07,
     "sma200_slope": 0.92,
     "higher_low": true,
@@ -51853,11 +51859,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 1134.03,
+     "current": 1135.08,
      "high": 1531.0,
      "low": 1250.0,
-     "mean": 1366.0,
-     "median": 1352.5
+     "mean": 1373.3889,
+     "median": 1377.5
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -51865,8 +51871,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 1352.5,
-    "upside_pct": 19.2,
+    "target_abs": 1377.5,
+    "upside_pct": 21.4,
     "fresh": null,
     "n_analysts": 18,
     "empfehlung": "klar kaufen",
@@ -51881,7 +51887,7 @@
    "scores": {
     "turnaround": 57.6,
     "momentum": 48.7,
-    "value": 84.1
+    "value": 84.3
    },
    "why": {
     "turnaround": [
@@ -51900,7 +51906,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 19%",
-     "19% Abstand zum Kursziel"
+     "21% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -52061,9 +52067,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 4.8,
+      "points": 5.0,
       "max": 5,
-      "detail": "19%"
+      "detail": "21%"
      }
     ]
    }
@@ -52123,7 +52129,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 64.69,
+     "current": 62.08,
      "high": 80.0,
      "low": 40.0,
      "mean": 65.375,
@@ -52353,7 +52359,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.4731085238303123,
     "pct_above_sma100": -3.2908360557029726,
-    "pct_above_sma200": 3.4685805779176127,
+    "pct_above_sma200": 3.468580883350736,
     "sma50_slope": -2.1,
     "sma200_slope": 2.13,
     "higher_low": true,
@@ -52390,10 +52396,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 143.59,
+     "current": 147.08,
      "high": 182.0,
      "low": 135.0,
-     "mean": 164.23334,
+     "mean": 164.1,
      "median": 165.0
     },
     "konsens_firmen": [],
@@ -52657,7 +52663,7 @@
     },
     "quelle": "Aggregat",
     "price_targets": {
-     "current": 576.28,
+     "current": 577.37,
      "high": 628.0,
      "low": 510.0,
      "mean": 564.6667,
@@ -52924,10 +52930,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 115.24,
+     "current": 113.36,
      "high": 170.0,
      "low": 127.0,
-     "mean": 149.19565,
+     "mean": 148.84782,
      "median": 150.0
     },
     "konsens_firmen": [],
@@ -53150,7 +53156,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.755635860942542,
     "pct_above_sma100": 7.575574394326923,
-    "pct_above_sma200": 10.198010562959992,
+    "pct_above_sma200": 10.198010750033859,
     "sma50_slope": 5.14,
     "sma200_slope": 0.86,
     "higher_low": true,
@@ -53187,7 +53193,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 98.69,
+     "current": 99.05,
      "high": 112.0,
      "low": 88.0,
      "mean": 102.05,
@@ -53417,8 +53423,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -9.121248509518198,
-    "pct_above_sma100": -12.89176224261207,
-    "pct_above_sma200": -10.120848666412929,
+    "pct_above_sma100": -12.891762176890708,
+    "pct_above_sma200": -10.12084877136653,
     "sma50_slope": -4.25,
     "sma200_slope": -1.36,
     "higher_low": false,
@@ -53455,10 +53461,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 177.74,
+     "current": 176.17,
      "high": 290.0,
      "low": 213.36,
-     "mean": 251.92545,
+     "mean": 251.19818,
      "median": 251.0
     },
     "konsens_firmen": [],
@@ -53679,8 +53685,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": -0.9794610227568668,
-    "pct_above_sma100": 3.4760102249337788,
-    "pct_above_sma200": 10.13612318723549,
+    "pct_above_sma100": 3.4760105236178784,
+    "pct_above_sma200": 10.136123288746601,
     "sma50_slope": 1.46,
     "sma200_slope": 2.75,
     "higher_low": true,
@@ -53739,7 +53745,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 136.01,
+     "current": 136.75,
      "high": 185.0,
      "low": 122.0,
      "mean": 153.44444,
@@ -53972,7 +53978,7 @@
     "above_sma200": false,
     "pct_above_sma50": -3.9653198370518616,
     "pct_above_sma100": -8.80095686531208,
-    "pct_above_sma200": -6.091444880652341,
+    "pct_above_sma200": -6.091445122936234,
     "sma50_slope": -3.34,
     "sma200_slope": 1.05,
     "higher_low": false,
@@ -54017,7 +54023,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 83.77,
+     "current": 83.31,
      "high": 146.0,
      "low": 86.0,
      "mean": 109.30615,
@@ -54283,10 +54289,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 661.22,
+     "current": 652.69,
      "high": 853.28,
      "low": 590.0,
-     "mean": 701.36,
+     "mean": 703.3165,
      "median": 702.0
     },
     "konsens_firmen": [],
@@ -54511,7 +54517,7 @@
     "above_sma200": true,
     "pct_above_sma50": 3.498258499608542,
     "pct_above_sma100": 8.668394477862806,
-    "pct_above_sma200": 16.875220942068015,
+    "pct_above_sma200": 16.875221030529207,
     "sma50_slope": 3.27,
     "sma200_slope": 0.65,
     "higher_low": true,
@@ -54548,7 +54554,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 233.3,
+     "current": 235.62,
      "high": 310.0,
      "low": 220.0,
      "mean": 259.85715,
@@ -54814,7 +54820,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 132.09,
+     "current": 130.67,
      "high": 145.0,
      "low": 121.0,
      "mean": 135.02632,
@@ -55043,7 +55049,7 @@
     "above_sma200": true,
     "pct_above_sma50": -0.23111561318571727,
     "pct_above_sma100": 2.904076412237,
-    "pct_above_sma200": 9.593700574192487,
+    "pct_above_sma200": 9.593700206475875,
     "sma50_slope": 3.0,
     "sma200_slope": 0.92,
     "higher_low": true,
@@ -55088,10 +55094,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 163.09,
+     "current": 161.98,
      "high": 209.0,
      "low": 113.0,
-     "mean": 183.32108,
+     "mean": 182.96259,
      "median": 190.0
     },
     "konsens_firmen": [],
@@ -55318,7 +55324,7 @@
     "above_sma200": false,
     "pct_above_sma50": 0.430222860225804,
     "pct_above_sma100": -0.8245274046737361,
-    "pct_above_sma200": -0.1405012400346628,
+    "pct_above_sma200": -0.14050143758655986,
     "sma50_slope": 1.43,
     "sma200_slope": 1.1,
     "higher_low": true,
@@ -55355,10 +55361,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 309.15,
+     "current": 308.09,
      "high": 425.0,
      "low": 160.0,
-     "mean": 354.46155,
+     "mean": 355.42307,
      "median": 359.5
     },
     "konsens_firmen": [],
@@ -55586,7 +55592,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.987830721351673,
     "pct_above_sma100": 4.217993349692484,
-    "pct_above_sma200": 6.631015004901264,
+    "pct_above_sma200": 6.631015281072017,
     "sma50_slope": 1.11,
     "sma200_slope": 0.4,
     "higher_low": true,
@@ -55623,7 +55629,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 372.52,
+     "current": 376.93,
      "high": 480.0,
      "low": 320.0,
      "mean": 417.96274,
@@ -55853,7 +55859,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.636874133557512,
     "pct_above_sma100": 1.3576878654725233,
-    "pct_above_sma200": 3.31995293269729,
+    "pct_above_sma200": 3.3199536140120944,
     "sma50_slope": 0.82,
     "sma200_slope": 0.49,
     "higher_low": true,
@@ -55890,10 +55896,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 332.61,
+     "current": 334.71,
      "high": 431.0,
-     "low": 280.0,
-     "mean": 378.42856,
+     "low": 245.0,
+     "mean": 376.7619,
      "median": 380.0
     },
     "konsens_firmen": [],
@@ -56121,7 +56127,7 @@
     "above_sma200": false,
     "pct_above_sma50": -13.681974157146936,
     "pct_above_sma100": -19.03989210966277,
-    "pct_above_sma200": -22.036485143824713,
+    "pct_above_sma200": -22.03648504349598,
     "sma50_slope": -7.02,
     "sma200_slope": -0.02,
     "higher_low": false,
@@ -56173,11 +56179,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 731.42,
+     "current": 739.55,
      "high": 1400.0,
      "low": 590.0,
-     "mean": 1125.2821,
-     "median": 1139.0
+     "mean": 1121.4943,
+     "median": 1125.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -56185,8 +56191,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 1139.0,
-    "upside_pct": 54.0,
+    "target_abs": 1125.0,
+    "upside_pct": 52.1,
     "fresh": false,
     "n_analysts": 33,
     "empfehlung": "klar kaufen",
@@ -56214,7 +56220,7 @@
     "value": [
      "positiver Free Cashflow",
      "Umsatzwachstum 27%",
-     "54% Abstand zum Kursziel"
+     "52% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -56377,7 +56383,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "54%"
+      "detail": "52%"
      }
     ]
    }
@@ -56400,7 +56406,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.896629607088073,
     "pct_above_sma100": -0.42753614602560885,
-    "pct_above_sma200": 3.836909643496611,
+    "pct_above_sma200": 3.8369095943621367,
     "sma50_slope": -0.32,
     "sma200_slope": 0.23,
     "higher_low": true,
@@ -56437,7 +56443,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 84.35,
+     "current": 83.71,
      "high": 132.0,
      "low": 75.0,
      "mean": 102.08333,
@@ -56666,8 +56672,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 7.9725867656553095,
-    "pct_above_sma100": 14.183697495408687,
-    "pct_above_sma200": 25.41693964826708,
+    "pct_above_sma100": 14.183697271893102,
+    "pct_above_sma200": 25.416939547145635,
     "sma50_slope": 8.33,
     "sma200_slope": 3.39,
     "higher_low": true,
@@ -56712,11 +56718,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 1428.54,
-     "high": 1720.0,
+     "current": 1424.1,
+     "high": 1750.0,
      "low": 940.0,
-     "mean": 1491.9231,
-     "median": 1573.0
+     "mean": 1509.5923,
+     "median": 1598.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -56724,8 +56730,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 1573.0,
-    "upside_pct": 10.5,
+    "target_abs": 1598.0,
+    "upside_pct": 12.2,
     "fresh": false,
     "n_analysts": 29,
     "empfehlung": "kaufen",
@@ -56740,7 +56746,7 @@
    "scores": {
     "turnaround": 76.4,
     "momentum": 94.5,
-    "value": 78.9
+    "value": 79.4
    },
    "why": {
     "turnaround": [
@@ -56759,7 +56765,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 39%",
-     "10% Abstand zum Kursziel"
+     "12% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -56920,9 +56926,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 2.6,
+      "points": 3.1,
       "max": 5,
-      "detail": "10%"
+      "detail": "12%"
      }
     ]
    }
@@ -56944,8 +56950,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 8.798292311464762,
-    "pct_above_sma100": 10.790712394464098,
-    "pct_above_sma200": 11.463929726023704,
+    "pct_above_sma100": 10.790712454590047,
+    "pct_above_sma200": 11.46393003031796,
     "sma50_slope": 5.0,
     "sma200_slope": -0.34,
     "higher_low": true,
@@ -56982,7 +56988,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 618.24,
+     "current": 623.01,
      "high": 835.0,
      "low": 498.0,
      "mean": 660.86365,
@@ -57212,7 +57218,7 @@
     "above_sma200": true,
     "pct_above_sma50": 9.192297642310088,
     "pct_above_sma100": 10.677140221184755,
-    "pct_above_sma200": 5.847995397261063,
+    "pct_above_sma200": 5.847996102281794,
     "sma50_slope": 7.23,
     "sma200_slope": -1.9,
     "higher_low": true,
@@ -57264,7 +57270,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 233.35,
+     "current": 230.36,
      "high": 290.0,
      "low": 190.0,
      "mean": 249.90909,
@@ -57496,7 +57502,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.840524961658413,
     "pct_above_sma100": 13.222794630214029,
-    "pct_above_sma200": 23.02895985564004,
+    "pct_above_sma200": 23.028960298854308,
     "sma50_slope": 5.79,
     "sma200_slope": 2.34,
     "higher_low": true,
@@ -57548,7 +57554,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 674.55,
+     "current": 677.43,
      "high": 800.0,
      "low": 570.0,
      "mean": 731.58374,
@@ -57780,7 +57786,7 @@
     "above_sma200": true,
     "pct_above_sma50": -1.8566611764384344,
     "pct_above_sma100": 1.648605269270198,
-    "pct_above_sma200": 7.623781659959783,
+    "pct_above_sma200": 7.623781754271786,
     "sma50_slope": 3.02,
     "sma200_slope": -0.02,
     "higher_low": true,
@@ -57817,7 +57823,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 94.12,
+     "current": 93.7,
      "high": 121.0,
      "low": 95.0,
      "mean": 108.0,
@@ -58046,7 +58052,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.767011875652095,
     "pct_above_sma100": 10.696800135570816,
-    "pct_above_sma200": 13.96583704725074,
+    "pct_above_sma200": 13.965837015872594,
     "sma50_slope": 4.67,
     "sma200_slope": 2.2,
     "higher_low": true,
@@ -58083,7 +58089,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 79.22,
+     "current": 78.95,
      "high": 85.0,
      "low": 59.0,
      "mean": 74.42857,
@@ -58312,8 +58318,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -7.34890757558142,
-    "pct_above_sma100": -13.998606944245118,
-    "pct_above_sma200": -12.435995820501944,
+    "pct_above_sma100": -13.998606810289438,
+    "pct_above_sma200": -12.435995855218884,
     "sma50_slope": -6.06,
     "sma200_slope": 0.1,
     "higher_low": false,
@@ -58350,11 +58356,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 167.29,
+     "current": 168.5,
      "high": 262.0,
      "low": 185.0,
-     "mean": 210.81818,
-     "median": 205.0
+     "mean": 209.81818,
+     "median": 204.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -58362,8 +58368,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 205.0,
-    "upside_pct": 21.7,
+    "target_abs": 204.0,
+    "upside_pct": 21.1,
     "fresh": null,
     "n_analysts": 22,
     "empfehlung": "kaufen",
@@ -58391,7 +58397,7 @@
     "value": [
      "erwartetes KGV unter aktuellem",
      "Umsatzwachstum 11%",
-     "22% Abstand zum Kursziel"
+     "21% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -58554,7 +58560,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "22%"
+      "detail": "21%"
      }
     ]
    }
@@ -58577,7 +58583,7 @@
     "above_sma200": false,
     "pct_above_sma50": 4.160444696824017,
     "pct_above_sma100": 3.4618935328796896,
-    "pct_above_sma200": -0.3205585530231092,
+    "pct_above_sma200": -0.32055859741098036,
     "sma50_slope": 2.45,
     "sma200_slope": -0.27,
     "higher_low": true,
@@ -58614,7 +58620,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 87.03,
+     "current": 85.39,
      "high": 117.0,
      "low": 56.0,
      "mean": 94.31053,
@@ -58879,7 +58885,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 83.49,
+     "current": 86.17,
      "high": 266.0,
      "low": 72.0,
      "mean": 152.60652,
@@ -59106,7 +59112,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.12405555428389725,
     "pct_above_sma100": 3.8554095327393734,
-    "pct_above_sma200": 8.801277210834456,
+    "pct_above_sma200": 8.801276975067074,
     "sma50_slope": 1.14,
     "sma200_slope": 1.13,
     "higher_low": true,
@@ -59143,7 +59149,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 28.92,
+     "current": 28.73,
      "high": 37.0,
      "low": 25.0,
      "mean": 30.25962,
@@ -59373,7 +59379,7 @@
     "above_sma200": true,
     "pct_above_sma50": -3.463450469303986,
     "pct_above_sma100": -1.7296602040234754,
-    "pct_above_sma200": 3.8158078652453353,
+    "pct_above_sma200": 3.815807690859052,
     "sma50_slope": 0.29,
     "sma200_slope": 0.65,
     "higher_low": false,
@@ -59410,7 +59416,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 188.94,
+     "current": 188.61,
      "high": 240.0,
      "low": 175.0,
      "mean": 212.0625,
@@ -59674,10 +59680,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 203.16,
+     "current": 203.59,
      "high": 250.0,
      "low": 200.0,
-     "mean": 227.875,
+     "mean": 227.66667,
      "median": 233.0
     },
     "konsens_firmen": [],
@@ -59904,8 +59910,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": 1.520155983282434,
-    "pct_above_sma100": -5.288180086189486,
-    "pct_above_sma200": -1.830260523442473,
+    "pct_above_sma100": -5.2881799408392105,
+    "pct_above_sma200": -1.8302602501668819,
     "sma50_slope": -5.15,
     "sma200_slope": -0.64,
     "higher_low": false,
@@ -59942,10 +59948,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 91.2,
+     "current": 94.17,
      "high": 147.0,
-     "low": 82.0,
-     "mean": 116.54545,
+     "low": 79.0,
+     "mean": 116.40909,
      "median": 118.5
     },
     "konsens_firmen": [],
@@ -60167,7 +60173,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.762522406629999,
     "pct_above_sma100": 5.7759436349388515,
-    "pct_above_sma200": 4.116006495301527,
+    "pct_above_sma200": 4.116006408528117,
     "sma50_slope": 3.9,
     "sma200_slope": 0.65,
     "higher_low": true,
@@ -60204,10 +60210,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 95.52,
+     "current": 95.31,
      "high": 115.0,
      "low": 74.0,
-     "mean": 97.375,
+     "mean": 97.725,
      "median": 98.0
     },
     "konsens_firmen": [],
@@ -60432,7 +60438,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.846871140696219,
     "pct_above_sma100": 6.571384641436384,
-    "pct_above_sma200": 10.804881580794955,
+    "pct_above_sma200": 10.804881783547305,
     "sma50_slope": 4.89,
     "sma200_slope": 2.12,
     "higher_low": true,
@@ -60484,10 +60490,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 230.74,
+     "current": 231.0,
      "high": 275.0,
-     "low": 215.0,
-     "mean": 241.39474,
+     "low": 216.5,
+     "mean": 242.8158,
      "median": 239.0
     },
     "konsens_firmen": [],
@@ -60714,7 +60720,7 @@
     "above_sma200": false,
     "pct_above_sma50": 1.3724644876417447,
     "pct_above_sma100": -2.851724360821195,
-    "pct_above_sma200": -4.90534325705182,
+    "pct_above_sma200": -4.905343520784888,
     "sma50_slope": -4.77,
     "sma200_slope": -1.4,
     "higher_low": false,
@@ -60751,7 +60757,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 22.98,
+     "current": 22.89,
      "high": 34.0,
      "low": 19.0,
      "mean": 27.43478,
@@ -60979,7 +60985,7 @@
     "above_sma200": true,
     "pct_above_sma50": 3.9808770155323137,
     "pct_above_sma100": 10.410750549720671,
-    "pct_above_sma200": 25.86222773510023,
+    "pct_above_sma200": 25.86222756586476,
     "sma50_slope": 3.64,
     "sma200_slope": 2.64,
     "higher_low": true,
@@ -61016,7 +61022,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 709.34,
+     "current": 714.15,
      "high": 850.0,
      "low": 590.0,
      "mean": 757.0454,
@@ -61277,19 +61283,19 @@
     "last_date": null,
     "actions": [],
     "consensus": {
-     "kaufen_pct": 93,
-     "halten_pct": 7,
+     "kaufen_pct": 92,
+     "halten_pct": 8,
      "verkaufen_pct": 0,
-     "total": 15,
+     "total": 13,
      "unclassified": 1
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 63.86,
+     "current": 62.38,
      "high": 150.0,
      "low": 70.0,
-     "mean": 98.16174,
-     "median": 99.2
+     "mean": 97.56255,
+     "median": 99.0
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -61297,16 +61303,16 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 99.2,
-    "upside_pct": 59.0,
+    "target_abs": 99.0,
+    "upside_pct": 58.7,
     "fresh": null,
     "n_analysts": 46,
     "empfehlung": "kaufen",
     "rec_breakdown": {
-     "kaufen_pct": 93,
-     "halten_pct": 7,
+     "kaufen_pct": 92,
+     "halten_pct": 8,
      "verkaufen_pct": 0,
-     "total": 15,
+     "total": 13,
      "unclassified": 1
     }
    },
@@ -61512,7 +61518,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.8845254832221316,
     "pct_above_sma100": 1.1060496555627797,
-    "pct_above_sma200": 6.995701805509125,
+    "pct_above_sma200": 6.995701835217272,
     "sma50_slope": 2.2,
     "sma200_slope": 1.91,
     "higher_low": true,
@@ -61549,7 +61555,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 299.25,
+     "current": 294.0,
      "high": 375.0,
      "low": 245.0,
      "mean": 329.95834,
@@ -61779,7 +61785,7 @@
     "above_sma200": true,
     "pct_above_sma50": 9.82317913553623,
     "pct_above_sma100": 11.338283220661927,
-    "pct_above_sma200": 12.629083451303735,
+    "pct_above_sma200": 12.629083704768362,
     "sma50_slope": 5.91,
     "sma200_slope": 0.49,
     "higher_low": true,
@@ -61816,11 +61822,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 116.07,
+     "current": 114.55,
      "high": 135.0,
      "low": 76.0,
-     "mean": 116.03846,
-     "median": 117.5
+     "mean": 116.26923,
+     "median": 119.5
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -61828,8 +61834,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 117.5,
-    "upside_pct": 2.6,
+    "target_abs": 119.5,
+    "upside_pct": 4.3,
     "fresh": null,
     "n_analysts": 26,
     "empfehlung": "kaufen",
@@ -61844,7 +61850,7 @@
    "scores": {
     "turnaround": 71.3,
     "momentum": 64.7,
-    "value": 62.6
+    "value": 63.1
    },
    "why": {
     "turnaround": [
@@ -62019,9 +62025,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 0.6,
+      "points": 1.1,
       "max": 5,
-      "detail": "3%"
+      "detail": "4%"
      }
     ]
    }
@@ -62044,7 +62050,7 @@
     "above_sma200": false,
     "pct_above_sma50": -4.310064773563327,
     "pct_above_sma100": -7.083378403312535,
-    "pct_above_sma200": -2.7142931752630717,
+    "pct_above_sma200": -2.714293529794942,
     "sma50_slope": -1.42,
     "sma200_slope": 0.35,
     "higher_low": false,
@@ -62081,11 +62087,11 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 56.15,
+     "current": 56.01,
      "high": 75.0,
      "low": 62.0,
-     "mean": 68.75,
-     "median": 69.0
+     "mean": 68.61364,
+     "median": 68.5
     },
     "konsens_firmen": [],
     "merged_firmen": [],
@@ -62093,8 +62099,8 @@
    },
    "revision_note": null,
    "target": {
-    "target_abs": 69.0,
-    "upside_pct": 23.2,
+    "target_abs": 68.5,
+    "upside_pct": 22.3,
     "fresh": null,
     "n_analysts": 22,
     "empfehlung": "kaufen",
@@ -62121,7 +62127,7 @@
     ],
     "value": [
      "erwartetes KGV unter aktuellem",
-     "23% Abstand zum Kursziel"
+     "22% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -62284,7 +62290,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "23%"
+      "detail": "22%"
      }
     ]
    }
@@ -62307,7 +62313,7 @@
     "above_sma200": false,
     "pct_above_sma50": -3.433218994489906,
     "pct_above_sma100": -5.619780636772309,
-    "pct_above_sma200": -3.0932772138691167,
+    "pct_above_sma200": -3.093277123633631,
     "sma50_slope": -2.0,
     "sma200_slope": -0.73,
     "higher_low": false,
@@ -62344,7 +62350,7 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 79.85,
+     "current": 79.4,
      "high": 108.0,
      "low": 79.0,
      "mean": 96.8,
@@ -62569,8 +62575,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -3.2546499356406966,
-    "pct_above_sma100": -0.3257825830701333,
-    "pct_above_sma200": 4.556585886742037,
+    "pct_above_sma100": -0.3257829556774783,
+    "pct_above_sma200": 4.556585630489285,
     "sma50_slope": 0.17,
     "sma200_slope": 1.3,
     "higher_low": true,
@@ -62615,10 +62621,10 @@
     },
     "quelle": "Einzelratings",
     "price_targets": {
-     "current": 162.15,
+     "current": 162.74,
      "high": 213.0,
      "low": 162.0,
-     "mean": 184.54546,
+     "mean": 184.5,
      "median": 185.0
     },
     "konsens_firmen": [],

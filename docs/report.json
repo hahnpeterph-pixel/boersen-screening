@@ -26,8 +26,8 @@
    "FTNT",
    "TRV",
    "ABBV",
-   "V",
    "IBN",
+   "V",
    "MMM",
    "COST",
    "SPOT",
@@ -46,8 +46,8 @@
    "ABNB",
    "TTE",
    "BHP",
-   "EQNR",
    "BLK",
+   "MPC",
    "MNST",
    "REGN",
    "APP"
@@ -55,100 +55,28 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [
-    {
-     "ticker": "VRSK",
-     "rank": 7
-    },
-    {
-     "ticker": "GE",
-     "rank": 10
-    },
-    {
-     "ticker": "CL",
-     "rank": 11
-    },
-    {
-     "ticker": "CMCSA",
-     "rank": 14
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "SPGI",
-     "old_rank": 10
-    },
-    {
-     "ticker": "UPS",
-     "old_rank": 11
-    },
-    {
-     "ticker": "CTSH",
-     "old_rank": 13
-    },
-    {
-     "ticker": "CSGP",
-     "old_rank": 15
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "PGR",
-     "rank": 13,
-     "delta": -6
-    }
-   ]
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "momentum": {
-   "entries": [
-    {
-     "ticker": "LLY",
-     "rank": 4
-    },
-    {
-     "ticker": "FTNT",
-     "rank": 5
-    },
-    {
-     "ticker": "IBN",
-     "rank": 9
-    },
-    {
-     "ticker": "MMM",
-     "rank": 10
-    },
-    {
-     "ticker": "VRSK",
-     "rank": 14
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "ROP",
-     "old_rank": 4
-    },
-    {
-     "ticker": "AMGN",
-     "old_rank": 6
-    },
-    {
-     "ticker": "MA",
-     "old_rank": 9
-    },
-    {
-     "ticker": "CCEP",
-     "old_rank": 14
-    },
-    {
-     "ticker": "MO",
-     "old_rank": 15
-    }
-   ],
+   "entries": [],
+   "exits": [],
    "moves": []
   },
   "value": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "MPC",
+     "rank": 12
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "EQNR",
+     "old_rank": 11
+    }
+   ],
    "moves": []
   },
   "analyst_flips": []

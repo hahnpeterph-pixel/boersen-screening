@@ -1,13 +1,20 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
-BABA,HKEX,2026-12-08,2026-12-08:stunden,2026-12-08: Wochentief 83.05 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-BHP,ASX,2026-12-08,,2026-12-08: Wochentief 57.41 liegt UNTER allen bekannten Tagestiefs (57.72) - der fehlende Tag hatte ein tieferes Tief
-HDB,NSE,2026-12-08,,2026-12-08: Wochentief 859.50 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-IBN,NSE,2026-12-08,,2026-12-08: Wochentief 1645.10 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-MFG,TSE,2026-12-08,2026-12-08:stunden,2026-12-08: Wochentief 7601.00 liegt UNTER allen bekannten Tagestiefs (7734.00) - der fehlende Tag hatte ein tieferes Tief
-MUFG,TSE,2026-12-08,2026-12-08:stunden,2026-12-08: Wochentief 3176.00 liegt UNTER allen bekannten Tagestiefs (3225.00) - der fehlende Tag hatte ein tieferes Tief
-SKHY,KRX,2026-12-08,2026-12-08:stunden,2026-12-08: Wochentief 1185000.00 liegt UNTER allen bekannten Tagestiefs (1207000.00) - der fehlende Tag hatte ein tieferes Tief
-SMFG,TSE,2026-12-08,2026-12-08:stunden,2026-12-08: Wochentief 3023.00 liegt UNTER allen bekannten Tagestiefs (3072.00) - der fehlende Tag hatte ein tieferes Tief
-SONY,TSE,2026-12-08,2026-12-08:stunden,2026-12-08: Wochentief 4168.00 liegt UNTER allen bekannten Tagestiefs (4217.00) - der fehlende Tag hatte ein tieferes Tief
-TM,TSE,2026-12-08,2026-12-08:stunden,2026-12-08: Wochentief 3412.00 liegt UNTER allen bekannten Tagestiefs (3480.00) - der fehlende Tag hatte ein tieferes Tief
-TSM,TWSE,2026-10-23 2026-12-08,2026-12-08:stunden,2026-10-23: Wochentief 2385.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle); 2026-12-08: Wochentief 2105.00 liegt UNTER allen bekannten Tagestiefs (2140.00) - der fehlende Tag hatte ein tieferes Tief
+ASML,Euronext,,2026-12-08:stunden,
+AZN,LSE,,2026-12-08:stunden,
+BBVA,BME,,2026-12-08:stunden,
+BP,LSE,,2026-12-08:stunden,
+BTI,LSE,,2026-12-08:stunden,
+EQNR,OSL,,2026-12-08:stunden,
+GSK,LSE,,2026-12-08:stunden,
+HSBC,LSE,,2026-12-08:stunden,
+IBN,NSE,,2026-12-08:stunden,
+ING,Euronext,,2026-12-08:stunden,
+NVO,CPH,,2026-12-08:stunden,
+PBR,B3,,2026-12-08:stunden,
+RIO,LSE,,2026-12-08:stunden,
+SHEL,LSE,,2026-12-08:stunden,
+SNY,Euronext,,2026-12-08:stunden,
+TSM,TWSE,2026-10-23,,2026-10-23: Wochentief 2385.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TTE,Euronext,,2026-12-08:stunden,
+UL,LSE,,2026-12-08:stunden,
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

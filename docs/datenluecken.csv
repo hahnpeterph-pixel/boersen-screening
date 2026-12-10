@@ -2,19 +2,26 @@ ticker,boerse,fehlend,gefuellt,wochenkontrolle
 ASML,Euronext,,2026-12-09:archiv,
 AZN,LSE,,2026-12-09:stunden,
 BBVA,BME,,2026-12-09:stunden,
+BHP,ASX,2026-12-10,,2026-12-10: Wochentief 57.40 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 BP,LSE,,2026-12-09:stunden,
 BTI,LSE,,2026-12-09:stunden,
 EQNR,OSL,,2026-12-09:stunden,
 GSK,LSE,,2026-12-09:stunden,
 HSBC,LSE,,2026-12-09:stunden,
 ING,Euronext,,2026-12-09:stunden,
+MFG,TSE,2026-12-10,,2026-12-10: Wochentief 7601.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+MUFG,TSE,2026-12-10,,2026-12-10: Wochentief 3159.00 liegt UNTER allen bekannten Tagestiefs (3167.00) - der fehlende Tag hatte ein tieferes Tief
 NVO,CPH,,2026-12-09:stunden,
 PBR,B3,,2026-12-09:stunden,
 RIO,LSE,,2026-12-09:stunden,
 SAN,BME,,2026-12-09:stunden,
 SHEL,LSE,,2026-12-09:stunden,
+SKHY,KRX,2026-12-10,,2026-12-10: Wochentief 1185000.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SMFG,TSE,2026-12-10,,2026-12-10: Wochentief 3023.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 SNY,Euronext,,2026-12-09:stunden,
-TSM,TWSE,2026-10-23,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief
+SONY,TSE,2026-12-10,,2026-12-10: Wochentief 4098.00 liegt UNTER allen bekannten Tagestiefs (4120.00) - der fehlende Tag hatte ein tieferes Tief
+TM,TSE,2026-12-10,,2026-12-10: Wochentief 3342.00 liegt UNTER allen bekannten Tagestiefs (3346.00) - der fehlende Tag hatte ein tieferes Tief
+TSM,TWSE,2026-10-23 2026-12-10,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief; 2026-12-10: Wochentief 2100.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 TTE,Euronext,,2026-12-09:stunden,
 UL,LSE,,2026-12-09:stunden,
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

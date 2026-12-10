@@ -28,9 +28,9 @@
    "WELL",
    "MA",
    "MCK",
-   "IBN",
    "V",
    "CCEP",
+   "IBN",
    "SPOT",
    "MMM",
    "DIS"
@@ -44,111 +44,29 @@
    "VLO",
    "RIO",
    "TTE",
-   "ABNB",
    "BLK",
    "EQNR",
    "BHP",
    "MNST",
+   "ABNB",
    "REGN",
    "DXCM"
   ]
  },
  "changes": {
   "turnaround": {
-   "entries": [
-    {
-     "ticker": "SNPS",
-     "rank": 3
-    },
-    {
-     "ticker": "CB",
-     "rank": 5
-    },
-    {
-     "ticker": "TM",
-     "rank": 6
-    },
-    {
-     "ticker": "SPG",
-     "rank": 12
-    },
-    {
-     "ticker": "SPGI",
-     "rank": 14
-    },
-    {
-     "ticker": "MCK",
-     "rank": 15
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "EXC",
-     "old_rank": 2
-    },
-    {
-     "ticker": "GSK",
-     "old_rank": 5
-    },
-    {
-     "ticker": "ABT",
-     "old_rank": 6
-    },
-    {
-     "ticker": "MCD",
-     "old_rank": 7
-    },
-    {
-     "ticker": "GEHC",
-     "old_rank": 11
-    },
-    {
-     "ticker": "HON",
-     "old_rank": 13
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "VRSK",
-     "rank": 8,
-     "delta": 7
-    }
-   ]
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "momentum": {
-   "entries": [
-    {
-     "ticker": "FTNT",
-     "rank": 5
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "ZS",
-     "old_rank": 5
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "V",
-     "rank": 11,
-     "delta": -5
-    }
-   ]
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "value": {
-   "entries": [
-    {
-     "ticker": "EQNR",
-     "rank": 11
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "MPC",
-     "old_rank": 11
-    }
-   ],
+   "entries": [],
+   "exits": [],
    "moves": []
   },
   "analyst_flips": []

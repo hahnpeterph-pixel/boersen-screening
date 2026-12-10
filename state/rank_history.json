@@ -1102,9 +1102,9 @@
     "WELL",
     "MA",
     "MCK",
-    "IBN",
     "V",
     "CCEP",
+    "IBN",
     "SPOT",
     "MMM",
     "DIS",
@@ -1143,11 +1143,11 @@
     "VLO",
     "RIO",
     "TTE",
-    "ABNB",
     "BLK",
     "EQNR",
     "BHP",
     "MNST",
+    "ABNB",
     "REGN",
     "DXCM",
     "PH",
@@ -1156,9 +1156,9 @@
     "V",
     "ODFL",
     "LLY",
+    "PDD",
     "SPOT",
     "ROST",
-    "PDD",
     "SPGI",
     "KDP",
     "BTI",
@@ -1174,7 +1174,7 @@
     "TSM",
     "STX",
     "LRCX",
-    "ADBE"
+    "ADSK"
    ]
   }
  }

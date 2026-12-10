@@ -1,29 +1,13 @@
 # Boersen-Screening - 2026-12-10
 
-_Stand: Schlusskurse vom 2026-12-10, aber 220 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-10T08:09:27+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-10, aber 203 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-10T10:22:31+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 220 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-10.
+> **Standwarnung: 203 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-10.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
 > | Wert | letzte Kerze |
 > |---|---|
-> | ASML | 2026-12-08 |
-> | AZN | 2026-12-08 |
-> | BBVA | 2026-12-08 |
-> | BP | 2026-12-08 |
-> | BTI | 2026-12-08 |
-> | EQNR | 2026-12-08 |
-> | GSK | 2026-12-08 |
-> | HSBC | 2026-12-08 |
-> | ING | 2026-12-08 |
-> | PBR | 2026-12-08 |
-> | RIO | 2026-12-08 |
-> | SAN | 2026-12-08 |
-> | SHEL | 2026-12-08 |
-> | SNY | 2026-12-08 |
-> | TTE | 2026-12-08 |
-> | UL | 2026-12-08 |
 > | AAPL | 2026-12-09 |
 > | ABBV | 2026-12-09 |
 > | ABNB | 2026-12-09 |
@@ -158,7 +142,6 @@ _Stand: Schlusskurse vom 2026-12-10, aber 220 Werte haengen zurueck - siehe Stan
 > | NKE | 2026-12-09 |
 > | NOW | 2026-12-09 |
 > | NVDA | 2026-12-09 |
-> | NVS | 2026-12-09 |
 > | NXPI | 2026-12-09 |
 > | ODFL | 2026-12-09 |
 > | ON | 2026-12-09 |
@@ -166,6 +149,7 @@ _Stand: Schlusskurse vom 2026-12-10, aber 220 Werte haengen zurueck - siehe Stan
 > | ORLY | 2026-12-09 |
 > | PANW | 2026-12-09 |
 > | PAYX | 2026-12-09 |
+> | PBR | 2026-12-09 |
 > | PCAR | 2026-12-09 |
 > | PDD | 2026-12-09 |
 > | PEP | 2026-12-09 |
@@ -210,7 +194,6 @@ _Stand: Schlusskurse vom 2026-12-10, aber 220 Werte haengen zurueck - siehe Stan
 > | TTWO | 2026-12-09 |
 > | TXN | 2026-12-09 |
 > | UBER | 2026-12-09 |
-> | UBS | 2026-12-09 |
 > | UNH | 2026-12-09 |
 > | UNP | 2026-12-09 |
 > | UPS | 2026-12-09 |

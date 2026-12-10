@@ -15,8 +15,8 @@
    "LIN",
    "SPG",
    "AMT",
-   "SPGI",
-   "MCK"
+   "GSK",
+   "SPGI"
   ],
   "momentum": [
    "ABNB",
@@ -30,10 +30,10 @@
    "MCK",
    "V",
    "CCEP",
-   "IBN",
    "SPOT",
    "MMM",
-   "DIS"
+   "DIS",
+   "FAST"
   ],
   "value": [
    "NEM",
@@ -55,13 +55,33 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "GSK",
+     "rank": 14
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "MCK",
+     "old_rank": 15
+    }
+   ],
    "moves": []
   },
   "momentum": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "FAST",
+     "rank": 15
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "IBN",
+     "old_rank": 12
+    }
+   ],
    "moves": []
   },
   "value": {

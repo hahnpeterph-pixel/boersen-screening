@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-10 08:09 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0866._
+_Erstellt 2026-12-10 10:22 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0866._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -53,7 +53,7 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | WELL (WELL) | 252.41 | - | - | ja | 60.34 |
 | MUFG (MUFG) | 3167.0 | - | - | ja | 42.28 |
 | TM (TM) | 3368.0 | - | - | ja | 51.66 |
-| UL (UL) | 50.86 | - | - | ja | 57.34 |
+| UL (UL) | 50.78 | - | - | ja | 56.71 |
 | HDB (HDB) | 866.5 | - | - | ja | 67.48 |
 | CM (CM) | 108.14 | - | ja | ja | 46.48 |
 | Weizen (ZW=F) | 539.5 | - | - | ja | 24.04 |

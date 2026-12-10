@@ -1,11 +1,12 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
-BABA,HKEX,2026-12-10,,2026-12-10: Wochentief 83.05 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-BHP,ASX,2026-12-10,,2026-12-10: Wochentief 57.40 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-MFG,TSE,2026-12-10,,2026-12-10: Wochentief 7601.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-MUFG,TSE,2026-12-10,,2026-12-10: Wochentief 3159.00 liegt UNTER allen bekannten Tagestiefs (3167.00) - der fehlende Tag hatte ein tieferes Tief
-SKHY,KRX,2026-12-10,,2026-12-10: Wochentief 1185000.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-SMFG,TSE,2026-12-10,,2026-12-10: Wochentief 3023.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-SONY,TSE,2026-12-10,,2026-12-10: Wochentief 4098.00 liegt UNTER allen bekannten Tagestiefs (4120.00) - der fehlende Tag hatte ein tieferes Tief
-TM,TSE,2026-12-10,,2026-12-10: Wochentief 3342.00 liegt UNTER allen bekannten Tagestiefs (3346.00) - der fehlende Tag hatte ein tieferes Tief
-TSM,TWSE,2026-10-23 2026-12-10,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief; 2026-12-10: Wochentief 2100.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+BABA,HKEX,,2026-12-10:stunden,
+HDB,NSE,,2026-12-10:stunden,
+IBN,NSE,,2026-12-10:stunden,
+MFG,TSE,,2026-12-10:stunden,
+MUFG,TSE,,2026-12-10:stunden,
+SKHY,KRX,,2026-12-10:stunden,
+SMFG,TSE,,2026-12-10:stunden,
+SONY,TSE,,2026-12-10:stunden,
+TM,TSE,,2026-12-10:stunden,
+TSM,TWSE,2026-10-23,2026-12-10:stunden,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

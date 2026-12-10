@@ -2,53 +2,53 @@
  "date": "2026-12-10",
  "ranks": {
   "turnaround": [
+   "SPGI",
    "ORLY",
-   "LOW",
-   "SNPS",
-   "CSGP",
-   "CB",
+   "CMCSA",
+   "CDW",
    "TM",
-   "CTSH",
-   "VRSK",
-   "PGR",
-   "ACN",
-   "LIN",
+   "CL",
    "SPG",
+   "KHC",
+   "CB",
+   "LOW",
+   "VRSK",
    "AMT",
-   "GSK",
-   "SPGI"
+   "MMM",
+   "CCEP",
+   "PGR"
   ],
   "momentum": [
    "ABNB",
-   "NET",
-   "PANW",
-   "BIIB",
-   "FTNT",
-   "ABBV",
-   "WELL",
+   "CDW",
+   "REGN",
    "MA",
-   "MCK",
-   "V",
    "CCEP",
+   "FTNT",
+   "MCK",
+   "PANW",
+   "ABBV",
+   "PG",
+   "CTAS",
+   "VRSK",
    "SPOT",
-   "MMM",
-   "DIS",
-   "FAST"
+   "V",
+   "MMM"
   ],
   "value": [
-   "NEM",
    "META",
-   "MSFT",
    "MU",
    "SNDK",
+   "WDC",
+   "NEM",
    "VLO",
    "RIO",
    "TTE",
    "BLK",
    "EQNR",
    "BHP",
-   "MNST",
    "ABNB",
+   "UNP",
    "REGN",
    "DXCM"
   ]
@@ -57,36 +57,158 @@
   "turnaround": {
    "entries": [
     {
-     "ticker": "GSK",
+     "ticker": "CMCSA",
+     "rank": 3
+    },
+    {
+     "ticker": "CDW",
+     "rank": 4
+    },
+    {
+     "ticker": "CL",
+     "rank": 6
+    },
+    {
+     "ticker": "KHC",
+     "rank": 8
+    },
+    {
+     "ticker": "MMM",
+     "rank": 13
+    },
+    {
+     "ticker": "CCEP",
      "rank": 14
     }
    ],
    "exits": [
     {
-     "ticker": "MCK",
-     "old_rank": 15
+     "ticker": "SNPS",
+     "old_rank": 3
+    },
+    {
+     "ticker": "CSGP",
+     "old_rank": 4
+    },
+    {
+     "ticker": "CTSH",
+     "old_rank": 7
+    },
+    {
+     "ticker": "ACN",
+     "old_rank": 10
+    },
+    {
+     "ticker": "LIN",
+     "old_rank": 11
+    },
+    {
+     "ticker": "GSK",
+     "old_rank": 14
     }
    ],
-   "moves": []
+   "moves": [
+    {
+     "ticker": "SPGI",
+     "rank": 1,
+     "delta": 14
+    },
+    {
+     "ticker": "SPG",
+     "rank": 7,
+     "delta": 5
+    },
+    {
+     "ticker": "LOW",
+     "rank": 10,
+     "delta": -8
+    },
+    {
+     "ticker": "PGR",
+     "rank": 15,
+     "delta": -6
+    }
+   ]
   },
   "momentum": {
    "entries": [
     {
-     "ticker": "FAST",
-     "rank": 15
+     "ticker": "CDW",
+     "rank": 2
+    },
+    {
+     "ticker": "REGN",
+     "rank": 3
+    },
+    {
+     "ticker": "PG",
+     "rank": 10
+    },
+    {
+     "ticker": "CTAS",
+     "rank": 11
+    },
+    {
+     "ticker": "VRSK",
+     "rank": 12
     }
    ],
    "exits": [
     {
-     "ticker": "IBN",
+     "ticker": "NET",
+     "old_rank": 2
+    },
+    {
+     "ticker": "BIIB",
+     "old_rank": 4
+    },
+    {
+     "ticker": "WELL",
+     "old_rank": 7
+    },
+    {
+     "ticker": "DIS",
+     "old_rank": 14
+    },
+    {
+     "ticker": "FAST",
+     "old_rank": 15
+    }
+   ],
+   "moves": [
+    {
+     "ticker": "CCEP",
+     "rank": 5,
+     "delta": 6
+    },
+    {
+     "ticker": "PANW",
+     "rank": 8,
+     "delta": -5
+    }
+   ]
+  },
+  "value": {
+   "entries": [
+    {
+     "ticker": "WDC",
+     "rank": 4
+    },
+    {
+     "ticker": "UNP",
+     "rank": 13
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "MSFT",
+     "old_rank": 3
+    },
+    {
+     "ticker": "MNST",
      "old_rank": 12
     }
    ],
-   "moves": []
-  },
-  "value": {
-   "entries": [],
-   "exits": [],
    "moves": []
   },
   "analyst_flips": []

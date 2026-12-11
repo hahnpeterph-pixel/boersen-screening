@@ -1,2 +1,4 @@
 ticker,datum,kandidat,gruppe,punkte,position,rsi,erholung_begonnen,rsi_tief_rang,erholung_vol,zweig_a,einstieg,bezugstief,bezugstief_datum,atr,anker,ko_marke,korr_atr,korr_rang,luecken,kaufanteil
+HDB,2026-12-11,0,1 P,1,1,65.99,1.0,0.0,0.0,1.0,871.35,848.2,2026-12-11,20.125,2.25,802.92,1.4782605493314513,0.0,,75
+IBN,2026-12-11,0,1 P,1,1,65.19,1.0,0.0,0.0,1.0,1677.2,1584.9,2026-11-27,39.95,2.75,1475.04,1.8723384287262652,0.0,,100
 TSM,2026-12-11,0,1 P,1,5,35.07,0.0,1.0,0.0,1.0,2020.0,2000.0,2026-12-11,88.9286,2.25,1799.91,3.9357429718875503,0.5204081632653061,2026-10-23,100

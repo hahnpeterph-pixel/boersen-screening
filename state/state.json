@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated": "2026-12-11T09:39:41+00:00",
+ "generated": "2026-12-11T11:33:47+00:00",
  "ranks": {
   "turnaround": [
    "SPGI",
@@ -14,10 +14,10 @@
    "ABNB",
    "AMT",
    "CB",
-   "NVO",
    "PGR",
    "CCEP",
-   "MMM"
+   "MMM",
+   "CTAS"
   ],
   "momentum": [
    "ABNB",
@@ -67,12 +67,12 @@
    "ABNB",
    "AMT",
    "CB",
-   "NVO",
    "PGR",
    "CCEP",
    "MMM",
    "CTAS",
    "NVS",
+   "NVO",
    "CHTR",
    "LOW",
    "SNPS",
@@ -132,8 +132,8 @@
    "NEM",
    "XEL",
    "PANW",
-   "TMO",
    "NVS",
+   "TMO",
    "LLY",
    "BIIB",
    "CL",
@@ -172,7 +172,7 @@
    "SPG",
    "EQIX",
    "SO",
-   "DUK",
+   "AEP",
    "NXPI",
    "AMAT",
    "TSM",
@@ -1021,7 +1021,7 @@
     "above_sma200": false,
     "pct_above_sma50": -14.99501846266299,
     "pct_above_sma100": -13.517100580123953,
-    "pct_above_sma200": -12.857269970536588,
+    "pct_above_sma200": -12.857270041214598,
     "sma50_slope": -1.51,
     "sma200_slope": 0.81,
     "higher_low": false,
@@ -1804,6 +1804,272 @@
     ]
    }
   },
+  "AEP": {
+   "name": "American Electric Power Company",
+   "stand": "2026-12-10",
+   "isin": null,
+   "index": "NASDAQ",
+   "sector": "Utilities",
+   "country": "United States",
+   "exchange": "NMS",
+   "metrics": {
+    "last": 124.07,
+    "dd_ath": -9.2,
+    "days_since_ath": 167,
+    "range_pos": 52.3,
+    "above_sma50": false,
+    "above_sma100": false,
+    "above_sma200": false,
+    "pct_above_sma50": -1.765833317072829,
+    "pct_above_sma100": -0.5575316561767907,
+    "pct_above_sma200": -2.4201066773456015,
+    "sma50_slope": 2.33,
+    "sma200_slope": 0.49,
+    "higher_low": true,
+    "higher_low_pct": 6.3,
+    "rsi14": 40.2,
+    "rsi_min60": 28.8,
+    "rsi_week": 48.2,
+    "perf": {
+     "m1": -2.9,
+     "m3": 1.4,
+     "m6": -2.0,
+     "m12": 10.2
+    },
+    "rs6": 9.8,
+    "vol_pressure_5d": 0.43,
+    "vol_breakout": 1.34
+   },
+   "flags": [],
+   "earnings_in": null,
+   "analyst": {
+    "upgrades_30d": 0,
+    "downgrades_30d": 0,
+    "net_30d": 0,
+    "last_action": null,
+    "last_firm": null,
+    "last_date": null,
+    "actions": [],
+    "consensus": {
+     "kaufen_pct": 70,
+     "halten_pct": 30,
+     "verkaufen_pct": 0,
+     "total": 10,
+     "unclassified": 0
+    },
+    "quelle": "Einzelratings",
+    "price_targets": {
+     "current": 124.07,
+     "high": 154.0,
+     "low": 126.0,
+     "mean": 141.72726,
+     "median": 143.5
+    },
+    "konsens_firmen": [],
+    "merged_firmen": [],
+    "merged_ziele": {}
+   },
+   "revision_note": null,
+   "target": {
+    "target_abs": 143.5,
+    "upside_pct": 15.7,
+    "fresh": null,
+    "n_analysts": 22,
+    "empfehlung": "kaufen",
+    "rec_breakdown": {
+     "kaufen_pct": 70,
+     "halten_pct": 30,
+     "verkaufen_pct": 0,
+     "total": 10,
+     "unclassified": 0
+    }
+   },
+   "scores": {
+    "turnaround": 58.9,
+    "momentum": 19.8,
+    "value": 50.8
+   },
+   "why": {
+    "turnaround": [
+     "hoeheres Tief",
+     "50-Tage-Linie dreht nach oben",
+     "RSI erholt sich aus dem ueberverkauften Bereich",
+     "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
+    ],
+    "momentum": [
+     "aber: Verkaufsdruck diese Woche trotz Naehe zum Hoch"
+    ],
+    "value": [
+     "erwartetes KGV unter aktuellem",
+     "Umsatzwachstum 14%",
+     "16% Abstand zum Kursziel"
+    ]
+   },
+   "breakdown": {
+    "turnaround": [
+     {
+      "label": "Hoeheres Tief",
+      "points": 21.4,
+      "max": 25,
+      "detail": "ja, 30T-Tief liegt 6.3% ueber dem 90T-Tief davor"
+     },
+     {
+      "label": "Abstand 50T-Linie",
+      "points": 2.1,
+      "max": 10,
+      "detail": "-1.8% darunter 50T-Linie"
+     },
+     {
+      "label": "Ueber 100T-Linie",
+      "points": 0.0,
+      "max": 5,
+      "detail": "nein"
+     },
+     {
+      "label": "50T-Linie im Aufwaertstrend",
+      "points": 8.3,
+      "max": 10,
+      "detail": "+2.3% Veraenderung der Linie in 21 Tagen"
+     },
+     {
+      "label": "RSI-Erholung",
+      "points": 15.0,
+      "max": 15,
+      "detail": "RSI 40, aus Ueberverkauft"
+     },
+     {
+      "label": "Volumen-Ausbruch",
+      "points": 2.1,
+      "max": 5,
+      "detail": "leicht erhoeht (1.34x Ø20T)"
+     },
+     {
+      "label": "Position 52W-Spanne",
+      "points": 10.0,
+      "max": 10,
+      "detail": "52% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+     },
+     {
+      "label": "Kauf-/Verkaufsdruck 5T",
+      "points": 0.0,
+      "max": 20,
+      "detail": "mehr Verkaeufer als Kaeufer (0.43x)"
+     }
+    ],
+    "momentum": [
+     {
+      "label": "Rel. Staerke 6M",
+      "points": 13.8,
+      "max": 28,
+      "detail": "+10% staerker/schwaecher als der Index"
+     },
+     {
+      "label": "Abstand 50T-Linie",
+      "points": 2.1,
+      "max": 10,
+      "detail": "-1.8% darunter 50T-Linie"
+     },
+     {
+      "label": "Abstand 200T-Linie",
+      "points": 1.0,
+      "max": 10,
+      "detail": "-2.4% darunter 200T-Linie"
+     },
+     {
+      "label": "Ueber 100T-Linie",
+      "points": 0.0,
+      "max": 5,
+      "detail": "nein"
+     },
+     {
+      "label": "200T-Linie im Aufwaertstrend",
+      "points": 1.2,
+      "max": 10,
+      "detail": "+0.5% Veraenderung der Linie in 21 Tagen"
+     },
+     {
+      "label": "Position 52W-Spanne",
+      "points": 0.0,
+      "max": 15,
+      "detail": "52% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+     },
+     {
+      "label": "Volumen-Ausbruch",
+      "points": 1.7,
+      "max": 4,
+      "detail": "leicht erhoeht (1.34x Ø20T)"
+     },
+     {
+      "label": "Kauf-/Verkaufsdruck 5T",
+      "points": 0.0,
+      "max": 18,
+      "detail": "mehr Verkaeufer als Kaeufer (0.43x)"
+     }
+    ],
+    "value": [
+     {
+      "label": "KGV verbessert",
+      "points": 10,
+      "max": 10,
+      "detail": "18.1 < 20.5"
+     },
+     {
+      "label": "KGV Niveau",
+      "points": 5.9,
+      "max": 10,
+      "detail": "18.1"
+     },
+     {
+      "label": "Free Cashflow",
+      "points": 0.0,
+      "max": 15,
+      "detail": "negativ/k.A."
+     },
+     {
+      "label": "Marge",
+      "points": 7.1,
+      "max": 10,
+      "detail": "14.2%"
+     },
+     {
+      "label": "Umsatzwachstum",
+      "points": 13.7,
+      "max": 15,
+      "detail": "14%"
+     },
+     {
+      "label": "Eigenkapitalrendite",
+      "points": 2.8,
+      "max": 10,
+      "detail": "10.6%"
+     },
+     {
+      "label": "Verschuldung",
+      "points": 2.4,
+      "max": 10,
+      "detail": "162"
+     },
+     {
+      "label": "Ueber 200T-Linie",
+      "points": 0.0,
+      "max": 5,
+      "detail": "nein"
+     },
+     {
+      "label": "Analysten-Revisionen",
+      "points": 5.0,
+      "max": 10,
+      "detail": "0"
+     },
+     {
+      "label": "Kursziel-Abstand",
+      "points": 3.9,
+      "max": 5,
+      "detail": "16%"
+     }
+    ]
+   }
+  },
   "AMAT": {
    "name": "Applied Materials, Inc.",
    "stand": "2026-12-10",
@@ -1821,8 +2087,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -23.817021560138596,
-    "pct_above_sma100": -32.276659435720326,
-    "pct_above_sma200": -33.145611343799295,
+    "pct_above_sma100": -32.27665924714857,
+    "pct_above_sma200": -33.14561138974022,
     "sma50_slope": -11.37,
     "sma200_slope": -0.19,
     "higher_low": false,
@@ -2375,8 +2641,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 5.286145253268271,
-    "pct_above_sma100": 10.636060566562744,
-    "pct_above_sma200": 22.260648783245497,
+    "pct_above_sma100": 10.636061200133607,
+    "pct_above_sma200": 22.26064907338472,
     "sma50_slope": 6.17,
     "sma200_slope": 2.88,
     "higher_low": true,
@@ -3436,32 +3702,32 @@
    "country": "Netherlands",
    "exchange": "NMS",
    "metrics": {
-    "last": 1150.8,
-    "dd_ath": -33.0,
+    "last": 1165.8,
+    "dd_ath": -32.1,
     "days_since_ath": 164,
-    "range_pos": 33.3,
+    "range_pos": 35.0,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -15.487397210195919,
-    "pct_above_sma100": -19.298756272150285,
-    "pct_above_sma200": -17.611059731577928,
-    "sma50_slope": -7.62,
+    "pct_above_sma50": -14.404683150464026,
+    "pct_above_sma100": -18.255461802107853,
+    "pct_above_sma200": -16.54164988610519,
+    "sma50_slope": -7.6,
     "sma200_slope": 0.09,
     "higher_low": false,
     "higher_low_pct": -17.8,
-    "rsi14": 37.8,
+    "rsi14": 39.1,
     "rsi_min60": 28.2,
-    "rsi_week": 37.8,
+    "rsi_week": 38.5,
     "perf": {
-     "m1": -16.4,
-     "m3": -16.4,
-     "m6": -31.2,
-     "m12": 27.4
+     "m1": -15.3,
+     "m3": -15.3,
+     "m6": -30.3,
+     "m12": 29.1
     },
-    "rs6": -19.4,
-    "vol_pressure_5d": 0.26,
-    "vol_breakout": 0.13
+    "rs6": -18.5,
+    "vol_pressure_5d": 0.25,
+    "vol_breakout": 0.22
    },
    "flags": [],
    "earnings_in": null,
@@ -3501,7 +3767,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 2041.01,
-    "upside_pct": 77.4,
+    "upside_pct": 75.1,
     "fresh": null,
     "n_analysts": 16,
     "empfehlung": "klar kaufen",
@@ -3514,7 +3780,7 @@
     }
    },
    "scores": {
-    "turnaround": 23.2,
+    "turnaround": 24.3,
     "momentum": 0.2,
     "value": 84.8
    },
@@ -3530,7 +3796,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 55%",
-     "77% Abstand zum Kursziel"
+     "75% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -3545,7 +3811,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-15.5% darunter 50T-Linie"
+      "detail": "-14.4% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -3561,27 +3827,27 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 13.2,
+      "points": 14.3,
       "max": 15,
-      "detail": "RSI 38, aus Ueberverkauft"
+      "detail": "RSI 39, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.13x Ø20T)"
+      "detail": "unterdurchschnittlich (0.22x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "33% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "35% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.26x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.25x)"
      }
     ],
     "momentum": [
@@ -3589,19 +3855,19 @@
       "label": "Rel. Staerke 6M",
       "points": 0.0,
       "max": 28,
-      "detail": "-19% staerker/schwaecher als der Index"
+      "detail": "-18% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-15.5% darunter 50T-Linie"
+      "detail": "-14.4% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-17.6% darunter 200T-Linie"
+      "detail": "-16.5% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -3619,19 +3885,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "33% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "35% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.13x Ø20T)"
+      "detail": "unterdurchschnittlich (0.22x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.26x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.25x)"
      }
     ],
     "value": [
@@ -3693,7 +3959,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "77%"
+      "detail": "75%"
      }
     ]
    }
@@ -4240,32 +4506,32 @@
    "country": "United Kingdom",
    "exchange": "NYQ",
    "metrics": {
-    "last": 141.98,
-    "dd_ath": -8.6,
+    "last": 142.7,
+    "dd_ath": -8.2,
     "days_since_ath": 287,
-    "range_pos": 67.1,
+    "range_pos": 68.9,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 5.916019145152229,
-    "pct_above_sma100": 11.115234089820024,
-    "pct_above_sma200": 6.245804211632766,
-    "sma50_slope": 5.8,
+    "pct_above_sma50": 6.44169948681228,
+    "pct_above_sma100": 11.672422116424364,
+    "pct_above_sma200": 6.7817145870609385,
+    "sma50_slope": 5.81,
     "sma200_slope": -0.56,
     "higher_low": true,
     "higher_low_pct": 16.1,
-    "rsi14": 56.5,
+    "rsi14": 58.7,
     "rsi_min60": 38.1,
-    "rsi_week": 58.4,
+    "rsi_week": 59.1,
     "perf": {
-     "m1": 1.9,
-     "m3": 17.2,
-     "m6": 5.4,
-     "m12": 5.6
+     "m1": 2.4,
+     "m3": 17.8,
+     "m6": 5.9,
+     "m12": 6.2
     },
-    "rs6": 17.2,
+    "rs6": 17.7,
     "vol_pressure_5d": 0.41,
-    "vol_breakout": 0.05
+    "vol_breakout": 0.08
    },
    "flags": [],
    "earnings_in": null,
@@ -4305,7 +4571,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 169.43,
-    "upside_pct": 19.3,
+    "upside_pct": 18.7,
     "fresh": null,
     "n_analysts": 12,
     "empfehlung": "kaufen",
@@ -4318,9 +4584,9 @@
     }
    },
    "scores": {
-    "turnaround": 62.1,
-    "momentum": 49.2,
-    "value": 79.1
+    "turnaround": 59.8,
+    "momentum": 50.7,
+    "value": 79.0
    },
    "why": {
     "turnaround": [
@@ -4330,7 +4596,7 @@
      "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
     ],
     "momentum": [
-     "relative Staerke +17% vs. Index",
+     "relative Staerke +18% vs. Index",
      "ueber 50- und 200-Tage-Linie",
      "aber: Verkaufsdruck diese Woche trotz Naehe zum Hoch"
     ],
@@ -4352,7 +4618,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+5.9% darueber 50T-Linie"
+      "detail": "+6.4% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -4368,21 +4634,21 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 8.1,
+      "points": 6.8,
       "max": 15,
-      "detail": "RSI 56"
+      "detail": "RSI 59"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.05x Ø20T)"
+      "detail": "unterdurchschnittlich (0.08x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 4.0,
+      "points": 3.0,
       "max": 10,
-      "detail": "67% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "69% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
@@ -4394,21 +4660,21 @@
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 20.7,
+      "points": 21.2,
       "max": 28,
-      "detail": "+17% staerker/schwaecher als der Index"
+      "detail": "+18% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+5.9% darueber 50T-Linie"
+      "detail": "+6.4% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+6.2% darueber 200T-Linie"
+      "detail": "+6.8% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -4424,15 +4690,15 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 3.5,
+      "points": 4.5,
       "max": 15,
-      "detail": "67% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "69% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.05x Ø20T)"
+      "detail": "unterdurchschnittlich (0.08x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
@@ -4498,7 +4764,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 4.8,
+      "points": 4.7,
       "max": 5,
       "detail": "19%"
      }
@@ -4792,7 +5058,7 @@
     "above_sma200": false,
     "pct_above_sma50": -2.6951094826125788,
     "pct_above_sma100": -12.293482075387574,
-    "pct_above_sma200": -11.940520906536612,
+    "pct_above_sma200": -11.940521023627104,
     "sma50_slope": -5.07,
     "sma200_slope": -1.36,
     "higher_low": false,
@@ -5055,8 +5321,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -9.161611311530638,
-    "pct_above_sma100": -16.373075756252952,
-    "pct_above_sma200": -20.015308898540873,
+    "pct_above_sma100": -16.37307598465998,
+    "pct_above_sma200": -20.01530887242281,
     "sma50_slope": -7.8,
     "sma200_slope": -1.93,
     "higher_low": false,
@@ -5320,7 +5586,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.158895675831477,
     "pct_above_sma100": 10.009254534986955,
-    "pct_above_sma200": 16.84798072759326,
+    "pct_above_sma200": 16.847980596608835,
     "sma50_slope": 6.22,
     "sma200_slope": 2.15,
     "higher_low": true,
@@ -5853,7 +6119,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.698766404058976,
     "pct_above_sma100": 13.584242361581488,
-    "pct_above_sma200": 24.615718635482487,
+    "pct_above_sma200": 24.61571846287547,
     "sma50_slope": 7.75,
     "sma200_slope": 3.44,
     "higher_low": true,
@@ -6123,8 +6389,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -10.989675366122853,
-    "pct_above_sma100": -12.597403976721699,
-    "pct_above_sma200": -15.116907442678496,
+    "pct_above_sma100": -12.597403676759921,
+    "pct_above_sma200": -15.116907018302406,
     "sma50_slope": -2.75,
     "sma200_slope": -1.02,
     "higher_low": false,
@@ -6656,7 +6922,7 @@
     "above_sma200": true,
     "pct_above_sma50": 11.13953775753016,
     "pct_above_sma100": 9.493733924564207,
-    "pct_above_sma200": 5.706790112995419,
+    "pct_above_sma200": 5.7067900318973575,
     "sma50_slope": 3.46,
     "sma200_slope": -1.69,
     "higher_low": true,
@@ -6923,7 +7189,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.325921699767111,
     "pct_above_sma100": 11.133997034090237,
-    "pct_above_sma200": 11.340434511903341,
+    "pct_above_sma200": 11.34043447642461,
     "sma50_slope": 8.52,
     "sma200_slope": 1.35,
     "higher_low": true,
@@ -7734,7 +8000,7 @@
     "above_sma200": true,
     "pct_above_sma50": 10.104624083642966,
     "pct_above_sma100": 6.902229085569078,
-    "pct_above_sma200": 11.848857522823963,
+    "pct_above_sma200": 11.848857399488754,
     "sma50_slope": -2.37,
     "sma200_slope": 2.22,
     "higher_low": false,
@@ -8268,8 +8534,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -3.661084341039278,
-    "pct_above_sma100": -3.0404241437972046,
-    "pct_above_sma200": 2.5666013842109647,
+    "pct_above_sma100": -3.0404242181854557,
+    "pct_above_sma200": 2.566601592312323,
     "sma50_slope": 2.72,
     "sma200_slope": 2.41,
     "higher_low": true,
@@ -8537,8 +8803,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 1.3259344398949935,
-    "pct_above_sma100": 5.21071938292057,
-    "pct_above_sma200": 13.83256413707672,
+    "pct_above_sma100": 5.210719076240511,
+    "pct_above_sma200": 13.832563778073293,
     "sma50_slope": 4.84,
     "sma200_slope": 1.58,
     "higher_low": true,
@@ -8807,7 +9073,7 @@
     "above_sma200": true,
     "pct_above_sma50": -0.7180330810153235,
     "pct_above_sma100": 3.6565643985212892,
-    "pct_above_sma200": 10.616219276756,
+    "pct_above_sma200": 10.6162194629553,
     "sma50_slope": 1.55,
     "sma200_slope": -1.4,
     "higher_low": true,
@@ -9869,7 +10135,7 @@
     "above_sma200": false,
     "pct_above_sma50": 0.44075254644195816,
     "pct_above_sma100": 1.3315330326414854,
-    "pct_above_sma200": -0.8248331353760907,
+    "pct_above_sma200": -0.8248330931615699,
     "sma50_slope": 3.52,
     "sma200_slope": 0.29,
     "higher_low": true,
@@ -10135,8 +10401,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -3.8031175642675996,
-    "pct_above_sma100": -6.088733963679571,
-    "pct_above_sma200": -5.0519688545619275,
+    "pct_above_sma100": -6.088733740013808,
+    "pct_above_sma200": -5.0519685878251845,
     "sma50_slope": -2.86,
     "sma200_slope": 0.88,
     "higher_low": false,
@@ -10416,8 +10682,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": -1.3662243323508072,
-    "pct_above_sma100": 1.5226138766094133,
-    "pct_above_sma200": 7.744482577951017,
+    "pct_above_sma100": 1.5226139526733906,
+    "pct_above_sma200": 7.7444827064604205,
     "sma50_slope": 3.17,
     "sma200_slope": 1.75,
     "higher_low": true,
@@ -10951,7 +11217,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.5126216838326823,
     "pct_above_sma100": 7.172754344043031,
-    "pct_above_sma200": 11.223436808736743,
+    "pct_above_sma200": 11.223436687487265,
     "sma50_slope": 9.49,
     "sma200_slope": 0.22,
     "higher_low": true,
@@ -11493,7 +11759,7 @@
     "above_sma200": true,
     "pct_above_sma50": 3.630588009801361,
     "pct_above_sma100": 10.917791204145221,
-    "pct_above_sma200": 18.579213288364294,
+    "pct_above_sma200": 18.57921338336148,
     "sma50_slope": 5.96,
     "sma200_slope": 1.84,
     "higher_low": true,
@@ -11760,7 +12026,7 @@
     "above_sma200": false,
     "pct_above_sma50": -11.523147564650493,
     "pct_above_sma100": -16.710326429149823,
-    "pct_above_sma200": -19.264139236078982,
+    "pct_above_sma200": -19.264139199013663,
     "sma50_slope": -7.12,
     "sma200_slope": -1.17,
     "higher_low": false,
@@ -12022,7 +12288,7 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -11.186644136746649,
-    "pct_above_sma100": -16.282709462690093,
+    "pct_above_sma100": -16.282709541330075,
     "pct_above_sma200": -18.75002274039852,
     "sma50_slope": -7.1,
     "sma200_slope": -1.06,
@@ -12285,8 +12551,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 3.2111980322695466,
-    "pct_above_sma100": 2.854399196874513,
-    "pct_above_sma200": 0.12109658333161466,
+    "pct_above_sma100": 2.8543992679359365,
+    "pct_above_sma200": 0.12109651599683247,
     "sma50_slope": 3.65,
     "sma200_slope": -0.79,
     "higher_low": true,
@@ -13094,7 +13360,7 @@
     "above_sma200": false,
     "pct_above_sma50": -10.330501383823798,
     "pct_above_sma100": -11.80651167554414,
-    "pct_above_sma200": -17.160431193820557,
+    "pct_above_sma200": -17.160431606204686,
     "sma50_slope": -1.77,
     "sma200_slope": -3.63,
     "higher_low": true,
@@ -13629,7 +13895,7 @@
     "above_sma200": true,
     "pct_above_sma50": -4.203023467122568,
     "pct_above_sma100": 0.9549468741852474,
-    "pct_above_sma200": 7.7329826224789455,
+    "pct_above_sma200": 7.73298258902857,
     "sma50_slope": 4.27,
     "sma200_slope": 2.27,
     "higher_low": true,
@@ -13896,8 +14162,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 4.319544990540858,
-    "pct_above_sma100": 3.2176781895180806,
-    "pct_above_sma200": 7.403321690354225,
+    "pct_above_sma100": 3.2176782708007945,
+    "pct_above_sma200": 7.403321954380249,
     "sma50_slope": 1.85,
     "sma200_slope": 1.02,
     "higher_low": true,
@@ -14164,7 +14430,7 @@
     "above_sma200": false,
     "pct_above_sma50": -14.001332270116606,
     "pct_above_sma100": -21.199959325487004,
-    "pct_above_sma200": -24.78211883600666,
+    "pct_above_sma200": -24.78211886768744,
     "sma50_slope": -8.65,
     "sma200_slope": -0.13,
     "higher_low": false,
@@ -14429,7 +14695,7 @@
     "above_sma200": true,
     "pct_above_sma50": -0.0012880200664922015,
     "pct_above_sma100": 2.8933819870079924,
-    "pct_above_sma200": 2.1132815999580945,
+    "pct_above_sma200": 2.1132816312792624,
     "sma50_slope": 4.29,
     "sma200_slope": 1.05,
     "higher_low": true,
@@ -15227,7 +15493,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.587165441108265,
     "pct_above_sma100": 11.717451570935822,
-    "pct_above_sma200": 14.738612719650114,
+    "pct_above_sma200": 14.738612767332505,
     "sma50_slope": 8.69,
     "sma200_slope": 2.39,
     "higher_low": true,
@@ -15494,8 +15760,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -16.124710944464926,
-    "pct_above_sma100": -20.159689002900617,
-    "pct_above_sma200": -25.36748868103249,
+    "pct_above_sma100": -20.159688917877215,
+    "pct_above_sma200": -25.367488476725676,
     "sma50_slope": -7.29,
     "sma200_slope": -2.0,
     "higher_low": false,
@@ -15760,7 +16026,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.2433008788524047,
     "pct_above_sma100": 3.6925139863991596,
-    "pct_above_sma200": 7.548761195820708,
+    "pct_above_sma200": 7.548761128291481,
     "sma50_slope": 3.85,
     "sma200_slope": 1.4,
     "higher_low": true,
@@ -16834,7 +17100,7 @@
     "above_sma200": false,
     "pct_above_sma50": -25.041420971574723,
     "pct_above_sma100": -30.531289201719147,
-    "pct_above_sma200": -24.735854261929234,
+    "pct_above_sma200": -24.735854455438965,
     "sma50_slope": -16.18,
     "sma200_slope": 3.62,
     "higher_low": false,
@@ -17099,8 +17365,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -13.713331586150945,
-    "pct_above_sma100": -11.061525874033872,
-    "pct_above_sma200": -1.1907929384190052,
+    "pct_above_sma100": -11.061525928697735,
+    "pct_above_sma200": -1.1907930733605854,
     "sma50_slope": -1.05,
     "sma200_slope": 1.81,
     "higher_low": false,
@@ -17629,7 +17895,7 @@
     "above_sma200": false,
     "pct_above_sma50": -14.048126852731723,
     "pct_above_sma100": -20.1258281315854,
-    "pct_above_sma200": -10.247645763815372,
+    "pct_above_sma200": -10.247645781133219,
     "sma50_slope": -13.12,
     "sma200_slope": 3.8,
     "higher_low": false,
@@ -18161,8 +18427,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -32.719303411075195,
-    "pct_above_sma100": -37.76257044433444,
-    "pct_above_sma200": -37.20817047760604,
+    "pct_above_sma100": -37.762570303126644,
+    "pct_above_sma200": -37.20817028595975,
     "sma50_slope": -13.89,
     "sma200_slope": -1.91,
     "higher_low": false,
@@ -18463,7 +18729,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.1784707553301965,
     "pct_above_sma100": 4.540341943098447,
-    "pct_above_sma200": 1.4226334288228504,
+    "pct_above_sma200": 1.4226334912921468,
     "sma50_slope": 4.65,
     "sma200_slope": 1.08,
     "higher_low": true,
@@ -18732,7 +18998,7 @@
     "above_sma200": false,
     "pct_above_sma50": -4.97349946802248,
     "pct_above_sma100": -10.17609203387958,
-    "pct_above_sma200": -15.34236342484655,
+    "pct_above_sma200": -15.34236329524421,
     "sma50_slope": -0.79,
     "sma200_slope": -0.77,
     "higher_low": false,
@@ -19804,7 +20070,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.6851392048176086,
     "pct_above_sma100": -1.2095273426618869,
-    "pct_above_sma200": 8.35282879577286,
+    "pct_above_sma200": 8.352828517550659,
     "sma50_slope": 1.28,
     "sma200_slope": 2.19,
     "higher_low": true,
@@ -20070,8 +20336,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -0.26691296423042576,
-    "pct_above_sma100": -7.9882104344425775,
-    "pct_above_sma200": -8.727462487394433,
+    "pct_above_sma100": -7.988210918502503,
+    "pct_above_sma200": -8.72746287439874,
     "sma50_slope": -3.44,
     "sma200_slope": -1.44,
     "higher_low": false,
@@ -20603,8 +20869,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -0.7463866441648093,
-    "pct_above_sma100": -0.6712288452315307,
-    "pct_above_sma200": -4.461756723443444,
+    "pct_above_sma100": -0.6712283964088739,
+    "pct_above_sma200": -4.461756204417366,
     "sma50_slope": 2.39,
     "sma200_slope": -1.22,
     "higher_low": true,
@@ -21135,7 +21401,7 @@
     "above_sma200": true,
     "pct_above_sma50": -4.184410442612929,
     "pct_above_sma100": -3.7185677509881665,
-    "pct_above_sma200": 6.613321566158326,
+    "pct_above_sma200": 6.613321645629311,
     "sma50_slope": 2.88,
     "sma200_slope": 2.77,
     "higher_low": true,
@@ -21412,7 +21678,7 @@
     "above_sma200": false,
     "pct_above_sma50": -10.670730909329762,
     "pct_above_sma100": -10.524015162883494,
-    "pct_above_sma200": -10.784389142247008,
+    "pct_above_sma200": -10.784388962419978,
     "sma50_slope": -4.17,
     "sma200_slope": 1.39,
     "higher_low": false,
@@ -21674,8 +21940,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 16.768605819828952,
-    "pct_above_sma100": 24.22614064037354,
-    "pct_above_sma200": 35.50154416833866,
+    "pct_above_sma100": 24.22614054942118,
+    "pct_above_sma200": 35.50154449297547,
     "sma50_slope": 9.34,
     "sma200_slope": 2.86,
     "higher_low": true,
@@ -21944,7 +22210,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.919686377695489,
     "pct_above_sma100": 13.684215132230925,
-    "pct_above_sma200": 24.328168926020275,
+    "pct_above_sma200": 24.32816887610858,
     "sma50_slope": 10.01,
     "sma200_slope": 3.72,
     "higher_low": true,
@@ -22211,8 +22477,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -15.388987640854612,
-    "pct_above_sma100": -17.693396595358546,
-    "pct_above_sma200": -15.694046274207917,
+    "pct_above_sma100": -17.69339670419071,
+    "pct_above_sma200": -15.694046474029511,
     "sma50_slope": -2.8,
     "sma200_slope": 0.95,
     "higher_low": false,
@@ -22475,8 +22741,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 1.3195908817520197,
-    "pct_above_sma100": 1.8079574523538922,
-    "pct_above_sma200": 3.6848823130512853,
+    "pct_above_sma100": 1.8079575282514027,
+    "pct_above_sma200": 3.684882667299294,
     "sma50_slope": 4.14,
     "sma200_slope": 1.39,
     "higher_low": true,
@@ -23277,8 +23543,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": 0.21860028702513912,
-    "pct_above_sma100": -4.019860228902639,
-    "pct_above_sma200": -10.263907550652451,
+    "pct_above_sma100": -4.01985988059852,
+    "pct_above_sma200": -10.263907132020055,
     "sma50_slope": -1.26,
     "sma200_slope": -1.9,
     "higher_low": true,
@@ -24367,8 +24633,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -6.460387784146471,
-    "pct_above_sma100": -3.2196523121432286,
-    "pct_above_sma200": 0.6002305878719527,
+    "pct_above_sma100": -3.2196522061938238,
+    "pct_above_sma200": 0.6002302444378271,
     "sma50_slope": 2.78,
     "sma200_slope": 2.57,
     "higher_low": true,
@@ -25435,7 +25701,7 @@
     "above_sma200": false,
     "pct_above_sma50": -0.46687171444581566,
     "pct_above_sma100": 1.1822154113569017,
-    "pct_above_sma200": -0.04013766007225916,
+    "pct_above_sma200": -0.04013780686181745,
     "sma50_slope": 4.2,
     "sma200_slope": 0.5,
     "higher_low": true,
@@ -26499,7 +26765,7 @@
     "above_sma200": false,
     "pct_above_sma50": -18.574020832718542,
     "pct_above_sma100": -28.10235574250568,
-    "pct_above_sma200": -32.79717264545875,
+    "pct_above_sma200": -32.797172593469284,
     "sma50_slope": -12.85,
     "sma200_slope": -1.97,
     "higher_low": false,
@@ -26764,7 +27030,7 @@
     "above_sma200": false,
     "pct_above_sma50": -21.57708730301433,
     "pct_above_sma100": -21.703922438358248,
-    "pct_above_sma200": -14.099739366986608,
+    "pct_above_sma200": -14.09973926730027,
     "sma50_slope": -8.81,
     "sma200_slope": -0.09,
     "higher_low": false,
@@ -27028,7 +27294,7 @@
     "above_sma200": true,
     "pct_above_sma50": -2.3758299222623624,
     "pct_above_sma100": 1.2719198089925499,
-    "pct_above_sma200": 7.46280466358622,
+    "pct_above_sma200": 7.462804705525583,
     "sma50_slope": 0.82,
     "sma200_slope": 1.91,
     "higher_low": true,
@@ -27571,7 +27837,7 @@
     "above_sma200": false,
     "pct_above_sma50": -8.937084849856324,
     "pct_above_sma100": -15.467359272477943,
-    "pct_above_sma200": -15.676960252347937,
+    "pct_above_sma200": -15.676960307238009,
     "sma50_slope": -5.7,
     "sma200_slope": -0.75,
     "higher_low": false,
@@ -28101,7 +28367,7 @@
     "above_sma200": true,
     "pct_above_sma50": 14.316655804171784,
     "pct_above_sma100": 17.791280043930602,
-    "pct_above_sma200": 15.100179406014735,
+    "pct_above_sma200": 15.100179442322869,
     "sma50_slope": 3.21,
     "sma200_slope": -0.74,
     "higher_low": true,
@@ -28366,8 +28632,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -3.4463561390276065,
-    "pct_above_sma100": -3.0277824508877837,
-    "pct_above_sma200": 2.8057555118124133,
+    "pct_above_sma100": -3.0277826740499725,
+    "pct_above_sma200": 2.8057554491075942,
     "sma50_slope": 0.43,
     "sma200_slope": 1.5,
     "higher_low": true,
@@ -28632,7 +28898,7 @@
     "above_sma200": false,
     "pct_above_sma50": -8.262745667526994,
     "pct_above_sma100": -11.041778564914917,
-    "pct_above_sma200": -6.351448094974643,
+    "pct_above_sma200": -6.351447918418973,
     "sma50_slope": -2.86,
     "sma200_slope": 0.55,
     "higher_low": false,
@@ -28894,8 +29160,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 1.8021337267345894,
-    "pct_above_sma100": 5.5285128800734995,
-    "pct_above_sma200": 13.33388616850042,
+    "pct_above_sma100": 5.528512790807905,
+    "pct_above_sma200": 13.333886374418213,
     "sma50_slope": 4.06,
     "sma200_slope": 2.48,
     "higher_low": true,
@@ -29164,7 +29430,7 @@
     "above_sma200": true,
     "pct_above_sma50": 8.773592973546208,
     "pct_above_sma100": 9.375799086634796,
-    "pct_above_sma200": 3.6498182500817267,
+    "pct_above_sma200": 3.6498183658021155,
     "sma50_slope": 5.02,
     "sma200_slope": -1.42,
     "higher_low": true,
@@ -29428,8 +29694,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 3.7868307067101092,
-    "pct_above_sma100": 5.307176744257425,
-    "pct_above_sma200": 13.173268894891322,
+    "pct_above_sma100": 5.307176835992156,
+    "pct_above_sma200": 13.173268841915764,
     "sma50_slope": 4.99,
     "sma200_slope": 1.53,
     "higher_low": true,
@@ -29970,8 +30236,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -5.72221684641796,
-    "pct_above_sma100": -8.72788412450899,
-    "pct_above_sma200": -17.590236698187102,
+    "pct_above_sma100": -8.72788421772903,
+    "pct_above_sma200": -17.590237040168844,
     "sma50_slope": -0.92,
     "sma200_slope": -5.81,
     "higher_low": false,
@@ -30235,7 +30501,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.208446692629677,
     "pct_above_sma100": 12.646886177356787,
-    "pct_above_sma200": 16.15878201929226,
+    "pct_above_sma200": 16.1587830266142,
     "sma50_slope": 7.13,
     "sma200_slope": 1.22,
     "higher_low": true,
@@ -30502,7 +30768,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.9791463664338806,
     "pct_above_sma100": 1.525745134259604,
-    "pct_above_sma200": 4.294771686076904,
+    "pct_above_sma200": 4.2947721194344535,
     "sma50_slope": 3.46,
     "sma200_slope": -0.16,
     "higher_low": true,
@@ -30769,8 +31035,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": -0.17654494734536952,
-    "pct_above_sma100": 2.625504974594195,
-    "pct_above_sma200": 13.914937644962787,
+    "pct_above_sma100": 2.625504481128016,
+    "pct_above_sma200": 13.914937442293995,
     "sma50_slope": 3.48,
     "sma200_slope": 3.26,
     "higher_low": true,
@@ -31300,7 +31566,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.0080256789808875,
     "pct_above_sma100": 10.746878137174875,
-    "pct_above_sma200": 21.22735025923028,
+    "pct_above_sma200": 21.2273497904379,
     "sma50_slope": 5.69,
     "sma200_slope": 2.99,
     "higher_low": true,
@@ -31577,7 +31843,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.05348850848566,
     "pct_above_sma100": 3.019526280698881,
-    "pct_above_sma200": 4.2231213563427294,
+    "pct_above_sma200": 4.223121313188183,
     "sma50_slope": -0.67,
     "sma200_slope": 0.51,
     "higher_low": true,
@@ -32914,32 +33180,32 @@
    "country": "Spain",
    "exchange": "NYQ",
    "metrics": {
-    "last": 21.01,
-    "dd_ath": -16.0,
+    "last": 21.24,
+    "dd_ath": -15.1,
     "days_since_ath": 91,
-    "range_pos": 49.6,
+    "range_pos": 52.5,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -6.8208217456899085,
-    "pct_above_sma100": -10.390222091418089,
-    "pct_above_sma200": -2.062016039767678,
-    "sma50_slope": -4.03,
-    "sma200_slope": 1.51,
-    "higher_low": false,
-    "higher_low_pct": -0.2,
-    "rsi14": 36.6,
+    "pct_above_sma50": -5.819989257237057,
+    "pct_above_sma100": -9.418136581056979,
+    "pct_above_sma200": -0.9951820661545541,
+    "sma50_slope": -4.01,
+    "sma200_slope": 1.52,
+    "higher_low": true,
+    "higher_low_pct": 0.9,
+    "rsi14": 38.4,
     "rsi_min60": 28.2,
-    "rsi_week": 44.2,
+    "rsi_week": 45.2,
     "perf": {
-     "m1": -10.7,
-     "m3": -14.3,
-     "m6": -0.7,
-     "m12": 14.2
+     "m1": -9.7,
+     "m3": -13.3,
+     "m6": 0.4,
+     "m12": 15.4
     },
-    "rs6": 11.1,
-    "vol_pressure_5d": 0.78,
-    "vol_breakout": 0.19
+    "rs6": 12.2,
+    "vol_pressure_5d": 0.74,
+    "vol_breakout": 0.3
    },
    "flags": [],
    "earnings_in": null,
@@ -32979,7 +33245,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 26.84,
-    "upside_pct": 27.7,
+    "upside_pct": 26.4,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "keine Angabe",
@@ -32992,34 +33258,36 @@
     }
    },
    "scores": {
-    "turnaround": 29.9,
-    "momentum": 27.2,
+    "turnaround": 48.9,
+    "momentum": 28.6,
     "value": 62.4
    },
    "why": {
     "turnaround": [
-     "RSI erholt sich aus dem ueberverkauften Bereich"
+     "hoeheres Tief",
+     "RSI erholt sich aus dem ueberverkauften Bereich",
+     "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
     ],
     "momentum": [],
     "value": [
      "erwartetes KGV unter aktuellem",
      "Umsatzwachstum 18%",
-     "28% Abstand zum Kursziel"
+     "26% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
     "turnaround": [
      {
       "label": "Hoeheres Tief",
-      "points": 0.0,
+      "points": 19.1,
       "max": 25,
-      "detail": "nein, 30T-Tief liegt -0.2% unter dem 90T-Tief davor"
+      "detail": "ja, 30T-Tief liegt 0.9% ueber dem 90T-Tief davor"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-6.8% darunter 50T-Linie"
+      "detail": "-5.8% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -33035,47 +33303,47 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 12.3,
+      "points": 13.7,
       "max": 15,
-      "detail": "RSI 37, aus Ueberverkauft"
+      "detail": "RSI 38, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.19x Ø20T)"
+      "detail": "unterdurchschnittlich (0.30x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "50% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "52% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 7.6,
+      "points": 6.1,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.78x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.74x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 15.0,
+      "points": 16.1,
       "max": 28,
-      "detail": "+11% staerker/schwaecher als der Index"
+      "detail": "+12% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-6.8% darunter 50T-Linie"
+      "detail": "-5.8% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 1.6,
+      "points": 3.3,
       "max": 10,
-      "detail": "-2.1% darunter 200T-Linie"
+      "detail": "-1.0% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -33093,19 +33361,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "50% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "52% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.19x Ø20T)"
+      "detail": "unterdurchschnittlich (0.30x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 6.8,
+      "points": 5.4,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.78x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.74x)"
      }
     ],
     "value": [
@@ -33167,7 +33435,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "28%"
+      "detail": "26%"
      }
     ]
    }
@@ -33460,7 +33728,7 @@
     "above_sma200": false,
     "pct_above_sma50": -7.542113857208554,
     "pct_above_sma100": -10.03169598894409,
-    "pct_above_sma200": -5.356984875281201,
+    "pct_above_sma200": -5.35698527724775,
     "sma50_slope": -2.44,
     "sma200_slope": 1.42,
     "higher_low": false,
@@ -33722,7 +33990,7 @@
     "above_sma200": false,
     "pct_above_sma50": -10.148987150845246,
     "pct_above_sma100": -10.448329580946215,
-    "pct_above_sma200": -3.3863324628433333,
+    "pct_above_sma200": -3.3863321967874116,
     "sma50_slope": -2.95,
     "sma200_slope": 1.44,
     "higher_low": false,
@@ -33978,13 +34246,13 @@
     "last": 5.43,
     "dd_ath": -14.9,
     "days_since_ath": 49,
-    "range_pos": 57.2,
+    "range_pos": 57.3,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -6.392998469615707,
-    "pct_above_sma100": -3.3129047048155336,
-    "pct_above_sma200": -0.9603865542125334,
+    "pct_above_sma50": -6.356118625358431,
+    "pct_above_sma100": -3.2744597805398623,
+    "pct_above_sma200": -0.9208185819995163,
     "sma50_slope": 0.1,
     "sma200_slope": 1.69,
     "higher_low": true,
@@ -33999,8 +34267,8 @@
      "m12": 23.7
     },
     "rs6": 19.4,
-    "vol_pressure_5d": 0.93,
-    "vol_breakout": 0.15
+    "vol_pressure_5d": 0.85,
+    "vol_breakout": 0.27
    },
    "flags": [],
    "earnings_in": null,
@@ -34053,8 +34321,8 @@
     }
    },
    "scores": {
-    "turnaround": 55.9,
-    "momentum": 41.8,
+    "turnaround": 53.4,
+    "momentum": 39.5,
     "value": 73.1
    },
    "why": {
@@ -34063,8 +34331,7 @@
      "RSI erholt sich aus dem ueberverkauften Bereich"
     ],
     "momentum": [
-     "relative Staerke +19% vs. Index",
-     "Kaufdruck der letzten 5 Tage bestaetigt die Staerke"
+     "relative Staerke +19% vs. Index"
     ],
     "value": [
      "erwartetes KGV unter aktuellem",
@@ -34109,7 +34376,7 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.15x Ø20T)"
+      "detail": "unterdurchschnittlich (0.27x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
@@ -34119,9 +34386,9 @@
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 12.6,
+      "points": 10.1,
       "max": 20,
-      "detail": "ausgeglichen (0.93x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.85x)"
      }
     ],
     "momentum": [
@@ -34139,9 +34406,9 @@
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 3.4,
+      "points": 3.5,
       "max": 10,
-      "detail": "-1.0% darunter 200T-Linie"
+      "detail": "-0.9% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -34165,13 +34432,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.15x Ø20T)"
+      "detail": "unterdurchschnittlich (0.27x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 11.4,
+      "points": 9.0,
       "max": 18,
-      "detail": "ausgeglichen (0.93x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.85x)"
      }
     ],
     "value": [
@@ -34247,32 +34514,32 @@
    "country": "United Kingdom",
    "exchange": "NYQ",
    "metrics": {
-    "last": 45.14,
-    "dd_ath": -19.5,
+    "last": 45.36,
+    "dd_ath": -19.1,
     "days_since_ath": 3475,
-    "range_pos": 55.4,
+    "range_pos": 57.6,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 0.9684418420217167,
-    "pct_above_sma100": 3.720643300567361,
-    "pct_above_sma200": 2.2201342677887093,
-    "sma50_slope": 3.79,
+    "pct_above_sma50": 1.4460989323111129,
+    "pct_above_sma100": 4.2162624580222685,
+    "pct_above_sma200": 2.711192780042637,
+    "sma50_slope": 3.8,
     "sma200_slope": 0.16,
     "higher_low": true,
     "higher_low_pct": 9.8,
-    "rsi14": 47.8,
+    "rsi14": 49.3,
     "rsi_min60": 34.3,
-    "rsi_week": 52.6,
+    "rsi_week": 53.3,
     "perf": {
-     "m1": -1.9,
-     "m3": 6.9,
-     "m6": 1.0,
-     "m12": 6.6
+     "m1": -1.5,
+     "m3": 7.4,
+     "m6": 1.5,
+     "m12": 7.1
     },
-    "rs6": 12.8,
+    "rs6": 13.3,
     "vol_pressure_5d": 0.0,
-    "vol_breakout": 0.08
+    "vol_breakout": 0.12
    },
    "flags": [],
    "earnings_in": null,
@@ -34312,7 +34579,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 54.86,
-    "upside_pct": 21.5,
+    "upside_pct": 20.9,
     "fresh": null,
     "n_analysts": 6,
     "empfehlung": "klar kaufen",
@@ -34325,8 +34592,8 @@
     }
    },
    "scores": {
-    "turnaround": 69.2,
-    "momentum": 37.3,
+    "turnaround": 68.9,
+    "momentum": 39.4,
     "value": 72.9
    },
    "why": {
@@ -34338,13 +34605,14 @@
      "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
     ],
     "momentum": [
+     "relative Staerke +13% vs. Index",
      "ueber 50- und 200-Tage-Linie",
      "aber: Verkaufsdruck diese Woche trotz Naehe zum Hoch"
     ],
     "value": [
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
-     "22% Abstand zum Kursziel"
+     "21% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -34357,9 +34625,9 @@
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 6.6,
+      "points": 7.4,
       "max": 10,
-      "detail": "+1.0% darueber 50T-Linie"
+      "detail": "+1.4% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -34377,19 +34645,19 @@
       "label": "RSI-Erholung",
       "points": 15.0,
       "max": 15,
-      "detail": "RSI 48, aus Ueberverkauft"
+      "detail": "RSI 49, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.08x Ø20T)"
+      "detail": "unterdurchschnittlich (0.12x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 9.8,
+      "points": 8.7,
       "max": 10,
-      "detail": "55% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "58% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
@@ -34401,21 +34669,21 @@
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 16.6,
+      "points": 17.1,
       "max": 28,
       "detail": "+13% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 6.6,
+      "points": 7.4,
       "max": 10,
-      "detail": "+1.0% darueber 50T-Linie"
+      "detail": "+1.4% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 8.7,
+      "points": 9.5,
       "max": 10,
-      "detail": "+2.2% darueber 200T-Linie"
+      "detail": "+2.7% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -34433,13 +34701,13 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "55% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "58% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.08x Ø20T)"
+      "detail": "unterdurchschnittlich (0.12x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
@@ -34507,7 +34775,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "22%"
+      "detail": "21%"
      }
     ]
    }
@@ -34530,7 +34798,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.030491353144991,
     "pct_above_sma100": 3.876632158461857,
-    "pct_above_sma200": 7.5640505548149495,
+    "pct_above_sma200": 7.564050843963699,
     "sma50_slope": 4.32,
     "sma200_slope": 1.57,
     "higher_low": true,
@@ -35061,7 +35329,7 @@
     "above_sma200": false,
     "pct_above_sma50": -5.9544705246727165,
     "pct_above_sma100": -4.639719301870948,
-    "pct_above_sma200": -0.22991868695728668,
+    "pct_above_sma200": -0.22991844271352813,
     "sma50_slope": -2.07,
     "sma200_slope": 1.75,
     "higher_low": false,
@@ -35325,7 +35593,7 @@
     "above_sma200": false,
     "pct_above_sma50": -20.39962170888088,
     "pct_above_sma100": -26.536814109259243,
-    "pct_above_sma200": -8.728427728652765,
+    "pct_above_sma200": -8.728427853843934,
     "sma50_slope": -16.9,
     "sma200_slope": 6.27,
     "higher_low": false,
@@ -35851,8 +36119,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -2.888261949657933,
-    "pct_above_sma100": -4.295844400846804,
-    "pct_above_sma200": -4.441302865880514,
+    "pct_above_sma100": -4.295844629403566,
+    "pct_above_sma200": -4.441302837397698,
     "sma50_slope": -0.52,
     "sma200_slope": 1.45,
     "higher_low": true,
@@ -36109,32 +36377,32 @@
    "country": "Norway",
    "exchange": "NYQ",
    "metrics": {
-    "last": 372.0,
-    "dd_ath": -17.3,
+    "last": 372.2,
+    "dd_ath": -17.2,
     "days_since_ath": 49,
     "range_pos": 66.6,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": true,
-    "pct_above_sma50": -8.297024657143703,
-    "pct_above_sma100": -6.697961843682798,
-    "pct_above_sma200": 0.571680104727168,
+    "pct_above_sma50": -8.248623745906613,
+    "pct_above_sma100": -6.648264699068374,
+    "pct_above_sma200": 0.6254822221242629,
     "sma50_slope": -1.59,
     "sma200_slope": 3.69,
     "higher_low": false,
-    "higher_low_pct": -0.4,
-    "rsi14": 36.4,
+    "higher_low_pct": -0.3,
+    "rsi14": 36.5,
     "rsi_min60": 32.5,
-    "rsi_week": 47.7,
+    "rsi_week": 47.8,
     "perf": {
      "m1": -7.0,
      "m3": -11.4,
-     "m6": 21.4,
-     "m12": 65.8
+     "m6": 21.5,
+     "m12": 65.9
     },
-    "rs6": 33.2,
-    "vol_pressure_5d": 0.86,
-    "vol_breakout": 0.21
+    "rs6": 33.3,
+    "vol_pressure_5d": 0.82,
+    "vol_breakout": 0.29
    },
    "flags": [],
    "earnings_in": null,
@@ -36187,8 +36455,8 @@
     }
    },
    "scores": {
-    "turnaround": 26.7,
-    "momentum": 55.8,
+    "turnaround": 25.4,
+    "momentum": 54.6,
     "value": 85.5
    },
    "why": {
@@ -36212,13 +36480,13 @@
       "label": "Hoeheres Tief",
       "points": 0.0,
       "max": 25,
-      "detail": "nein, 30T-Tief liegt -0.4% unter dem 90T-Tief davor"
+      "detail": "nein, 30T-Tief liegt -0.3% unter dem 90T-Tief davor"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-8.3% darunter 50T-Linie"
+      "detail": "-8.2% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -36234,7 +36502,7 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 12.1,
+      "points": 12.2,
       "max": 15,
       "detail": "RSI 36, aus Ueberverkauft"
      },
@@ -36242,7 +36510,7 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.21x Ø20T)"
+      "detail": "unterdurchschnittlich (0.29x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
@@ -36252,9 +36520,9 @@
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 10.4,
+      "points": 9.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.86x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.82x)"
      }
     ],
     "momentum": [
@@ -36268,7 +36536,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-8.3% darunter 50T-Linie"
+      "detail": "-8.2% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
@@ -36298,13 +36566,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.21x Ø20T)"
+      "detail": "unterdurchschnittlich (0.29x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 9.3,
+      "points": 8.1,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.86x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.82x)"
      }
     ],
     "value": [
@@ -36388,8 +36656,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -13.25713304170193,
-    "pct_above_sma100": -18.819799368060785,
-    "pct_above_sma200": -18.428293563266486,
+    "pct_above_sma100": -18.81979930519776,
+    "pct_above_sma200": -18.428293785414407,
     "sma50_slope": -8.17,
     "sma200_slope": -0.8,
     "higher_low": false,
@@ -36653,8 +36921,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -18.583548407524418,
-    "pct_above_sma100": -26.84672483187729,
-    "pct_above_sma200": -34.41761267011484,
+    "pct_above_sma100": -26.84672491269271,
+    "pct_above_sma200": -34.417612718829815,
     "sma50_slope": -12.76,
     "sma200_slope": -1.08,
     "higher_low": false,
@@ -36919,32 +37187,32 @@
    "country": "United Kingdom",
    "exchange": "NYQ",
    "metrics": {
-    "last": 19.55,
-    "dd_ath": -13.8,
+    "last": 19.66,
+    "dd_ath": -13.3,
     "days_since_ath": 296,
-    "range_pos": 41.3,
+    "range_pos": 43.3,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 3.893923677008315,
-    "pct_above_sma100": 3.936058312847046,
-    "pct_above_sma200": 1.221095312407039,
-    "sma50_slope": 1.9,
+    "pct_above_sma50": 4.44026623946594,
+    "pct_above_sma100": 4.488449867213062,
+    "pct_above_sma200": 1.7619720125586547,
+    "sma50_slope": 1.91,
     "sma200_slope": -1.17,
     "higher_low": true,
     "higher_low_pct": 5.1,
-    "rsi14": 53.9,
+    "rsi14": 55.7,
     "rsi_min60": 33.1,
-    "rsi_week": 53.9,
+    "rsi_week": 54.6,
     "perf": {
-     "m1": 2.8,
-     "m3": 5.5,
-     "m6": -0.9,
-     "m12": 7.2
+     "m1": 3.4,
+     "m3": 6.0,
+     "m6": -0.3,
+     "m12": 7.8
     },
-    "rs6": 10.9,
+    "rs6": 11.4,
     "vol_pressure_5d": 0.43,
-    "vol_breakout": 0.05
+    "vol_breakout": 0.07
    },
    "flags": [],
    "earnings_in": null,
@@ -36984,7 +37252,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 21.77,
-    "upside_pct": 11.3,
+    "upside_pct": 10.7,
     "fresh": null,
     "n_analysts": 9,
     "empfehlung": "halten",
@@ -36997,9 +37265,9 @@
     }
    },
    "scores": {
-    "turnaround": 65.8,
-    "momentum": 36.8,
-    "value": 72.5
+    "turnaround": 64.8,
+    "momentum": 38.2,
+    "value": 72.4
    },
    "why": {
     "turnaround": [
@@ -37031,7 +37299,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+3.9% darueber 50T-Linie"
+      "detail": "+4.4% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37041,27 +37309,27 @@
      },
      {
       "label": "50T-Linie im Aufwaertstrend",
-      "points": 7.2,
+      "points": 7.3,
       "max": 10,
       "detail": "+1.9% Veraenderung der Linie in 21 Tagen"
      },
      {
       "label": "RSI-Erholung",
-      "points": 12.7,
+      "points": 11.6,
       "max": 15,
-      "detail": "RSI 54, aus Ueberverkauft"
+      "detail": "RSI 56, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.05x Ø20T)"
+      "detail": "unterdurchschnittlich (0.07x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "41% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "43% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
@@ -37073,7 +37341,7 @@
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 14.8,
+      "points": 15.3,
       "max": 28,
       "detail": "+11% staerker/schwaecher als der Index"
      },
@@ -37081,13 +37349,13 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+3.9% darueber 50T-Linie"
+      "detail": "+4.4% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 7.0,
+      "points": 7.9,
       "max": 10,
-      "detail": "+1.2% darueber 200T-Linie"
+      "detail": "+1.8% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37105,13 +37373,13 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "41% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "43% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.05x Ø20T)"
+      "detail": "unterdurchschnittlich (0.07x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
@@ -37177,7 +37445,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 2.8,
+      "points": 2.7,
       "max": 5,
       "detail": "11%"
      }
@@ -37193,32 +37461,32 @@
    "country": "India",
    "exchange": "NYQ",
    "metrics": {
-    "last": 870.25,
-    "dd_ath": -12.7,
+    "last": 867.65,
+    "dd_ath": -12.9,
     "days_since_ath": 499,
-    "range_pos": 62.0,
+    "range_pos": 61.1,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 12.816557231473258,
-    "pct_above_sma100": 16.0703211134448,
-    "pct_above_sma200": 13.114806280159662,
-    "sma50_slope": 7.31,
+    "pct_above_sma50": 12.487087141974884,
+    "pct_above_sma100": 15.727560326523694,
+    "pct_above_sma200": 12.778767961279858,
+    "sma50_slope": 7.3,
     "sma200_slope": -0.87,
     "higher_low": true,
     "higher_low_pct": 0.5,
-    "rsi14": 65.7,
+    "rsi14": 65.1,
     "rsi_min60": 36.5,
-    "rsi_week": 67.3,
+    "rsi_week": 67.0,
     "perf": {
-     "m1": 7.9,
-     "m3": 23.8,
-     "m6": 18.4,
-     "m12": -10.6
+     "m1": 7.6,
+     "m3": 23.4,
+     "m6": 18.1,
+     "m12": -10.9
     },
-    "rs6": 30.2,
-    "vol_pressure_5d": 1.55,
-    "vol_breakout": 0.67
+    "rs6": 29.9,
+    "vol_pressure_5d": 1.62,
+    "vol_breakout": 0.75
    },
    "flags": [],
    "earnings_in": null,
@@ -37258,7 +37526,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 1000.54,
-    "upside_pct": 15.0,
+    "upside_pct": 15.3,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "kaufen",
@@ -37271,9 +37539,9 @@
     }
    },
    "scores": {
-    "turnaround": 73.1,
-    "momentum": 72.0,
-    "value": 46.8
+    "turnaround": 73.8,
+    "momentum": 71.6,
+    "value": 46.9
    },
    "why": {
     "turnaround": [
@@ -37304,7 +37572,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+12.8% darueber 50T-Linie"
+      "detail": "+12.5% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37320,27 +37588,27 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 2.6,
+      "points": 2.9,
       "max": 15,
-      "detail": "RSI 66"
+      "detail": "RSI 65"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.67x Ø20T)"
+      "detail": "unterdurchschnittlich (0.75x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 6.5,
+      "points": 6.9,
       "max": 10,
-      "detail": "62% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "61% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 20.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (1.55x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.62x)"
      }
     ],
     "momentum": [
@@ -37354,13 +37622,13 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+12.8% darueber 50T-Linie"
+      "detail": "+12.5% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+13.1% darueber 200T-Linie"
+      "detail": "+12.8% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37376,21 +37644,21 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 1.0,
+      "points": 0.6,
       "max": 15,
-      "detail": "62% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "61% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.67x Ø20T)"
+      "detail": "unterdurchschnittlich (0.75x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 18.0,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (1.55x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.62x)"
      }
     ],
     "value": [
@@ -37450,7 +37718,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 3.7,
+      "points": 3.8,
       "max": 5,
       "detail": "15%"
      }
@@ -37466,32 +37734,32 @@
    "country": "United Kingdom",
    "exchange": "NYQ",
    "metrics": {
-    "last": 12.0,
-    "dd_ath": -24.9,
+    "last": 12.13,
+    "dd_ath": -24.0,
     "days_since_ath": 130,
-    "range_pos": 18.2,
+    "range_pos": 21.0,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -9.374539400779714,
-    "pct_above_sma100": -15.90281318666371,
-    "pct_above_sma200": -13.579676564607745,
-    "sma50_slope": -7.06,
+    "pct_above_sma50": -8.388507098934571,
+    "pct_above_sma100": -14.978657285099661,
+    "pct_above_sma200": -12.626032146528065,
+    "sma50_slope": -7.04,
     "sma200_slope": -0.23,
     "higher_low": false,
-    "higher_low_pct": -6.0,
-    "rsi14": 33.4,
+    "higher_low_pct": -5.0,
+    "rsi14": 35.2,
     "rsi_min60": 25.1,
-    "rsi_week": 36.0,
+    "rsi_week": 36.8,
     "perf": {
-     "m1": -11.4,
-     "m3": -20.2,
-     "m6": -16.5,
-     "m12": 7.9
+     "m1": -10.4,
+     "m3": -19.3,
+     "m6": -15.6,
+     "m12": 9.1
     },
-    "rs6": -4.7,
-    "vol_pressure_5d": 0.51,
-    "vol_breakout": 0.09
+    "rs6": -3.8,
+    "vol_pressure_5d": 0.5,
+    "vol_breakout": 0.17
    },
    "flags": [],
    "earnings_in": null,
@@ -37531,7 +37799,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 16.74,
-    "upside_pct": 39.5,
+    "upside_pct": 38.0,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "keine Angabe",
@@ -37544,12 +37812,13 @@
     }
    },
    "scores": {
-    "turnaround": 19.7,
-    "momentum": 0.3,
+    "turnaround": 21.2,
+    "momentum": 1.1,
     "value": 50.6
    },
    "why": {
     "turnaround": [
+     "RSI erholt sich aus dem ueberverkauften Bereich",
      "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
     ],
     "momentum": [
@@ -37557,7 +37826,7 @@
     ],
     "value": [
      "erwartetes KGV unter aktuellem",
-     "39% Abstand zum Kursziel"
+     "38% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -37566,13 +37835,13 @@
       "label": "Hoeheres Tief",
       "points": 0.0,
       "max": 25,
-      "detail": "nein, 30T-Tief liegt -6.0% unter dem 90T-Tief davor"
+      "detail": "nein, 30T-Tief liegt -5.0% unter dem 90T-Tief davor"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-9.4% darunter 50T-Linie"
+      "detail": "-8.4% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37584,51 +37853,51 @@
       "label": "50T-Linie im Aufwaertstrend",
       "points": 0.0,
       "max": 10,
-      "detail": "-7.1% Veraenderung der Linie in 21 Tagen"
+      "detail": "-7.0% Veraenderung der Linie in 21 Tagen"
      },
      {
       "label": "RSI-Erholung",
-      "points": 9.7,
+      "points": 11.2,
       "max": 15,
-      "detail": "RSI 33, aus Ueberverkauft"
+      "detail": "RSI 35, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.09x Ø20T)"
+      "detail": "unterdurchschnittlich (0.17x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "18% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "21% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.51x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.50x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 0.3,
+      "points": 1.1,
       "max": 28,
-      "detail": "-5% staerker/schwaecher als der Index"
+      "detail": "-4% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-9.4% darunter 50T-Linie"
+      "detail": "-8.4% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-13.6% darunter 200T-Linie"
+      "detail": "-12.6% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37646,19 +37915,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "18% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "21% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.09x Ø20T)"
+      "detail": "unterdurchschnittlich (0.17x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.51x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.50x)"
      }
     ],
     "value": [
@@ -37720,7 +37989,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "39%"
+      "detail": "38%"
      }
     ]
    }
@@ -37734,32 +38003,32 @@
    "country": "India",
    "exchange": "NYQ",
    "metrics": {
-    "last": 1672.8,
+    "last": 1674.0,
     "dd_ath": -0.7,
     "days_since_ath": 11,
-    "range_pos": 97.5,
+    "range_pos": 97.7,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 11.959032268415193,
-    "pct_above_sma100": 15.29357073897919,
-    "pct_above_sma200": 21.46372237035412,
+    "pct_above_sma50": 12.037544357741204,
+    "pct_above_sma100": 15.375320184436415,
+    "pct_above_sma200": 21.550322520125277,
     "sma50_slope": 7.35,
-    "sma200_slope": 1.91,
+    "sma200_slope": 1.92,
     "higher_low": true,
     "higher_low_pct": 7.3,
-    "rsi14": 64.6,
+    "rsi14": 64.8,
     "rsi_min60": 22.9,
     "rsi_week": 74.3,
     "perf": {
-     "m1": 6.4,
-     "m3": 19.5,
-     "m6": 30.4,
-     "m12": 22.9
+     "m1": 6.5,
+     "m3": 19.6,
+     "m6": 30.5,
+     "m12": 23.0
     },
-    "rs6": 42.2,
-    "vol_pressure_5d": 0.73,
-    "vol_breakout": 0.47
+    "rs6": 42.3,
+    "vol_pressure_5d": 0.78,
+    "vol_breakout": 0.57
    },
    "flags": [],
    "earnings_in": null,
@@ -37799,7 +38068,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 1770.73,
-    "upside_pct": 5.9,
+    "upside_pct": 5.8,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "klar kaufen",
@@ -37812,16 +38081,15 @@
     }
    },
    "scores": {
-    "turnaround": 58.7,
-    "momentum": 77.9,
-    "value": 58.0
+    "turnaround": 60.5,
+    "momentum": 79.6,
+    "value": 57.9
    },
    "why": {
     "turnaround": [
      "hoeheres Tief",
      "ueber 50-Tage-Linie",
-     "50-Tage-Linie dreht nach oben",
-     "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
+     "50-Tage-Linie dreht nach oben"
     ],
     "momentum": [
      "relative Staerke +42% vs. Index",
@@ -37860,7 +38128,7 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 6.2,
+      "points": 6.1,
       "max": 15,
       "detail": "RSI 65, aus Ueberverkauft"
      },
@@ -37868,7 +38136,7 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.47x Ø20T)"
+      "detail": "unterdurchschnittlich (0.57x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
@@ -37878,9 +38146,9 @@
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 5.7,
+      "points": 7.6,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.73x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.78x)"
      }
     ],
     "momentum": [
@@ -37900,7 +38168,7 @@
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+21.5% darueber 200T-Linie"
+      "detail": "+21.6% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -37924,13 +38192,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.47x Ø20T)"
+      "detail": "unterdurchschnittlich (0.57x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 5.1,
+      "points": 6.8,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.73x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.78x)"
      }
     ],
     "value": [
@@ -37990,7 +38258,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 1.5,
+      "points": 1.4,
       "max": 5,
       "detail": "6%"
      }
@@ -38273,32 +38541,32 @@
    "country": "Netherlands",
    "exchange": "NYQ",
    "metrics": {
-    "last": 26.51,
-    "dd_ath": -17.9,
+    "last": 26.67,
+    "dd_ath": -17.4,
     "days_since_ath": 85,
-    "range_pos": 49.6,
+    "range_pos": 51.0,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -7.8774126315498405,
-    "pct_above_sma100": -11.162488516487013,
-    "pct_above_sma200": -3.264493067133878,
-    "sma50_slope": -5.25,
+    "pct_above_sma50": -7.331818746136842,
+    "pct_above_sma100": -10.631205849814506,
+    "pct_above_sma200": -2.683601025945548,
+    "sma50_slope": -5.24,
     "sma200_slope": 1.47,
     "higher_low": false,
     "higher_low_pct": -6.7,
-    "rsi14": 36.2,
+    "rsi14": 37.2,
     "rsi_min60": 31.6,
-    "rsi_week": 42.0,
+    "rsi_week": 42.6,
     "perf": {
-     "m1": -11.6,
-     "m3": -16.3,
-     "m6": -2.4,
-     "m12": 19.2
+     "m1": -11.1,
+     "m3": -15.8,
+     "m6": -1.8,
+     "m12": 19.9
     },
-    "rs6": 9.4,
-    "vol_pressure_5d": 0.77,
-    "vol_breakout": 0.18
+    "rs6": 10.0,
+    "vol_pressure_5d": 0.73,
+    "vol_breakout": 0.29
    },
    "flags": [],
    "earnings_in": null,
@@ -38338,7 +38606,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 33.01,
-    "upside_pct": 24.5,
+    "upside_pct": 23.8,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "keine Angabe",
@@ -38351,18 +38619,19 @@
     }
    },
    "scores": {
-    "turnaround": 29.2,
-    "momentum": 23.6,
+    "turnaround": 28.5,
+    "momentum": 23.3,
     "value": 50.9
    },
    "why": {
     "turnaround": [
-     "RSI erholt sich aus dem ueberverkauften Bereich"
+     "RSI erholt sich aus dem ueberverkauften Bereich",
+     "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
     ],
     "momentum": [],
     "value": [
      "erwartetes KGV unter aktuellem",
-     "25% Abstand zum Kursziel"
+     "24% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -38377,7 +38646,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-7.9% darunter 50T-Linie"
+      "detail": "-7.3% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -38393,47 +38662,47 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 12.0,
+      "points": 12.8,
       "max": 15,
-      "detail": "RSI 36, aus Ueberverkauft"
+      "detail": "RSI 37, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.18x Ø20T)"
+      "detail": "unterdurchschnittlich (0.29x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "50% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "51% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 7.2,
+      "points": 5.7,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.77x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.73x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 13.4,
+      "points": 14.0,
       "max": 28,
-      "detail": "+9% staerker/schwaecher als der Index"
+      "detail": "+10% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-7.9% darunter 50T-Linie"
+      "detail": "-7.3% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 0.0,
+      "points": 0.5,
       "max": 10,
-      "detail": "-3.3% darunter 200T-Linie"
+      "detail": "-2.7% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -38451,19 +38720,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "50% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "51% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.18x Ø20T)"
+      "detail": "unterdurchschnittlich (0.29x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 6.5,
+      "points": 5.1,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.77x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.73x)"
      }
     ],
     "value": [
@@ -38525,7 +38794,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "25%"
+      "detail": "24%"
      }
     ]
    }
@@ -38547,7 +38816,7 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 5.708170108316057,
-    "pct_above_sma100": 14.051378338953313,
+    "pct_above_sma100": 14.05137855915244,
     "pct_above_sma200": 22.056740552919397,
     "sma50_slope": 7.98,
     "sma200_slope": 1.9,
@@ -39351,7 +39620,7 @@
     "above_sma200": true,
     "pct_above_sma50": -13.202565863043702,
     "pct_above_sma100": -7.257493057984776,
-    "pct_above_sma200": 13.371925580118571,
+    "pct_above_sma200": 13.371925689614784,
     "sma50_slope": -2.13,
     "sma200_slope": 6.14,
     "higher_low": true,
@@ -40156,7 +40425,7 @@
     "above_sma200": false,
     "pct_above_sma50": -3.858591413873158,
     "pct_above_sma100": -5.85508622744586,
-    "pct_above_sma200": -2.6315339290101547,
+    "pct_above_sma200": -2.6315342653413176,
     "sma50_slope": -5.47,
     "sma200_slope": -1.14,
     "higher_low": false,
@@ -40678,32 +40947,32 @@
    "country": "Denmark",
    "exchange": "NYQ",
    "metrics": {
-    "last": 283.05,
-    "dd_ath": -70.2,
+    "last": 285.35,
+    "dd_ath": -70.0,
     "days_since_ath": 899,
-    "range_pos": 38.3,
+    "range_pos": 39.7,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 5.121829143052525,
-    "pct_above_sma100": 1.4663776507707782,
-    "pct_above_sma200": 2.7050714362538253,
-    "sma50_slope": 1.59,
+    "pct_above_sma50": 5.9579301684001384,
+    "pct_above_sma100": 2.282443804362577,
+    "pct_above_sma200": 3.5353158491055137,
+    "sma50_slope": 1.61,
     "sma200_slope": -0.83,
     "higher_low": true,
     "higher_low_pct": 7.7,
-    "rsi14": 56.2,
+    "rsi14": 59.3,
     "rsi_min60": 24.8,
-    "rsi_week": 51.1,
+    "rsi_week": 52.1,
     "perf": {
-     "m1": 2.6,
-     "m3": 2.6,
-     "m6": 2.3,
-     "m12": -4.2
+     "m1": 3.5,
+     "m3": 3.4,
+     "m6": 3.2,
+     "m12": -3.4
     },
-    "rs6": 14.1,
-    "vol_pressure_5d": 1.01,
-    "vol_breakout": 0.12
+    "rs6": 14.9,
+    "vol_pressure_5d": 0.98,
+    "vol_breakout": 0.17
    },
    "flags": [],
    "earnings_in": null,
@@ -40743,7 +41012,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 308.78,
-    "upside_pct": 9.1,
+    "upside_pct": 8.2,
     "fresh": null,
     "n_analysts": 13,
     "empfehlung": "halten",
@@ -40756,26 +41025,25 @@
     }
    },
    "scores": {
-    "turnaround": 79.8,
-    "momentum": 55.8,
-    "value": 70.6
+    "turnaround": 77.1,
+    "momentum": 56.3,
+    "value": 70.4
    },
    "why": {
     "turnaround": [
      "hoeheres Tief",
      "ueber 50-Tage-Linie",
      "50-Tage-Linie dreht nach oben",
-     "RSI erholt sich aus dem ueberverkauften Bereich",
      "Kaufdruck der letzten 5 Tage bestaetigt die Wende"
     ],
     "momentum": [
-     "relative Staerke +14% vs. Index",
+     "relative Staerke +15% vs. Index",
      "ueber 50- und 200-Tage-Linie",
      "Kaufdruck der letzten 5 Tage bestaetigt die Staerke"
     ],
     "value": [
      "positiver Free Cashflow",
-     "9% Abstand zum Kursziel"
+     "8% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -40790,7 +41058,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+5.1% darueber 50T-Linie"
+      "detail": "+6.0% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -40806,47 +41074,47 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 11.3,
+      "points": 9.4,
       "max": 15,
-      "detail": "RSI 56, aus Ueberverkauft"
+      "detail": "RSI 59, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.12x Ø20T)"
+      "detail": "unterdurchschnittlich (0.17x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "38% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "40% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 15.0,
+      "points": 14.2,
       "max": 20,
-      "detail": "ausgeglichen (1.01x)"
+      "detail": "ausgeglichen (0.98x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 17.8,
+      "points": 18.6,
       "max": 28,
-      "detail": "+14% staerker/schwaecher als der Index"
+      "detail": "+15% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+5.1% darueber 50T-Linie"
+      "detail": "+6.0% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 9.5,
+      "points": 10.0,
       "max": 10,
-      "detail": "+2.7% darueber 200T-Linie"
+      "detail": "+3.5% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -40864,19 +41132,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "38% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "40% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.12x Ø20T)"
+      "detail": "unterdurchschnittlich (0.17x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 13.5,
+      "points": 12.7,
       "max": 18,
-      "detail": "ausgeglichen (1.01x)"
+      "detail": "ausgeglichen (0.98x)"
      }
     ],
     "value": [
@@ -40936,9 +41204,9 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 2.3,
+      "points": 2.1,
       "max": 5,
-      "detail": "9%"
+      "detail": "8%"
      }
     ]
    }
@@ -40952,32 +41220,32 @@
    "country": "Switzerland",
    "exchange": "NYQ",
    "metrics": {
-    "last": 131.04,
-    "dd_ath": -3.5,
+    "last": 131.32,
+    "dd_ath": -3.3,
     "days_since_ath": 25,
-    "range_pos": 85.9,
+    "range_pos": 86.7,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 1.872635360530972,
-    "pct_above_sma100": 4.329543509159528,
-    "pct_above_sma200": 6.669639230492486,
-    "sma50_slope": 4.5,
-    "sma200_slope": 0.8,
+    "pct_above_sma50": 2.085878292562704,
+    "pct_above_sma100": 4.550150256671004,
+    "pct_above_sma200": 6.8963589618424415,
+    "sma50_slope": 4.51,
+    "sma200_slope": 0.81,
     "higher_low": true,
     "higher_low_pct": 12.6,
-    "rsi14": 51.7,
+    "rsi14": 52.6,
     "rsi_min60": 39.9,
-    "rsi_week": 56.3,
+    "rsi_week": 56.6,
     "perf": {
-     "m1": -2.4,
-     "m3": 15.1,
-     "m6": 11.0,
-     "m12": 26.4
+     "m1": -2.2,
+     "m3": 15.4,
+     "m6": 11.3,
+     "m12": 26.7
     },
-    "rs6": 22.8,
-    "vol_pressure_5d": 2.58,
-    "vol_breakout": 0.08
+    "rs6": 23.0,
+    "vol_pressure_5d": 2.43,
+    "vol_breakout": 0.14
    },
    "flags": [],
    "earnings_in": null,
@@ -41017,7 +41285,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 138.0,
-    "upside_pct": 5.3,
+    "upside_pct": 5.1,
     "fresh": null,
     "n_analysts": 10,
     "empfehlung": "halten",
@@ -41030,8 +41298,8 @@
     }
    },
    "scores": {
-    "turnaround": 77.8,
-    "momentum": 81.7,
+    "turnaround": 77.9,
+    "momentum": 83.0,
     "value": 71.0
    },
    "why": {
@@ -41062,9 +41330,9 @@
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 8.1,
+      "points": 8.5,
       "max": 10,
-      "detail": "+1.9% darueber 50T-Linie"
+      "detail": "+2.1% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -41080,47 +41348,47 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 11.0,
+      "points": 10.4,
       "max": 15,
-      "detail": "RSI 52"
+      "detail": "RSI 53"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.08x Ø20T)"
+      "detail": "unterdurchschnittlich (0.14x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 10,
-      "detail": "86% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "87% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 19.7,
+      "points": 20.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (2.58x)"
+      "detail": "mehr Kaeufer als Verkaeufer (2.43x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 25.9,
+      "points": 26.1,
       "max": 28,
       "detail": "+23% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
-      "points": 8.1,
+      "points": 8.5,
       "max": 10,
-      "detail": "+1.9% darueber 50T-Linie"
+      "detail": "+2.1% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+6.7% darueber 200T-Linie"
+      "detail": "+6.9% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -41136,21 +41404,21 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 13.0,
+      "points": 13.4,
       "max": 15,
-      "detail": "86% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "87% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.08x Ø20T)"
+      "detail": "unterdurchschnittlich (0.14x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 17.7,
+      "points": 18.0,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (2.58x)"
+      "detail": "mehr Kaeufer als Verkaeufer (2.43x)"
      }
     ],
     "value": [
@@ -41500,8 +41768,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -11.999384941337699,
-    "pct_above_sma100": -7.319748324064223,
-    "pct_above_sma200": -1.8946089951850653,
+    "pct_above_sma100": -7.319748044722052,
+    "pct_above_sma200": -1.8946087213078777,
     "sma50_slope": -3.77,
     "sma200_slope": 2.18,
     "higher_low": true,
@@ -41773,7 +42041,7 @@
     "above_sma200": true,
     "pct_above_sma50": 0.23501254549420647,
     "pct_above_sma100": 3.1300383023491474,
-    "pct_above_sma200": 6.78583596814164,
+    "pct_above_sma200": 6.785835738520496,
     "sma50_slope": 3.36,
     "sma200_slope": 1.3,
     "higher_low": true,
@@ -42040,7 +42308,7 @@
     "above_sma200": false,
     "pct_above_sma50": -1.2795283829717174,
     "pct_above_sma100": -3.8054103520437366,
-    "pct_above_sma200": -1.7290561656361891,
+    "pct_above_sma200": -1.7290561337483523,
     "sma50_slope": -0.79,
     "sma200_slope": -0.47,
     "higher_low": false,
@@ -42306,7 +42574,7 @@
     "above_sma200": false,
     "pct_above_sma50": -2.491958655886617,
     "pct_above_sma100": -6.431802469270997,
-    "pct_above_sma200": -8.182119782000164,
+    "pct_above_sma200": -8.182120143521365,
     "sma50_slope": -2.36,
     "sma200_slope": -0.5,
     "higher_low": false,
@@ -42570,7 +42838,7 @@
     "above_sma200": true,
     "pct_above_sma50": -6.569445527159146,
     "pct_above_sma100": -1.6119527893448726,
-    "pct_above_sma200": 16.46989894528701,
+    "pct_above_sma200": 16.469899029418645,
     "sma50_slope": -1.44,
     "sma200_slope": 4.9,
     "higher_low": true,
@@ -42828,32 +43096,32 @@
    "country": "United Kingdom",
    "exchange": "NYQ",
    "metrics": {
-    "last": 60.47,
-    "dd_ath": -27.2,
+    "last": 61.12,
+    "dd_ath": -26.4,
     "days_since_ath": 192,
-    "range_pos": 18.7,
+    "range_pos": 21.0,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -4.03026236242372,
-    "pct_above_sma100": -11.217052368537328,
-    "pct_above_sma200": -13.989022292959973,
-    "sma50_slope": -7.72,
-    "sma200_slope": -1.69,
+    "pct_above_sma50": -3.0155314786957876,
+    "pct_above_sma100": -10.268331880030313,
+    "pct_above_sma200": -13.065631967122016,
+    "sma50_slope": -7.7,
+    "sma200_slope": -1.68,
     "higher_low": false,
     "higher_low_pct": -9.3,
-    "rsi14": 47.7,
+    "rsi14": 50.5,
     "rsi_min60": 21.2,
-    "rsi_week": 40.1,
+    "rsi_week": 41.0,
     "perf": {
-     "m1": -4.4,
-     "m3": -15.4,
-     "m6": -22.7,
-     "m12": 8.2
+     "m1": -3.4,
+     "m3": -14.5,
+     "m6": -21.9,
+     "m12": 9.4
     },
-    "rs6": -10.9,
-    "vol_pressure_5d": 0.48,
-    "vol_breakout": 0.06
+    "rs6": -10.1,
+    "vol_pressure_5d": 0.47,
+    "vol_breakout": 0.1
    },
    "flags": [],
    "earnings_in": null,
@@ -42893,7 +43161,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 79.2,
-    "upside_pct": 31.0,
+    "upside_pct": 29.6,
     "fresh": null,
     "n_analysts": 8,
     "empfehlung": "kaufen",
@@ -42906,7 +43174,7 @@
     }
    },
    "scores": {
-    "turnaround": 25.0,
+    "turnaround": 24.7,
     "momentum": 0.0,
     "value": 87.0
    },
@@ -42922,7 +43190,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 16%",
-     "31% Abstand zum Kursziel"
+     "30% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -42937,7 +43205,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-4.0% darunter 50T-Linie"
+      "detail": "-3.0% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -42953,27 +43221,27 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 15.0,
+      "points": 14.7,
       "max": 15,
-      "detail": "RSI 48, aus Ueberverkauft"
+      "detail": "RSI 50, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.06x Ø20T)"
+      "detail": "unterdurchschnittlich (0.10x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "19% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "21% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.48x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.47x)"
      }
     ],
     "momentum": [
@@ -42981,19 +43249,19 @@
       "label": "Rel. Staerke 6M",
       "points": 0.0,
       "max": 28,
-      "detail": "-11% staerker/schwaecher als der Index"
+      "detail": "-10% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-4.0% darunter 50T-Linie"
+      "detail": "-3.0% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-14.0% darunter 200T-Linie"
+      "detail": "-13.1% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -43011,19 +43279,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "19% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "21% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.06x Ø20T)"
+      "detail": "unterdurchschnittlich (0.10x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.48x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.47x)"
      }
     ],
     "value": [
@@ -43085,7 +43353,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "31%"
+      "detail": "30%"
      }
     ]
    }
@@ -43107,8 +43375,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -7.249743227438154,
-    "pct_above_sma100": -9.69019131204172,
-    "pct_above_sma200": -5.058637822233658,
+    "pct_above_sma100": -9.690191174658514,
+    "pct_above_sma200": -5.058637936110644,
     "sma50_slope": -2.56,
     "sma200_slope": 1.21,
     "higher_low": false,
@@ -43361,32 +43629,32 @@
    "country": "Spain",
    "exchange": "NYQ",
    "metrics": {
-    "last": 10.15,
-    "dd_ath": -20.7,
+    "last": 10.28,
+    "dd_ath": -19.7,
     "days_since_ath": 85,
-    "range_pos": 29.8,
+    "range_pos": 33.2,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -8.186991805424116,
-    "pct_above_sma100": -13.646776036596242,
-    "pct_above_sma200": -9.066435973521102,
-    "sma50_slope": -6.12,
-    "sma200_slope": 0.28,
+    "pct_above_sma50": -7.0504507272466155,
+    "pct_above_sma100": -12.567095934258587,
+    "pct_above_sma200": -7.924739515060708,
+    "sma50_slope": -6.1,
+    "sma200_slope": 0.29,
     "higher_low": false,
     "higher_low_pct": -0.9,
-    "rsi14": 37.6,
+    "rsi14": 39.5,
     "rsi_min60": 23.8,
-    "rsi_week": 40.6,
+    "rsi_week": 41.5,
     "perf": {
-     "m1": -8.4,
-     "m3": -18.9,
-     "m6": -13.6,
-     "m12": 5.9
+     "m1": -7.3,
+     "m3": -17.9,
+     "m6": -12.5,
+     "m12": 7.2
     },
-    "rs6": -1.8,
-    "vol_pressure_5d": 0.32,
-    "vol_breakout": 0.21
+    "rs6": -0.7,
+    "vol_pressure_5d": 0.31,
+    "vol_breakout": 0.33
    },
    "flags": [],
    "earnings_in": null,
@@ -43426,7 +43694,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 14.26,
-    "upside_pct": 40.5,
+    "upside_pct": 38.7,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "keine Angabe",
@@ -43439,8 +43707,8 @@
     }
    },
    "scores": {
-    "turnaround": 23.1,
-    "momentum": 3.7,
+    "turnaround": 24.6,
+    "momentum": 4.7,
     "value": 52.8
    },
    "why": {
@@ -43453,7 +43721,7 @@
     ],
     "value": [
      "erwartetes KGV unter aktuellem",
-     "41% Abstand zum Kursziel"
+     "39% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -43468,7 +43736,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-8.2% darunter 50T-Linie"
+      "detail": "-7.1% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -43484,47 +43752,47 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 13.1,
+      "points": 14.6,
       "max": 15,
-      "detail": "RSI 38, aus Ueberverkauft"
+      "detail": "RSI 40, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.21x Ø20T)"
+      "detail": "unterdurchschnittlich (0.33x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "30% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "33% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.32x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.31x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 3.0,
+      "points": 4.0,
       "max": 28,
-      "detail": "-2% staerker/schwaecher als der Index"
+      "detail": "-1% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-8.2% darunter 50T-Linie"
+      "detail": "-7.1% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-9.1% darunter 200T-Linie"
+      "detail": "-7.9% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -43542,19 +43810,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "30% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "33% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.21x Ø20T)"
+      "detail": "unterdurchschnittlich (0.33x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.32x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.31x)"
      }
     ],
     "value": [
@@ -43616,7 +43884,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "41%"
+      "detail": "39%"
      }
     ]
    }
@@ -43639,7 +43907,7 @@
     "above_sma200": false,
     "pct_above_sma50": -16.78698131331158,
     "pct_above_sma100": -21.49947165459729,
-    "pct_above_sma200": -19.559718872297516,
+    "pct_above_sma200": -19.55971897496731,
     "sma50_slope": -10.09,
     "sma200_slope": -2.3,
     "higher_low": false,
@@ -43897,32 +44165,32 @@
    "country": "United Kingdom",
    "exchange": "NYQ",
    "metrics": {
-    "last": 36.13,
-    "dd_ath": -10.5,
+    "last": 36.19,
+    "dd_ath": -10.4,
     "days_since_ath": 43,
-    "range_pos": 71.2,
+    "range_pos": 71.6,
     "above_sma50": false,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": -4.260542393411804,
-    "pct_above_sma100": 0.2035504465804916,
-    "pct_above_sma200": 5.873391285577534,
+    "pct_above_sma50": -4.104600080278908,
+    "pct_above_sma100": 0.3682852784534729,
+    "pct_above_sma200": 6.048279793040501,
     "sma50_slope": 1.25,
-    "sma200_slope": 2.36,
+    "sma200_slope": 2.37,
     "higher_low": true,
     "higher_low_pct": 8.4,
-    "rsi14": 40.7,
+    "rsi14": 41.1,
     "rsi_min60": 33.3,
-    "rsi_week": 53.0,
+    "rsi_week": 53.2,
     "perf": {
-     "m1": -1.4,
-     "m3": -1.1,
-     "m6": 19.1,
-     "m12": 34.5
+     "m1": -1.3,
+     "m3": -0.9,
+     "m6": 19.3,
+     "m12": 34.8
     },
-    "rs6": 30.8,
-    "vol_pressure_5d": 1.37,
-    "vol_breakout": 0.16
+    "rs6": 31.0,
+    "vol_pressure_5d": 1.22,
+    "vol_breakout": 0.37
    },
    "flags": [],
    "earnings_in": null,
@@ -43962,7 +44230,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 43.23,
-    "upside_pct": 19.7,
+    "upside_pct": 19.5,
     "fresh": null,
     "n_analysts": 15,
     "empfehlung": "kaufen",
@@ -43975,8 +44243,8 @@
     }
    },
    "scores": {
-    "turnaround": 69.7,
-    "momentum": 72.5,
+    "turnaround": 69.5,
+    "momentum": 72.7,
     "value": 76.2
    },
    "why": {
@@ -43992,7 +44260,7 @@
     "value": [
      "positiver Free Cashflow",
      "Umsatzwachstum 36%",
-     "20% Abstand zum Kursziel"
+     "19% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -44007,7 +44275,7 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-4.3% darunter 50T-Linie"
+      "detail": "-4.1% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -44031,19 +44299,19 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.16x Ø20T)"
+      "detail": "unterdurchschnittlich (0.37x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 1.9,
+      "points": 1.7,
       "max": 10,
-      "detail": "71% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "72% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 20.0,
       "max": 20,
-      "detail": "mehr Kaeufer als Verkaeufer (1.37x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.22x)"
      }
     ],
     "momentum": [
@@ -44057,13 +44325,13 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-4.3% darunter 50T-Linie"
+      "detail": "-4.1% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+5.9% darueber 200T-Linie"
+      "detail": "+6.0% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -44079,21 +44347,21 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 5.6,
+      "points": 5.8,
       "max": 15,
-      "detail": "71% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "72% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.16x Ø20T)"
+      "detail": "unterdurchschnittlich (0.37x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 18.0,
       "max": 18,
-      "detail": "mehr Kaeufer als Verkaeufer (1.37x)"
+      "detail": "mehr Kaeufer als Verkaeufer (1.22x)"
      }
     ],
     "value": [
@@ -44155,7 +44423,7 @@
       "label": "Kursziel-Abstand",
       "points": 4.9,
       "max": 5,
-      "detail": "20%"
+      "detail": "19%"
      }
     ]
    }
@@ -44444,7 +44712,7 @@
     "above_sma200": false,
     "pct_above_sma50": -9.831951747764766,
     "pct_above_sma100": -20.842008683613813,
-    "pct_above_sma200": -23.62103649646684,
+    "pct_above_sma200": -23.621036465169908,
     "sma50_slope": -14.72,
     "sma200_slope": 2.37,
     "higher_low": false,
@@ -44459,8 +44727,8 @@
      "m12": 121.2
     },
     "rs6": -30.2,
-    "vol_pressure_5d": 0.77,
-    "vol_breakout": 0.85
+    "vol_pressure_5d": 0.76,
+    "vol_breakout": 0.89
    },
    "flags": [],
    "earnings_in": null,
@@ -44513,13 +44781,14 @@
     }
    },
    "scores": {
-    "turnaround": 32.2,
-    "momentum": 12.4,
+    "turnaround": 31.8,
+    "momentum": 12.0,
     "value": 75.0
    },
    "why": {
     "turnaround": [
-     "RSI erholt sich aus dem ueberverkauften Bereich"
+     "RSI erholt sich aus dem ueberverkauften Bereich",
+     "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
     ],
     "momentum": [],
     "value": [
@@ -44564,7 +44833,7 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.85x Ø20T)"
+      "detail": "unterdurchschnittlich (0.89x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
@@ -44574,9 +44843,9 @@
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 7.2,
+      "points": 6.8,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.77x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.76x)"
      }
     ],
     "momentum": [
@@ -44620,13 +44889,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.85x Ø20T)"
+      "detail": "unterdurchschnittlich (0.89x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 6.5,
+      "points": 6.1,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.77x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.76x)"
      }
     ],
     "value": [
@@ -44711,7 +44980,7 @@
     "above_sma200": false,
     "pct_above_sma50": -8.22415868217371,
     "pct_above_sma100": -11.025206573448909,
-    "pct_above_sma200": -5.019369622618974,
+    "pct_above_sma200": -5.0193695849118924,
     "sma50_slope": -3.86,
     "sma200_slope": 1.15,
     "higher_low": false,
@@ -45496,32 +45765,32 @@
    "country": "France",
    "exchange": "NMS",
    "metrics": {
-    "last": 96.37,
-    "dd_ath": -4.4,
+    "last": 97.06,
+    "dd_ath": -3.7,
     "days_since_ath": 9,
-    "range_pos": 85.6,
+    "range_pos": 87.9,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 14.662037231136548,
-    "pct_above_sma100": 20.892123938577644,
-    "pct_above_sma200": 24.364774266846865,
-    "sma50_slope": 11.17,
+    "pct_above_sma50": 15.464041933062166,
+    "pct_above_sma100": 21.74715540932832,
+    "pct_above_sma200": 25.249631136192185,
+    "sma50_slope": 11.19,
     "sma200_slope": 2.48,
     "higher_low": true,
     "higher_low_pct": 15.2,
-    "rsi14": 62.2,
+    "rsi14": 64.9,
     "rsi_min60": 32.8,
-    "rsi_week": 70.2,
+    "rsi_week": 71.4,
     "perf": {
-     "m1": 9.5,
-     "m3": 29.9,
-     "m6": 31.4,
-     "m12": 25.7
+     "m1": 10.3,
+     "m3": 30.8,
+     "m6": 32.3,
+     "m12": 26.6
     },
-    "rs6": 43.2,
-    "vol_pressure_5d": 0.58,
-    "vol_breakout": 0.04
+    "rs6": 44.1,
+    "vol_pressure_5d": 0.57,
+    "vol_breakout": 0.09
    },
    "flags": [],
    "earnings_in": null,
@@ -45561,7 +45830,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 117.39,
-    "upside_pct": 21.8,
+    "upside_pct": 20.9,
     "fresh": null,
     "n_analysts": 9,
     "empfehlung": "kaufen",
@@ -45574,8 +45843,8 @@
     }
    },
    "scores": {
-    "turnaround": 57.7,
-    "momentum": 72.0,
+    "turnaround": 56.1,
+    "momentum": 73.2,
     "value": 79.5
    },
    "why": {
@@ -45586,7 +45855,7 @@
      "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
     ],
     "momentum": [
-     "relative Staerke +43% vs. Index",
+     "relative Staerke +44% vs. Index",
      "ueber 50- und 200-Tage-Linie",
      "200-Tage-Linie steigt",
      "aber: Verkaufsdruck diese Woche trotz Naehe zum Hoch"
@@ -45595,7 +45864,7 @@
      "erwartetes KGV unter aktuellem",
      "positiver Free Cashflow",
      "Umsatzwachstum 16%",
-     "22% Abstand zum Kursziel"
+     "21% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -45610,7 +45879,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+14.7% darueber 50T-Linie"
+      "detail": "+15.5% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -45626,27 +45895,27 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 7.7,
+      "points": 6.1,
       "max": 15,
-      "detail": "RSI 62, aus Ueberverkauft"
+      "detail": "RSI 65, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.04x Ø20T)"
+      "detail": "unterdurchschnittlich (0.09x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 10,
-      "detail": "86% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "88% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.58x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.57x)"
      }
     ],
     "momentum": [
@@ -45654,19 +45923,19 @@
       "label": "Rel. Staerke 6M",
       "points": 28.0,
       "max": 28,
-      "detail": "+43% staerker/schwaecher als der Index"
+      "detail": "+44% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+14.7% darueber 50T-Linie"
+      "detail": "+15.5% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+24.4% darueber 200T-Linie"
+      "detail": "+25.2% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -45682,21 +45951,21 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 12.8,
+      "points": 14.0,
       "max": 15,
-      "detail": "86% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "88% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.04x Ø20T)"
+      "detail": "unterdurchschnittlich (0.09x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.58x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.57x)"
      }
     ],
     "value": [
@@ -45758,7 +46027,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "22%"
+      "detail": "21%"
      }
     ]
    }
@@ -46054,7 +46323,7 @@
     "above_sma200": true,
     "pct_above_sma50": 3.178425332874779,
     "pct_above_sma100": 6.659249482511664,
-    "pct_above_sma200": 10.160695555667054,
+    "pct_above_sma200": 10.16069575667351,
     "sma50_slope": 4.68,
     "sma200_slope": 1.07,
     "higher_low": true,
@@ -46857,7 +47126,7 @@
     "above_sma200": false,
     "pct_above_sma50": -3.603944301896167,
     "pct_above_sma100": -4.515442908887679,
-    "pct_above_sma200": -6.631054144601444,
+    "pct_above_sma200": -6.631054054407559,
     "sma50_slope": 4.84,
     "sma200_slope": -1.53,
     "higher_low": true,
@@ -47123,7 +47392,7 @@
     "above_sma200": false,
     "pct_above_sma50": -7.164311896378884,
     "pct_above_sma100": -7.35163099220475,
-    "pct_above_sma200": -1.8330172868639916,
+    "pct_above_sma200": -1.8330171208087442,
     "sma50_slope": -1.34,
     "sma200_slope": 2.0,
     "higher_low": false,
@@ -47386,7 +47655,7 @@
     "above_sma200": false,
     "pct_above_sma50": -4.4305514236022585,
     "pct_above_sma100": -5.118784539931898,
-    "pct_above_sma200": -10.166428849573983,
+    "pct_above_sma200": -10.16642875699485,
     "sma50_slope": 2.71,
     "sma200_slope": -0.97,
     "higher_low": true,
@@ -47652,7 +47921,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.523555850989491,
     "pct_above_sma100": 8.751038854243486,
-    "pct_above_sma200": 9.18580930437749,
+    "pct_above_sma200": 9.185809131388911,
     "sma50_slope": 5.32,
     "sma200_slope": -0.3,
     "higher_low": true,
@@ -47932,7 +48201,7 @@
     "above_sma200": false,
     "pct_above_sma50": -12.799658642421486,
     "pct_above_sma100": -14.248454611090455,
-    "pct_above_sma200": -10.346736939964584,
+    "pct_above_sma200": -10.34673701318589,
     "sma50_slope": -4.35,
     "sma200_slope": 1.86,
     "higher_low": false,
@@ -48194,32 +48463,32 @@
    "country": "France",
    "exchange": "NYQ",
    "metrics": {
-    "last": 76.64,
-    "dd_ath": -10.3,
+    "last": 76.52,
+    "dd_ath": -10.4,
     "days_since_ath": 42,
-    "range_pos": 74.0,
+    "range_pos": 73.7,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": true,
-    "pct_above_sma50": -4.3990895204315095,
-    "pct_above_sma100": -1.8908718308882522,
-    "pct_above_sma200": 1.518350447304062,
+    "pct_above_sma50": -4.5459234843035485,
+    "pct_above_sma100": -2.042986086779597,
+    "pct_above_sma200": 1.3601990848583823,
     "sma50_slope": 0.97,
     "sma200_slope": 2.26,
     "higher_low": true,
-    "higher_low_pct": 4.5,
-    "rsi14": 37.7,
-    "rsi_min60": 37.7,
-    "rsi_week": 50.2,
+    "higher_low_pct": 4.4,
+    "rsi14": 37.3,
+    "rsi_min60": 37.3,
+    "rsi_week": 50.0,
     "perf": {
-     "m1": -4.9,
-     "m3": -3.7,
-     "m6": 11.6,
-     "m12": 47.8
+     "m1": -5.1,
+     "m3": -3.8,
+     "m6": 11.4,
+     "m12": 47.6
     },
-    "rs6": 23.4,
-    "vol_pressure_5d": 0.77,
-    "vol_breakout": 0.25
+    "rs6": 23.2,
+    "vol_pressure_5d": 0.71,
+    "vol_breakout": 0.45
    },
    "flags": [],
    "earnings_in": null,
@@ -48259,7 +48528,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 97.13,
-    "upside_pct": 26.7,
+    "upside_pct": 26.9,
     "fresh": null,
     "n_analysts": 10,
     "empfehlung": "kaufen",
@@ -48272,17 +48541,18 @@
     }
    },
    "scores": {
-    "turnaround": 43.4,
-    "momentum": 53.1,
+    "turnaround": 40.8,
+    "momentum": 50.5,
     "value": 86.2
    },
    "why": {
     "turnaround": [
      "hoeheres Tief",
-     "RSI erholt sich aus dem ueberverkauften Bereich"
+     "aber: Verkaufsdruck diese Woche - Wende noch nicht bestaetigt"
     ],
     "momentum": [
-     "relative Staerke +23% vs. Index"
+     "relative Staerke +23% vs. Index",
+     "aber: Verkaufsdruck diese Woche trotz Naehe zum Hoch"
     ],
     "value": [
      "erwartetes KGV unter aktuellem",
@@ -48297,13 +48567,13 @@
       "label": "Hoeheres Tief",
       "points": 20.6,
       "max": 25,
-      "detail": "ja, 30T-Tief liegt 4.5% ueber dem 90T-Tief davor"
+      "detail": "ja, 30T-Tief liegt 4.4% ueber dem 90T-Tief davor"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-4.4% darunter 50T-Linie"
+      "detail": "-4.5% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48319,33 +48589,33 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 10.2,
+      "points": 9.8,
       "max": 15,
-      "detail": "RSI 38"
+      "detail": "RSI 37"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.25x Ø20T)"
+      "detail": "unterdurchschnittlich (0.45x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 0.5,
+      "points": 0.6,
       "max": 10,
       "detail": "74% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 7.2,
+      "points": 4.9,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.77x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.71x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 26.5,
+      "points": 26.3,
       "max": 28,
       "detail": "+23% staerker/schwaecher als der Index"
      },
@@ -48353,13 +48623,13 @@
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-4.4% darunter 50T-Linie"
+      "detail": "-4.5% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 7.5,
+      "points": 7.3,
       "max": 10,
-      "detail": "+1.5% darueber 200T-Linie"
+      "detail": "+1.4% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48375,7 +48645,7 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 7.0,
+      "points": 6.9,
       "max": 15,
       "detail": "74% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
@@ -48383,13 +48653,13 @@
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.25x Ø20T)"
+      "detail": "unterdurchschnittlich (0.45x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 6.5,
+      "points": 4.4,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.77x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.71x)"
      }
     ],
     "value": [
@@ -48465,32 +48735,32 @@
    "country": "Switzerland",
    "exchange": "NYQ",
    "metrics": {
-    "last": 36.69,
-    "dd_ath": -18.5,
+    "last": 37.11,
+    "dd_ath": -17.5,
     "days_since_ath": 94,
-    "range_pos": 50.7,
+    "range_pos": 53.2,
     "above_sma50": false,
     "above_sma100": false,
     "above_sma200": false,
-    "pct_above_sma50": -5.934657982182423,
-    "pct_above_sma100": -10.249075185438938,
-    "pct_above_sma200": -4.014258106540092,
-    "sma50_slope": -3.66,
-    "sma200_slope": 1.55,
+    "pct_above_sma50": -4.8783476666607095,
+    "pct_above_sma100": -9.230993720648527,
+    "pct_above_sma200": -2.9208124810423786,
+    "sma50_slope": -3.63,
+    "sma200_slope": 1.56,
     "higher_low": false,
-    "higher_low_pct": -4.3,
-    "rsi14": 37.6,
+    "higher_low_pct": -4.0,
+    "rsi14": 39.9,
     "rsi_min60": 26.4,
-    "rsi_week": 41.2,
+    "rsi_week": 42.5,
     "perf": {
-     "m1": -9.9,
-     "m3": -12.4,
-     "m6": -10.6,
-     "m12": 14.1
+     "m1": -8.9,
+     "m3": -11.3,
+     "m6": -9.6,
+     "m12": 15.4
     },
-    "rs6": 1.1,
-    "vol_pressure_5d": 0.92,
-    "vol_breakout": 0.28
+    "rs6": 2.2,
+    "vol_pressure_5d": 0.85,
+    "vol_breakout": 0.43
    },
    "flags": [],
    "earnings_in": null,
@@ -48530,7 +48800,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 45.67,
-    "upside_pct": 24.5,
+    "upside_pct": 23.1,
     "fresh": null,
     "n_analysts": 3,
     "empfehlung": "kaufen",
@@ -48543,21 +48813,19 @@
     }
    },
    "scores": {
-    "turnaround": 35.4,
-    "momentum": 20.7,
+    "turnaround": 35.0,
+    "momentum": 19.7,
     "value": 53.7
    },
    "why": {
     "turnaround": [
      "RSI erholt sich aus dem ueberverkauften Bereich"
     ],
-    "momentum": [
-     "Kaufdruck der letzten 5 Tage bestaetigt die Staerke"
-    ],
+    "momentum": [],
     "value": [
      "erwartetes KGV unter aktuellem",
      "Umsatzwachstum 12%",
-     "24% Abstand zum Kursziel"
+     "23% Abstand zum Kursziel"
     ]
    },
    "breakdown": {
@@ -48566,13 +48834,13 @@
       "label": "Hoeheres Tief",
       "points": 0.0,
       "max": 25,
-      "detail": "nein, 30T-Tief liegt -4.3% unter dem 90T-Tief davor"
+      "detail": "nein, 30T-Tief liegt -4.0% unter dem 90T-Tief davor"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-5.9% darunter 50T-Linie"
+      "detail": "-4.9% darunter 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48584,51 +48852,51 @@
       "label": "50T-Linie im Aufwaertstrend",
       "points": 0.0,
       "max": 10,
-      "detail": "-3.7% Veraenderung der Linie in 21 Tagen"
+      "detail": "-3.6% Veraenderung der Linie in 21 Tagen"
      },
      {
       "label": "RSI-Erholung",
-      "points": 13.1,
+      "points": 14.9,
       "max": 15,
-      "detail": "RSI 38, aus Ueberverkauft"
+      "detail": "RSI 40, aus Ueberverkauft"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.28x Ø20T)"
+      "detail": "unterdurchschnittlich (0.43x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
       "points": 10.0,
       "max": 10,
-      "detail": "51% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "53% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 12.3,
+      "points": 10.1,
       "max": 20,
-      "detail": "ausgeglichen (0.92x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.85x)"
      }
     ],
     "momentum": [
      {
       "label": "Rel. Staerke 6M",
-      "points": 5.7,
+      "points": 6.7,
       "max": 28,
-      "detail": "+1% staerker/schwaecher als der Index"
+      "detail": "+2% staerker/schwaecher als der Index"
      },
      {
       "label": "Abstand 50T-Linie",
       "points": 0.0,
       "max": 10,
-      "detail": "-5.9% darunter 50T-Linie"
+      "detail": "-4.9% darunter 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
-      "points": 0.0,
+      "points": 0.1,
       "max": 10,
-      "detail": "-4.0% darunter 200T-Linie"
+      "detail": "-2.9% darunter 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48646,19 +48914,19 @@
       "label": "Position 52W-Spanne",
       "points": 0.0,
       "max": 15,
-      "detail": "51% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "53% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.28x Ø20T)"
+      "detail": "unterdurchschnittlich (0.43x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
-      "points": 11.1,
+      "points": 9.0,
       "max": 18,
-      "detail": "ausgeglichen (0.92x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.85x)"
      }
     ],
     "value": [
@@ -48720,7 +48988,7 @@
       "label": "Kursziel-Abstand",
       "points": 5.0,
       "max": 5,
-      "detail": "24%"
+      "detail": "23%"
      }
     ]
    }
@@ -48734,32 +49002,32 @@
    "country": "United Kingdom",
    "exchange": "NYQ",
    "metrics": {
-    "last": 50.58,
-    "dd_ath": -10.9,
+    "last": 50.76,
+    "dd_ath": -10.6,
     "days_since_ath": 2656,
-    "range_pos": 70.4,
+    "range_pos": 71.7,
     "above_sma50": true,
     "above_sma100": true,
     "above_sma200": true,
-    "pct_above_sma50": 3.0248559355965376,
-    "pct_above_sma100": 5.47639946795897,
-    "pct_above_sma200": 9.43785770099348,
-    "sma50_slope": 3.18,
+    "pct_above_sma50": 3.3915763823613387,
+    "pct_above_sma100": 5.855715565448372,
+    "pct_above_sma200": 9.833446570565751,
+    "sma50_slope": 3.19,
     "sma200_slope": -0.65,
     "higher_low": true,
     "higher_low_pct": 6.7,
-    "rsi14": 55.0,
+    "rsi14": 56.2,
     "rsi_min60": 35.2,
-    "rsi_week": 60.1,
+    "rsi_week": 60.9,
     "perf": {
-     "m1": 2.6,
-     "m3": 9.0,
-     "m6": 16.0,
-     "m12": 4.6
+     "m1": 3.0,
+     "m3": 9.4,
+     "m6": 16.4,
+     "m12": 5.0
     },
-    "rs6": 27.7,
-    "vol_pressure_5d": 0.22,
-    "vol_breakout": 0.05
+    "rs6": 28.2,
+    "vol_pressure_5d": 0.24,
+    "vol_breakout": 0.09
    },
    "flags": [],
    "earnings_in": null,
@@ -48799,7 +49067,7 @@
    "revision_note": null,
    "target": {
     "target_abs": 55.83,
-    "upside_pct": 10.4,
+    "upside_pct": 10.0,
     "fresh": null,
     "n_analysts": 4,
     "empfehlung": "kaufen",
@@ -48812,9 +49080,9 @@
     }
    },
    "scores": {
-    "turnaround": 57.8,
-    "momentum": 58.2,
-    "value": 55.2
+    "turnaround": 56.4,
+    "momentum": 58.9,
+    "value": 55.1
    },
    "why": {
     "turnaround": [
@@ -48845,7 +49113,7 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+3.0% darueber 50T-Linie"
+      "detail": "+3.4% darueber 50T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48861,27 +49129,27 @@
      },
      {
       "label": "RSI-Erholung",
-      "points": 9.0,
+      "points": 8.3,
       "max": 15,
-      "detail": "RSI 55"
+      "detail": "RSI 56"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 5,
-      "detail": "unterdurchschnittlich (0.05x Ø20T)"
+      "detail": "unterdurchschnittlich (0.09x Ø20T)"
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 2.3,
+      "points": 1.6,
       "max": 10,
-      "detail": "70% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "72% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 20,
-      "detail": "mehr Verkaeufer als Kaeufer (0.22x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.24x)"
      }
     ],
     "momentum": [
@@ -48895,13 +49163,13 @@
       "label": "Abstand 50T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+3.0% darueber 50T-Linie"
+      "detail": "+3.4% darueber 50T-Linie"
      },
      {
       "label": "Abstand 200T-Linie",
       "points": 10.0,
       "max": 10,
-      "detail": "+9.4% darueber 200T-Linie"
+      "detail": "+9.8% darueber 200T-Linie"
      },
      {
       "label": "Ueber 100T-Linie",
@@ -48917,21 +49185,21 @@
      },
      {
       "label": "Position 52W-Spanne",
-      "points": 5.2,
+      "points": 5.9,
       "max": 15,
-      "detail": "70% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
+      "detail": "72% der Jahres-Spanne (0%=Jahrestief, 100%=Jahreshoch)"
      },
      {
       "label": "Volumen-Ausbruch",
       "points": 0.0,
       "max": 4,
-      "detail": "unterdurchschnittlich (0.05x Ø20T)"
+      "detail": "unterdurchschnittlich (0.09x Ø20T)"
      },
      {
       "label": "Kauf-/Verkaufsdruck 5T",
       "points": 0.0,
       "max": 18,
-      "detail": "mehr Verkaeufer als Kaeufer (0.22x)"
+      "detail": "mehr Verkaeufer als Kaeufer (0.24x)"
      }
     ],
     "value": [
@@ -48991,7 +49259,7 @@
      },
      {
       "label": "Kursziel-Abstand",
-      "points": 2.6,
+      "points": 2.5,
       "max": 5,
       "detail": "10%"
      }
@@ -49015,8 +49283,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -9.87131327762949,
-    "pct_above_sma100": -5.789859103354189,
-    "pct_above_sma200": 12.691969804962454,
+    "pct_above_sma100": -5.789859260351915,
+    "pct_above_sma200": 12.69196969264328,
     "sma50_slope": -3.85,
     "sma200_slope": 5.33,
     "higher_low": true,
@@ -49283,8 +49551,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -11.944309225833639,
-    "pct_above_sma100": -26.507647065761475,
-    "pct_above_sma200": -29.9356986793051,
+    "pct_above_sma100": -26.50764717685489,
+    "pct_above_sma200": -29.935698351148666,
     "sma50_slope": -15.15,
     "sma200_slope": 0.52,
     "higher_low": false,
@@ -50096,7 +50364,7 @@
     "above_sma200": true,
     "pct_above_sma50": -1.4171558702195775,
     "pct_above_sma100": -2.1941849981917505,
-    "pct_above_sma200": 3.129029479471046,
+    "pct_above_sma200": 3.129029754719226,
     "sma50_slope": 1.02,
     "sma200_slope": -0.35,
     "higher_low": true,
@@ -50363,7 +50631,7 @@
     "above_sma200": true,
     "pct_above_sma50": 1.6351460210157542,
     "pct_above_sma100": 16.466648024353404,
-    "pct_above_sma200": 27.073772575363297,
+    "pct_above_sma200": 27.0737727549889,
     "sma50_slope": 10.65,
     "sma200_slope": 0.74,
     "higher_low": true,
@@ -50895,8 +51163,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -9.28545081911729,
-    "pct_above_sma100": -17.989958984735456,
-    "pct_above_sma200": -15.622338932937208,
+    "pct_above_sma100": -17.989958928124018,
+    "pct_above_sma200": -15.622339022828257,
     "sma50_slope": -7.78,
     "sma200_slope": -0.79,
     "higher_low": false,
@@ -51158,7 +51426,7 @@
     "above_sma200": true,
     "pct_above_sma50": -3.937581712362348,
     "pct_above_sma100": -2.384888751209302,
-    "pct_above_sma200": 2.7098523333683566,
+    "pct_above_sma200": 2.7098522743542963,
     "sma50_slope": 2.95,
     "sma200_slope": 0.84,
     "higher_low": true,
@@ -51689,8 +51957,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -4.360450172903896,
-    "pct_above_sma100": -7.857402655828416,
-    "pct_above_sma200": -1.784510628641156,
+    "pct_above_sma100": -7.857402563192705,
+    "pct_above_sma200": -1.7845107338900434,
     "sma50_slope": -1.99,
     "sma200_slope": 2.05,
     "higher_low": true,
@@ -52222,8 +52490,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -9.807995669835346,
-    "pct_above_sma100": -14.217489767991909,
-    "pct_above_sma200": -13.388421899176029,
+    "pct_above_sma100": -14.217489871014122,
+    "pct_above_sma200": -13.388421951687645,
     "sma50_slope": -5.4,
     "sma200_slope": 0.2,
     "higher_low": false,
@@ -52485,7 +52753,7 @@
     "above_sma200": true,
     "pct_above_sma50": 3.249243221536391,
     "pct_above_sma100": 6.442768498189477,
-    "pct_above_sma200": 9.192012564692309,
+    "pct_above_sma200": 9.192012286740137,
     "sma50_slope": 5.32,
     "sma200_slope": 0.74,
     "higher_low": true,
@@ -53014,8 +53282,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": -2.4179164936456443,
-    "pct_above_sma100": 1.9852203511029565,
-    "pct_above_sma200": 8.646184859222439,
+    "pct_above_sma100": 1.9852200576368828,
+    "pct_above_sma200": 8.646184959138115,
     "sma50_slope": 1.72,
     "sma200_slope": 2.64,
     "higher_low": true,
@@ -53300,7 +53568,7 @@
     "above_sma200": false,
     "pct_above_sma50": -5.292206400457388,
     "pct_above_sma100": -9.69076455263458,
-    "pct_above_sma200": -7.609211598175514,
+    "pct_above_sma200": -7.609211677547789,
     "sma50_slope": -3.22,
     "sma200_slope": 1.01,
     "higher_low": false,
@@ -53572,7 +53840,7 @@
     "above_sma200": true,
     "pct_above_sma50": -3.024735083458563,
     "pct_above_sma100": -2.313021565780826,
-    "pct_above_sma200": 3.1416347770171438,
+    "pct_above_sma200": 3.141635186336944,
     "sma50_slope": -2.13,
     "sma200_slope": 1.04,
     "higher_low": true,
@@ -53840,7 +54108,7 @@
     "above_sma200": true,
     "pct_above_sma50": -2.4660335634647312,
     "pct_above_sma100": 2.110561046558468,
-    "pct_above_sma200": 10.093769345975279,
+    "pct_above_sma200": 10.093769179469515,
     "sma50_slope": 2.84,
     "sma200_slope": 0.74,
     "higher_low": true,
@@ -54107,7 +54375,7 @@
     "above_sma200": true,
     "pct_above_sma50": 3.3549386515862034,
     "pct_above_sma100": 5.396846777459752,
-    "pct_above_sma200": 4.556716893096335,
+    "pct_above_sma200": 4.556716408519534,
     "sma50_slope": 4.68,
     "sma200_slope": 0.8,
     "higher_low": true,
@@ -54372,8 +54640,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -5.8963736242679365,
-    "pct_above_sma100": -3.1508615710985177,
-    "pct_above_sma200": 3.3458787481233765,
+    "pct_above_sma100": -3.1508616647413556,
+    "pct_above_sma200": 3.3458780283874834,
     "sma50_slope": 2.59,
     "sma200_slope": 0.84,
     "higher_low": true,
@@ -54648,7 +54916,7 @@
     "above_sma200": false,
     "pct_above_sma50": -2.420655935778049,
     "pct_above_sma100": -3.3855979502255384,
-    "pct_above_sma200": -2.747698535702381,
+    "pct_above_sma200": -2.7476982951887607,
     "sma50_slope": 1.71,
     "sma200_slope": 0.84,
     "higher_low": true,
@@ -54915,7 +55183,7 @@
     "above_sma200": true,
     "pct_above_sma50": 6.453098274094304,
     "pct_above_sma100": 4.196866680650313,
-    "pct_above_sma200": 6.56531944836487,
+    "pct_above_sma200": 6.565319264550973,
     "sma50_slope": 1.67,
     "sma200_slope": 0.48,
     "higher_low": true,
@@ -55183,7 +55451,7 @@
     "above_sma200": true,
     "pct_above_sma50": 5.3831886814679875,
     "pct_above_sma100": 1.445031393506846,
-    "pct_above_sma200": 3.416673398502401,
+    "pct_above_sma200": 3.416672862645198,
     "sma50_slope": 1.05,
     "sma200_slope": 0.34,
     "higher_low": true,
@@ -55451,7 +55719,7 @@
     "above_sma200": false,
     "pct_above_sma50": -18.347620960580723,
     "pct_above_sma100": -23.666999777465158,
-    "pct_above_sma200": -26.95149170387777,
+    "pct_above_sma200": -26.951491586174825,
     "sma50_slope": -7.67,
     "sma200_slope": -0.32,
     "higher_low": false,
@@ -55722,8 +55990,8 @@
     "above_sma100": false,
     "above_sma200": true,
     "pct_above_sma50": -1.6720990220247645,
-    "pct_above_sma100": -2.899988992295899,
-    "pct_above_sma200": 1.364975681367575,
+    "pct_above_sma100": -2.8999885522305924,
+    "pct_above_sma200": 1.3649759211538992,
     "sma50_slope": -0.28,
     "sma200_slope": 0.16,
     "higher_low": true,
@@ -55988,7 +56256,7 @@
     "above_sma200": true,
     "pct_above_sma50": 3.1827556697748616,
     "pct_above_sma100": 9.439428583155408,
-    "pct_above_sma200": 20.271685443970423,
+    "pct_above_sma200": 20.271685637306945,
     "sma50_slope": 8.07,
     "sma200_slope": 3.35,
     "higher_low": true,
@@ -56257,7 +56525,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.1435486089507005,
     "pct_above_sma100": 9.502962166787565,
-    "pct_above_sma200": 10.67062348052148,
+    "pct_above_sma200": 10.670622966715282,
     "sma50_slope": 5.39,
     "sma200_slope": -0.43,
     "higher_low": true,
@@ -56525,7 +56793,7 @@
     "above_sma200": true,
     "pct_above_sma50": 7.2989751476493225,
     "pct_above_sma100": 9.413232647752245,
-    "pct_above_sma200": 5.108938086533321,
+    "pct_above_sma200": 5.108937975816508,
     "sma50_slope": 7.51,
     "sma200_slope": -1.88,
     "higher_low": true,
@@ -56794,7 +57062,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.84089737229858,
     "pct_above_sma100": 10.395614313343838,
-    "pct_above_sma200": 20.1018990096943,
+    "pct_above_sma200": 20.101899275138702,
     "sma50_slope": 6.02,
     "sma200_slope": 2.39,
     "higher_low": true,
@@ -57071,7 +57339,7 @@
     "above_sma200": true,
     "pct_above_sma50": -6.065299684148096,
     "pct_above_sma100": -2.713099743940617,
-    "pct_above_sma200": 3.24703153892576,
+    "pct_above_sma200": 3.2470316294320734,
     "sma50_slope": 2.74,
     "sma200_slope": -0.09,
     "higher_low": true,
@@ -57337,7 +57605,7 @@
     "above_sma200": true,
     "pct_above_sma50": 3.036182978473545,
     "pct_above_sma100": 8.251215436288284,
-    "pct_above_sma200": 11.425117433979825,
+    "pct_above_sma200": 11.425117403352814,
     "sma50_slope": 4.7,
     "sma200_slope": 2.12,
     "higher_low": true,
@@ -57604,8 +57872,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -10.248489909933767,
-    "pct_above_sma100": -16.73798031251208,
-    "pct_above_sma200": -15.608485314017651,
+    "pct_above_sma100": -16.73798044281022,
+    "pct_above_sma200": -15.608485247089021,
     "sma50_slope": -6.13,
     "sma200_slope": 0.02,
     "higher_low": false,
@@ -57867,8 +58135,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": 0.138957283470309,
-    "pct_above_sma100": -0.05185871387920482,
-    "pct_above_sma200": -3.674614552333222,
+    "pct_above_sma100": -0.051858898799361786,
+    "pct_above_sma200": -3.6746146811515112,
     "sma50_slope": 2.7,
     "sma200_slope": -0.4,
     "higher_low": true,
@@ -58397,7 +58665,7 @@
     "above_sma200": true,
     "pct_above_sma50": -2.246000132963133,
     "pct_above_sma100": 1.094444638133707,
-    "pct_above_sma200": 6.130794103239046,
+    "pct_above_sma200": 6.130794294717545,
     "sma50_slope": 0.95,
     "sma200_slope": 1.04,
     "higher_low": true,
@@ -58660,7 +58928,7 @@
     "above_sma200": true,
     "pct_above_sma50": -6.7775485214617515,
     "pct_above_sma100": -5.180292379971707,
-    "pct_above_sma200": 0.12207668366230884,
+    "pct_above_sma200": 0.12207643140460522,
     "sma50_slope": -0.03,
     "sma200_slope": 0.53,
     "higher_low": false,
@@ -59191,8 +59459,8 @@
     "above_sma100": false,
     "above_sma200": false,
     "pct_above_sma50": -0.10182034458372513,
-    "pct_above_sma100": -6.864355934736421,
-    "pct_above_sma200": -3.609237817951194,
+    "pct_above_sma100": -6.8643557915842095,
+    "pct_above_sma200": -3.609237664617715,
     "sma50_slope": -4.74,
     "sma200_slope": -0.55,
     "higher_low": false,
@@ -59455,8 +59723,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 2.7154543938776587,
-    "pct_above_sma100": 4.207183147179117,
-    "pct_above_sma200": 2.6006425478480644,
+    "pct_above_sma100": 4.207183411786719,
+    "pct_above_sma200": 2.600642419592214,
     "sma50_slope": 4.17,
     "sma200_slope": 0.58,
     "higher_low": true,
@@ -59723,7 +59991,7 @@
     "above_sma200": true,
     "pct_above_sma50": 4.1402948404274165,
     "pct_above_sma100": 5.334672751890257,
-    "pct_above_sma200": 9.378904135960898,
+    "pct_above_sma200": 9.37890405524271,
     "sma50_slope": 4.92,
     "sma200_slope": 2.02,
     "higher_low": true,
@@ -60803,7 +61071,7 @@
     "above_sma200": true,
     "pct_above_sma50": -2.5746901427158853,
     "pct_above_sma100": -2.112372643614435,
-    "pct_above_sma200": 3.459976859782876,
+    "pct_above_sma200": 3.4599769745692788,
     "sma50_slope": 2.36,
     "sma200_slope": 1.74,
     "higher_low": true,
@@ -61069,8 +61337,8 @@
     "above_sma100": true,
     "above_sma200": true,
     "pct_above_sma50": 3.957380087803175,
-    "pct_above_sma100": 6.1629306000037465,
-    "pct_above_sma200": 7.375149545325543,
+    "pct_above_sma100": 6.162930285117341,
+    "pct_above_sma200": 7.375149102412593,
     "sma50_slope": 6.34,
     "sma200_slope": 0.42,
     "higher_low": true,
@@ -61338,7 +61606,7 @@
     "above_sma200": false,
     "pct_above_sma50": -8.529593050312823,
     "pct_above_sma100": -11.131121305434444,
-    "pct_above_sma200": -7.2193257357251905,
+    "pct_above_sma200": -7.219325704989632,
     "sma50_slope": -1.64,
     "sma200_slope": 0.25,
     "higher_low": false,
@@ -61600,7 +61868,7 @@
     "above_sma200": false,
     "pct_above_sma50": -6.505797173812122,
     "pct_above_sma100": -8.525812850720593,
-    "pct_above_sma200": -6.18447184520835,
+    "pct_above_sma200": -6.1844717140750465,
     "sma50_slope": -2.06,
     "sma200_slope": -0.79,
     "higher_low": false,
@@ -62121,7 +62389,6 @@
   }
  },
  "missing": [
-  "AEP",
   "ANT",
   "HONA",
   "SPCX"

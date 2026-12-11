@@ -6,7 +6,6 @@
    "ORLY",
    "CDW",
    "CMCSA",
-   "GSK",
    "CL",
    "SPG",
    "KHC",
@@ -14,6 +13,7 @@
    "ABNB",
    "AMT",
    "CB",
+   "NVO",
    "PGR",
    "CCEP",
    "MMM"
@@ -44,8 +44,8 @@
    "VLO",
    "RIO",
    "TTE",
+   "EQNR",
    "BLK",
-   "MPC",
    "ABNB",
    "UNP",
    "REGN",
@@ -57,84 +57,34 @@
   "turnaround": {
    "entries": [
     {
-     "ticker": "GSK",
-     "rank": 5
-    },
-    {
-     "ticker": "ABNB",
-     "rank": 10
+     "ticker": "NVO",
+     "rank": 12
     }
    ],
    "exits": [
     {
-     "ticker": "TM",
+     "ticker": "GSK",
      "old_rank": 5
-    },
-    {
-     "ticker": "LOW",
-     "old_rank": 10
     }
    ],
    "moves": []
   },
   "momentum": {
-   "entries": [
-    {
-     "ticker": "ADP",
-     "rank": 4
-    },
-    {
-     "ticker": "DIS",
-     "rank": 10
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "PANW",
-     "old_rank": 8
-    },
-    {
-     "ticker": "MMM",
-     "old_rank": 15
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "V",
-     "rank": 7,
-     "delta": 7
-    },
-    {
-     "ticker": "SPOT",
-     "rank": 8,
-     "delta": 5
-    },
-    {
-     "ticker": "FTNT",
-     "rank": 12,
-     "delta": -6
-    }
-   ]
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "value": {
    "entries": [
     {
-     "ticker": "MPC",
-     "rank": 10
-    },
-    {
-     "ticker": "APP",
-     "rank": 15
+     "ticker": "EQNR",
+     "rank": 9
     }
    ],
    "exits": [
     {
-     "ticker": "EQNR",
+     "ticker": "MPC",
      "old_rank": 10
-    },
-    {
-     "ticker": "BHP",
-     "old_rank": 11
     }
    ],
    "moves": []

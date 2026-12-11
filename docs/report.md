@@ -1,27 +1,13 @@
 # Boersen-Screening - 2026-12-11
 
-_Stand: Schlusskurse vom 2026-12-11, aber 219 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-11T07:42:11+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-11, aber 202 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-11T09:39:41+00:00 UTC. 231 Werte ausgewertet._
 
-> **Standwarnung: 219 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-11.
+> **Standwarnung: 202 von 231 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-11.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
 > | Wert | letzte Kerze |
 > |---|---|
-> | ASML | 2026-12-09 |
-> | AZN | 2026-12-09 |
-> | BP | 2026-12-09 |
-> | BTI | 2026-12-09 |
-> | EQNR | 2026-12-09 |
-> | GSK | 2026-12-09 |
-> | HSBC | 2026-12-09 |
-> | ING | 2026-12-09 |
-> | NVO | 2026-12-09 |
-> | PBR | 2026-12-09 |
-> | RIO | 2026-12-09 |
-> | SAN | 2026-12-09 |
-> | SNY | 2026-12-09 |
-> | TTE | 2026-12-09 |
 > | AAPL | 2026-12-10 |
 > | ABBV | 2026-12-10 |
 > | ABNB | 2026-12-10 |
@@ -31,7 +17,6 @@ _Stand: Schlusskurse vom 2026-12-11, aber 219 Werte haengen zurueck - siehe Stan
 > | ADI | 2026-12-10 |
 > | ADP | 2026-12-10 |
 > | ADSK | 2026-12-10 |
-> | AEP | 2026-12-10 |
 > | AMAT | 2026-12-10 |
 > | AMD | 2026-12-10 |
 > | AMGN | 2026-12-10 |
@@ -46,7 +31,6 @@ _Stand: Schlusskurse vom 2026-12-11, aber 219 Werte haengen zurueck - siehe Stan
 > | AXP | 2026-12-10 |
 > | BA | 2026-12-10 |
 > | BAC | 2026-12-10 |
-> | BBVA | 2026-12-10 |
 > | BIIB | 2026-12-10 |
 > | BKNG | 2026-12-10 |
 > | BKR | 2026-12-10 |
@@ -157,7 +141,6 @@ _Stand: Schlusskurse vom 2026-12-11, aber 219 Werte haengen zurueck - siehe Stan
 > | NKE | 2026-12-10 |
 > | NOW | 2026-12-10 |
 > | NVDA | 2026-12-10 |
-> | NVS | 2026-12-10 |
 > | NXPI | 2026-12-10 |
 > | ODFL | 2026-12-10 |
 > | ON | 2026-12-10 |
@@ -165,6 +148,7 @@ _Stand: Schlusskurse vom 2026-12-11, aber 219 Werte haengen zurueck - siehe Stan
 > | ORLY | 2026-12-10 |
 > | PANW | 2026-12-10 |
 > | PAYX | 2026-12-10 |
+> | PBR | 2026-12-10 |
 > | PCAR | 2026-12-10 |
 > | PDD | 2026-12-10 |
 > | PEP | 2026-12-10 |
@@ -209,7 +193,6 @@ _Stand: Schlusskurse vom 2026-12-11, aber 219 Werte haengen zurueck - siehe Stan
 > | TTWO | 2026-12-10 |
 > | TXN | 2026-12-10 |
 > | UBER | 2026-12-10 |
-> | UBS | 2026-12-10 |
 > | UNH | 2026-12-10 |
 > | UNP | 2026-12-10 |
 > | UPS | 2026-12-10 |
@@ -239,30 +222,30 @@ _Stand: Schlusskurse vom 2026-12-11, aber 219 Werte haengen zurueck - siehe Stan
 
 ## 🎯 Analysten-Filter (Kursziel ≥15%, Kaufen-Anteil ≥75%)
 
-_Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei Gleichstand nach Kurspotenzial. Maximal 20 Treffer. Value-Trap-Ausschluesse gelten auch hier. RSI auf drei Zeitebenen, jeweils echt neu berechnet (nicht umgerechnet): Tag, Woche, Stunde. "k.A." bei Stunde heisst: fuer diesen Wert lagen keine verwertbaren Stundenkerzen vor._
+_Ueber alle 231 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei Gleichstand nach Kurspotenzial. Maximal 20 Treffer. Value-Trap-Ausschluesse gelten auch hier. RSI auf drei Zeitebenen, jeweils echt neu berechnet (nicht umgerechnet): Tag, Woche, Stunde. "k.A." bei Stunde heisst: fuer diesen Wert lagen keine verwertbaren Stundenkerzen vor._
 
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | MU | - | Micron Technology, Inc. | NASDAQ | 709.77 | -42% | 100% (13 Banken, ≤120T) | 1500.00 (111% ueber Kurs) | 48 | 45 | 48 | keine in 30T |
-| 2 | LRCX | - | Lam Research Corporation | NASDAQ | 177.87 | -59% | 100% (7 Banken, ≤120T) | 350.00 (97% ueber Kurs) | 37 | 36 | 33 | keine in 30T |
-| 3 | SKHY | - | SK hynix Inc. | Watchlist | 1165000.00 | -59% | 100% (5 Banken, ≤120T) | 2250579.38 (93% ueber Kurs) | 46 | 42 | 34 | keine in 30T |
-| 4 | ARM | - | Arm Holdings plc | NASDAQ | 152.12 | -65% | 100% (7 Banken, ≤120T) | 265.00 (74% ueber Kurs) | 39 | 38 | 40 | keine in 30T |
-| 5 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2010.00 | -22% | 100% (5 Banken, ≤120T) | 3477.14 (73% ueber Kurs) | 35 | 42 | 28 | keine in 30T |
+| 1 | SKHY | - | SK hynix Inc. | Watchlist | 1165000.00 | -59% | 100% (5 Banken, ≤120T) | 2492858.23 (114% ueber Kurs) | 46 | 42 | 34 | keine in 30T |
+| 2 | MU | - | Micron Technology, Inc. | NASDAQ | 709.77 | -42% | 100% (13 Banken, ≤120T) | 1500.00 (111% ueber Kurs) | 48 | 45 | 48 | keine in 30T |
+| 3 | LRCX | - | Lam Research Corporation | NASDAQ | 177.87 | -59% | 100% (7 Banken, ≤120T) | 350.00 (97% ueber Kurs) | 37 | 36 | 33 | keine in 30T |
+| 4 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2010.00 | -22% | 100% (5 Banken, ≤120T) | 3643.99 (81% ueber Kurs) | 35 | 42 | 28 | keine in 30T |
+| 5 | ARM | - | Arm Holdings plc | NASDAQ | 152.12 | -65% | 100% (7 Banken, ≤120T) | 265.00 (74% ueber Kurs) | 39 | 38 | 40 | keine in 30T |
 | 6 | DDOG | - | Datadog, Inc. | NASDAQ | 174.41 | -40% | 100% (19 Banken, ≤120T) | 275.00 (58% ueber Kurs) | 43 | 43 | 33 | keine in 30T |
 | 7 | CEG | - | Constellation Energy Corporatio | NASDAQ | 233.16 | -42% | 100% (6 Banken, ≤120T) | 346.00 (48% ueber Kurs) | 40 | 43 | 33 | keine in 30T |
-| 8 | ETN | - | Eaton Corporation, PLC | Watchlist | 319.93 | -30% | 100% (6 Banken, ≤120T) | 470.00 (47% ueber Kurs) | 41 | 37 | 34 | 2026-11-10 Evercore ISI Group: Rating bestaetigt: Outperform |
+| 8 | ETN | - | Eaton Corporation, PLC | Watchlist | 319.93 | -30% | 100% (6 Banken, ≤120T) | 470.00 (47% ueber Kurs) | 41 | 37 | 34 | keine in 30T |
 | 9 | MSFT | - | Microsoft Corporation | NASDAQ/DOW | 441.60 | -20% | 100% (22 Banken, ≤120T) | 630.00 (43% ueber Kurs) | 32 | 41 | 29 | keine in 30T |
 | 10 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 297.33 | -29% | 100% (4 Banken, ≤120T) | 420.00 (41% ueber Kurs) | 44 | 44 | 41 | keine in 30T |
 | 11 | ADI | - | Analog Devices, Inc. | NASDAQ | 327.89 | -26% | 100% (10 Banken, ≤120T) | 437.50 (33% ueber Kurs) | 40 | 41 | 36 | keine in 30T |
-| 12 | CVS | - | CVS Health Corporation | SP100 | 82.05 | -25% | 100% (6 Banken, ≤120T) | 109.00 (33% ueber Kurs) | 43 | 43 | 29 | 2026-11-12 Wells Fargo: Rating bestaetigt: Overweight |
-| 13 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 225.80 | -14% | 100% (5 Banken, ≤120T) | 295.00 (31% ueber Kurs) | 51 | 52 | 35 | 2026-11-10 UBS: Rating bestaetigt: Buy |
+| 12 | CVS | - | CVS Health Corporation | SP100 | 82.05 | -25% | 100% (5 Banken, ≤120T) | 109.00 (33% ueber Kurs) | 43 | 43 | 29 | 2026-11-12 Wells Fargo: Rating bestaetigt: Overweight |
+| 13 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 225.80 | -14% | 100% (5 Banken, ≤120T) | 295.50 (31% ueber Kurs) | 51 | 52 | 35 | keine in 30T |
 | 14 | ANET | - | Arista Networks, Inc. | Watchlist | 188.07 | -13% | 100% (13 Banken, ≤120T) | 245.00 (30% ueber Kurs) | 50 | 53 | 36 | keine in 30T |
 | 15 | BLK | - | BlackRock, Inc. | SP100 | 1091.06 | -11% | 100% (9 Banken, ≤120T) | 1377.50 (26% ueber Kurs) | 37 | 49 | 27 | keine in 30T |
 | 16 | GM | - | General Motors Company | SP100 | 81.73 | -11% | 100% (8 Banken, ≤120T) | 102.50 (25% ueber Kurs) | 45 | 50 | 38 | keine in 30T |
 | 17 | DHR | - | Danaher Corporation | SP100 | 222.15 | -23% | 100% (9 Banken, ≤120T) | 260.00 (17% ueber Kurs) | 42 | 54 | 26 | keine in 30T |
 | 18 | SPGI | - | S&P Global Inc. | Watchlist | 460.61 | -13% | 100% (9 Banken, ≤120T) | 532.00 (16% ueber Kurs) | 50 | 56 | 33 | keine in 30T |
 | 19 | AMT | - | American Tower Corporation (REI | SP100 | 188.02 | -27% | 100% (7 Banken, ≤120T) | 217.00 (15% ueber Kurs) | 54 | 58 | 52 | keine in 30T |
-| 20 | AMAT | - | Applied Materials, Inc. | NASDAQ | 296.90 | -59% | 94% (17 Banken, ≤120T) | 570.00 (92% ueber Kurs) | 38 | 36 | 33 | keine in 30T |
+| 20 | AMAT | - | Applied Materials, Inc. | NASDAQ | 296.90 | -59% | 94% (17 Banken, ≤120T) | 560.00 (89% ueber Kurs) | 38 | 36 | 33 | keine in 30T |
 
 
 ## 🧭 Analysten-Einstufungen (Filtertreffer, letzte 30 Tage)
@@ -301,7 +284,7 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **ETN** (Eaton Corporation, PLC, Watchlist)
-- 2026-11-10: Evercore ISI Group – Bestaetigung (Outperform → Outperform)
+- keine Ratingaenderung in den letzten 30 Tagen
 
 **GM** (General Motors Company, SP100)
 - keine Ratingaenderung in den letzten 30 Tagen
@@ -325,12 +308,11 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **TTWO** (Take-Two Interactive Software,, NASDAQ)
-- 2026-11-10: UBS – Bestaetigung (Buy → Buy)
-- 2026-11-10: BTIG – Bestaetigung (Buy → Buy)
+- keine Ratingaenderung in den letzten 30 Tagen
 
 
 ---
 
-_Nicht auswertbar heute (3): ANT, HONA, SPCX_
+_Nicht auswertbar heute (4): AEP, ANT, HONA, SPCX_
 
 _Automatisch erzeugte Kennzahlensortierung, keine Anlageberatung._

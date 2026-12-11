@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-10 · 233 Werte mit Stundendaten · erstellt 2026-12-11 07:43 UTC
+Stand: 2026-12-10 · 233 Werte mit Stundendaten · erstellt 2026-12-11 09:40 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 5 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 4, 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 22 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 2, 5, 6, 7). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -28,7 +28,7 @@ Schluss unter dem juengsten Swing-Tief. Die Sequenz ist gerissen.
 
 Keine.
 
-## Tief angetestet (26)
+## Tief angetestet (27)
 
 Docht bis unter die Marke, kein Stundenschluss darunter.
 
@@ -46,6 +46,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | LIN | 507.37 | 508.03 | 0.065 | 0 |
 | AMZN | 249.19 | 249.9 | 0.078 | 0 |
 | BNY | 139.58 | 139.93 | 0.086 | 0 |
+| UBS | 36.61 | 36.68 | 0.095 | 0 |
 | NEE | 82.28 | 82.43 | 0.097 | 0 |
 | SCHW | 92.2 | 92.45 | 0.102 | 0 |
 | ACN | 238.42 | 240.05 | 0.149 | 0 |
@@ -61,17 +62,16 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | MAR | 418.39 | 421.19 | 0.35 | 0 |
 | KDP | 32.74 | 33.085 | 0.356 | 0 |
 
-## Swing-Hoch ueberwunden (9)
+## Swing-Hoch ueberwunden (8)
 
 | Wert | Hoch | Schluss | Abstand (ATR) | Stunden darueber |
 |---|---|---|---|---|
 | CSCO | 97.24 | 116.08 | 4.007 | 7 |
 | FTNT | 139.03 | 171.365 | 3.145 | 7 |
-| RIO | 58.06 | 61.21 | 1.959 | 9 |
 | CHTR | 156.56 | 174.64 | 1.842 | 7 |
-| UL | 49.355 | 50.44 | 1.222 | 9 |
+| UL | 49.355 | 50.59 | 1.442 | 2 |
 | VRSK | 206.66 | 211.29 | 0.681 | 7 |
-| IBN | 1652.0 | 1671.8 | 0.498 | 1 |
+| IBN | 1652.0 | 1671.9 | 0.497 | 3 |
 | SNPS | 433.8 | 442.205 | 0.378 | 7 |
 | APP | 438.21 | 438.47 | 0.009 | 5 |
 

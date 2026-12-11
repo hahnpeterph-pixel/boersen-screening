@@ -1,6 +1,6 @@
 # Indizes
 
-Stand Abruf: 11.12.2026 07:44 UTC
+Stand Abruf: 11.12.2026 09:42 UTC
 
 **Marktlage S&P 500:** VIX 26,2 unruhig · Fear & Greed 24 extreme Angst – Risiko für einen Rückgang um 4 % in den nächsten 2 Wochen: **erhöht (24 von 100, sonst 11)**
 
@@ -8,7 +8,7 @@ Stand Abruf: 11.12.2026 07:44 UTC
 
 (intern, nur für die Alarme: 40 T: S&P -8,7 % (1/5) · VIX +9,4 (5/5) · F&G -4,7 (3/5); Fünftel 1 = stärkster Rückgang, 5 = stärkster Anstieg seit 2011)
 
-**Indizes:** S&P 500 7.047 (-4,9 % 5T, -9,9 % vom Jahreshoch) · Nasdaq 100 25.980 (-5,9 % 5T, -16,8 % vom Jahreshoch) · Dow Jones 49.149 (-3,9 % 5T, -9,6 % vom Jahreshoch) · DAX 25.605 (-0,8 % 5T, -4,4 % vom Jahreshoch)
+**Indizes:** S&P 500 7.047 (-4,9 % 5T, -9,9 % vom Jahreshoch) · Nasdaq 100 25.980 (-5,9 % 5T, -16,8 % vom Jahreshoch) · Dow Jones 49.149 (-3,9 % 5T, -9,6 % vom Jahreshoch) · DAX 24.915 (-3,9 % 5T, -6,9 % vom Jahreshoch)
 
 ## Index-Abhaengigkeit je Wert (docs/index_beta.csv)
 

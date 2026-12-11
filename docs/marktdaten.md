@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-11 07:42 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0892._
+_Erstellt 2026-12-11 09:39 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0892._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -22,7 +22,7 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | AMZN (AMZN) | 249.89 | - | - | ja | 44.55 |
 | ARM (ARM) | 152.12 | - | ja | ja | 38.65 |
 | AXP (AXP) | 302.18 | - | - | ja | 38.57 |
-| AZN (AZN) | 143.1 | - | - | ja | 59.91 |
+| AZN (AZN) | 142.94 | - | - | ja | 59.43 |
 | BA (BA) | 158.04 | - | - | ja | 33.89 |
 | BKNG (BKNG) | 151.58 | - | ja | ja | 47.65 |
 | BKR (BKR) | 46.72 | - | - | ja | 40.67 |
@@ -165,26 +165,24 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | PLD (PLD) | 124.54 | - | - | ja | 39.69 |
 | EQIX (EQIX) | 978.38 | - | ja | ja | 42.94 |
 | SHOP (SHOP) | 146.2 | - | - | ja | 50.56 |
-| HSBC (HSBC) | 12.442 | - | - | ja | 40.06 |
 | RY (RY) | 181.17 | - | - | ja | 32.79 |
-| SHEL (SHEL) | 37.87 | - | ja | ja | 55.88 |
+| SHEL (SHEL) | 37.78 | - | ja | ja | 54.9 |
 | NVS (NVS) | 132.42 | - | - | ja | 56.42 |
-| SAN (SAN) | 10.522 | - | - | ja | 43.54 |
-| TTE (TTE) | 79.93 | - | - | ja | 49.06 |
+| SAN (SAN) | 10.55 | - | - | ja | 44.04 |
+| TTE (TTE) | 79.77 | - | - | ja | 48.39 |
 | TD (TD) | 110.69 | - | - | ja | 34.21 |
-| RIO (RIO) | 61.21 | - | ja | ja | 51.02 |
+| RIO (RIO) | 61.41 | - | ja | ja | 51.9 |
 | BBVA (BBVA) | 21.77 | - | - | ja | 43.08 |
 | UBS (UBS) | 37.76 | - | - | ja | 44.01 |
-| UL (UL) | 50.44 | - | - | ja | 54.0 |
-| BTI (BTI) | 45.41 | - | - | ja | 49.69 |
+| UL (UL) | 50.45 | - | - | ja | 54.08 |
+| BTI (BTI) | 45.4 | - | - | ja | 49.62 |
 | BMO (BMO) | 153.01 | - | - | ja | 33.06 |
 | HDB (HDB) | 854.0 | - | - | ja | 61.43 |
 | BNS (BNS) | 80.3 | - | - | ja | 25.6 |
 | ENB (ENB) | 47.81 | - | - | ja | 50.1 |
-| ING (ING) | 27.495 | - | - | ja | 43.38 |
 | CNQ (CNQ) | 46.64 | - | - | ja | 43.45 |
 | CM (CM) | 104.29 | - | - | ja | 38.51 |
-| GSK (GSK) | 19.7 | - | - | ja | 56.51 |
+| GSK (GSK) | 19.66 | - | - | ja | 55.82 |
 | AXON (AXON) | 385.31 | - | - | ja | 56.27 |
 | CCEP (CCEP) | 119.29 | - | - | ja | 55.52 |
 | CVX (CVX) | 210.08 | - | - | ja | 43.51 |

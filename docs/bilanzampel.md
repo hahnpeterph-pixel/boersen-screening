@@ -1,10 +1,10 @@
 # Bilanz-Ampel (Dotcom-Warnzeichen)
 
-Stand: 2026-12-12 08:16 UTC · woechentlich · reine Info, veraendert kein Ranking.
+Stand: 2026-12-12 15:02 UTC · woechentlich · reine Info, veraendert kein Ranking.
 
 Kriterien: Schulden zu Umsatz · Investitionen > Cashflow · Lager & Forderungen gegen Umsatz · Zinslast.
 
-Verteilung: rot 17 · gelb 27 · gruen 138 · grau 53
+Verteilung: rot 17 · gelb 28 · gruen 140 · grau 50
 
 ## Rot (17)
 
@@ -28,7 +28,7 @@ Verteilung: rot 17 · gelb 27 · gruen 138 · grau 53
 | XEL | Investitionen 2,5x Cashflow; Gewinn deckt Zinsen nur 2,6x | 2026-09-30 |
 | ZS | operativer Verlust - Zinsen nicht gedeckt | 2026-07-31 |
 
-## Gelb (27)
+## Gelb (28)
 
 | Wert | Grund | Bilanz vom |
 |---|---|---|
@@ -38,6 +38,7 @@ Verteilung: rot 17 · gelb 27 · gruen 138 · grau 53
 | CDNS | Lager +57 % bei Umsatz +22 % | 2026-09-30 |
 | CRWD | Gewinn deckt Zinsen nur 3,9x | 2026-07-31 |
 | DE | Gewinn deckt Zinsen nur 3,2x | 2026-07-31 |
+| DUK | Investitionen 1,4x Cashflow; Gewinn deckt Zinsen nur 2,7x | 2026-09-30 |
 | EQIX | Investitionen 1,4x Cashflow | 2026-09-30 |
 | EXC | Investitionen 1,4x Cashflow; Gewinn deckt Zinsen nur 2,4x | 2026-09-30 |
 | GEV | Forderungen +61 % bei Umsatz +27 % | 2026-09-30 |
@@ -60,6 +61,6 @@ Verteilung: rot 17 · gelb 27 · gruen 138 · grau 53
 | VRTX | Lager +38 % bei Umsatz +12 % | 2026-09-30 |
 | VZ | Gewinn deckt Zinsen nur 3,9x | 2026-09-30 |
 
-## Grau – zu wenig Daten (53)
+## Grau – zu wenig Daten (50)
 
-AMZN, AXP, BA, GS, JPM, TRV, V, CCEP, MDLZ, PYPL, ANT, APH, BBVA, BHP, BMO, BNS, BTI, CB, CM, ENB, ETN, HDB, HSBC, IBN, ILMN, ING, MFG, MUFG, PGR, PLD, RIO, RY, SAN, SMFG, SPGI, TD, UBS, UL, WELL, ABT, BAC, BLK, BNY, BRK-B, C, COF, DUK, EMR, MA, MS, SCHW, USB, WFC
+AMZN, AXP, BA, GS, JPM, TRV, V, CCEP, MDLZ, PYPL, ANT, APH, BBVA, BHP, BMO, BNS, BTI, CB, CM, ENB, HDB, HSBC, IBN, ILMN, ING, MFG, MUFG, PGR, PLD, RIO, RY, SAN, SMFG, SPGI, TD, UBS, UL, WELL, ABT, BAC, BLK, BNY, BRK-B, C, COF, MA, MS, SCHW, USB, WFC

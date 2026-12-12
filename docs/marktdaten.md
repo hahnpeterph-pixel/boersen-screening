@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-11 21:50 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0786._
+_Erstellt 2026-12-12 08:22 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0762._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -75,31 +75,36 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | VLO (VLO) | 332.46 | - | - | ja | 37.29 |
 | PSX (PSX) | 236.42 | - | - | ja | 35.92 |
 | SKHY (SKHY) | 1165000.0 | - | - | ja | 44.84 |
-| HSBC (HSBC) | 12.184 | ja | - | - | 35.9 |
-| SHEL (SHEL) | 35.915 | - | - | ja | 39.35 |
+| SHEL (SHEL) | 35.905 | - | - | ja | 39.29 |
 | MUFG (MUFG) | 3059.0 | - | - | ja | 37.38 |
 | BHP (BHP) | 56.1 | - | - | ja | 47.7 |
 | TTE (TTE) | 76.13 | - | - | ja | 36.28 |
 | TD (TD) | 108.57 | - | - | ja | 30.74 |
 | SMFG (SMFG) | 2920.5 | - | - | ja | 37.57 |
-| PBR (PBR) | 45.0 | - | - | ja | 32.47 |
+| PBR (PBR) | 45.09 | - | - | ja | 32.7 |
 | MFG (MFG) | 7347.0 | - | - | ja | 41.53 |
-| BTI (BTI) | 45.04 | - | - | ja | 47.13 |
 | BMO (BMO) | 149.99 | - | - | ja | 29.91 |
 | BNS (BNS) | 79.63 | - | - | ja | 24.3 |
 | ENB (ENB) | 46.7 | - | - | ja | 41.36 |
-| EQNR (EQNR) | 366.2 | - | - | ja | 33.53 |
-| ING (ING) | 26.775 | - | - | ja | 37.85 |
+| EQNR (EQNR) | 365.7 | - | - | ja | 33.34 |
+| ING (ING) | 26.74 | - | - | ja | 37.62 |
 | CNQ (CNQ) | 44.26 | - | - | ja | 33.93 |
 | CM (CM) | 103.22 | - | - | ja | 36.63 |
-| BP (BP) | 5.413 | - | - | ja | 37.45 |
+| BP (BP) | 5.39 | - | - | ja | 36.67 |
 | CCEP (CCEP) | 117.3 | - | - | ja | 49.42 |
 | CVX (CVX) | 198.47 | - | - | ja | 29.91 |
 | MSTR (MSTR) | 60.16 | - | - | ja | 27.28 |
-| Brent Oel (BZ=F) | 82.78 | - | - | ja | 28.76 |
-| WTI Oel (CL=F) | 76.93 | - | - | ja | 32.22 |
-| EUR/INR (EURINR=X) | 99.5824 | - | - | ja | 32.24 |
-| EUR/KRW (EURKRW=X) | 1428.1 | - | - | ja | 36.92 |
+| Brent Oel (BZ=F) | 84.77 | - | - | ja | 30.94 |
+| WTI Oel (CL=F) | 77.2 | - | - | ja | 32.56 |
+| Kupfer (HG=F) | 5.389 | - | - | ja | 34.41 |
+| Weizen (ZW=F) | 534.75 | - | - | ja | 23.48 |
+| Mais (ZC=F) | 427.25 | - | - | ja | 34.34 |
+| EUR/USD (EURUSD=X) | 1.0762 | - | - | ja | 27.88 |
+| EUR/JPY (EURJPY=X) | 173.865 | - | - | ja | 41.21 |
+| EUR/HKD (EURHKD=X) | 8.4296 | - | - | ja | 27.06 |
+| EUR/TWD (EURTWD=X) | 35.5599 | - | - | ja | 47.56 |
+| EUR/INR (EURINR=X) | 99.7 | - | - | ja | 32.76 |
+| EUR/KRW (EURKRW=X) | 1428.4399 | - | - | ja | 37.03 |
 
 ---
 

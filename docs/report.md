@@ -1,15 +1,30 @@
-# Boersen-Screening - 2026-12-11
+# Boersen-Screening - 2026-12-12
 
-_Stand: Schlusskurse vom 2026-12-11, aber 2 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-11T21:49:54+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-11, aber 17 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-12T08:22:20+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 2 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-11.
+> **Standwarnung: 17 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-11.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
 > | Wert | letzte Kerze |
 > |---|---|
+> | ASML | 2026-12-10 |
+> | AZN | 2026-12-10 |
+> | BP | 2026-12-10 |
+> | BTI | 2026-12-10 |
+> | EQNR | 2026-12-10 |
+> | GSK | 2026-12-10 |
 > | HDB | 2026-12-10 |
+> | HSBC | 2026-12-10 |
 > | IBN | 2026-12-10 |
+> | ING | 2026-12-10 |
+> | NVO | 2026-12-10 |
+> | PBR | 2026-12-10 |
+> | RIO | 2026-12-10 |
+> | SHEL | 2026-12-10 |
+> | SNY | 2026-12-10 |
+> | TTE | 2026-12-10 |
+> | UL | 2026-12-10 |
 
 ## 📖 Glossar (was die Spalten bedeuten)
 

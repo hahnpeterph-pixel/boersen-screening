@@ -1,6 +1,6 @@
 # Stundenwache
 
-Stand: 2026-12-11 · 233 Werte mit Stundendaten · erstellt 2026-12-12 11:52 UTC
+Stand: 2026-12-11 · 233 Werte mit Stundendaten · erstellt 2026-12-12 15:08 UTC
 
 > **Sitzung noch nicht abgeschlossen.** 2 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
@@ -40,9 +40,9 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | ADP | 310.59 | 311.25 | 0.106 | 0 |
 | TRV | 378.21 | 379.65 | 0.178 | 0 |
 | BAC | 45.03 | 45.325 | 0.273 | 0 |
-| GFS | 36.2 | 36.89 | 0.31 | 0 |
-| MA | 656.56 | 661.335 | 0.372 | 0 |
-| PLD | 124.32 | 125.27 | 0.414 | 0 |
+| GFS | 36.2 | 36.885 | 0.308 | 0 |
+| MA | 656.56 | 661.45 | 0.381 | 0 |
+| PLD | 124.32 | 125.29 | 0.423 | 0 |
 | SCCO | 140.74 | 143.72 | 0.495 | 0 |
 | AMT | 187.13 | 189.24 | 0.51 | 0 |
 | MPC | 339.56 | 347.7 | 0.62 | 0 |
@@ -54,15 +54,15 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | CHTR | 156.56 | 175.85 | 1.976 | 7 |
 | UL | 49.355 | 50.885 | 1.736 | 9 |
 | ABNB | 185.76 | 189.59 | 0.682 | 7 |
-| META | 669.3 | 687.48 | 0.668 | 7 |
+| META | 669.3 | 687.5 | 0.668 | 7 |
 | VRSK | 206.66 | 210.995 | 0.653 | 7 |
 | IBN | 1652.0 | 1677.2 | 0.629 | 4 |
 | SPCX | 140.76 | 144.86 | 0.51 | 4 |
 | SHOP | 157.27 | 161.45 | 0.461 | 1 |
 | BKNG | 153.27 | 155.42 | 0.417 | 7 |
 | APP | 438.21 | 448.33 | 0.375 | 7 |
-| PDD | 90.77 | 91.57 | 0.265 | 6 |
-| AVGO | 346.06 | 350.8 | 0.259 | 3 |
+| AVGO | 346.06 | 350.87 | 0.263 | 3 |
+| PDD | 90.77 | 91.54 | 0.255 | 6 |
 
 ## Reihen unstimmig - kein Urteil (0)
 

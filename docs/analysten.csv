@@ -1,5 +1,5 @@
 ticker,name,isin,index,kurs,sektor,land,quelle,kaufen_pct,kaufen_pct_vortag,kaufen_richtung,halten_pct,verkaufen_pct,banken,nicht_zuordenbar,empfehlung_yahoo,analysten_yahoo,kursziel,kursziel_vortag,kursziel_richtung,potenzial_pct,kursziel_hoch,kursziel_tief,kursziel_frisch,ziel_eigen,ziel_eigen_hoch,ziel_eigen_tief,anzahl_einzelziele,hochstufungen_30t,abstufungen_30t,netto_30t,letztes_datum,letzte_bank,letzte_aktion,letzte_von,letzte_nach,letzte_klartext,aenderungen_30t,einzelratings,boerse
-AAPL,Apple Inc.,,NASDAQ/DOW,338.65,Technology,United States,Einzelratings,58,,neu,32,11,19,0,kaufen,38,360.0,,neu,6.3,425.0,250.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+AAPL,Apple Inc.,,NASDAQ/DOW,338.65,Technology,United States,Einzelratings,58,58,bestaetigt,32,11,19,0,kaufen,38,360.0,360.0,bestaetigt,6.3,425.0,250.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 ABBV,AbbVie Inc.,,SP100,290.78,Healthcare,United States,Einzelratings,86,86,bestaetigt,14,0,14,0,kaufen,27,325.0,325.0,bestaetigt,11.8,350.0,237.0,,,,,0,0,0,0,,,,,,,,,NYSE
 ABNB,"Airbnb, Inc.",,NASDAQ,189.61,Consumer Cyclical,United States,Einzelratings,71,71,bestaetigt,29,0,24,1,kaufen,40,213.0,213.0,bestaetigt,12.3,245.0,164.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 ABT,Abbott Laboratories,,SP100,104.1,Healthcare,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,kaufen,26,120.0,120.0,bestaetigt,15.3,130.0,100.0,,,,,0,0,0,0,,,,,,,,,NYSE
@@ -24,6 +24,7 @@ AXON,"Axon Enterprise, Inc.",,NASDAQ,394.08,Industrials,United States,Einzelrati
 AXP,American Express Company,,DOW,300.52,Financial Services,United States,Einzelratings,40,40,bestaetigt,60,0,10,0,kaufen,24,363.5,363.5,bestaetigt,21.0,425.0,329.0,,,,,0,0,0,0,,,,,,,,,NYSE
 AZN,AstraZeneca PLC,,NASDAQ,143.88,Healthcare,United Kingdom,Aggregat,83,83,bestaetigt,8,8,12,0,kaufen,12,169.83,169.83,bestaetigt,18.0,186.9684,123.0876,,,,,0,0,0,0,,,,,,,,,London
 BA,Boeing Company (The),,DOW,159.87,Industrials,United States,Einzelratings,92,92,bestaetigt,8,0,13,0,klar kaufen,27,235.0,235.0,bestaetigt,47.0,305.0,153.0,,,,,0,0,0,0,,,,,,,,,NYSE
+BABA,Alibaba Group Holding Limited,,Watchlist,84.4,Consumer Cyclical,China,Einzelratings,100,,neu,0,0,5,0,klar kaufen,40,154.79,,neu,83.4,198.3215,75.3639,,,,,0,0,0,0,,,,,,,,,Hongkong
 BAC,Bank of America Corporation,,SP100,45.33,Financial Services,United States,Einzelratings,92,92,bestaetigt,8,0,12,0,kaufen,23,60.0,60.0,bestaetigt,32.4,71.0,54.0,,,,,0,0,0,0,,,,,,,,,NYSE
 BBVA,Banco Bilbao Vizcaya Argentaria,,Watchlist,21.25,Financial Services,Spain,Aggregat,33,33,bestaetigt,33,33,3,0,keine Angabe,3,26.66,26.66,bestaetigt,25.5,28.0713,23.9542,,,,,0,0,0,0,,,,,,,,,Madrid
 BHP,BHP Group Limited,,Watchlist,56.1,Basic Materials,Australia,Aggregat,25,25,bestaetigt,50,25,8,0,halten,6,55.01,55.01,bestaetigt,-1.9,69.0532,50.8413,,,,,0,0,0,0,,,,,,,,,Sydney
@@ -184,7 +185,6 @@ SHEL,Shell PLC,,Watchlist,35.91,Energy,United Kingdom,Einzelratings,33,33,bestae
 SHOP,Shopify Inc.,,Watchlist,161.28,Technology,Canada,Einzelratings,87,87,bestaetigt,13,0,15,0,kaufen,50,180.0,180.0,bestaetigt,11.6,220.0,120.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 SHW,Sherwin-Williams Company (The),,DOW,351.96,Basic Materials,United States,Einzelratings,62,62,bestaetigt,38,0,8,1,keine Angabe,24,374.0,374.0,bestaetigt,6.3,420.0,329.0,,,,,0,0,0,0,,,,,,,,,NYSE
 SKHY,SK hynix Inc.,,Watchlist,1165000.0,Technology,South Korea,Einzelratings,100,100,bestaetigt,0,0,5,0,klar kaufen,14,2147361.17,2147361.17,bestaetigt,84.3,3616608.2881,1166356.1729,,,,,0,0,0,0,,,,,,,,,Seoul
-SMFG,Sumitomo Mitsui Financial Group,,Watchlist,2920.5,Financial Services,Japan,Aggregat,100,100,bestaetigt,0,0,1,0,keine Angabe,1,2112.6,2112.6,bestaetigt,-27.7,2112.6022,2112.6022,,,,,0,0,0,0,,,,,,,,,Tokio
 SNDK,Sandisk Corporation,,Watchlist,85.59,Technology,United States,Einzelratings,67,67,bestaetigt,33,0,9,0,klar kaufen,24,243.75,243.75,bestaetigt,184.8,375.0,85.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 SNOW,Snowflake Inc.,,Watchlist,265.0,Technology,United States,Einzelratings,90,90,bestaetigt,10,0,31,1,klar kaufen,47,440.0,440.0,bestaetigt,66.0,540.0,300.0,,,,,0,0,0,0,,,,,,,,,NYSE
 SNPS,"Synopsys, Inc.",,NASDAQ,435.0,Technology,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,klar kaufen,25,600.0,600.0,bestaetigt,37.9,700.0,475.0,,,,,0,0,0,0,,,,,,,,,NASDAQ

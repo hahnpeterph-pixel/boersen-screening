@@ -1,30 +1,6 @@
 # Boersen-Screening - 2026-12-12
 
-_Stand: Schlusskurse vom 2026-12-11, aber 17 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-12T08:22:20+00:00 UTC. 232 Werte ausgewertet._
-
-> **Standwarnung: 17 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-11.
->
-> Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
->
-> | Wert | letzte Kerze |
-> |---|---|
-> | ASML | 2026-12-10 |
-> | AZN | 2026-12-10 |
-> | BP | 2026-12-10 |
-> | BTI | 2026-12-10 |
-> | EQNR | 2026-12-10 |
-> | GSK | 2026-12-10 |
-> | HDB | 2026-12-10 |
-> | HSBC | 2026-12-10 |
-> | IBN | 2026-12-10 |
-> | ING | 2026-12-10 |
-> | NVO | 2026-12-10 |
-> | PBR | 2026-12-10 |
-> | RIO | 2026-12-10 |
-> | SHEL | 2026-12-10 |
-> | SNY | 2026-12-10 |
-> | TTE | 2026-12-10 |
-> | UL | 2026-12-10 |
+_Stand: Schlusskurse vom 2026-12-11. Erstellt 2026-12-12T10:04:23+00:00 UTC. 231 Werte ausgewertet._
 
 ## 📖 Glossar (was die Spalten bedeuten)
 
@@ -37,14 +13,14 @@ _Stand: Schlusskurse vom 2026-12-11, aber 17 Werte haengen zurueck - siehe Stand
 
 ## 🎯 Analysten-Filter (Kursziel ≥15%, Kaufen-Anteil ≥75%)
 
-_Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei Gleichstand nach Kurspotenzial. Maximal 20 Treffer. Value-Trap-Ausschluesse gelten auch hier. RSI auf drei Zeitebenen, jeweils echt neu berechnet (nicht umgerechnet): Tag, Woche, Stunde. "k.A." bei Stunde heisst: fuer diesen Wert lagen keine verwertbaren Stundenkerzen vor._
+_Ueber alle 231 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei Gleichstand nach Kurspotenzial. Maximal 20 Treffer. Value-Trap-Ausschluesse gelten auch hier. RSI auf drei Zeitebenen, jeweils echt neu berechnet (nicht umgerechnet): Tag, Woche, Stunde. "k.A." bei Stunde heisst: fuer diesen Wert lagen keine verwertbaren Stundenkerzen vor._
 
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | SKHY | - | SK hynix Inc. | Watchlist | 1165000.00 | -59% | 100% (5 Banken, ≤120T) | 2492858.23 (114% ueber Kurs) | 46 | 42 | 34 | keine in 30T |
-| 2 | MU | - | Micron Technology, Inc. | NASDAQ | 756.75 | -38% | 100% (13 Banken, ≤120T) | 1500.00 (98% ueber Kurs) | 52 | 47 | 61 | keine in 30T |
-| 3 | LRCX | - | Lam Research Corporation | NASDAQ | 182.15 | -58% | 100% (7 Banken, ≤120T) | 350.00 (92% ueber Kurs) | 40 | 37 | 44 | keine in 30T |
-| 4 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2010.00 | -22% | 100% (5 Banken, ≤120T) | 3643.99 (81% ueber Kurs) | 35 | 42 | 28 | keine in 30T |
+| 1 | MU | - | Micron Technology, Inc. | NASDAQ | 756.75 | -38% | 100% (13 Banken, ≤120T) | 1500.00 (98% ueber Kurs) | 52 | 47 | 61 | keine in 30T |
+| 2 | LRCX | - | Lam Research Corporation | NASDAQ | 182.15 | -58% | 100% (7 Banken, ≤120T) | 350.00 (92% ueber Kurs) | 40 | 37 | 44 | keine in 30T |
+| 3 | SKHY | - | SK hynix Inc. | Watchlist | 1165000.00 | -59% | 100% (5 Banken, ≤120T) | 2147361.17 (84% ueber Kurs) | 46 | 42 | 34 | keine in 30T |
+| 4 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2010.00 | -22% | 100% (5 Banken, ≤120T) | 3400.91 (69% ueber Kurs) | 35 | 42 | 28 | keine in 30T |
 | 5 | ARM | - | Arm Holdings plc | NASDAQ | 156.95 | -64% | 100% (7 Banken, ≤120T) | 265.00 (69% ueber Kurs) | 41 | 38 | 51 | keine in 30T |
 | 6 | DDOG | - | Datadog, Inc. | NASDAQ | 165.35 | -44% | 100% (19 Banken, ≤120T) | 275.00 (66% ueber Kurs) | 39 | 42 | 25 | keine in 30T |
 | 7 | CEG | - | Constellation Energy Corporatio | NASDAQ | 225.93 | -44% | 100% (6 Banken, ≤120T) | 346.00 (53% ueber Kurs) | 37 | 42 | 26 | keine in 30T |
@@ -59,8 +35,8 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 | 16 | GM | - | General Motors Company | SP100 | 84.13 | -9% | 100% (8 Banken, ≤120T) | 102.50 (22% ueber Kurs) | 51 | 52 | 55 | keine in 30T |
 | 17 | DHR | - | Danaher Corporation | SP100 | 222.37 | -22% | 100% (9 Banken, ≤120T) | 260.00 (17% ueber Kurs) | 43 | 54 | 32 | keine in 30T |
 | 18 | SPGI | - | S&P Global Inc. | Watchlist | 459.89 | -13% | 100% (9 Banken, ≤120T) | 532.00 (16% ueber Kurs) | 50 | 56 | 36 | keine in 30T |
-| 19 | AMAT | - | Applied Materials, Inc. | NASDAQ | 309.87 | -57% | 94% (17 Banken, ≤120T) | 560.00 (81% ueber Kurs) | 42 | 37 | 49 | keine in 30T |
-| 20 | TEAM | - | Atlassian Corporation | NASDAQ | 122.23 | -73% | 94% (16 Banken, ≤120T) | 206.61 (69% ueber Kurs) | 27 | 42 | 24 | keine in 30T |
+| 19 | AMT | - | American Tower Corporation (REI | SP100 | 189.20 | -26% | 100% (7 Banken, ≤120T) | 218.00 (15% ueber Kurs) | 56 | 59 | 54 | keine in 30T |
+| 20 | TEAM | - | Atlassian Corporation | NASDAQ | 122.23 | -73% | 94% (16 Banken, ≤120T) | 202.00 (65% ueber Kurs) | 27 | 42 | 24 | keine in 30T |
 
 
 ## 🧭 Analysten-Einstufungen (Filtertreffer, letzte 30 Tage)
@@ -68,7 +44,7 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 **ADI** (Analog Devices, Inc., NASDAQ)
 - keine Ratingaenderung in den letzten 30 Tagen
 
-**AMAT** (Applied Materials, Inc., NASDAQ)
+**AMT** (American Tower Corporation (REI, SP100)
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **ANET** (Arista Networks, Inc., Watchlist)
@@ -128,6 +104,6 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 
 ---
 
-_Nicht auswertbar heute (3): ANT, HONA, SPCX_
+_Nicht auswertbar heute (4): AAPL, ANT, HONA, SPCX_
 
 _Automatisch erzeugte Kennzahlensortierung, keine Anlageberatung._

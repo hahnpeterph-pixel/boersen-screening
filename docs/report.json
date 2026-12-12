@@ -8,13 +8,13 @@
    "PDD",
    "VRSK",
    "SPG",
+   "NVO",
    "AMT",
    "SPOT",
    "ADP",
    "MCK",
    "CTAS",
    "KHC",
-   "HDB",
    "ABBV",
    "LOW"
   ],
@@ -32,8 +32,8 @@
    "MMM",
    "FTNT",
    "PANW",
-   "IBN",
-   "SPG"
+   "SPG",
+   "IBN"
   ],
   "value": [
    "META",
@@ -44,7 +44,7 @@
    "NEM",
    "RIO",
    "TTE",
-   "MPC",
+   "COP",
    "BLK",
    "ABNB",
    "REGN",
@@ -57,14 +57,14 @@
   "turnaround": {
    "entries": [
     {
-     "ticker": "LOW",
-     "rank": 15
+     "ticker": "NVO",
+     "rank": 7
     }
    ],
    "exits": [
     {
-     "ticker": "NVO",
-     "old_rank": 7
+     "ticker": "HDB",
+     "old_rank": 13
     }
    ],
    "moves": []
@@ -75,8 +75,18 @@
    "moves": []
   },
   "value": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "COP",
+     "rank": 9
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "MPC",
+     "old_rank": 9
+    }
+   ],
    "moves": []
   },
   "analyst_flips": []

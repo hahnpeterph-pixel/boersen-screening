@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-12 08:22 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0762._
+_Erstellt 2026-12-12 10:04 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0762._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -75,22 +75,24 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | VLO (VLO) | 332.46 | - | - | ja | 37.29 |
 | PSX (PSX) | 236.42 | - | - | ja | 35.92 |
 | SKHY (SKHY) | 1165000.0 | - | - | ja | 44.84 |
-| SHEL (SHEL) | 35.905 | - | - | ja | 39.29 |
+| HSBC (HSBC) | 12.184 | ja | - | - | 35.9 |
+| SHEL (SHEL) | 35.915 | - | - | ja | 39.35 |
 | MUFG (MUFG) | 3059.0 | - | - | ja | 37.38 |
 | BHP (BHP) | 56.1 | - | - | ja | 47.7 |
 | TTE (TTE) | 76.13 | - | - | ja | 36.28 |
 | TD (TD) | 108.57 | - | - | ja | 30.74 |
 | SMFG (SMFG) | 2920.5 | - | - | ja | 37.57 |
-| PBR (PBR) | 45.09 | - | - | ja | 32.7 |
+| PBR (PBR) | 45.0 | - | - | ja | 32.47 |
 | MFG (MFG) | 7347.0 | - | - | ja | 41.53 |
+| BTI (BTI) | 45.04 | - | - | ja | 47.13 |
 | BMO (BMO) | 149.99 | - | - | ja | 29.91 |
 | BNS (BNS) | 79.63 | - | - | ja | 24.3 |
 | ENB (ENB) | 46.7 | - | - | ja | 41.36 |
-| EQNR (EQNR) | 365.7 | - | - | ja | 33.34 |
-| ING (ING) | 26.74 | - | - | ja | 37.62 |
+| EQNR (EQNR) | 366.2 | - | - | ja | 33.53 |
+| ING (ING) | 26.775 | - | - | ja | 37.85 |
 | CNQ (CNQ) | 44.26 | - | - | ja | 33.93 |
 | CM (CM) | 103.22 | - | - | ja | 36.63 |
-| BP (BP) | 5.39 | - | - | ja | 36.67 |
+| BP (BP) | 5.413 | - | - | ja | 37.45 |
 | CCEP (CCEP) | 117.3 | - | - | ja | 49.42 |
 | CVX (CVX) | 198.47 | - | - | ja | 29.91 |
 | MSTR (MSTR) | 60.16 | - | - | ja | 27.28 |

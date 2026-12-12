@@ -1,6 +1,6 @@
 # Stundenwache
 
-Stand: 2026-12-11 · 233 Werte mit Stundendaten · erstellt 2026-12-12 08:26 UTC
+Stand: 2026-12-11 · 233 Werte mit Stundendaten · erstellt 2026-12-12 10:05 UTC
 
 > **Sitzung noch nicht abgeschlossen.** 2 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
@@ -56,7 +56,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | ABNB | 185.76 | 189.59 | 0.682 | 7 |
 | META | 669.3 | 687.48 | 0.668 | 7 |
 | VRSK | 206.66 | 210.995 | 0.653 | 7 |
-| IBN | 1652.0 | 1677.2 | 0.631 | 4 |
+| IBN | 1652.0 | 1677.2 | 0.629 | 4 |
 | SPCX | 140.76 | 144.86 | 0.51 | 4 |
 | SHOP | 157.27 | 161.45 | 0.461 | 1 |
 | BKNG | 153.27 | 155.42 | 0.417 | 7 |

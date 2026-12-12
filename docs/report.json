@@ -55,18 +55,8 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [
-    {
-     "ticker": "NVO",
-     "rank": 7
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "HDB",
-     "old_rank": 13
-    }
-   ],
+   "entries": [],
+   "exits": [],
    "moves": []
   },
   "momentum": {
@@ -75,18 +65,8 @@
    "moves": []
   },
   "value": {
-   "entries": [
-    {
-     "ticker": "COP",
-     "rank": 9
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "MPC",
-     "old_rank": 9
-    }
-   ],
+   "entries": [],
+   "exits": [],
    "moves": []
   },
   "analyst_flips": []

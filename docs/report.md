@@ -1,6 +1,6 @@
 # Boersen-Screening - 2026-12-12
 
-_Stand: Schlusskurse vom 2026-12-11. Erstellt 2026-12-12T10:04:23+00:00 UTC. 231 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-11. Erstellt 2026-12-12T11:51:30+00:00 UTC. 231 Werte ausgewertet._
 
 ## 📖 Glossar (was die Spalten bedeuten)
 
@@ -104,6 +104,6 @@ _Ueber alle 231 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 
 ---
 
-_Nicht auswertbar heute (4): AAPL, ANT, HONA, SPCX_
+_Nicht auswertbar heute (4): ANT, BABA, HONA, SPCX_
 
 _Automatisch erzeugte Kennzahlensortierung, keine Anlageberatung._

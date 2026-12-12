@@ -1,4 +1,4 @@
-# Boden-Screening 2026-12-11 (Stand 2026-12-12 10:06 UTC)
+# Boden-Screening 2026-12-11 (Stand 2026-12-12 11:53 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 

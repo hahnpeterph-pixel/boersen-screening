@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-12 10:04 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0762._
+_Erstellt 2026-12-12 11:51 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0762._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 

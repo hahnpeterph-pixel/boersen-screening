@@ -1,6 +1,6 @@
 # Stundenwache
 
-Stand: 2026-12-11 · 233 Werte mit Stundendaten · erstellt 2026-12-12 10:05 UTC
+Stand: 2026-12-11 · 233 Werte mit Stundendaten · erstellt 2026-12-12 11:52 UTC
 
 > **Sitzung noch nicht abgeschlossen.** 2 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 

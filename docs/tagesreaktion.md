@@ -1,6 +1,6 @@
 # Tagesreaktion - was folgt auf einen harten Verlusttag?
 
-_Erstellt 2026-12-12 08:13 UTC. 20 Jahre, 244 Werte, 353544 Verlusttage._
+_Erstellt 2026-12-12 15:00 UTC. 20 Jahre, 244 Werte, 353548 Verlusttage._
 
 _HOEHER NACH X ist der Anteil der Faelle, in denen der Schluss nach X Handelstagen ueber dem Schluss des Verlusttags lag. TIEFER ist, wie weit der Kurs in dieser Zeit VORHER noch fiel - die Zahl, die entscheidet, ob ein Knock-out ueberlebt haette. Alles in ATR des Verlusttags._
 
@@ -8,20 +8,20 @@ _HOEHER NACH X ist der Anteil der Faelle, in denen der Schluss nach X Handelstag
 
 | Verlust ab | Faelle | hoeher 5T | hoeher 10T | hoeher 20T | hoeher 60T | tiefer 20T Median | tiefer 20T p90 |
 |---|---|---|---|---|---|---|---|
-| 0.25 ATR | 134862 | 55% | 56% | 58% | 62% | 1.74 | 5.15 |
-| 0.5 ATR | 92416 | 55% | 57% | 58% | 62% | 1.76 | 5.16 |
-| 0.75 ATR | 56908 | 55% | 57% | 58% | 62% | 1.78 | 5.33 |
-| 1.0 ATR | 31849 | 55% | 56% | 57% | 62% | 1.85 | 5.55 |
+| 0.25 ATR | 134866 | 55% | 56% | 58% | 62% | 1.74 | 5.15 |
+| 0.5 ATR | 92415 | 55% | 57% | 58% | 62% | 1.76 | 5.16 |
+| 0.75 ATR | 56909 | 55% | 57% | 58% | 62% | 1.78 | 5.33 |
+| 1.0 ATR | 31848 | 55% | 56% | 57% | 62% | 1.85 | 5.55 |
 | 1.25 ATR | 17229 | 55% | 56% | 57% | 62% | 1.89 | 5.68 |
-| 1.5 ATR | 8971 | 54% | 56% | 57% | 62% | 1.92 | 5.79 |
-| 1.75 ATR | 4652 | 54% | 54% | 58% | 63% | 1.98 | 5.93 |
-| 2.0 ATR | 2559 | 54% | 54% | 57% | 64% | 1.93 | 5.89 |
+| 1.5 ATR | 8974 | 54% | 56% | 57% | 62% | 1.92 | 5.79 |
+| 1.75 ATR | 4648 | 54% | 54% | 58% | 63% | 1.98 | 5.93 |
+| 2.0 ATR | 2560 | 54% | 54% | 57% | 64% | 1.94 | 5.92 |
 | 2.25 ATR | 1417 | 52% | 53% | 57% | 63% | 2.01 | 5.93 |
-| 2.5 ATR | 835 | 52% | 54% | 57% | 61% | 1.94 | 5.45 |
+| 2.5 ATR | 836 | 52% | 54% | 57% | 61% | 1.93 | 5.44 |
 | 2.75 ATR | 559 | 53% | 54% | 57% | 60% | 1.88 | 5.05 |
 | 3.0 ATR | 395 | 51% | 50% | 60% | 59% | 1.82 | 5.15 |
-| 3.25 ATR | 252 | 44% | 47% | 54% | 65% | 2.11 | 5.32 |
-| 3.5 ATR | 182 | 50% | 49% | 55% | 61% | 1.92 | 4.71 |
+| 3.25 ATR | 253 | 45% | 47% | 54% | 65% | 2.10 | 5.32 |
+| 3.5 ATR | 181 | 50% | 49% | 55% | 61% | 1.94 | 4.72 |
 | 3.75 ATR | 137 | 52% | 54% | 59% | 59% | 1.76 | 5.15 |
 | 4.0 ATR | 90 | 39% | 50% | 51% | 63% | 2.14 | 4.97 |
 | 4.25 ATR | 71 | 44% | 52% | 49% | 54% | 1.88 | 5.06 |
@@ -41,11 +41,11 @@ _Schluss ueber Eroeffnung je Wochentag, gemittelt ueber alle Werte. ERST RUNTER 
 
 | Wochentag | Faelle | Schluss ueber Eroeffnung | erst runter | mittlere Tagesrendite |
 |---|---|---|---|---|
-| Montag | 208987 | 50.7% | 50.1% | 0.025% |
+| Montag | 208988 | 50.7% | 50.1% | 0.025% |
 | Dienstag | 228032 | 50.2% | 49.8% | 0.037% |
-| Mittwoch | 227925 | 49.9% | 49.9% | 0.040% |
+| Mittwoch | 227925 | 49.9% | 50.0% | 0.040% |
 | Donnerstag | 223907 | 50.6% | 49.5% | 0.022% |
-| Freitag | 222572 | 50.4% | 49.0% | 0.032% |
+| Freitag | 222586 | 50.4% | 49.0% | 0.032% |
 
 ## Wie weit werden grosse Laeufe korrigiert?
 
@@ -53,13 +53,13 @@ _Ein Lauf ist die Strecke von einem Tief bis zum naechsten Swing-Hoch, die Korre
 
 | Lauf ab | Faelle | Lauf Median | Anteil p10 | p25 | Median | p75 | p90 | ganz zurueck | Korrektur Tage |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 ATR | 76638 | 1.5 ATR | 62% | 83% | 118% | 178% | 266% | 62% | 2 |
-| 2 ATR | 45035 | 2.4 ATR | 40% | 54% | 78% | 117% | 174% | 34% | 2 |
-| 3 ATR | 21247 | 3.4 ATR | 30% | 40% | 57% | 87% | 127% | 18% | 2 |
-| 4 ATR | 10071 | 4.4 ATR | 24% | 33% | 47% | 70% | 102% | 10% | 2 |
-| 5 ATR | 4934 | 5.4 ATR | 21% | 28% | 41% | 60% | 87% | 7% | 2 |
-| 6 ATR | 2548 | 6.4 ATR | 18% | 25% | 37% | 55% | 79% | 5% | 2 |
-| 7 ATR | 1475 | 7.4 ATR | 17% | 23% | 33% | 50% | 71% | 3% | 2 |
+| 1 ATR | 76634 | 1.5 ATR | 62% | 83% | 118% | 178% | 266% | 62% | 2 |
+| 2 ATR | 45034 | 2.4 ATR | 40% | 54% | 78% | 117% | 174% | 34% | 2 |
+| 3 ATR | 21253 | 3.4 ATR | 30% | 40% | 57% | 87% | 127% | 18% | 2 |
+| 4 ATR | 10070 | 4.4 ATR | 24% | 33% | 47% | 70% | 102% | 10% | 2 |
+| 5 ATR | 4935 | 5.4 ATR | 21% | 28% | 41% | 60% | 87% | 7% | 2 |
+| 6 ATR | 2543 | 6.4 ATR | 18% | 25% | 37% | 55% | 79% | 5% | 2 |
+| 7 ATR | 1479 | 7.4 ATR | 17% | 23% | 33% | 50% | 71% | 3% | 2 |
 | 8 ATR | 755 | 8.4 ATR | 16% | 22% | 32% | 48% | 67% | 2% | 2 |
 | 9 ATR | 483 | 9.5 ATR | 15% | 21% | 30% | 46% | 69% | 2% | 2 |
 | 10 ATR | 249 | 10.5 ATR | 14% | 19% | 27% | 41% | 62% | 3% | 2 |

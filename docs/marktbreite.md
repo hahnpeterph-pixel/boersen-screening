@@ -1,6 +1,6 @@
 # Marktbreite und was danach folgt
 
-Stand 12.12.2026 07:58 UTC. 234 Werte, 4843 auswertbare Handelstage (2006-12-13 bis 2026-12-11).
+Stand 12.12.2026 14:44 UTC. 234 Werte, 4843 auswertbare Handelstage (2006-12-13 bis 2026-12-11).
 
 Grundlage ist das gleichgewichtete Mittel aller Werte. Ein Tag zaehlt nur, wenn mindestens die Haelfte der Werte an ihm und am Vortag einen Kurs hat.
 

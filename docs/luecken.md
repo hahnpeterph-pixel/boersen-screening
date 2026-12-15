@@ -1081,12 +1081,12 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | AZN (AZN) | 2026-11-24 | aufwaerts | 135.6 | 0.182 | 0.413 | 14 |
 | BA (BA) | 2026-12-07 | abwaerts | 169.2 | 0.516 | 1.578 | 5 |
 | BA (BA) | 2026-12-14 | abwaerts | 158.81 | 0.914 | 3.148 | 0 |
-| BABA (BABA) | 2026-02-12 | abwaerts | 159.6 | 0.305 | 1.065 | 205 |
-| BABA (BABA) | 2026-02-20 | abwaerts | 153.9 | 0.684 | 2.534 | 203 |
-| BABA (BABA) | 2026-08-24 | abwaerts | 121.5 | 1.51 | 6.914 | 79 |
-| BABA (BABA) | 2026-11-12 | abwaerts | 100.1 | 0.41 | 1.698 | 23 |
-| BABA (BABA) | 2026-11-17 | abwaerts | 89.8 | 0.629 | 2.895 | 20 |
-| BABA (BABA) | 2026-12-15 | abwaerts | 84.8 | 0.533 | 2.064 | 0 |
+| BABA (BABA) | 2026-02-12 | abwaerts | 159.6 | 0.305 | 1.065 | 204 |
+| BABA (BABA) | 2026-02-20 | abwaerts | 153.9 | 0.684 | 2.534 | 202 |
+| BABA (BABA) | 2026-08-24 | abwaerts | 121.5 | 1.51 | 6.914 | 78 |
+| BABA (BABA) | 2026-11-12 | abwaerts | 100.1 | 0.41 | 1.698 | 22 |
+| BABA (BABA) | 2026-11-17 | abwaerts | 89.8 | 0.629 | 2.895 | 19 |
+| BABA (BABA) | 2026-12-14 | aufwaerts | 84.4 | 0.623 | 2.488 | 0 |
 | BAC (BAC) | 2026-10-14 | abwaerts | 53.64 | 2.853 | 7.103 | 42 |
 | BAC (BAC) | 2026-12-03 | abwaerts | 48.5 | 1.141 | 2.701 | 7 |
 | BBVA (BBVA) | 2026-05-06 | aufwaerts | 18.26 | 0.375 | 1.232 | 158 |
@@ -1443,7 +1443,7 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | MUFG (MUFG) | 2026-10-08 | abwaerts | 3622.0 | 0.34 | 0.856 | 45 |
 | MUFG (MUFG) | 2026-11-16 | abwaerts | 3464.0 | 0.243 | 0.779 | 20 |
 | MUFG (MUFG) | 2026-12-11 | abwaerts | 3159.0 | 0.679 | 2.216 | 2 |
-| MUFG (MUFG) | 2026-12-15 | abwaerts | 3021.0 | 0.335 | 1.092 | 0 |
+| MUFG (MUFG) | 2026-12-15 | abwaerts | 3021.0 | 0.533 | 1.738 | 0 |
 | NEE (NEE) | 2026-05-18 | abwaerts | 92.7 | 0.625 | 1.704 | 145 |
 | NEM (NEM) | 2026-11-10 | abwaerts | 124.58 | 0.853 | 3.331 | 23 |
 | NEM (NEM) | 2026-11-12 | abwaerts | 118.19 | 0.672 | 2.716 | 21 |
@@ -1619,6 +1619,7 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | SMFG (SMFG) | 2026-10-08 | abwaerts | 3372.0 | 0.338 | 0.89 | 45 |
 | SMFG (SMFG) | 2026-11-17 | abwaerts | 3235.0 | 0.306 | 1.051 | 19 |
 | SMFG (SMFG) | 2026-12-11 | abwaerts | 3030.0 | 0.587 | 1.881 | 2 |
+| SMFG (SMFG) | 2026-12-15 | abwaerts | 2890.5 | 0.284 | 0.899 | 0 |
 | SNDK (SNDK) | 2026-01-02 | aufwaerts | 30.2375 | 0.12 | 1.013 | 238 |
 | SNDK (SNDK) | 2026-01-06 | aufwaerts | 35.625 | 0.153 | 1.314 | 236 |
 | SNDK (SNDK) | 2026-10-12 | abwaerts | 196.9612 | 0.389 | 2.385 | 44 |

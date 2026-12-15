@@ -1,13 +1,13 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
-BABA,HKEX,2026-12-15,,2026-12-15: Wochentief 83.00 liegt UNTER allen bekannten Tagestiefs (84.80) - der fehlende Tag hatte ein tieferes Tief
+BABA,HKEX,2026-12-15,2026-12-15:stunden,2026-12-15: Wochentief 83.00 liegt UNTER allen bekannten Tagestiefs (84.80) - der fehlende Tag hatte ein tieferes Tief
 BHP,ASX,2026-12-15,,2026-12-15: Wochentief 54.85 liegt UNTER allen bekannten Tagestiefs (56.18) - der fehlende Tag hatte ein tieferes Tief
 HDB,NSE,2026-12-15,,2026-12-15: Wochentief 865.05 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 IBN,NSE,2026-12-15,,2026-12-15: Wochentief 1655.20 liegt UNTER allen bekannten Tagestiefs (1663.60) - der fehlende Tag hatte ein tieferes Tief
-MFG,TSE,2026-12-15,,2026-12-15: Wochentief 6966.00 liegt UNTER allen bekannten Tagestiefs (7153.00) - der fehlende Tag hatte ein tieferes Tief
-MUFG,TSE,2026-12-15,,2026-12-15: Wochentief 2942.00 liegt UNTER allen bekannten Tagestiefs (3021.00) - der fehlende Tag hatte ein tieferes Tief
-SKHY,KRX,2026-12-15,,2026-12-15: Wochentief 1115000.00 liegt UNTER allen bekannten Tagestiefs (1185000.00) - der fehlende Tag hatte ein tieferes Tief
-SMFG,TSE,2026-12-15,,2026-12-15: Wochentief 2839.50 liegt UNTER allen bekannten Tagestiefs (2890.50) - der fehlende Tag hatte ein tieferes Tief
-SONY,TSE,2026-12-15,,2026-12-15: Wochentief 4106.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-TM,TSE,2026-12-15,,2026-12-15: Wochentief 3399.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-TSM,TWSE,2026-10-23 2026-12-15,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief; 2026-12-15: Wochentief 1995.00 liegt UNTER allen bekannten Tagestiefs (2030.00) - der fehlende Tag hatte ein tieferes Tief
+MFG,TSE,2026-12-15,2026-12-15:stunden,2026-12-15: Wochentief 6966.00 liegt UNTER allen bekannten Tagestiefs (7153.00) - der fehlende Tag hatte ein tieferes Tief
+MUFG,TSE,2026-12-15,2026-12-15:stunden,2026-12-15: Wochentief 2942.00 liegt UNTER allen bekannten Tagestiefs (3021.00) - der fehlende Tag hatte ein tieferes Tief
+SKHY,KRX,2026-12-15,2026-12-15:stunden,2026-12-15: Wochentief 1115000.00 liegt UNTER allen bekannten Tagestiefs (1185000.00) - der fehlende Tag hatte ein tieferes Tief
+SMFG,TSE,2026-12-15,2026-12-15:stunden,2026-12-15: Wochentief 2839.50 liegt UNTER allen bekannten Tagestiefs (2890.50) - der fehlende Tag hatte ein tieferes Tief
+SONY,TSE,2026-12-15,2026-12-15:stunden,2026-12-15: Wochentief 4106.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TM,TSE,2026-12-15,2026-12-15:stunden,2026-12-15: Wochentief 3399.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TSM,TWSE,2026-10-23 2026-12-15,2026-12-15:stunden,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief; 2026-12-15: Wochentief 1995.00 liegt UNTER allen bekannten Tagestiefs (2030.00) - der fehlende Tag hatte ein tieferes Tief
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

@@ -1,6 +1,21 @@
 # Boersen-Screening - 2026-12-15
 
-_Stand: Schlusskurse vom 2026-12-15. Erstellt 2026-12-15T14:36:34+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-15, aber 8 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-15T16:02:30+00:00 UTC. 232 Werte ausgewertet._
+
+> **Standwarnung: 8 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-15.
+>
+> Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
+>
+> | Wert | letzte Kerze |
+> |---|---|
+> | BABA | 2026-12-14 |
+> | MFG | 2026-12-14 |
+> | MUFG | 2026-12-14 |
+> | SKHY | 2026-12-14 |
+> | SMFG | 2026-12-14 |
+> | SONY | 2026-12-14 |
+> | TM | 2026-12-14 |
+> | TSM | 2026-12-14 |
 
 ## 📖 Glossar (was die Spalten bedeuten)
 
@@ -17,26 +32,26 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | LRCX | - | Lam Research Corporation | NASDAQ | 176.76 | -59% | 100% (7 Banken, ≤120T) | 350.00 (98% ueber Kurs) | 38 | 36 | 39 | keine in 30T |
-| 2 | SKHY | - | SK hynix Inc. | Watchlist | 1155000.00 | -60% | 100% (5 Banken, ≤120T) | 2278576.62 (97% ueber Kurs) | 45 | 42 | 39 | keine in 30T |
-| 3 | MU | - | Micron Technology, Inc. | NASDAQ | 766.45 | -37% | 100% (12 Banken, ≤120T) | 1500.00 (96% ueber Kurs) | 52 | 48 | 56 | keine in 30T |
-| 4 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2000.00 | -22% | 100% (5 Banken, ≤120T) | 3551.98 (78% ueber Kurs) | 36 | 41 | 32 | keine in 30T |
-| 5 | ARM | - | Arm Holdings plc | NASDAQ | 161.56 | -63% | 100% (7 Banken, ≤120T) | 265.00 (64% ueber Kurs) | 44 | 40 | 57 | keine in 30T |
-| 6 | DDOG | - | Datadog, Inc. | NASDAQ | 174.20 | -41% | 100% (19 Banken, ≤120T) | 275.00 (58% ueber Kurs) | 44 | 43 | 46 | keine in 30T |
-| 7 | MSFT | - | Microsoft Corporation | NASDAQ/DOW | 433.28 | -22% | 100% (22 Banken, ≤120T) | 630.00 (45% ueber Kurs) | 32 | 40 | 35 | keine in 30T |
-| 8 | CEG | - | Constellation Energy Corporatio | NASDAQ | 239.68 | -40% | 100% (6 Banken, ≤120T) | 346.00 (44% ueber Kurs) | 45 | 45 | 55 | keine in 30T |
-| 9 | ETN | - | Eaton Corporation, PLC | Watchlist | 317.78 | -31% | 100% (6 Banken, ≤120T) | 458.50 (44% ueber Kurs) | 40 | 37 | 38 | keine in 30T |
-| 10 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 207.24 | -21% | 100% (5 Banken, ≤120T) | 295.50 (43% ueber Kurs) | 41 | 45 | 20 | keine in 30T |
-| 11 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 307.08 | -26% | 100% (4 Banken, ≤120T) | 420.00 (37% ueber Kurs) | 50 | 47 | 54 | keine in 30T |
-| 12 | CVS | - | CVS Health Corporation | SP100 | 79.99 | -27% | 100% (5 Banken, ≤120T) | 109.00 (36% ueber Kurs) | 40 | 42 | 32 | keine in 30T |
-| 13 | ADI | - | Analog Devices, Inc. | NASDAQ | 331.08 | -25% | 100% (9 Banken, ≤120T) | 437.50 (32% ueber Kurs) | 42 | 42 | 43 | keine in 30T |
-| 14 | ANET | - | Arista Networks, Inc. | Watchlist | 190.61 | -12% | 100% (13 Banken, ≤120T) | 245.00 (28% ueber Kurs) | 52 | 54 | 46 | keine in 30T |
-| 15 | BLK | - | BlackRock, Inc. | SP100 | 1075.01 | -12% | 100% (9 Banken, ≤120T) | 1377.50 (28% ueber Kurs) | 35 | 48 | 36 | keine in 30T |
-| 16 | GM | - | General Motors Company | SP100 | 81.88 | -11% | 100% (8 Banken, ≤120T) | 102.50 (25% ueber Kurs) | 46 | 50 | 41 | keine in 30T |
-| 17 | SPGI | - | S&P Global Inc. | Watchlist | 441.42 | -16% | 100% (9 Banken, ≤120T) | 532.00 (20% ueber Kurs) | 40 | 51 | 20 | keine in 30T |
-| 18 | DHR | - | Danaher Corporation | SP100 | 222.25 | -23% | 100% (9 Banken, ≤120T) | 260.00 (17% ueber Kurs) | 43 | 54 | 35 | keine in 30T |
-| 19 | TEAM | - | Atlassian Corporation | NASDAQ | 124.39 | -73% | 94% (16 Banken, ≤120T) | 202.00 (62% ueber Kurs) | 30 | 43 | 38 | keine in 30T |
-| 20 | AVGO | - | Broadcom Inc. | NASDAQ | 355.59 | -26% | 94% (16 Banken, ≤120T) | 490.00 (38% ueber Kurs) | 59 | 52 | 64 | keine in 30T |
+| 1 | LRCX | - | Lam Research Corporation | NASDAQ | 174.22 | -60% | 100% (7 Banken, ≤120T) | 350.00 (101% ueber Kurs) | 37 | 36 | 33 | keine in 30T |
+| 2 | MU | - | Micron Technology, Inc. | NASDAQ | 766.57 | -37% | 100% (12 Banken, ≤120T) | 1500.00 (96% ueber Kurs) | 52 | 48 | 56 | keine in 30T |
+| 3 | SKHY | - | SK hynix Inc. | Watchlist | 1191000.00 | -58% | 100% (5 Banken, ≤120T) | 2278576.62 (91% ueber Kurs) | 47 | 43 | 39 | keine in 30T |
+| 4 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2050.00 | -20% | 100% (5 Banken, ≤120T) | 3551.98 (73% ueber Kurs) | 39 | 43 | 32 | keine in 30T |
+| 5 | ARM | - | Arm Holdings plc | NASDAQ | 160.21 | -64% | 100% (7 Banken, ≤120T) | 265.00 (65% ueber Kurs) | 44 | 39 | 55 | keine in 30T |
+| 6 | DDOG | - | Datadog, Inc. | NASDAQ | 181.12 | -38% | 100% (19 Banken, ≤120T) | 275.00 (52% ueber Kurs) | 48 | 45 | 57 | keine in 30T |
+| 7 | MSFT | - | Microsoft Corporation | NASDAQ/DOW | 427.95 | -23% | 100% (22 Banken, ≤120T) | 630.00 (47% ueber Kurs) | 29 | 39 | 26 | keine in 30T |
+| 8 | ETN | - | Eaton Corporation, PLC | Watchlist | 312.01 | -32% | 100% (6 Banken, ≤120T) | 458.50 (47% ueber Kurs) | 38 | 36 | 31 | keine in 30T |
+| 9 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 207.35 | -21% | 100% (5 Banken, ≤120T) | 295.50 (42% ueber Kurs) | 41 | 45 | 20 | keine in 30T |
+| 10 | CEG | - | Constellation Energy Corporatio | NASDAQ | 243.55 | -39% | 100% (6 Banken, ≤120T) | 346.00 (42% ueber Kurs) | 47 | 46 | 59 | keine in 30T |
+| 11 | CVS | - | CVS Health Corporation | SP100 | 78.96 | -28% | 100% (5 Banken, ≤120T) | 109.00 (38% ueber Kurs) | 37 | 41 | 19 | keine in 30T |
+| 12 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 304.94 | -27% | 100% (4 Banken, ≤120T) | 420.00 (38% ueber Kurs) | 48 | 46 | 52 | keine in 30T |
+| 13 | ADI | - | Analog Devices, Inc. | NASDAQ | 327.19 | -26% | 100% (9 Banken, ≤120T) | 437.50 (34% ueber Kurs) | 41 | 41 | 37 | keine in 30T |
+| 14 | BLK | - | BlackRock, Inc. | SP100 | 1063.72 | -13% | 100% (9 Banken, ≤120T) | 1377.50 (30% ueber Kurs) | 33 | 46 | 29 | keine in 30T |
+| 15 | ANET | - | Arista Networks, Inc. | Watchlist | 192.60 | -11% | 100% (13 Banken, ≤120T) | 245.00 (27% ueber Kurs) | 53 | 54 | 51 | keine in 30T |
+| 16 | GM | - | General Motors Company | SP100 | 81.82 | -11% | 100% (8 Banken, ≤120T) | 102.50 (25% ueber Kurs) | 46 | 50 | 41 | keine in 30T |
+| 17 | SPGI | - | S&P Global Inc. | Watchlist | 442.18 | -16% | 100% (9 Banken, ≤120T) | 532.00 (20% ueber Kurs) | 40 | 51 | 19 | keine in 30T |
+| 18 | DHR | - | Danaher Corporation | SP100 | 221.61 | -23% | 100% (9 Banken, ≤120T) | 260.00 (17% ueber Kurs) | 42 | 53 | 34 | keine in 30T |
+| 19 | WMT | - | Walmart Inc. | DOW | 121.61 | -9% | 100% (18 Banken, ≤120T) | 140.00 (15% ueber Kurs) | 39 | 53 | 31 | keine in 30T |
+| 20 | TEAM | - | Atlassian Corporation | NASDAQ | 122.68 | -73% | 94% (16 Banken, ≤120T) | 202.00 (65% ueber Kurs) | 28 | 42 | 35 | keine in 30T |
 
 
 ## 🧭 Analysten-Einstufungen (Filtertreffer, letzte 30 Tage)
@@ -48,9 +63,6 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **ARM** (Arm Holdings plc, NASDAQ)
-- keine Ratingaenderung in den letzten 30 Tagen
-
-**AVGO** (Broadcom Inc., NASDAQ)
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **BLK** (BlackRock, Inc., SP100)
@@ -99,6 +111,9 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **TTWO** (Take-Two Interactive Software,, NASDAQ)
+- keine Ratingaenderung in den letzten 30 Tagen
+
+**WMT** (Walmart Inc., DOW)
 - keine Ratingaenderung in den letzten 30 Tagen
 
 

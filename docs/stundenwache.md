@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-11 · 233 Werte mit Stundendaten · erstellt 2026-12-12 15:08 UTC
+Stand: 2026-12-14 · 233 Werte mit Stundendaten · erstellt 2026-12-15 12:23 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 2 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 20 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -13,56 +13,52 @@ Lesart der Urteile:
 - **angetestet** - nur mit dem Docht beruehrt, kein Schluss dahinter
 - **unklar** - Stunden- und Tagesreihe passen nicht zusammen, siehe unten
 
-## Tief gebrochen (1)
+## Tief gebrochen (2)
 
 Schluss unter dem juengsten Swing-Tief. Die Sequenz ist gerissen.
 
 | Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
 |---|---|---|---|---|
-| APH | 75.14 | 74.53 | -0.155 | 7 |
+| BP | 5.336 | 5.324 | -0.098 | 1 |
+| EQNR | 361.3 | 361.1 | -0.022 | 1 |
 
 ## Tief zurueckerobert (0)
 
 Keine.
 
-## Tief angetestet (15)
+## Tief angetestet (13)
 
 Docht bis unter die Marke, kein Stundenschluss darunter.
 
 | Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
 |---|---|---|---|---|
-| COST | 1048.02 | 1048.1899 | 0.009 | 0 |
-| NOW | 75.48 | 75.54 | 0.015 | 0 |
-| CB | 356.01 | 356.23 | 0.036 | 0 |
-| DIS | 131.55 | 131.7 | 0.058 | 0 |
-| BNY | 137.95 | 138.22 | 0.069 | 0 |
-| PGR | 222.77 | 223.26 | 0.099 | 0 |
-| ADP | 310.59 | 311.25 | 0.106 | 0 |
-| TRV | 378.21 | 379.65 | 0.178 | 0 |
-| BAC | 45.03 | 45.325 | 0.273 | 0 |
-| GFS | 36.2 | 36.885 | 0.308 | 0 |
-| MA | 656.56 | 661.45 | 0.381 | 0 |
-| PLD | 124.32 | 125.29 | 0.423 | 0 |
-| SCCO | 140.74 | 143.72 | 0.495 | 0 |
-| AMT | 187.13 | 189.24 | 0.51 | 0 |
-| MPC | 339.56 | 347.7 | 0.62 | 0 |
+| NEM | 103.43 | 103.44 | 0.002 | 0 |
+| TTE | 74.32 | 74.33 | 0.006 | 0 |
+| HON | 224.08 | 224.17 | 0.014 | 0 |
+| SHEL | 35.195 | 35.205 | 0.014 | 0 |
+| BLK | 1071.47 | 1072.0 | 0.019 | 0 |
+| FDX | 293.83 | 294.145 | 0.04 | 0 |
+| SYK | 292.37 | 292.87 | 0.05 | 0 |
+| ROP | 456.12 | 456.98 | 0.069 | 0 |
+| CNQ | 44.03 | 44.13 | 0.087 | 0 |
+| SAN | 10.112 | 10.154 | 0.145 | 0 |
+| PG | 172.36 | 172.715 | 0.149 | 0 |
+| PAYX | 108.57 | 109.29 | 0.25 | 0 |
+| KO | 92.89 | 93.425 | 0.325 | 0 |
 
-## Swing-Hoch ueberwunden (12)
+## Swing-Hoch ueberwunden (9)
 
 | Wert | Hoch | Schluss | Abstand (ATR) | Stunden darueber |
 |---|---|---|---|---|
-| CHTR | 156.56 | 175.85 | 1.976 | 7 |
-| UL | 49.355 | 50.885 | 1.736 | 9 |
-| ABNB | 185.76 | 189.59 | 0.682 | 7 |
-| META | 669.3 | 687.5 | 0.668 | 7 |
-| VRSK | 206.66 | 210.995 | 0.653 | 7 |
-| IBN | 1652.0 | 1677.2 | 0.629 | 4 |
-| SPCX | 140.76 | 144.86 | 0.51 | 4 |
-| SHOP | 157.27 | 161.45 | 0.461 | 1 |
-| BKNG | 153.27 | 155.42 | 0.417 | 7 |
-| APP | 438.21 | 448.33 | 0.375 | 7 |
-| AVGO | 346.06 | 350.87 | 0.263 | 3 |
-| PDD | 90.77 | 91.54 | 0.255 | 6 |
+| UL | 49.355 | 51.27 | 2.36 | 5 |
+| CHTR | 156.56 | 174.6 | 1.84 | 7 |
+| SPCX | 140.76 | 146.86 | 0.826 | 7 |
+| VRSK | 206.66 | 211.84 | 0.812 | 7 |
+| SHOP | 157.27 | 164.18 | 0.796 | 7 |
+| MCD | 284.02 | 287.52 | 0.698 | 7 |
+| IBN | 1652.0 | 1674.0 | 0.636 | 7 |
+| AVGO | 346.06 | 348.11 | 0.113 | 7 |
+| ABNB | 185.76 | 185.78 | 0.004 | 7 |
 
 ## Reihen unstimmig - kein Urteil (0)
 

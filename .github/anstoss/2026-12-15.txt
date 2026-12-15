@@ -1,0 +1,2 @@
+Tagesscreening fuer Mo 14.12.2026 nachholen: geplante Laeufe (19:00 und 22:15 UTC) nicht im Repo. Anstoss durch Claude auf Peters Ja am 15.12.2026.
+laeufe: screening.yml

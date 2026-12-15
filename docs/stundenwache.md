@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-14 · 233 Werte mit Stundendaten · erstellt 2026-12-15 12:23 UTC
+Stand: 2026-12-15 · 233 Werte mit Stundendaten · erstellt 2026-12-15 14:39 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 20 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 206 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 1, 2, 5, 6, 7). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -19,46 +19,44 @@ Schluss unter dem juengsten Swing-Tief. Die Sequenz ist gerissen.
 
 | Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
 |---|---|---|---|---|
-| BP | 5.336 | 5.324 | -0.098 | 1 |
-| EQNR | 361.3 | 361.1 | -0.022 | 1 |
+| GE | 335.31 | 334.425 | -0.099 | 1 |
+| C | 105.46 | 105.43 | -0.01 | 1 |
 
 ## Tief zurueckerobert (0)
 
 Keine.
 
-## Tief angetestet (13)
+## Tief angetestet (9)
 
 Docht bis unter die Marke, kein Stundenschluss darunter.
 
 | Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
 |---|---|---|---|---|
-| NEM | 103.43 | 103.44 | 0.002 | 0 |
-| TTE | 74.32 | 74.33 | 0.006 | 0 |
-| HON | 224.08 | 224.17 | 0.014 | 0 |
-| SHEL | 35.195 | 35.205 | 0.014 | 0 |
-| BLK | 1071.47 | 1072.0 | 0.019 | 0 |
-| FDX | 293.83 | 294.145 | 0.04 | 0 |
-| SYK | 292.37 | 292.87 | 0.05 | 0 |
-| ROP | 456.12 | 456.98 | 0.069 | 0 |
-| CNQ | 44.03 | 44.13 | 0.087 | 0 |
-| SAN | 10.112 | 10.154 | 0.145 | 0 |
-| PG | 172.36 | 172.715 | 0.149 | 0 |
-| PAYX | 108.57 | 109.29 | 0.25 | 0 |
-| KO | 92.89 | 93.425 | 0.325 | 0 |
+| TMO | 665.355 | 665.74 | 0.022 | 0 |
+| GEHC | 76.29 | 76.345 | 0.028 | 0 |
+| ADBE | 199.92 | 200.455 | 0.063 | 0 |
+| MRNA | 225.72 | 226.825 | 0.07 | 0 |
+| CRWD | 222.16 | 223.345 | 0.072 | 0 |
+| LULU | 92.7033 | 93.096 | 0.085 | 0 |
+| MRK | 135.93 | 136.285 | 0.111 | 0 |
+| CTAS | 218.245 | 218.96 | 0.152 | 0 |
+| GM | 80.94 | 81.78 | 0.305 | 0 |
 
-## Swing-Hoch ueberwunden (9)
+## Swing-Hoch ueberwunden (11)
 
 | Wert | Hoch | Schluss | Abstand (ATR) | Stunden darueber |
 |---|---|---|---|---|
-| UL | 49.355 | 51.27 | 2.36 | 5 |
-| CHTR | 156.56 | 174.6 | 1.84 | 7 |
-| SPCX | 140.76 | 146.86 | 0.826 | 7 |
-| VRSK | 206.66 | 211.84 | 0.812 | 7 |
-| SHOP | 157.27 | 164.18 | 0.796 | 7 |
-| MCD | 284.02 | 287.52 | 0.698 | 7 |
+| UL | 49.355 | 51.12 | 2.175 | 7 |
+| CHTR | 156.56 | 175.365 | 2.022 | 1 |
+| SHOP | 157.27 | 168.64 | 1.333 | 1 |
+| SPCX | 140.76 | 148.505 | 1.122 | 1 |
+| MCD | 284.02 | 288.145 | 0.871 | 1 |
+| VRSK | 206.66 | 211.23 | 0.765 | 1 |
 | IBN | 1652.0 | 1674.0 | 0.636 | 7 |
-| AVGO | 346.06 | 348.11 | 0.113 | 7 |
-| ABNB | 185.76 | 185.78 | 0.004 | 7 |
+| AVGO | 346.06 | 356.23 | 0.571 | 1 |
+| ORCL | 103.85 | 106.9 | 0.497 | 1 |
+| AMT | 191.0 | 191.52 | 0.14 | 1 |
+| ABNB | 185.76 | 186.07 | 0.056 | 1 |
 
 ## Reihen unstimmig - kein Urteil (0)
 

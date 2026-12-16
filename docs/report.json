@@ -2,8 +2,8 @@
  "date": "2026-12-16",
  "ranks": {
   "turnaround": [
-   "HON",
    "NVO",
+   "HON",
    "GE",
    "MCD",
    "SNPS",
@@ -55,186 +55,18 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [
-    {
-     "ticker": "HON",
-     "rank": 1
-    },
-    {
-     "ticker": "GE",
-     "rank": 3
-    },
-    {
-     "ticker": "AMT",
-     "rank": 8
-    },
-    {
-     "ticker": "ISRG",
-     "rank": 9
-    },
-    {
-     "ticker": "ABNB",
-     "rank": 10
-    },
-    {
-     "ticker": "VRSK",
-     "rank": 11
-    },
-    {
-     "ticker": "HD",
-     "rank": 12
-    },
-    {
-     "ticker": "ABBV",
-     "rank": 13
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "AMGN",
-     "old_rank": 4
-    },
-    {
-     "ticker": "APP",
-     "old_rank": 5
-    },
-    {
-     "ticker": "PDD",
-     "old_rank": 7
-    },
-    {
-     "ticker": "SYK",
-     "old_rank": 8
-    },
-    {
-     "ticker": "CPRT",
-     "old_rank": 9
-    },
-    {
-     "ticker": "TJX",
-     "old_rank": 10
-    },
-    {
-     "ticker": "IBN",
-     "old_rank": 12
-    },
-    {
-     "ticker": "HDB",
-     "old_rank": 14
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "SNPS",
-     "rank": 5,
-     "delta": 6
-    },
-    {
-     "ticker": "CMCSA",
-     "rank": 6,
-     "delta": 7
-    },
-    {
-     "ticker": "SPG",
-     "rank": 7,
-     "delta": 8
-    },
-    {
-     "ticker": "CHTR",
-     "rank": 14,
-     "delta": -11
-    },
-    {
-     "ticker": "NXPI",
-     "rank": 15,
-     "delta": -9
-    }
-   ]
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "momentum": {
-   "entries": [
-    {
-     "ticker": "VRSK",
-     "rank": 7
-    },
-    {
-     "ticker": "FTNT",
-     "rank": 8
-    },
-    {
-     "ticker": "CTAS",
-     "rank": 9
-    },
-    {
-     "ticker": "SPG",
-     "rank": 10
-    },
-    {
-     "ticker": "MMM",
-     "rank": 12
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "IBN",
-     "old_rank": 2
-    },
-    {
-     "ticker": "ANET",
-     "old_rank": 8
-    },
-    {
-     "ticker": "HDB",
-     "old_rank": 12
-    },
-    {
-     "ticker": "CCEP",
-     "old_rank": 13
-    },
-    {
-     "ticker": "CHTR",
-     "old_rank": 15
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "ABNB",
-     "rank": 2,
-     "delta": 5
-    },
-    {
-     "ticker": "SHOP",
-     "rank": 11,
-     "delta": -6
-    },
-    {
-     "ticker": "WELL",
-     "rank": 15,
-     "delta": -5
-    }
-   ]
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "value": {
-   "entries": [
-    {
-     "ticker": "COP",
-     "rank": 7
-    },
-    {
-     "ticker": "BLK",
-     "rank": 10
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "TTE",
-     "old_rank": 8
-    },
-    {
-     "ticker": "V",
-     "old_rank": 15
-    }
-   ],
+   "entries": [],
+   "exits": [],
    "moves": []
   },
   "analyst_flips": []

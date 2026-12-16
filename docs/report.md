@@ -1,8 +1,8 @@
 # Boersen-Screening - 2026-12-16
 
-_Stand: Schlusskurse vom 2026-12-16, aber 203 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-16T08:56:43+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-16, aber 202 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-16T09:50:24+00:00 UTC. 231 Werte ausgewertet._
 
-> **Standwarnung: 203 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-16.
+> **Standwarnung: 202 von 231 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-16.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
@@ -17,7 +17,6 @@ _Stand: Schlusskurse vom 2026-12-16, aber 203 Werte haengen zurueck - siehe Stan
 > | ADI | 2026-12-14 |
 > | ADP | 2026-12-14 |
 > | ADSK | 2026-12-14 |
-> | AEP | 2026-12-14 |
 > | AMAT | 2026-12-14 |
 > | AMD | 2026-12-14 |
 > | AMGN | 2026-12-14 |
@@ -223,7 +222,7 @@ _Stand: Schlusskurse vom 2026-12-16, aber 203 Werte haengen zurueck - siehe Stan
 
 ## 🎯 Analysten-Filter (Kursziel ≥15%, Kaufen-Anteil ≥75%)
 
-_Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei Gleichstand nach Kurspotenzial. Maximal 20 Treffer. Value-Trap-Ausschluesse gelten auch hier. RSI auf drei Zeitebenen, jeweils echt neu berechnet (nicht umgerechnet): Tag, Woche, Stunde. "k.A." bei Stunde heisst: fuer diesen Wert lagen keine verwertbaren Stundenkerzen vor._
+_Ueber alle 231 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei Gleichstand nach Kurspotenzial. Maximal 20 Treffer. Value-Trap-Ausschluesse gelten auch hier. RSI auf drei Zeitebenen, jeweils echt neu berechnet (nicht umgerechnet): Tag, Woche, Stunde. "k.A." bei Stunde heisst: fuer diesen Wert lagen keine verwertbaren Stundenkerzen vor._
 
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -314,6 +313,6 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 
 ---
 
-_Nicht auswertbar heute (3): ANT, HONA, SPCX_
+_Nicht auswertbar heute (4): AEP, ANT, HONA, SPCX_
 
 _Automatisch erzeugte Kennzahlensortierung, keine Anlageberatung._

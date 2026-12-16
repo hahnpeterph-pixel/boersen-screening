@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-15 · 233 Werte mit Stundendaten · erstellt 2026-12-16 09:00 UTC
+Stand: 2026-12-15 · 233 Werte mit Stundendaten · erstellt 2026-12-16 09:52 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 22 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 1, 2, 5, 6, 7). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 20 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 2, 5, 6, 7). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -13,14 +13,12 @@ Lesart der Urteile:
 - **angetestet** - nur mit dem Docht beruehrt, kein Schluss dahinter
 - **unklar** - Stunden- und Tagesreihe passen nicht zusammen, siehe unten
 
-## Tief gebrochen (4)
+## Tief gebrochen (2)
 
 Schluss unter dem juengsten Swing-Tief. Die Sequenz ist gerissen.
 
 | Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
 |---|---|---|---|---|
-| SAN | 10.012 | 10.008 | -0.015 | 1 |
-| BP | 5.209 | 5.208 | -0.008 | 1 |
 | ABNB | 180.03 | 180.03 | -0.0 | 1 |
 | MCD | 282.71 | 282.71 | -0.0 | 1 |
 
@@ -89,7 +87,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | BKR | 43.335 | 43.61 | 0.181 | 0 |
 | DE | 608.35 | 612.34 | 0.181 | 0 |
 | DXCM | 76.1 | 76.74 | 0.182 | 0 |
-| CRM | 159.56 | 161.16 | 0.197 | 0 |
+| CRM | 159.56 | 161.17 | 0.198 | 0 |
 | KHC | 23.47 | 23.64 | 0.202 | 0 |
 | UNH | 335.93 | 337.74 | 0.205 | 0 |
 | SCHW | 88.63 | 89.125 | 0.21 | 0 |
@@ -109,7 +107,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | TJX | 134.9701 | 136.3 | 0.353 | 0 |
 | AMD | 403.6879 | 415.59 | 0.397 | 0 |
 | PGR | 218.37 | 220.34 | 0.413 | 0 |
-| TD | 105.2604 | 106.26 | 0.416 | 0 |
+| TD | 105.2604 | 106.28 | 0.425 | 0 |
 | VZ | 47.315 | 47.815 | 0.467 | 0 |
 | CDW | 166.28 | 170.25 | 0.509 | 0 |
 | MDLZ | 62.48 | 63.31 | 0.625 | 0 |
@@ -119,7 +117,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 
 | Wert | Hoch | Schluss | Abstand (ATR) | Stunden darueber |
 |---|---|---|---|---|
-| UL | 49.355 | 50.59 | 1.498 | 1 |
+| UL | 49.355 | 50.64 | 1.559 | 2 |
 | SHOP | 157.27 | 168.45 | 1.276 | 7 |
 | SPCX | 140.76 | 149.24 | 1.209 | 7 |
 | ORCL | 103.85 | 108.36 | 0.727 | 7 |

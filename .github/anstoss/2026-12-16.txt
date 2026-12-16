@@ -1,0 +1,2 @@
+Tageskerzen Einzelwerte bis Di 15.12.2026 nachziehen (Screening schreibt kerzen/tag.csv.gz nicht). Anstoss durch Claude, 16.12.2026.
+laeufe: kerzen.yml

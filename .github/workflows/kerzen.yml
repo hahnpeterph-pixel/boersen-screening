@@ -15,6 +15,7 @@ on:
     branches: [main]
     paths:
       - "kerzen.py"
+      - "indexkerzen.py"
       - ".github/workflows/kerzen.yml"
   workflow_dispatch:
 
@@ -46,6 +47,10 @@ jobs:
 
       - name: Stundenkerzen
         run: python kerzen.py --stunde
+        continue-on-error: true
+
+      - name: Index-Tageskerzen (S&P, Nasdaq-100, Dow, DAX mit Hoch/Tief)
+        run: python indexkerzen.py
         continue-on-error: true
 
       - name: Datenpruefung

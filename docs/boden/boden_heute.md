@@ -1,16 +1,35 @@
-# Boden-Screening 2026-12-15 (Stand 2026-12-15 16:08 UTC)
+# Boden-Screening 2026-12-15 (Stand 2026-12-16 01:01 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
-## Kandidaten (0)
+## Kandidaten (2)
 
-_Keine._
+| Wert | Tief | RSI | Anker | KO-Marke | Analysten |
+|---|---|---|---|---|---|
+| ORCL | 3 | 49 | 1.75 | 84.49 | 89 % |
+| VLO | 3 | 35 | 1.50 | 305.06 | 43 % |
 
-## Weitere Pruefttage (2)
+## Weitere Pruefttage (20)
 
 | Wert | Punkte | Grund |
 |---|---|---|
-| TSM | 1 | 1 P, Umkehr a, Daten unvollstaendig (2026-10-23) |
+| NET | 2 | RSI >= 50 |
+| AMT | 1 | 1 P, Tief 1, RSI >= 50 |
+| ARM | 1 | 1 P |
+| BAC | 1 | 1 P, Umkehr a |
+| CDW | 1 | 1 P |
+| CMCSA | 1 | 1 P, Tief 1, RSI >= 50 |
+| DIS | 1 | 1 P, Tief 1, RSI >= 50 |
+| EQIX | 1 | 1 P, RSI >= 50 |
+| MDLZ | 1 | 1 P, Umkehr a |
+| SNY | 1 | 1 P, Tief 1, RSI >= 50 |
+| TD | 1 | 1 P, Umkehr a |
+| AMD | 0 | 0 P, Tief 1, Umkehr a |
+| BABA | 0 | 0 P, Umkehr a |
 | BHP | 0 | 0 P, Tief 1, Umkehr a |
-
-Nicht aktuell (kein Kurs vom 2026-12-15): AAPL, ABBV, ABNB, ABT, ACN, ADBE, ADI, ADP, ADSK, AEP, AMAT, AMD, AMGN, AMT, AMZN, ANET, APH, APP, ARM, ASML, AVGO, AXON, AXP, AZN, BA, BABA, BAC, BBVA, BIIB, BKNG, BKR, BLK, BMO, BMY, BNS, BNY, BP, BRK-B, BTI, C, CAT, CB, CCEP, CDNS, CDW, CEG, CHTR, CL, CM, CMCSA, CNQ, COF, COP, COST, CPRT, CRM, CRWD, CSCO, CSGP, CSX, CTAS, CTSH, CVS, CVX, DASH, DDOG, DE, DELL, DHR, DIS, DUK, DXCM, EMR, ENB, EQIX, EQNR, ETN, EXC, FANG, FAST, FDX, FTNT, GD, GE, GEHC, GEV, GFS, GILD, GLW, GM, GOOG, GOOGL, GS, GSK, HD, HON, HONA, HSBC, IBM, IDXX, ILMN, ING, INTC, INTU, ISRG, JNJ, JPM, KDP, KHC, KLAC, KO, LIN, LLY, LMT, LOW, LRCX, LULU, MA, MAR, MCD, MCHP, MCK, MDB, MDLZ, MDT, MELI, META, MMM, MNST, MO, MPC, MRK, MRNA, MRVL, MS, MSFT, MSTR, MU, NEE, NEM, NET, NFLX, NKE, NOW, NVDA, NVO, NVS, NXPI, ODFL, ON, ORCL, ORLY, PANW, PAYX, PBR, PCAR, PDD, PEP, PFE, PG, PGR, PH, PLD, PLTR, PM, PSX, PYPL, QCOM, REGN, RIO, ROP, ROST, RTX, RY, SAN, SBUX, SCCO, SCHW, SHEL, SHOP, SHW, SNDK, SNOW, SNPS, SNY, SO, SPCX, SPG, SPGI, SPOT, STX, SYK, T, TD, TEAM, TJX, TMO, TMUS, TRV, TSLA, TTD, TTE, TTWO, TXN, UBER, UBS, UL, UNH, UNP, UPS, USB, V, VLO, VRSK, VRTX, VZ, WDAY, WDC, WELL, WFC, WMT, XEL, XOM, ZS
+| CRWD | 0 | 0 P, Tief 1, Umkehr a |
+| FTNT | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| PANW | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| PGR | 0 | 0 P, Umkehr a |
+| SPOT | 0 | 0 P, Umkehr a |
+| ZS | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |

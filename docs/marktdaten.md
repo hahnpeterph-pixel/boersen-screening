@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-16 09:50 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0743._
+_Erstellt 2026-12-16 15:54 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0743._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -39,7 +39,7 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | DXCM (DXCM) | 76.76 | - | - | ja | 44.0 |
 | EXC (EXC) | 42.8 | - | - | ja | 28.19 |
 | FANG (FANG) | 162.85 | - | - | ja | 29.06 |
-| FAST (FAST) | 51.315 | - | - | ja | 41.89 |
+| FAST (FAST) | 51.32 | - | - | ja | 41.91 |
 | GEHC (GEHC) | 75.92 | - | - | ja | 36.92 |
 | GILD (GILD) | 154.43 | - | - | ja | 30.11 |
 | GOOGL (GOOGL) | 262.57 | - | - | ja | 34.08 |

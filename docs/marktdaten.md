@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-16 00:59 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0743._
+_Erstellt 2026-12-16 08:56 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0743._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -19,9 +19,9 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | AEP (AEP) | 121.02 | - | ja | ja | 35.69 |
 | AMAT (AMAT) | 290.13 | - | - | ja | 38.08 |
 | AMGN (AMGN) | 464.08 | - | - | ja | 48.67 |
-| ASML (ASML) | 1203.8 | - | - | ja | 43.34 |
+| ASML (ASML) | 1197.4 | - | - | ja | 42.68 |
 | AXP (AXP) | 289.59 | - | - | ja | 29.9 |
-| AZN (AZN) | 139.56 | - | - | ja | 49.16 |
+| AZN (AZN) | 139.28 | - | - | ja | 48.51 |
 | BIIB (BIIB) | 294.4 | - | ja | ja | 62.83 |
 | BKNG (BKNG) | 146.51 | - | - | ja | 41.92 |
 | BKR (BKR) | 43.62 | - | - | ja | 31.95 |
@@ -142,35 +142,34 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | VLO (VLO) | 327.2 | - | ja | ja | 35.07 |
 | PSX (PSX) | 229.95 | - | - | ja | 31.8 |
 | SKHY (SKHY) | 1155000.0 | - | - | ja | 44.47 |
-| HSBC (HSBC) | 11.842 | - | - | ja | 30.99 |
+| HSBC (HSBC) | 11.802 | - | - | ja | 30.5 |
 | RY (RY) | 177.52 | - | - | ja | 30.14 |
-| SHEL (SHEL) | 35.21 | - | - | ja | 35.12 |
+| SHEL (SHEL) | 35.09 | - | - | ja | 34.48 |
 | MUFG (MUFG) | 2960.5 | - | - | ja | 33.22 |
-| SAN (SAN) | 10.164 | - | - | ja | 37.35 |
-| TTE (TTE) | 73.92 | - | - | ja | 30.87 |
+| SAN (SAN) | 10.138 | - | - | ja | 36.93 |
+| TTE (TTE) | 73.91 | - | - | ja | 30.85 |
 | NVO (NVO) | 274.35 | - | - | ja | 45.92 |
 | SMFG (SMFG) | 2853.0 | - | - | ja | 34.4 |
-| RIO (RIO) | 58.52 | - | - | ja | 40.19 |
-| BBVA (BBVA) | 20.82 | - | - | ja | 34.7 |
-| UBS (UBS) | 36.21 | - | - | ja | 34.7 |
+| RIO (RIO) | 58.49 | - | - | ja | 40.09 |
+| BBVA (BBVA) | 20.67 | - | - | ja | 33.57 |
+| UBS (UBS) | 36.22 | - | - | ja | 34.75 |
 | PBR (PBR) | 43.79 | - | - | ja | 29.39 |
 | MFG (MFG) | 7026.0 | - | - | ja | 37.06 |
 | BMO (BMO) | 145.03 | - | - | ja | 25.54 |
 | BNS (BNS) | 77.61 | - | - | ja | 20.82 |
 | ENB (ENB) | 45.82 | - | - | ja | 35.74 |
-| EQNR (EQNR) | 361.3 | - | - | ja | 32.73 |
-| ING (ING) | 26.155 | - | - | ja | 33.64 |
+| EQNR (EQNR) | 362.2 | - | - | ja | 33.06 |
+| ING (ING) | 26.0 | - | - | ja | 32.72 |
 | CNQ (CNQ) | 42.46 | - | - | ja | 28.49 |
 | CM (CM) | 100.24 | - | - | ja | 31.86 |
-| GSK (GSK) | 19.23 | - | - | ja | 48.19 |
+| GSK (GSK) | 19.17 | - | - | ja | 47.28 |
 | BP (BP) | 5.294 | - | - | ja | 34.23 |
 | CVX (CVX) | 191.42 | - | - | ja | 24.58 |
 | MSTR (MSTR) | 56.76 | - | - | ja | 25.81 |
 | Platin (PL=F) | 1290.6 | - | - | ja | 33.58 |
-| Brent Oel (BZ=F) | 81.81 | - | - | ja | 27.39 |
-| WTI Oel (CL=F) | 75.9 | - | - | ja | 31.17 |
-| Kakao (CC=F) | 5167.0 | - | ja | ja | 46.82 |
-| Zucker (SB=F) | 17.44 | - | - | ja | 40.33 |
+| Brent Oel (BZ=F) | 83.17 | - | - | ja | 28.92 |
+| WTI Oel (CL=F) | 76.08 | - | - | ja | 31.41 |
+| Zucker (SB=F) | 17.45 | - | - | ja | 40.45 |
 
 ---
 

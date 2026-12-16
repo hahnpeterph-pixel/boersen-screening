@@ -2,38 +2,38 @@
  "date": "2026-12-16",
  "ranks": {
   "turnaround": [
-   "MCD",
+   "HON",
    "NVO",
-   "CHTR",
-   "AMGN",
-   "APP",
-   "NXPI",
-   "PDD",
-   "SYK",
-   "CPRT",
-   "TJX",
+   "GE",
+   "MCD",
    "SNPS",
-   "IBN",
    "CMCSA",
-   "HDB",
-   "SPG"
+   "SPG",
+   "AMT",
+   "ISRG",
+   "ABNB",
+   "VRSK",
+   "HD",
+   "ABBV",
+   "CHTR",
+   "NXPI"
   ],
   "momentum": [
-   "AMGN",
-   "IBN",
-   "SNY",
    "BIIB",
-   "SHOP",
-   "PANW",
    "ABNB",
-   "ANET",
+   "AMGN",
+   "SNY",
    "DIS",
-   "WELL",
-   "SPOT",
-   "HDB",
-   "CCEP",
+   "PANW",
+   "VRSK",
+   "FTNT",
+   "CTAS",
+   "SPG",
+   "SHOP",
+   "MMM",
    "V",
-   "CHTR"
+   "SPOT",
+   "WELL"
   ],
   "value": [
    "META",
@@ -42,74 +42,110 @@
    "WDC",
    "VLO",
    "NEM",
+   "COP",
    "RIO",
-   "TTE",
-   "ABNB",
    "MPC",
+   "BLK",
+   "ABNB",
    "UNP",
    "REGN",
    "DXCM",
-   "APP",
-   "V"
+   "APP"
   ]
  },
  "changes": {
   "turnaround": {
    "entries": [
     {
-     "ticker": "PDD",
-     "rank": 7
+     "ticker": "HON",
+     "rank": 1
     },
     {
-     "ticker": "SYK",
+     "ticker": "GE",
+     "rank": 3
+    },
+    {
+     "ticker": "AMT",
      "rank": 8
     },
     {
-     "ticker": "TJX",
+     "ticker": "ISRG",
+     "rank": 9
+    },
+    {
+     "ticker": "ABNB",
      "rank": 10
     },
     {
-     "ticker": "IBN",
+     "ticker": "VRSK",
+     "rank": 11
+    },
+    {
+     "ticker": "HD",
      "rank": 12
     },
     {
-     "ticker": "CMCSA",
+     "ticker": "ABBV",
      "rank": 13
-    },
-    {
-     "ticker": "HDB",
-     "rank": 14
     }
    ],
    "exits": [
     {
-     "ticker": "HD",
-     "old_rank": 1
+     "ticker": "AMGN",
+     "old_rank": 4
     },
     {
-     "ticker": "LOW",
-     "old_rank": 2
+     "ticker": "APP",
+     "old_rank": 5
     },
     {
-     "ticker": "GE",
+     "ticker": "PDD",
+     "old_rank": 7
+    },
+    {
+     "ticker": "SYK",
+     "old_rank": 8
+    },
+    {
+     "ticker": "CPRT",
+     "old_rank": 9
+    },
+    {
+     "ticker": "TJX",
      "old_rank": 10
     },
     {
-     "ticker": "ISRG",
+     "ticker": "IBN",
      "old_rank": 12
     },
     {
-     "ticker": "HON",
+     "ticker": "HDB",
      "old_rank": 14
-    },
-    {
-     "ticker": "SHW",
-     "old_rank": 15
     }
    ],
    "moves": [
     {
+     "ticker": "SNPS",
+     "rank": 5,
+     "delta": 6
+    },
+    {
+     "ticker": "CMCSA",
+     "rank": 6,
+     "delta": 7
+    },
+    {
      "ticker": "SPG",
+     "rank": 7,
+     "delta": 8
+    },
+    {
+     "ticker": "CHTR",
+     "rank": 14,
+     "delta": -11
+    },
+    {
+     "ticker": "NXPI",
      "rank": 15,
      "delta": -9
     }
@@ -118,41 +154,62 @@
   "momentum": {
    "entries": [
     {
-     "ticker": "HDB",
+     "ticker": "VRSK",
+     "rank": 7
+    },
+    {
+     "ticker": "FTNT",
+     "rank": 8
+    },
+    {
+     "ticker": "CTAS",
+     "rank": 9
+    },
+    {
+     "ticker": "SPG",
+     "rank": 10
+    },
+    {
+     "ticker": "MMM",
      "rank": 12
-    },
-    {
-     "ticker": "CCEP",
-     "rank": 13
-    },
-    {
-     "ticker": "CHTR",
-     "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "SPG",
-     "old_rank": 10
+     "ticker": "IBN",
+     "old_rank": 2
     },
     {
-     "ticker": "VRSK",
-     "old_rank": 11
+     "ticker": "ANET",
+     "old_rank": 8
     },
     {
-     "ticker": "CTAS",
+     "ticker": "HDB",
+     "old_rank": 12
+    },
+    {
+     "ticker": "CCEP",
+     "old_rank": 13
+    },
+    {
+     "ticker": "CHTR",
      "old_rank": 15
     }
    ],
    "moves": [
     {
-     "ticker": "IBN",
+     "ticker": "ABNB",
      "rank": 2,
-     "delta": 10
+     "delta": 5
+    },
+    {
+     "ticker": "SHOP",
+     "rank": 11,
+     "delta": -6
     },
     {
      "ticker": "WELL",
-     "rank": 10,
+     "rank": 15,
      "delta": -5
     }
    ]
@@ -160,22 +217,22 @@
   "value": {
    "entries": [
     {
-     "ticker": "TTE",
-     "rank": 8
+     "ticker": "COP",
+     "rank": 7
     },
     {
-     "ticker": "V",
-     "rank": 15
+     "ticker": "BLK",
+     "rank": 10
     }
    ],
    "exits": [
     {
-     "ticker": "COP",
-     "old_rank": 7
+     "ticker": "TTE",
+     "old_rank": 8
     },
     {
-     "ticker": "BLK",
-     "old_rank": 10
+     "ticker": "V",
+     "old_rank": 15
     }
    ],
    "moves": []

@@ -1,4 +1,4 @@
-# Boden-Screening 2026-12-16 (Stand 2026-12-17 00:54 UTC)
+# Boden-Screening 2026-12-16 (Stand 2026-12-17 02:24 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
@@ -6,26 +6,26 @@ Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RS
 
 | Wert | Tief | RSI | Anker | KO-Marke | Analysten |
 |---|---|---|---|---|---|
-| BLK | 3 | 38 | 2.25 | 993.64 | 100 % |
+| BLK | 3 | 38 | 2.25 | 993.60 | 100 % |
 | BNY | 2 | 36 | 1.75 | 126.41 | 50 % |
 | WFC | 3 | 29 | 2.50 | 67.57 | 67 % |
 | APH | 2 | 45 | 2.00 | 63.69 | 90 % |
-| BAC | 3 | 28 | 3.00 | 40.45 | 92 % |
-| CAT | 4 | 41 | 2.75 | 472.48 | 64 % |
+| BAC | 3 | 28 | 3.00 | 40.44 | 92 % |
+| CAT | 4 | 41 | 2.75 | 472.46 | 64 % |
 | CM | 3 | 35 | - | - | 40 % |
 | EMR | 2 | 46 | 2.00 | 140.56 | 75 % |
-| FDX | 3 | 35 | 2.25 | 270.89 | 80 % |
+| FDX | 3 | 35 | 2.25 | 270.90 | 80 % |
 | GEV | 2 | 50 | - | - | 80 % |
 | GS | 2 | 40 | 2.25 | 721.09 | 36 % |
 | LRCX | 6 | 43 | 2.75 | 138.90 | 100 % |
 | MS | 2 | 35 | 2.25 | 148.57 | 40 % |
 | NVDA | 3 | 33 | 2.00 | 103.95 | 71 % |
-| ROST | 4 | 38 | 2.00 | 177.64 | 79 % |
+| ROST | 4 | 38 | 2.00 | 177.63 | 79 % |
 | SNDK | 3 | 45 | - | - | 62 % |
 | TEAM | 4 | 28 | 2.50 | 103.32 | 94 % |
-| UNH | 3 | 35 | 2.75 | 300.04 | 80 % |
+| UNH | 3 | 35 | 2.75 | 299.98 | 80 % |
 
-## Weitere Pruefttage (139)
+## Weitere Pruefttage (140)
 
 | Wert | Punkte | Grund |
 |---|---|---|
@@ -87,6 +87,7 @@ Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RS
 | ON | 1 | 1 P, Tief 1 |
 | ORLY | 1 | 1 P, Tief 1, Umkehr a |
 | PAYX | 1 | 1 P, Tief 1, Umkehr a |
+| PBR | 1 | 1 P, Umkehr a |
 | PG | 1 | 1 P, Tief 1, RSI >= 50 |
 | PLTR | 1 | 1 P, Tief 1, RSI >= 50 |
 | QCOM | 1 | 1 P, Tief 1 |
@@ -134,7 +135,7 @@ Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RS
 | CTAS | 0 | 0 P, Umkehr a |
 | DIS | 0 | 0 P, Tief 1, RSI >= 50 |
 | ETN | 0 | 0 P, Umkehr a |
-| FAST | 0 | 0 P, Umkehr a |
+| FAST | 0 | 0 P |
 | GD | 0 | 0 P, Umkehr a |
 | GM | 0 | 0 P, Umkehr a |
 | HDB | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |

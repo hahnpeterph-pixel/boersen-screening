@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-17 00:51 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.076._
+_Erstellt 2026-12-17 02:21 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.076._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -53,12 +53,10 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | ENB (ENB) | 45.53 | - | - | ja | 34.06 |
 | ING (ING) | 25.455 | - | - | ja | 29.65 |
 | SNY (SNY) | 97.58 | - | - | ja | 63.42 |
-| IBN (IBN) | 1635.0 | - | - | ja | 55.08 |
+| IBN (IBN) | 1633.3 | - | - | ja | 54.73 |
 | GSK (GSK) | 18.855 | - | - | ja | 42.73 |
 | MSTR (MSTR) | 53.63 | - | - | ja | 24.48 |
-| Weizen (ZW=F) | 546.25 | - | ja | ja | 39.85 |
-| Mais (ZC=F) | 437.5 | - | - | ja | 46.13 |
-| Kakao (CC=F) | 5187.0 | ja | ja | - | 47.4 |
+| Kakao (CC=F) | 5187.0 | ja | ja | - | 47.58 |
 | EUR/USD (EURUSD=X) | 1.076 | ja | ja | - | 31.19 |
 | EUR/JPY (EURJPY=X) | 174.081 | ja | - | - | 43.69 |
 | EUR/HKD (EURHKD=X) | 8.4287 | ja | ja | - | 30.43 |

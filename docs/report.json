@@ -3,99 +3,107 @@
  "ranks": {
   "turnaround": [
    "MCD",
+   "NXPI",
    "NVO",
-   "CHTR",
    "AMGN",
    "APP",
-   "NXPI",
-   "PDD",
-   "SYK",
-   "CPRT",
    "TJX",
-   "SNPS",
+   "PDD",
+   "SNY",
+   "WELL",
+   "IBN",
+   "CDW",
+   "CPRT",
+   "PGR",
    "CMCSA",
-   "AMT",
-   "SPG",
-   "BTI"
+   "SPGI"
   ],
   "momentum": [
-   "SNY",
+   "PANW",
    "AMGN",
    "BIIB",
-   "SHOP",
-   "PANW",
-   "ABNB",
    "ANET",
-   "DIS",
+   "FTNT",
    "WELL",
-   "SPOT",
    "IBN",
+   "SNY",
+   "ABNB",
+   "DIS",
+   "AMT",
+   "SPOT",
+   "PG",
    "CCEP",
-   "V",
-   "CHTR",
-   "AMT"
+   "V"
   ],
   "value": [
-   "META",
    "MU",
+   "META",
    "SNDK",
    "WDC",
    "NEM",
    "VLO",
    "RIO",
+   "BLK",
    "ABNB",
    "MPC",
    "UNP",
    "COP",
+   "MNST",
    "REGN",
-   "DXCM",
-   "APP",
-   "V"
+   "DXCM"
   ]
  },
  "changes": {
   "turnaround": {
    "entries": [
     {
-     "ticker": "CHTR",
-     "rank": 3
-    },
-    {
-     "ticker": "SYK",
+     "ticker": "SNY",
      "rank": 8
     },
     {
-     "ticker": "SNPS",
+     "ticker": "WELL",
+     "rank": 9
+    },
+    {
+     "ticker": "IBN",
+     "rank": 10
+    },
+    {
+     "ticker": "CDW",
      "rank": 11
     },
     {
-     "ticker": "AMT",
+     "ticker": "PGR",
      "rank": 13
     },
     {
-     "ticker": "SPG",
-     "rank": 14
+     "ticker": "SPGI",
+     "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "ISRG",
+     "ticker": "CHTR",
+     "old_rank": 3
+    },
+    {
+     "ticker": "SYK",
      "old_rank": 8
     },
     {
-     "ticker": "WELL",
-     "old_rank": 9
+     "ticker": "SNPS",
+     "old_rank": 11
     },
     {
-     "ticker": "CDW",
-     "old_rank": 10
+     "ticker": "AMT",
+     "old_rank": 13
     },
     {
-     "ticker": "PGR",
-     "old_rank": 12
+     "ticker": "SPG",
+     "old_rank": 14
     },
     {
-     "ticker": "SPGI",
+     "ticker": "BTI",
      "old_rank": 15
     }
    ],
@@ -104,51 +112,51 @@
   "momentum": {
    "entries": [
     {
-     "ticker": "SHOP",
-     "rank": 4
+     "ticker": "FTNT",
+     "rank": 5
     },
     {
-     "ticker": "CHTR",
-     "rank": 14
+     "ticker": "PG",
+     "rank": 13
     }
    ],
    "exits": [
     {
-     "ticker": "FTNT",
-     "old_rank": 6
+     "ticker": "SHOP",
+     "old_rank": 4
     },
     {
-     "ticker": "PG",
-     "old_rank": 13
+     "ticker": "CHTR",
+     "old_rank": 14
     }
    ],
    "moves": [
     {
-     "ticker": "AMT",
-     "rank": 15,
-     "delta": -6
+     "ticker": "SNY",
+     "rank": 8,
+     "delta": -7
     }
    ]
   },
   "value": {
    "entries": [
     {
-     "ticker": "APP",
-     "rank": 14
+     "ticker": "BLK",
+     "rank": 8
     },
     {
-     "ticker": "V",
-     "rank": 15
+     "ticker": "MNST",
+     "rank": 13
     }
    ],
    "exits": [
     {
-     "ticker": "BLK",
-     "old_rank": 8
+     "ticker": "APP",
+     "old_rank": 14
     },
     {
-     "ticker": "MNST",
-     "old_rank": 13
+     "ticker": "V",
+     "old_rank": 15
     }
    ],
    "moves": []

@@ -1,6 +1,6 @@
 # Tiefs, Volumen und Kaufregel-Check
 
-_Erstellt 2026-12-17 02:21 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
+_Erstellt 2026-12-17 11:32 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
 
 ## Kaufregel
 
@@ -101,7 +101,7 @@ Tief minus 2,0 x ATR. Die Hebelangabe ist das, was sich bei diesem KO rechnerisc
 | Wert | Kurs | ATR | nach Trendtief | Hebel | konservativ | Hebel |
 |---|---|---|---|---|---|---|
 | Take-Two (TTWO) | 201,58 | 9,89 | 177,77 | 8,5x | 164,09 | 5,4x |
-| Meta Platforms (META) | 677,91 | 25,71 | 588,34 | 7,6x | 507,27 | 4,0x |
+| Meta Platforms (META) | 677,91 | 25,71 | 588,33 | 7,6x | 507,26 | 4,0x |
 | Micron (MU) | 801,79 | 56,95 | 539,97 | 3,1x | 434,22 | 2,2x |
 | Microsoft (MSFT) | 422,29 | 14,27 | 390,13 | 13,1x | 390,13 | 13,1x |
 | Microsoft II (MSFT) | 422,29 | 14,27 | 390,13 | 13,1x | 390,13 | 13,1x |
@@ -122,10 +122,10 @@ _'nach Trendtief' orientiert sich am juengsten Tief und laesst mehr Hebel zu. 'k
 | Micron (MU) | 07.12.2026 | 653,88 | 31,0 Mio. | 0,85x | -31,5 % |
 | Micron (MU) | 25.11.2026 | 548,13 | 53,0 Mio. | 1,47x (erhoeht) | -56,9 % |
 | Micron (MU) | 20.11.2026 | 585,25 | 59,4 Mio. | 1,86x (Kapitulation) | -46,9 % |
-| Microsoft (MSFT) | 16.12.2026 | 418,67 | 30,8 Mio. | 1,12x | 16,8 % |
+| Microsoft (MSFT) | 16.12.2026 | 418,67 | 31,1 Mio. | 1,12x | 16,8 % |
 | Microsoft (MSFT) | 04.12.2026 | 446,13 | 28,2 Mio. | 1,00x | 21,9 % |
 | Microsoft (MSFT) | 25.11.2026 | 477,39 | 26,8 Mio. | 0,87x | 27,0 % |
-| Microsoft II (MSFT) | 16.12.2026 | 418,67 | 30,8 Mio. | 1,12x | -13,4 % |
+| Microsoft II (MSFT) | 16.12.2026 | 418,67 | 31,1 Mio. | 1,12x | -13,4 % |
 | Microsoft II (MSFT) | 04.12.2026 | 446,13 | 28,2 Mio. | 1,00x | -6,4 % |
 | Microsoft II (MSFT) | 25.11.2026 | 477,39 | 26,8 Mio. | 0,87x | 0,5 % |
 | Oracle (ORCL) | 11.12.2026 | 95,35 | 29,8 Mio. | 0,99x | -18,2 % |

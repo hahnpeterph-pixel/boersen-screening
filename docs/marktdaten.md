@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-18 01:31 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0672._
+_Erstellt 2026-12-18 11:02 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0672._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -10,13 +10,13 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 
 | Wert | Kurs | Hammer | hoeheres Hoch | Umkehrkerze | RSI |
 |---|---|---|---|---|---|
-| CTSH (CTSH) | 58.14 | ja | - | - | 37.45 |
+| CTSH (CTSH) | 58.14 | ja | ja | - | 37.45 |
 | ABBV (ABBV) | 284.88 | ja | - | - | 45.98 |
 | SPOT (SPOT) | 582.15 | - | - | ja | 38.11 |
 | TM (TM) | 3273.0 | - | - | ja | 42.98 |
-| UL (UL) | 49.925 | - | - | ja | 48.15 |
+| UL (UL) | 50.0 | - | - | ja | 48.68 |
 | SNY (SNY) | 96.44 | - | - | ja | 58.62 |
-| Erdgas (NG=F) | 3.628 | - | - | ja | 53.37 |
+| Erdgas (NG=F) | 3.607 | - | - | ja | 52.66 |
 | EUR/USD (EURUSD=X) | 1.0672 | - | - | ja | 25.9 |
 | EUR/HKD (EURHKD=X) | 8.3597 | - | - | ja | 25.18 |
 | EUR/TWD (EURTWD=X) | 35.2907 | - | - | ja | 46.64 |

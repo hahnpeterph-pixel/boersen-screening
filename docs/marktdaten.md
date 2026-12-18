@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-18 11:02 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0672._
+_Erstellt 2026-12-18 22:40 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0671._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -10,18 +10,19 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 
 | Wert | Kurs | Hammer | hoeheres Hoch | Umkehrkerze | RSI |
 |---|---|---|---|---|---|
-| CTSH (CTSH) | 58.14 | ja | ja | - | 37.45 |
-| ABBV (ABBV) | 284.88 | ja | - | - | 45.98 |
-| SPOT (SPOT) | 582.15 | - | - | ja | 38.11 |
-| TM (TM) | 3273.0 | - | - | ja | 42.98 |
-| UL (UL) | 50.0 | - | - | ja | 48.68 |
-| SNY (SNY) | 96.44 | - | - | ja | 58.62 |
-| Erdgas (NG=F) | 3.607 | - | - | ja | 52.66 |
-| EUR/USD (EURUSD=X) | 1.0672 | - | - | ja | 25.9 |
-| EUR/HKD (EURHKD=X) | 8.3597 | - | - | ja | 25.18 |
-| EUR/TWD (EURTWD=X) | 35.2907 | - | - | ja | 46.64 |
-| EUR/AUD (EURAUD=X) | 1.6694 | - | - | ja | 66.95 |
-| EUR/INR (EURINR=X) | 98.203 | - | - | ja | 35.39 |
+| NKE (NKE) | 31.75 | - | - | ja | 34.19 |
+| LLY (LLY) | 1315.0 | ja | - | ja | 37.99 |
+| WDC (WDC) | 365.1 | - | - | ja | 59.74 |
+| NVO (NVO) | 272.95 | - | ja | ja | 44.76 |
+| UL (UL) | 50.11 | ja | ja | - | 49.56 |
+| Erdgas (NG=F) | 3.571 | - | - | ja | 51.4 |
+| EUR/GBP (EURGBP=X) | 0.8352 | - | - | ja | 47.38 |
+| EUR/CHF (EURCHF=X) | 0.9267 | - | - | ja | 52.17 |
+| EUR/NOK (EURNOK=X) | 10.6564 | - | - | ja | 46.54 |
+| EUR/HKD (EURHKD=X) | 8.3562 | - | ja | ja | 24.94 |
+| EUR/AUD (EURAUD=X) | 1.6505 | - | - | ja | 53.11 |
+| EUR/BRL (EURBRL=X) | 6.0359 | - | - | ja | 39.66 |
+| EUR/KRW (EURKRW=X) | 1432.9 | - | ja | ja | 45.69 |
 
 ---
 

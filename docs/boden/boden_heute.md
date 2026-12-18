@@ -1,8 +1,8 @@
-# Boden-Screening 2026-12-17 (Stand 2026-12-17 22:47 UTC)
+# Boden-Screening 2026-12-17 (Stand 2026-12-18 01:36 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
-## Kandidaten (19)
+## Kandidaten (18)
 
 | Wert | Tief | RSI | Anker | KO-Marke | Analysten |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RS
 | COF | 2 | 33 | 2.75 | 149.53 | 90 % |
 | CVS | 4 | 38 | 2.75 | 69.06 | 100 % |
 | ENB | 2 | 41 | 2.75 | 43.06 | 54 % |
-| EQNR | 4 | 39 | - | - | 12 % |
+| EQNR | 4 | 38 | - | - | 12 % |
 | FANG | 2 | 35 | 2.75 | 147.33 | 67 % |
 | MDB | 2 | 42 | 2.00 | 217.78 | 84 % |
 | MRK | 2 | 44 | 2.25 | 126.19 | 76 % |
@@ -21,7 +21,6 @@ Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RS
 | NOW | 5 | 33 | 2.75 | 64.12 | 86 % |
 | ODFL | 2 | 43 | 2.50 | 145.08 | 36 % |
 | PBR | 5 | 37 | 2.75 | 40.14 | 71 % |
-| SAN | 3 | 40 | 3.50 | 8.98 | 33 % |
 | TEAM | 4 | 37 | 2.50 | 103.51 | 94 % |
 | TMUS | 2 | 39 | 3.75 | 134.88 | 88 % |
 | XOM | 3 | 33 | 3.50 | 133.67 | 60 % |

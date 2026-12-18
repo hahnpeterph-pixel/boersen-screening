@@ -1449,7 +1449,6 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | MSTR (MSTR) | 2026-11-18 | abwaerts | 96.35 | 0.154 | 1.38 | 20 |
 | MSTR (MSTR) | 2026-12-03 | abwaerts | 82.76 | 1.111 | 11.527 | 10 |
 | MSTR (MSTR) | 2026-12-17 | aufwaerts | 55.6 | 0.16 | 1.924 | 0 |
-| MU (MU) | 2025-12-18 | aufwaerts | 237.45 | 1.239 | 8.035 | 250 |
 | MU (MU) | 2026-01-02 | aufwaerts | 293.17 | 0.132 | 0.669 | 241 |
 | MU (MU) | 2026-04-01 | aufwaerts | 337.84 | 0.396 | 3.277 | 180 |
 | MU (MU) | 2026-04-08 | aufwaerts | 379.25 | 1.317 | 9.461 | 176 |

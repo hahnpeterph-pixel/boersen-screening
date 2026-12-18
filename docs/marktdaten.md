@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-17 22:44 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0731._
+_Erstellt 2026-12-18 01:31 UTC. 258 Werte, Fenster 90 Kalendertage. EUR/USD 1.0672._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -14,14 +14,14 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | ABBV (ABBV) | 284.88 | ja | - | - | 45.98 |
 | SPOT (SPOT) | 582.15 | - | - | ja | 38.11 |
 | TM (TM) | 3273.0 | - | - | ja | 42.98 |
-| UL (UL) | 50.0 | - | - | ja | 48.68 |
+| UL (UL) | 49.925 | - | - | ja | 48.15 |
 | SNY (SNY) | 96.44 | - | - | ja | 58.62 |
-| Erdgas (NG=F) | 3.63 | - | - | ja | 53.44 |
-| EUR/CHF (EURCHF=X) | 0.9298 | - | - | ja | 58.2 |
-| EUR/NOK (EURNOK=X) | 10.7483 | - | - | ja | 54.89 |
-| EUR/AUD (EURAUD=X) | 1.6629 | - | - | ja | 61.83 |
-| EUR/BRL (EURBRL=X) | 6.0749 | - | - | ja | 42.49 |
-| EUR/KRW (EURKRW=X) | 1436.3 | - | - | ja | 46.68 |
+| Erdgas (NG=F) | 3.628 | - | - | ja | 53.37 |
+| EUR/USD (EURUSD=X) | 1.0672 | - | - | ja | 25.9 |
+| EUR/HKD (EURHKD=X) | 8.3597 | - | - | ja | 25.18 |
+| EUR/TWD (EURTWD=X) | 35.2907 | - | - | ja | 46.64 |
+| EUR/AUD (EURAUD=X) | 1.6694 | - | - | ja | 66.95 |
+| EUR/INR (EURINR=X) | 98.203 | - | - | ja | 35.39 |
 
 ---
 

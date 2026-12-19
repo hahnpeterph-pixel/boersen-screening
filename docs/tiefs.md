@@ -1,6 +1,6 @@
 # Tiefs, Volumen und Kaufregel-Check
 
-_Erstellt 2026-12-19 01:19 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
+_Erstellt 2026-12-19 05:22 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
 
 ## Kaufregel
 
@@ -100,7 +100,7 @@ Tief minus 2,0 x ATR. Die Hebelangabe ist das, was sich bei diesem KO rechnerisc
 | Micron (MU) | 806,37 | 61,30 | 641,77 | 4,9x | 425,52 | 2,1x |
 | Microsoft (MSFT) | 452,15 | 15,16 | 388,35 | 7,1x | 388,35 | 7,1x |
 | Microsoft II (MSFT) | 452,15 | 15,16 | 388,35 | 7,1x | 388,35 | 7,1x |
-| Oracle (ORCL) | 120,46 | 6,35 | 82,66 | 3,2x | 79,58 | 2,9x |
+| Oracle (ORCL) | 120,46 | 6,35 | 82,65 | 3,2x | 79,57 | 2,9x |
 
 _'nach Trendtief' orientiert sich am juengsten Tief und laesst mehr Hebel zu. 'konservativ' orientiert sich am tiefsten Tief des Fensters und ueberlebt auch einen Rueckfall dorthin._
 
@@ -114,7 +114,7 @@ _'nach Trendtief' orientiert sich am juengsten Tief und laesst mehr Hebel zu. 'k
 | Meta Platforms (META) | 09.12.2026 | 639,75 | 12,5 Mio. | 0,85x | 18,9 % |
 | Meta Platforms (META) | 04.12.2026 | 622,45 | 13,6 Mio. | 0,87x | 16,6 % |
 | Meta Platforms (META) | 20.11.2026 | 558,68 | 25,7 Mio. | 1,22x (erhoeht) | 7,1 % |
-| Micron (MU) | 18.12.2026 | 764,38 | 69,8 Mio. | 1,69x (Kapitulation) | -12,5 % |
+| Micron (MU) | 18.12.2026 | 764,38 | 70,0 Mio. | 1,70x (Kapitulation) | -12,5 % |
 | Micron (MU) | 07.12.2026 | 653,88 | 31,0 Mio. | 0,85x | -31,5 % |
 | Micron (MU) | 25.11.2026 | 548,13 | 53,0 Mio. | 1,47x (erhoeht) | -56,9 % |
 | Microsoft (MSFT) | 16.12.2026 | 418,67 | 31,1 Mio. | 1,13x | 16,8 % |
@@ -135,7 +135,7 @@ _Diese Zeilen in die gelben Spalten uebertragen. Reihenfolge wie dort._
 |---|---|---|---|---|---|---|
 | TTWO | 210,01 | 9,71 | 44,4 | 231,58 | 2026-08-20 | 0,79 |
 | META | 712,46 | 25,73 | 64,8 | 524,52 | 2026-07-30 | 0,85 |
-| MU | 806,37 | 61,30 | 54,7 | 915,18 | 2026-08-19 | 1,69 |
+| MU | 806,37 | 61,30 | 54,7 | 915,18 | 2026-08-19 | 1,70 |
 | MSFT | 452,15 | 15,16 | 43,2 | 477,15 | 2026-08-18 | 1,13 |
 | ORCL | 120,46 | 6,35 | 59,3 | 137,44 | 2026-08-19 | 0,99 |
 | NVDA | 141,22 | 7,80 | 46,1 | 118,25 | 2026-12-16 | - |

@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-18 · 233 Werte mit Stundendaten · erstellt 2026-12-19 01:23 UTC
+Stand: 2026-12-18 · 233 Werte mit Stundendaten · erstellt 2026-12-19 05:23 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 5 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 4 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -21,33 +21,28 @@ Keine.
 
 Keine.
 
-## Tief angetestet (8)
+## Tief angetestet (3)
 
 Docht bis unter die Marke, kein Stundenschluss darunter.
 
 | Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
 |---|---|---|---|---|
-| NKE | 31.715 | 31.78 | 0.057 | 0 |
-| STX | 591.496 | 606.14 | 0.359 | 0 |
-| GLW | 108.5001 | 111.65 | 0.526 | 0 |
-| MSTR | 55.382 | 59.12 | 0.647 | 0 |
-| REGN | 1012.29 | 1029.7 | 0.685 | 0 |
-| SNDK | 85.82 | 92.311 | 0.71 | 0 |
-| LLY | 1285.35 | 1316.58 | 0.916 | 0 |
-| SPOT | 578.04 | 599.04 | 1.08 | 0 |
+| MRK | 134.84 | 136.13 | 0.385 | 0 |
+| WDC | 352.76 | 365.39 | 0.534 | 0 |
+| STX | 591.5 | 613.71 | 0.545 | 0 |
 
 ## Swing-Hoch ueberwunden (48)
 
 | Wert | Hoch | Schluss | Abstand (ATR) | Stunden darueber |
 |---|---|---|---|---|
-| ORCL | 103.85 | 120.49 | 2.622 | 7 |
+| ORCL | 103.85 | 120.49 | 2.621 | 7 |
 | PLTR | 182.73 | 204.29 | 2.527 | 7 |
 | AVGO | 346.06 | 391.36 | 2.469 | 7 |
-| ARM | 165.39 | 195.31 | 2.466 | 7 |
+| ARM | 165.39 | 195.31 | 2.465 | 7 |
 | AMD | 438.98 | 513.02 | 2.257 | 7 |
-| SPCX | 140.76 | 153.98 | 2.112 | 7 |
+| SPCX | 140.76 | 153.98 | 2.07 | 7 |
 | ANET | 204.05 | 226.33 | 1.986 | 7 |
-| AMT | 191.0 | 198.3 | 1.866 | 7 |
+| AMT | 191.0 | 198.3 | 1.865 | 7 |
 | GEV | 747.92 | 818.25 | 1.728 | 7 |
 | ASML | 1234.0 | 1314.8 | 1.706 | 9 |
 | META | 669.3 | 712.54 | 1.68 | 7 |
@@ -70,7 +65,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | GOOGL | 275.28 | 282.585 | 0.86 | 7 |
 | TSLA | 379.02 | 393.425 | 0.797 | 7 |
 | AMZN | 259.52 | 264.67 | 0.7 | 7 |
-| SNPS | 467.27 | 481.1 | 0.691 | 7 |
+| SNPS | 467.27 | 481.1 | 0.69 | 7 |
 | GFS | 38.99 | 40.12 | 0.581 | 7 |
 | MPC | 352.49 | 359.74 | 0.579 | 7 |
 | DDOG | 195.22 | 203.14 | 0.576 | 7 |

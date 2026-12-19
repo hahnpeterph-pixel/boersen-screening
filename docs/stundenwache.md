@@ -1,6 +1,6 @@
 # Stundenwache
 
-Stand: 2026-12-18 · 233 Werte mit Stundendaten · erstellt 2026-12-18 22:42 UTC
+Stand: 2026-12-18 · 233 Werte mit Stundendaten · erstellt 2026-12-19 01:23 UTC
 
 > **Sitzung noch nicht abgeschlossen.** 5 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
@@ -21,13 +21,20 @@ Keine.
 
 Keine.
 
-## Tief angetestet (1)
+## Tief angetestet (8)
 
 Docht bis unter die Marke, kein Stundenschluss darunter.
 
 | Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
 |---|---|---|---|---|
 | NKE | 31.715 | 31.78 | 0.057 | 0 |
+| STX | 591.496 | 606.14 | 0.359 | 0 |
+| GLW | 108.5001 | 111.65 | 0.526 | 0 |
+| MSTR | 55.382 | 59.12 | 0.647 | 0 |
+| REGN | 1012.29 | 1029.7 | 0.685 | 0 |
+| SNDK | 85.82 | 92.311 | 0.71 | 0 |
+| LLY | 1285.35 | 1316.58 | 0.916 | 0 |
+| SPOT | 578.04 | 599.04 | 1.08 | 0 |
 
 ## Swing-Hoch ueberwunden (48)
 

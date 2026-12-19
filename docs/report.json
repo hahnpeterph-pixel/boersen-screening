@@ -1,157 +1,157 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "ranks": {
   "turnaround": [
    "MCD",
-   "PEP",
+   "NVO",
    "UPS",
-   "HON",
-   "SPGI",
-   "WMT",
+   "ABNB",
    "CPRT",
-   "GEHC",
-   "ROP",
-   "TJX",
-   "SBUX",
-   "CHTR",
-   "ADP",
-   "COST",
-   "MA"
+   "APP",
+   "CDW",
+   "PDD",
+   "XEL",
+   "ZS",
+   "CTAS",
+   "BRK-B",
+   "REGN",
+   "NEE",
+   "SONY"
   ],
   "momentum": [
-   "BIIB",
-   "ADP",
+   "NET",
+   "CDW",
    "ABNB",
-   "V",
+   "TMO",
    "REGN",
-   "DIS",
-   "MA",
-   "SNY",
-   "FTNT",
-   "PG",
-   "PANW",
+   "SHOP",
    "IBN",
-   "AMZN",
+   "CTAS",
+   "BIIB",
+   "WELL",
+   "META",
+   "BRK-B",
+   "MA",
    "MMM",
-   "WELL"
+   "MO"
   ],
   "value": [
    "MU",
    "AVGO",
-   "MSFT",
    "META",
+   "SNDK",
    "NEM",
    "COP",
    "VLO",
    "RIO",
-   "TTE",
    "BLK",
    "ABNB",
+   "CVX",
    "UNP",
    "MNST",
    "REGN",
-   "PH"
+   "DXCM"
   ]
  },
  "changes": {
   "turnaround": {
    "entries": [
     {
-     "ticker": "PEP",
+     "ticker": "NVO",
      "rank": 2
     },
     {
-     "ticker": "HON",
+     "ticker": "ABNB",
      "rank": 4
     },
     {
-     "ticker": "SPGI",
-     "rank": 5
-    },
-    {
-     "ticker": "WMT",
+     "ticker": "APP",
      "rank": 6
     },
     {
-     "ticker": "GEHC",
+     "ticker": "CDW",
+     "rank": 7
+    },
+    {
+     "ticker": "PDD",
      "rank": 8
     },
     {
-     "ticker": "ROP",
+     "ticker": "XEL",
      "rank": 9
     },
     {
-     "ticker": "TJX",
+     "ticker": "ZS",
      "rank": 10
     },
     {
-     "ticker": "SBUX",
+     "ticker": "CTAS",
      "rank": 11
     },
     {
-     "ticker": "CHTR",
+     "ticker": "BRK-B",
      "rank": 12
     },
     {
-     "ticker": "ADP",
+     "ticker": "REGN",
      "rank": 13
     },
     {
-     "ticker": "COST",
+     "ticker": "NEE",
      "rank": 14
     },
     {
-     "ticker": "MA",
+     "ticker": "SONY",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "NVO",
+     "ticker": "PEP",
      "old_rank": 2
     },
     {
-     "ticker": "ABNB",
+     "ticker": "HON",
      "old_rank": 4
     },
     {
-     "ticker": "APP",
+     "ticker": "SPGI",
+     "old_rank": 5
+    },
+    {
+     "ticker": "WMT",
      "old_rank": 6
     },
     {
-     "ticker": "CDW",
-     "old_rank": 7
-    },
-    {
-     "ticker": "PDD",
+     "ticker": "GEHC",
      "old_rank": 8
     },
     {
-     "ticker": "XEL",
+     "ticker": "ROP",
      "old_rank": 9
     },
     {
-     "ticker": "ZS",
+     "ticker": "TJX",
      "old_rank": 10
     },
     {
-     "ticker": "CTAS",
+     "ticker": "SBUX",
      "old_rank": 11
     },
     {
-     "ticker": "BRK-B",
+     "ticker": "CHTR",
      "old_rank": 12
     },
     {
-     "ticker": "REGN",
+     "ticker": "ADP",
      "old_rank": 13
     },
     {
-     "ticker": "NEE",
+     "ticker": "COST",
      "old_rank": 14
     },
     {
-     "ticker": "SONY",
+     "ticker": "MA",
      "old_rank": 15
     }
    ],
@@ -160,94 +160,91 @@
   "momentum": {
    "entries": [
     {
-     "ticker": "ADP",
+     "ticker": "NET",
+     "rank": 1
+    },
+    {
+     "ticker": "CDW",
      "rank": 2
     },
     {
-     "ticker": "V",
+     "ticker": "TMO",
      "rank": 4
     },
     {
-     "ticker": "DIS",
+     "ticker": "SHOP",
      "rank": 6
     },
     {
-     "ticker": "SNY",
+     "ticker": "CTAS",
      "rank": 8
     },
     {
-     "ticker": "FTNT",
-     "rank": 9
-    },
-    {
-     "ticker": "PG",
-     "rank": 10
-    },
-    {
-     "ticker": "PANW",
+     "ticker": "META",
      "rank": 11
     },
     {
-     "ticker": "IBN",
+     "ticker": "BRK-B",
      "rank": 12
     },
     {
-     "ticker": "AMZN",
-     "rank": 13
+     "ticker": "MO",
+     "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "NET",
-     "old_rank": 1
-    },
-    {
-     "ticker": "CDW",
+     "ticker": "ADP",
      "old_rank": 2
     },
     {
-     "ticker": "TMO",
+     "ticker": "V",
      "old_rank": 4
     },
     {
-     "ticker": "SHOP",
+     "ticker": "DIS",
      "old_rank": 6
     },
     {
-     "ticker": "CTAS",
-     "old_rank": 7
+     "ticker": "SNY",
+     "old_rank": 8
     },
     {
-     "ticker": "BRK-B",
+     "ticker": "FTNT",
+     "old_rank": 9
+    },
+    {
+     "ticker": "PG",
      "old_rank": 10
     },
     {
-     "ticker": "META",
+     "ticker": "PANW",
      "old_rank": 11
     },
     {
-     "ticker": "MO",
-     "old_rank": 12
-    },
-    {
-     "ticker": "VZ",
-     "old_rank": 15
+     "ticker": "AMZN",
+     "old_rank": 13
     }
    ],
    "moves": [
     {
-     "ticker": "BIIB",
-     "rank": 1,
-     "delta": 7
+     "ticker": "IBN",
+     "rank": 7,
+     "delta": 5
     },
     {
-     "ticker": "MA",
-     "rank": 7,
-     "delta": 6
+     "ticker": "BIIB",
+     "rank": 9,
+     "delta": -8
     },
     {
      "ticker": "WELL",
-     "rank": 15,
+     "rank": 10,
+     "delta": 5
+    },
+    {
+     "ticker": "MA",
+     "rank": 13,
      "delta": -6
     }
    ]
@@ -255,21 +252,29 @@
   "value": {
    "entries": [
     {
-     "ticker": "MSFT",
-     "rank": 3
+     "ticker": "SNDK",
+     "rank": 4
     },
     {
-     "ticker": "PH",
+     "ticker": "CVX",
+     "rank": 11
+    },
+    {
+     "ticker": "DXCM",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "SNDK",
-     "old_rank": 4
+     "ticker": "MSFT",
+     "old_rank": 3
     },
     {
-     "ticker": "DXCM",
+     "ticker": "TTE",
+     "old_rank": 9
+    },
+    {
+     "ticker": "PH",
      "old_rank": 15
     }
    ],

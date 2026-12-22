@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-22 03:19 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0681._
+_Erstellt 2026-12-22 12:32 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0681._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -27,10 +27,12 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | TJX (TJX) | 136.33 | - | - | ja | 47.04 |
 | NVS (NVS) | 127.16 | - | - | ja | 40.58 |
 | IBN (IBN) | 1624.4 | - | - | ja | 51.79 |
+| GSK (GSK) | 18.76 | ja | - | - | 41.36 |
 | CCEP (CCEP) | 113.86 | - | - | ja | 39.2 |
-| Gold (GC=F) | 3632.3999 | - | - | ja | 40.78 |
-| Silber (SI=F) | 42.065 | - | - | ja | 40.41 |
-| Zucker (SB=F) | 17.55 | - | - | ja | 42.79 |
+| Gold (GC=F) | 3635.8999 | - | - | ja | 40.98 |
+| Silber (SI=F) | 41.925 | - | - | ja | 40.07 |
+| Erdgas (NG=F) | 3.499 | - | - | ja | 48.89 |
+| Zucker (SB=F) | 17.56 | - | - | ja | 42.94 |
 | EUR/NOK (EURNOK=X) | 10.6522 | - | - | ja | 45.72 |
 | EUR/TWD (EURTWD=X) | 34.387 | - | - | ja | 40.8 |
 

@@ -7,7 +7,6 @@
    "PEP",
    "HON",
    "NEE",
-   "UL",
    "WMT",
    "CPRT",
    "LMT",
@@ -16,7 +15,8 @@
    "GEHC",
    "DUK",
    "SO",
-   "TSLA"
+   "TSLA",
+   "ADP"
   ],
   "momentum": [
    "BIIB",
@@ -28,12 +28,12 @@
    "V",
    "CDW",
    "FTNT",
+   "SHEL",
    "PG",
    "MA",
    "AMZN",
-   "MMM",
    "TM",
-   "SHEL"
+   "MMM"
   ],
   "value": [
    "AVGO",
@@ -57,118 +57,32 @@
   "turnaround": {
    "entries": [
     {
-     "ticker": "CSGP",
-     "rank": 1
-    },
-    {
-     "ticker": "PDD",
-     "rank": 2
-    },
-    {
-     "ticker": "NEE",
-     "rank": 5
-    },
-    {
-     "ticker": "UL",
-     "rank": 6
-    },
-    {
-     "ticker": "LMT",
-     "rank": 9
-    },
-    {
-     "ticker": "ABT",
-     "rank": 10
-    },
-    {
-     "ticker": "SO",
-     "rank": 14
-    },
-    {
-     "ticker": "TSLA",
+     "ticker": "ADP",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "MCD",
-     "old_rank": 1
-    },
-    {
-     "ticker": "UPS",
-     "old_rank": 3
-    },
-    {
-     "ticker": "SPGI",
-     "old_rank": 5
-    },
-    {
-     "ticker": "ROP",
-     "old_rank": 9
-    },
-    {
-     "ticker": "TJX",
-     "old_rank": 10
-    },
-    {
-     "ticker": "SBUX",
-     "old_rank": 11
-    },
-    {
-     "ticker": "ADP",
-     "old_rank": 13
-    },
-    {
-     "ticker": "COST",
-     "old_rank": 14
+     "ticker": "UL",
+     "old_rank": 6
     }
    ],
    "moves": []
   },
   "momentum": {
-   "entries": [
-    {
-     "ticker": "CDW",
-     "rank": 8
-    },
-    {
-     "ticker": "TM",
-     "rank": 14
-    },
+   "entries": [],
+   "exits": [],
+   "moves": [
     {
      "ticker": "SHEL",
-     "rank": 15
+     "rank": 10,
+     "delta": 5
     }
-   ],
-   "exits": [
-    {
-     "ticker": "PANW",
-     "old_rank": 10
-    },
-    {
-     "ticker": "WELL",
-     "old_rank": 13
-    },
-    {
-     "ticker": "VRSK",
-     "old_rank": 15
-    }
-   ],
-   "moves": []
+   ]
   },
   "value": {
-   "entries": [
-    {
-     "ticker": "DXCM",
-     "rank": 15
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "MNST",
-     "old_rank": 13
-    }
-   ],
+   "entries": [],
+   "exits": [],
    "moves": []
   },
   "analyst_flips": []

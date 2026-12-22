@@ -1,20 +1,13 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
-ASML,Euronext,,2026-12-21:archiv,
-AZN,LSE,,2026-12-21:stunden,
-BBVA,BME,,2026-12-21:stunden,
-BP,LSE,,2026-12-21:stunden,
-BTI,LSE,,2026-12-21:stunden,
-EQNR,OSL,,2026-12-21:stunden,
-GSK,LSE,,2026-12-21:stunden,
-HSBC,LSE,,2026-12-21:stunden,
-ING,Euronext,,2026-12-21:stunden,
-NVO,CPH,,2026-12-21:stunden,
-PBR,B3,,2026-12-21:stunden,
-RIO,LSE,,2026-12-21:stunden,
-SHEL,LSE,,2026-12-21:stunden,
-SNY,Euronext,,2026-12-21:stunden,
-TSM,TWSE,2026-10-23,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief
-TTE,Euronext,,2026-12-21:stunden,
-UBS,SIX,,2026-12-21:stunden,
-UL,LSE,,2026-12-21:stunden,
+BABA,HKEX,2026-12-22,,2026-12-22: Wochentief 81.20 liegt UNTER allen bekannten Tagestiefs (81.45) - der fehlende Tag hatte ein tieferes Tief
+BHP,ASX,2026-12-22,,2026-12-22: Wochentief 57.17 liegt UNTER allen bekannten Tagestiefs (57.38) - der fehlende Tag hatte ein tieferes Tief
+HDB,NSE,2026-12-22,,2026-12-22: Wochentief 858.40 liegt UNTER allen bekannten Tagestiefs (868.45) - der fehlende Tag hatte ein tieferes Tief
+IBN,NSE,2026-12-22,,2026-12-22: Wochentief 1612.20 liegt UNTER allen bekannten Tagestiefs (1622.30) - der fehlende Tag hatte ein tieferes Tief
+MFG,TSE,2026-12-22,,2026-12-22: Wochentief 7462.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+MUFG,TSE,2026-12-22,,2026-12-22: Wochentief 3011.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SKHY,KRX,2026-12-22,,2026-12-22: Wochentief 1170000.00 liegt UNTER allen bekannten Tagestiefs (1202000.00) - der fehlende Tag hatte ein tieferes Tief
+SMFG,TSE,2026-12-22,,2026-12-22: Wochentief 2911.50 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SONY,TSE,2026-12-22,,2026-12-22: Wochentief 4125.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TM,TSE,2026-12-22,,2026-12-22: Wochentief 3338.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TSM,TWSE,2026-10-23 2026-12-22,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief; 2026-12-22: Wochentief 2135.00 liegt UNTER allen bekannten Tagestiefs (2145.00) - der fehlende Tag hatte ein tieferes Tief
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

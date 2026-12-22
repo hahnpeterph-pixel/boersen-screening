@@ -1,30 +1,13 @@
 # Boersen-Screening - 2026-12-22
 
-_Stand: Schlusskurse vom 2026-12-22, aber 222 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-22T03:19:25+00:00 UTC. 231 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-22T12:32:39+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 222 von 231 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-22.
+> **Standwarnung: 203 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-22.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
 > | Wert | letzte Kerze |
 > |---|---|
-> | ASML | 2026-12-18 |
-> | AZN | 2026-12-18 |
-> | BBVA | 2026-12-18 |
-> | BP | 2026-12-18 |
-> | BTI | 2026-12-18 |
-> | EQNR | 2026-12-18 |
-> | GSK | 2026-12-18 |
-> | HSBC | 2026-12-18 |
-> | ING | 2026-12-18 |
-> | NVO | 2026-12-18 |
-> | PBR | 2026-12-18 |
-> | RIO | 2026-12-18 |
-> | SHEL | 2026-12-18 |
-> | SNY | 2026-12-18 |
-> | TTE | 2026-12-18 |
-> | UBS | 2026-12-18 |
-> | UL | 2026-12-18 |
 > | AAPL | 2026-12-21 |
 > | ABBV | 2026-12-21 |
 > | ABNB | 2026-12-21 |
@@ -50,6 +33,7 @@ _Stand: Schlusskurse vom 2026-12-22, aber 222 Werte haengen zurueck - siehe Stan
 > | BA | 2026-12-21 |
 > | BAC | 2026-12-21 |
 > | BIIB | 2026-12-21 |
+> | BKNG | 2026-12-21 |
 > | BKR | 2026-12-21 |
 > | BLK | 2026-12-21 |
 > | BMO | 2026-12-21 |
@@ -111,10 +95,8 @@ _Stand: Schlusskurse vom 2026-12-22, aber 222 Werte haengen zurueck - siehe Stan
 > | GOOGL | 2026-12-21 |
 > | GS | 2026-12-21 |
 > | HD | 2026-12-21 |
-> | HDB | 2026-12-21 |
 > | HON | 2026-12-21 |
 > | IBM | 2026-12-21 |
-> | IBN | 2026-12-21 |
 > | IDXX | 2026-12-21 |
 > | ILMN | 2026-12-21 |
 > | INTC | 2026-12-21 |
@@ -160,7 +142,6 @@ _Stand: Schlusskurse vom 2026-12-22, aber 222 Werte haengen zurueck - siehe Stan
 > | NKE | 2026-12-21 |
 > | NOW | 2026-12-21 |
 > | NVDA | 2026-12-21 |
-> | NVS | 2026-12-21 |
 > | NXPI | 2026-12-21 |
 > | ODFL | 2026-12-21 |
 > | ON | 2026-12-21 |
@@ -168,6 +149,7 @@ _Stand: Schlusskurse vom 2026-12-22, aber 222 Werte haengen zurueck - siehe Stan
 > | ORLY | 2026-12-21 |
 > | PANW | 2026-12-21 |
 > | PAYX | 2026-12-21 |
+> | PBR | 2026-12-21 |
 > | PCAR | 2026-12-21 |
 > | PDD | 2026-12-21 |
 > | PEP | 2026-12-21 |
@@ -186,7 +168,6 @@ _Stand: Schlusskurse vom 2026-12-22, aber 222 Werte haengen zurueck - siehe Stan
 > | ROST | 2026-12-21 |
 > | RTX | 2026-12-21 |
 > | RY | 2026-12-21 |
-> | SAN | 2026-12-21 |
 > | SBUX | 2026-12-21 |
 > | SCCO | 2026-12-21 |
 > | SCHW | 2026-12-21 |
@@ -242,13 +223,13 @@ _Stand: Schlusskurse vom 2026-12-22, aber 222 Werte haengen zurueck - siehe Stan
 
 ## 🎯 Analysten-Filter (Kursziel ≥15%, Kaufen-Anteil ≥75%)
 
-_Ueber alle 231 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei Gleichstand nach Kurspotenzial. Maximal 20 Treffer. Value-Trap-Ausschluesse gelten auch hier. RSI auf drei Zeitebenen, jeweils echt neu berechnet (nicht umgerechnet): Tag, Woche, Stunde. "k.A." bei Stunde heisst: fuer diesen Wert lagen keine verwertbaren Stundenkerzen vor._
+_Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei Gleichstand nach Kurspotenzial. Maximal 20 Treffer. Value-Trap-Ausschluesse gelten auch hier. RSI auf drei Zeitebenen, jeweils echt neu berechnet (nicht umgerechnet): Tag, Woche, Stunde. "k.A." bei Stunde heisst: fuer diesen Wert lagen keine verwertbaren Stundenkerzen vor._
 
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | SKHY | - | SK hynix Inc. | Watchlist | 1195000.00 | -58% | 100% (5 Banken, ≤120T) | 2199739.24 (84% ueber Kurs) | 48 | 43 | 44 | keine in 30T |
+| 1 | SKHY | - | SK hynix Inc. | Watchlist | 1182000.00 | -59% | 100% (5 Banken, ≤120T) | 2199739.24 (86% ueber Kurs) | 47 | 43 | 40 | keine in 30T |
 | 2 | LRCX | - | Lam Research Corporation | NASDAQ | 191.13 | -56% | 100% (7 Banken, ≤120T) | 337.50 (77% ueber Kurs) | 46 | 39 | 53 | keine in 30T |
-| 3 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2175.00 | -16% | 100% (5 Banken, ≤120T) | 3351.55 (54% ueber Kurs) | 51 | 48 | 63 | keine in 30T |
+| 3 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2145.00 | -17% | 100% (5 Banken, ≤120T) | 3351.55 (56% ueber Kurs) | 49 | 47 | 55 | keine in 30T |
 | 4 | MU | - | Micron Technology, Inc. | NASDAQ | 800.00 | -34% | 100% (12 Banken, ≤120T) | 1200.00 (50% ueber Kurs) | 54 | 50 | 52 | keine in 30T |
 | 5 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 209.97 | -20% | 100% (5 Banken, ≤120T) | 295.50 (41% ueber Kurs) | 44 | 46 | 48 | keine in 30T |
 | 6 | ROST | - | Ross Stores, Inc. | NASDAQ | 196.30 | -23% | 100% (4 Banken, ≤120T) | 275.00 (40% ueber Kurs) | 37 | 40 | 44 | keine in 30T |
@@ -258,9 +239,9 @@ _Ueber alle 231 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 | 10 | ETN | - | Eaton Corporation, PLC | Watchlist | 337.04 | -26% | 100% (6 Banken, ≤120T) | 446.69 (32% ueber Kurs) | 50 | 42 | 68 | keine in 30T |
 | 11 | ARM | - | Arm Holdings plc | NASDAQ | 197.20 | -55% | 100% (7 Banken, ≤120T) | 260.00 (32% ueber Kurs) | 58 | 46 | 71 | keine in 30T |
 | 12 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 322.41 | -23% | 100% (4 Banken, ≤120T) | 420.00 (30% ueber Kurs) | 56 | 50 | 55 | keine in 30T |
-| 13 | MUFG | - | Mitsubishi UFJ Financial Group, | Watchlist | 3031.00 | -19% | 100% (2 Banken, ≤120T) | 3807.41 (26% ueber Kurs) | 41 | 44 | 57 | keine in 30T |
-| 14 | BLK | - | BlackRock, Inc. | SP100 | 1117.80 | -8% | 100% (9 Banken, ≤120T) | 1402.50 (26% ueber Kurs) | 49 | 52 | 64 | keine in 30T |
-| 15 | MFG | - | Mizuho Financial Group, Inc. Sp | Watchlist | 7532.00 | -15% | 100% (2 Banken, ≤120T) | 9371.43 (24% ueber Kurs) | 48 | 48 | 62 | keine in 30T |
+| 13 | BLK | - | BlackRock, Inc. | SP100 | 1117.80 | -8% | 100% (9 Banken, ≤120T) | 1402.50 (26% ueber Kurs) | 49 | 52 | 64 | keine in 30T |
+| 14 | MUFG | - | Mitsubishi UFJ Financial Group, | Watchlist | 3042.00 | -19% | 100% (2 Banken, ≤120T) | 3807.41 (25% ueber Kurs) | 41 | 44 | 56 | keine in 30T |
+| 15 | MFG | - | Mizuho Financial Group, Inc. Sp | Watchlist | 7556.00 | -15% | 100% (2 Banken, ≤120T) | 9371.43 (24% ueber Kurs) | 49 | 48 | 62 | keine in 30T |
 | 16 | CEG | - | Constellation Energy Corporatio | NASDAQ | 280.73 | -30% | 100% (6 Banken, ≤120T) | 345.00 (23% ueber Kurs) | 63 | 53 | 76 | keine in 30T |
 | 17 | WMT | - | Walmart Inc. | DOW | 121.66 | -9% | 100% (8 Banken, ≤120T) | 140.00 (15% ueber Kurs) | 42 | 53 | 53 | keine in 30T |
 | 18 | TEAM | - | Atlassian Corporation | NASDAQ | 129.55 | -72% | 94% (16 Banken, ≤120T) | 200.00 (54% ueber Kurs) | 38 | 44 | 60 | keine in 30T |
@@ -333,6 +314,6 @@ _Ueber alle 231 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 
 ---
 
-_Nicht auswertbar heute (4): ANT, BKNG, HONA, SPCX_
+_Nicht auswertbar heute (3): ANT, HONA, SPCX_
 
 _Automatisch erzeugte Kennzahlensortierung, keine Anlageberatung._

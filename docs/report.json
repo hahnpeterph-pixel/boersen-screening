@@ -2,43 +2,43 @@
  "date": "2026-12-22",
  "ranks": {
   "turnaround": [
-   "MCD",
+   "CSGP",
+   "PDD",
    "PEP",
-   "UPS",
    "HON",
-   "SPGI",
+   "NEE",
+   "UL",
    "WMT",
    "CPRT",
-   "GEHC",
-   "ROP",
-   "TJX",
-   "SBUX",
+   "LMT",
+   "ABT",
    "CHTR",
-   "ADP",
-   "COST",
-   "DUK"
+   "GEHC",
+   "DUK",
+   "SO",
+   "TSLA"
   ],
   "momentum": [
    "BIIB",
    "ADP",
+   "REGN",
+   "SNY",
+   "DIS",
    "ABNB",
    "V",
-   "REGN",
-   "DIS",
-   "MA",
-   "SNY",
+   "CDW",
    "FTNT",
-   "PANW",
    "PG",
-   "MMM",
-   "WELL",
+   "MA",
    "AMZN",
-   "VRSK"
+   "MMM",
+   "TM",
+   "SHEL"
   ],
   "value": [
-   "MU",
    "AVGO",
    "MSFT",
+   "MU",
    "META",
    "NEM",
    "COP",
@@ -48,23 +48,79 @@
    "BLK",
    "ABNB",
    "UNP",
-   "MNST",
    "REGN",
-   "PH"
+   "PH",
+   "DXCM"
   ]
  },
  "changes": {
   "turnaround": {
    "entries": [
     {
-     "ticker": "DUK",
+     "ticker": "CSGP",
+     "rank": 1
+    },
+    {
+     "ticker": "PDD",
+     "rank": 2
+    },
+    {
+     "ticker": "NEE",
+     "rank": 5
+    },
+    {
+     "ticker": "UL",
+     "rank": 6
+    },
+    {
+     "ticker": "LMT",
+     "rank": 9
+    },
+    {
+     "ticker": "ABT",
+     "rank": 10
+    },
+    {
+     "ticker": "SO",
+     "rank": 14
+    },
+    {
+     "ticker": "TSLA",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "NVO",
+     "ticker": "MCD",
+     "old_rank": 1
+    },
+    {
+     "ticker": "UPS",
+     "old_rank": 3
+    },
+    {
+     "ticker": "SPGI",
      "old_rank": 5
+    },
+    {
+     "ticker": "ROP",
+     "old_rank": 9
+    },
+    {
+     "ticker": "TJX",
+     "old_rank": 10
+    },
+    {
+     "ticker": "SBUX",
+     "old_rank": 11
+    },
+    {
+     "ticker": "ADP",
+     "old_rank": 13
+    },
+    {
+     "ticker": "COST",
+     "old_rank": 14
     }
    ],
    "moves": []
@@ -72,14 +128,30 @@
   "momentum": {
    "entries": [
     {
-     "ticker": "SNY",
+     "ticker": "CDW",
      "rank": 8
+    },
+    {
+     "ticker": "TM",
+     "rank": 14
+    },
+    {
+     "ticker": "SHEL",
+     "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "IDXX",
-     "old_rank": 8
+     "ticker": "PANW",
+     "old_rank": 10
+    },
+    {
+     "ticker": "WELL",
+     "old_rank": 13
+    },
+    {
+     "ticker": "VRSK",
+     "old_rank": 15
     }
    ],
    "moves": []
@@ -87,14 +159,14 @@
   "value": {
    "entries": [
     {
-     "ticker": "TTE",
-     "rank": 9
+     "ticker": "DXCM",
+     "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "CVX",
-     "old_rank": 11
+     "ticker": "MNST",
+     "old_rank": 13
     }
    ],
    "moves": []

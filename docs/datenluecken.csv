@@ -1,20 +1,227 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
-ASML,Euronext,,2026-12-18:archiv,
-AZN,LSE,,2026-12-18:stunden,
-BP,LSE,,2026-12-18:stunden,
-BTI,LSE,,2026-12-18:stunden,
-EQNR,OSL,,2026-12-18:stunden,
-GSK,LSE,,2026-12-18:stunden,
-HSBC,LSE,,2026-12-18:stunden,
-ING,Euronext,,2026-12-18:stunden,
-NVO,CPH,,2026-12-18:stunden,
-NVS,SIX,,2026-12-18:stunden,
-PBR,B3,,2026-12-18:stunden,
-RIO,LSE,,2026-12-18:stunden,
-SHEL,LSE,,2026-12-18:stunden,
-SNY,Euronext,,2026-12-18:stunden,
+AAPL,USA,,2026-12-21:stunden,
+ABBV,USA,,2026-12-21:stunden,
+ABNB,USA,,2026-12-21:stunden,
+ABT,USA,,2026-12-21:stunden,
+ACN,USA,,2026-12-21:stunden,
+ADBE,USA,,2026-12-21:stunden,
+ADI,USA,,2026-12-21:stunden,
+ADP,USA,,2026-12-21:stunden,
+ADSK,USA,,2026-12-21:stunden,
+AEP,USA,,2026-12-21:stunden,
+AMAT,USA,,2026-12-21:stunden,
+AMD,USA,,2026-12-21:stunden,
+AMGN,USA,,2026-12-21:stunden,
+AMT,USA,,2026-12-21:stunden,
+AMZN,USA,,2026-12-21:stunden,
+ANET,USA,2026-12-21,,"2026-12-21: Wochentief 226.74, keine Tagestiefs der Woche bekannt"
+APH,USA,2026-12-21,,"2026-12-21: Wochentief 78.29, keine Tagestiefs der Woche bekannt"
+APP,USA,2026-12-21,,"2026-12-21: Wochentief 490.29, keine Tagestiefs der Woche bekannt"
+ARM,USA,,2026-12-21:stunden,
+ASML,Euronext,,2026-12-21:stunden,
+AVGO,USA,,2026-12-21:stunden,
+AXON,USA,2026-12-21,,"2026-12-21: Wochentief 438.69, keine Tagestiefs der Woche bekannt"
+AXP,USA,,2026-12-21:stunden,
+AZN,LSE,,2026-12-21:stunden,
+BA,USA,,2026-12-21:stunden,
+BAC,USA,,2026-12-21:stunden,
+BBVA,BME,,2026-12-21:stunden,
+BIIB,USA,,2026-12-21:stunden,
+BKNG,USA,,2026-12-21:stunden,
+BKR,USA,,2026-12-21:stunden,
+BLK,USA,,2026-12-21:stunden,
+BMO,USA,2026-12-21,,"2026-12-21: Wochentief 144.60, keine Tagestiefs der Woche bekannt"
+BMY,USA,,2026-12-21:stunden,
+BNS,USA,2026-12-21,,"2026-12-21: Wochentief 78.51, keine Tagestiefs der Woche bekannt"
+BNY,USA,,2026-12-21:stunden,
+BP,LSE,,2026-12-21:stunden,
+BRK-B,USA,,2026-12-21:stunden,
+BTI,LSE,,2026-12-21:stunden,
+C,USA,,2026-12-21:stunden,
+CAT,USA,,2026-12-21:stunden,
+CB,USA,2026-12-21,,"2026-12-21: Wochentief 351.50, keine Tagestiefs der Woche bekannt"
+CCEP,USA,2026-12-21,,"2026-12-21: Wochentief 113.65, keine Tagestiefs der Woche bekannt"
+CDNS,USA,,2026-12-21:stunden,
+CDW,USA,,2026-12-21:stunden,
+CEG,USA,,2026-12-21:stunden,
+CHTR,USA,,2026-12-21:stunden,
+CL,USA,,2026-12-21:stunden,
+CM,USA,2026-12-21,,"2026-12-21: Wochentief 102.24, keine Tagestiefs der Woche bekannt"
+CMCSA,USA,,2026-12-21:stunden,
+CNQ,USA,2026-12-21,,"2026-12-21: Wochentief 44.47, keine Tagestiefs der Woche bekannt"
+COF,USA,2026-12-21,,"2026-12-21: Wochentief 168.80, keine Tagestiefs der Woche bekannt"
+COP,USA,2026-12-21,,"2026-12-21: Wochentief 129.81, keine Tagestiefs der Woche bekannt"
+COST,USA,,2026-12-21:stunden,
+CPRT,USA,,2026-12-21:stunden,
+CRM,USA,,2026-12-21:stunden,
+CRWD,USA,,2026-12-21:stunden,
+CSCO,USA,,2026-12-21:stunden,
+CSGP,USA,,2026-12-21:stunden,
+CSX,USA,,2026-12-21:stunden,
+CTAS,USA,,2026-12-21:stunden,
+CTSH,USA,,2026-12-21:stunden,
+CVS,USA,2026-12-21,,"2026-12-21: Wochentief 77.64, keine Tagestiefs der Woche bekannt"
+CVX,USA,2026-12-21,,"2026-12-21: Wochentief 200.41, keine Tagestiefs der Woche bekannt"
+DASH,USA,,2026-12-21:stunden,
+DDOG,USA,,2026-12-21:stunden,
+DE,USA,2026-12-21,,"2026-12-21: Wochentief 621.11, keine Tagestiefs der Woche bekannt"
+DELL,USA,2026-12-21,,"2026-12-21: Wochentief 346.32, keine Tagestiefs der Woche bekannt"
+DHR,USA,2026-12-21,,"2026-12-21: Wochentief 234.30, keine Tagestiefs der Woche bekannt"
+DIS,USA,,2026-12-21:stunden,
+DUK,USA,2026-12-21,,"2026-12-21: Wochentief 124.11, keine Tagestiefs der Woche bekannt"
+DXCM,USA,,2026-12-21:stunden,
+EMR,USA,2026-12-21,,"2026-12-21: Wochentief 161.10, keine Tagestiefs der Woche bekannt"
+ENB,USA,2026-12-21,,"2026-12-21: Wochentief 47.49, keine Tagestiefs der Woche bekannt"
+EQIX,USA,2026-12-21,,"2026-12-21: Wochentief 1047.63, keine Tagestiefs der Woche bekannt"
+EQNR,OSL,,2026-12-21:stunden,
+ETN,USA,2026-12-21,,"2026-12-21: Wochentief 334.93, keine Tagestiefs der Woche bekannt"
+EXC,USA,,2026-12-21:stunden,
+FANG,USA,,2026-12-21:stunden,
+FAST,USA,,2026-12-21:stunden,
+FDX,USA,2026-12-21,,"2026-12-21: Wochentief 299.61, keine Tagestiefs der Woche bekannt"
+FTNT,USA,,2026-12-21:stunden,
+GD,USA,2026-12-21,,"2026-12-21: Wochentief 369.94, keine Tagestiefs der Woche bekannt"
+GE,USA,2026-12-21,,"2026-12-21: Wochentief 340.00, keine Tagestiefs der Woche bekannt"
+GEHC,USA,,2026-12-21:stunden,
+GEV,USA,2026-12-21,,"2026-12-21: Wochentief 813.52, keine Tagestiefs der Woche bekannt"
+GFS,USA,2026-12-21,,"2026-12-21: Wochentief 38.89, keine Tagestiefs der Woche bekannt"
+GILD,USA,,2026-12-21:stunden,
+GLW,USA,2026-12-21,,"2026-12-21: Wochentief 108.70, keine Tagestiefs der Woche bekannt"
+GM,USA,2026-12-21,,"2026-12-21: Wochentief 86.38, keine Tagestiefs der Woche bekannt"
+GOOGL,USA,,2026-12-21:stunden,
+GS,USA,,2026-12-21:stunden,
+GSK,LSE,,2026-12-21:stunden,
+HD,USA,,2026-12-21:stunden,
+HDB,NSE,,2026-12-21:stunden,
+HON,USA,,2026-12-21:stunden,
+HONA,USA,2026-12-21,,"2026-12-21: Wochentief 170.32, keine Tagestiefs der Woche bekannt"
+HSBC,LSE,,2026-12-21:stunden,
+IBM,USA,,2026-12-21:stunden,
+IBN,NSE,,2026-12-21:stunden,
+IDXX,USA,,2026-12-21:stunden,
+ILMN,USA,,2026-12-21:stunden,
+ING,Euronext,,2026-12-21:stunden,
+INTC,USA,,2026-12-21:stunden,
+INTU,USA,,2026-12-21:stunden,
+ISRG,USA,,2026-12-21:stunden,
+JNJ,USA,,2026-12-21:stunden,
+JPM,USA,,2026-12-21:stunden,
+KDP,USA,,2026-12-21:stunden,
+KHC,USA,,2026-12-21:stunden,
+KLAC,USA,,2026-12-21:stunden,
+KO,USA,,2026-12-21:stunden,
+LIN,USA,,2026-12-21:stunden,
+LLY,USA,2026-12-21,,"2026-12-21: Wochentief 1294.15, keine Tagestiefs der Woche bekannt"
+LMT,USA,2026-12-21,,"2026-12-21: Wochentief 603.82, keine Tagestiefs der Woche bekannt"
+LOW,USA,2026-12-21,,"2026-12-21: Wochentief 215.08, keine Tagestiefs der Woche bekannt"
+LRCX,USA,,2026-12-21:stunden,
+LULU,USA,,2026-12-21:stunden,
+MA,USA,2026-12-21,,"2026-12-21: Wochentief 653.61, keine Tagestiefs der Woche bekannt"
+MAR,USA,,2026-12-21:stunden,
+MCD,USA,,2026-12-21:stunden,
+MCHP,USA,,2026-12-21:stunden,
+MCK,USA,2026-12-21,,"2026-12-21: Wochentief 1057.93, keine Tagestiefs der Woche bekannt"
+MDB,USA,,2026-12-21:stunden,
+MDLZ,USA,,2026-12-21:stunden,
+MDT,USA,2026-12-21,,"2026-12-21: Wochentief 92.07, keine Tagestiefs der Woche bekannt"
+MELI,USA,,2026-12-21:stunden,
+META,USA,,2026-12-21:stunden,
+MMM,USA,,2026-12-21:stunden,
+MNST,USA,,2026-12-21:stunden,
+MO,USA,2026-12-21,,"2026-12-21: Wochentief 74.71, keine Tagestiefs der Woche bekannt"
+MPC,USA,2026-12-21,,"2026-12-21: Wochentief 356.00, keine Tagestiefs der Woche bekannt"
+MRK,USA,,2026-12-21:stunden,
+MRNA,USA,,2026-12-21:stunden,
+MRVL,USA,,2026-12-21:stunden,
+MS,USA,2026-12-21,,"2026-12-21: Wochentief 167.49, keine Tagestiefs der Woche bekannt"
+MSFT,USA,,2026-12-21:stunden,
+MSTR,USA,2026-12-21,,"2026-12-21: Wochentief 57.51, keine Tagestiefs der Woche bekannt"
+MU,USA,,2026-12-21:stunden,
+NEE,USA,2026-12-21,,"2026-12-21: Wochentief 81.50, keine Tagestiefs der Woche bekannt"
+NEM,USA,2026-12-21,,"2026-12-21: Wochentief 104.90, keine Tagestiefs der Woche bekannt"
+NET,USA,2026-12-21,,"2026-12-21: Wochentief 378.00, keine Tagestiefs der Woche bekannt"
+NFLX,USA,,2026-12-21:stunden,
+NKE,USA,,2026-12-21:stunden,
+NOW,USA,2026-12-21,,"2026-12-21: Wochentief 78.43, keine Tagestiefs der Woche bekannt"
+NVDA,USA,,2026-12-21:stunden,
+NVO,CPH,,2026-12-21:stunden,
+NVS,SIX,,2026-12-21:stunden,
+NXPI,USA,,2026-12-21:stunden,
+ODFL,USA,,2026-12-21:stunden,
+ON,USA,,2026-12-21:stunden,
+ORCL,USA,,2026-12-21:stunden,
+ORLY,USA,,2026-12-21:stunden,
+PANW,USA,,2026-12-21:stunden,
+PAYX,USA,,2026-12-21:stunden,
+PCAR,USA,,2026-12-21:stunden,
+PDD,USA,,2026-12-21:stunden,
+PEP,USA,,2026-12-21:stunden,
+PFE,USA,2026-12-21,,"2026-12-21: Wochentief 25.41, keine Tagestiefs der Woche bekannt"
+PG,USA,,2026-12-21:stunden,
+PGR,USA,2026-12-21,,"2026-12-21: Wochentief 222.88, keine Tagestiefs der Woche bekannt"
+PH,USA,2026-12-21,,"2026-12-21: Wochentief 938.19, keine Tagestiefs der Woche bekannt"
+PLD,USA,2026-12-21,,"2026-12-21: Wochentief 128.17, keine Tagestiefs der Woche bekannt"
+PLTR,USA,,2026-12-21:stunden,
+PM,USA,2026-12-21,,"2026-12-21: Wochentief 178.34, keine Tagestiefs der Woche bekannt"
+PSX,USA,2026-12-21,,"2026-12-21: Wochentief 244.78, keine Tagestiefs der Woche bekannt"
+PYPL,USA,,2026-12-21:stunden,
+QCOM,USA,,2026-12-21:stunden,
+REGN,USA,,2026-12-21:stunden,
+RIO,LSE,,2026-12-21:stunden,
+ROP,USA,,2026-12-21:stunden,
+ROST,USA,,2026-12-21:stunden,
+RTX,USA,2026-12-21,,"2026-12-21: Wochentief 201.09, keine Tagestiefs der Woche bekannt"
+RY,USA,2026-12-21,,"2026-12-21: Wochentief 178.39, keine Tagestiefs der Woche bekannt"
+SAN,BME,,2026-12-21:stunden,
+SBUX,USA,,2026-12-21:stunden,
+SCCO,USA,2026-12-21,,"2026-12-21: Wochentief 140.38, keine Tagestiefs der Woche bekannt"
+SCHW,USA,2026-12-21,,"2026-12-21: Wochentief 92.85, keine Tagestiefs der Woche bekannt"
+SHEL,LSE,,2026-12-21:stunden,
+SHOP,USA,2026-12-21,,"2026-12-21: Wochentief 164.28, keine Tagestiefs der Woche bekannt"
+SHW,USA,,2026-12-21:stunden,
+SNDK,USA,2026-12-21,,"2026-12-21: Wochentief 87.69, keine Tagestiefs der Woche bekannt"
+SNOW,USA,2026-12-21,,"2026-12-21: Wochentief 293.08, keine Tagestiefs der Woche bekannt"
+SNPS,USA,,2026-12-21:stunden,
+SNY,Euronext,,2026-12-21:stunden,
+SO,USA,2026-12-21,,"2026-12-21: Wochentief 90.95, keine Tagestiefs der Woche bekannt"
+SPCX,USA,2026-12-21,,"2026-12-21: Wochentief 150.83, keine Tagestiefs der Woche bekannt"
+SPG,USA,2026-12-21,,"2026-12-21: Wochentief 219.18, keine Tagestiefs der Woche bekannt"
+SPGI,USA,,2026-12-21:stunden,
+SPOT,USA,2026-12-21,,"2026-12-21: Wochentief 598.00, keine Tagestiefs der Woche bekannt"
+STX,USA,2026-12-21,,"2026-12-21: Wochentief 595.00, keine Tagestiefs der Woche bekannt"
+SYK,USA,2026-12-21,,"2026-12-21: Wochentief 288.61, keine Tagestiefs der Woche bekannt"
+T,USA,2026-12-21,,"2026-12-21: Wochentief 23.50, keine Tagestiefs der Woche bekannt"
+TD,USA,2026-12-21,,"2026-12-21: Wochentief 106.40, keine Tagestiefs der Woche bekannt"
+TEAM,USA,,2026-12-21:stunden,
+TJX,USA,2026-12-21,,"2026-12-21: Wochentief 136.23, keine Tagestiefs der Woche bekannt"
+TMO,USA,2026-12-21,,"2026-12-21: Wochentief 700.43, keine Tagestiefs der Woche bekannt"
+TMUS,USA,,2026-12-21:stunden,
+TRV,USA,,2026-12-21:stunden,
+TSLA,USA,,2026-12-21:stunden,
 TSM,TWSE,2026-10-23,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief
-TTE,Euronext,,2026-12-18:stunden,
-UBS,SIX,,2026-12-18:stunden,
-UL,LSE,,2026-12-18:stunden,
+TTD,USA,,2026-12-21:stunden,
+TTE,Euronext,,2026-12-21:stunden,
+TTWO,USA,,2026-12-21:stunden,
+TXN,USA,,2026-12-21:stunden,
+UBER,USA,2026-12-21,,"2026-12-21: Wochentief 59.83, keine Tagestiefs der Woche bekannt"
+UBS,SIX,,2026-12-21:stunden,
+UL,LSE,,2026-12-21:stunden,
+UNH,USA,,2026-12-21:stunden,
+UNP,USA,2026-12-21,,"2026-12-21: Wochentief 279.25, keine Tagestiefs der Woche bekannt"
+UPS,USA,2026-12-21,,"2026-12-21: Wochentief 109.47, keine Tagestiefs der Woche bekannt"
+USB,USA,2026-12-21,,"2026-12-21: Wochentief 52.13, keine Tagestiefs der Woche bekannt"
+V,USA,,2026-12-21:stunden,
+VLO,USA,2026-12-21,,"2026-12-21: Wochentief 353.57, keine Tagestiefs der Woche bekannt"
+VRSK,USA,,2026-12-21:stunden,
+VRTX,USA,,2026-12-21:stunden,
+VZ,USA,,2026-12-21:stunden,
+WDAY,USA,,2026-12-21:stunden,
+WDC,USA,2026-12-21,,"2026-12-21: Wochentief 357.24, keine Tagestiefs der Woche bekannt"
+WELL,USA,2026-12-21,,"2026-12-21: Wochentief 252.04, keine Tagestiefs der Woche bekannt"
+WFC,USA,2026-12-21,,"2026-12-21: Wochentief 77.53, keine Tagestiefs der Woche bekannt"
+WMT,USA,,2026-12-21:stunden,
+XEL,USA,,2026-12-21:stunden,
+XOM,USA,2026-12-21,,"2026-12-21: Wochentief 154.00, keine Tagestiefs der Woche bekannt"
+ZS,USA,,2026-12-21:stunden,
+^GDAXI,USA,,2026-12-21:stunden,
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

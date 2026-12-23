@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "ranks": {
   "turnaround": [
    "CSGP",
@@ -28,63 +28,190 @@
    "V",
    "CDW",
    "FTNT",
-   "SHEL",
    "PG",
-   "MA",
    "AMZN",
-   "TM",
-   "MMM"
+   "MA",
+   "MMM",
+   "SHEL",
+   "WELL"
   ],
   "value": [
+   "META",
    "AVGO",
+   "RIO",
    "MSFT",
    "MU",
-   "META",
    "NEM",
    "COP",
    "VLO",
-   "RIO",
-   "TTE",
-   "BLK",
    "ABNB",
-   "UNP",
-   "REGN",
+   "V",
+   "TTE",
    "PH",
-   "DXCM"
+   "BHP",
+   "APP",
+   "BLK"
   ]
  },
  "changes": {
   "turnaround": {
+   "entries": [],
+   "exits": [],
+   "moves": []
+  },
+  "momentum": {
    "entries": [
     {
-     "ticker": "ADP",
+     "ticker": "WELL",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "UL",
-     "old_rank": 6
+     "ticker": "TM",
+     "old_rank": 14
     }
    ],
    "moves": []
   },
-  "momentum": {
-   "entries": [],
-   "exits": [],
+  "value": {
+   "entries": [
+    {
+     "ticker": "V",
+     "rank": 10
+    },
+    {
+     "ticker": "BHP",
+     "rank": 13
+    },
+    {
+     "ticker": "APP",
+     "rank": 14
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "UNP",
+     "old_rank": 12
+    },
+    {
+     "ticker": "REGN",
+     "old_rank": 13
+    },
+    {
+     "ticker": "DXCM",
+     "old_rank": 15
+    }
+   ],
    "moves": [
     {
-     "ticker": "SHEL",
-     "rank": 10,
+     "ticker": "RIO",
+     "rank": 3,
      "delta": 5
+    },
+    {
+     "ticker": "BLK",
+     "rank": 15,
+     "delta": -5
     }
    ]
   },
-  "value": {
-   "entries": [],
-   "exits": [],
-   "moves": []
-  },
-  "analyst_flips": []
+  "analyst_flips": [
+   {
+    "ticker": "ABNB",
+    "now": 1,
+    "old": 0
+   },
+   {
+    "ticker": "ADP",
+    "now": 2,
+    "old": 0
+   },
+   {
+    "ticker": "AMZN",
+    "now": 1,
+    "old": 0
+   },
+   {
+    "ticker": "APP",
+    "now": 2,
+    "old": 0
+   },
+   {
+    "ticker": "CPRT",
+    "now": 1,
+    "old": 0
+   },
+   {
+    "ticker": "CSGP",
+    "now": 1,
+    "old": 0
+   },
+   {
+    "ticker": "FTNT",
+    "now": 1,
+    "old": 0
+   },
+   {
+    "ticker": "GEHC",
+    "now": -1,
+    "old": 0
+   },
+   {
+    "ticker": "HON",
+    "now": -1,
+    "old": 0
+   },
+   {
+    "ticker": "LMT",
+    "now": 1,
+    "old": 0
+   },
+   {
+    "ticker": "MA",
+    "now": 2,
+    "old": 0
+   },
+   {
+    "ticker": "META",
+    "now": 2,
+    "old": 0
+   },
+   {
+    "ticker": "PDD",
+    "now": 1,
+    "old": 0
+   },
+   {
+    "ticker": "PG",
+    "now": 1,
+    "old": 0
+   },
+   {
+    "ticker": "PH",
+    "now": 1,
+    "old": 0
+   },
+   {
+    "ticker": "RIO",
+    "now": 2,
+    "old": 0
+   },
+   {
+    "ticker": "SNY",
+    "now": 5,
+    "old": 0
+   },
+   {
+    "ticker": "TSLA",
+    "now": 1,
+    "old": 0
+   },
+   {
+    "ticker": "V",
+    "now": 2,
+    "old": 0
+   }
+  ]
  }
 }

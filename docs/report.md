@@ -1,8 +1,8 @@
-# Boersen-Screening - 2026-12-22
+# Boersen-Screening - 2026-12-23
 
-_Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-22T12:32:39+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-23, aber 223 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-23T02:17:58+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 203 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-22.
+> **Standwarnung: 223 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-23.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
@@ -27,11 +27,14 @@ _Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Stan
 > | APH | 2026-12-21 |
 > | APP | 2026-12-21 |
 > | ARM | 2026-12-21 |
+> | ASML | 2026-12-21 |
 > | AVGO | 2026-12-21 |
 > | AXON | 2026-12-21 |
 > | AXP | 2026-12-21 |
+> | AZN | 2026-12-21 |
 > | BA | 2026-12-21 |
 > | BAC | 2026-12-21 |
+> | BBVA | 2026-12-21 |
 > | BIIB | 2026-12-21 |
 > | BKNG | 2026-12-21 |
 > | BKR | 2026-12-21 |
@@ -40,7 +43,9 @@ _Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Stan
 > | BMY | 2026-12-21 |
 > | BNS | 2026-12-21 |
 > | BNY | 2026-12-21 |
+> | BP | 2026-12-21 |
 > | BRK-B | 2026-12-21 |
+> | BTI | 2026-12-21 |
 > | C | 2026-12-21 |
 > | CAT | 2026-12-21 |
 > | CB | 2026-12-21 |
@@ -77,6 +82,7 @@ _Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Stan
 > | EMR | 2026-12-21 |
 > | ENB | 2026-12-21 |
 > | EQIX | 2026-12-21 |
+> | EQNR | 2026-12-21 |
 > | ETN | 2026-12-21 |
 > | EXC | 2026-12-21 |
 > | FANG | 2026-12-21 |
@@ -94,11 +100,16 @@ _Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Stan
 > | GOOG | 2026-12-21 |
 > | GOOGL | 2026-12-21 |
 > | GS | 2026-12-21 |
+> | GSK | 2026-12-21 |
 > | HD | 2026-12-21 |
+> | HDB | 2026-12-21 |
 > | HON | 2026-12-21 |
+> | HSBC | 2026-12-21 |
 > | IBM | 2026-12-21 |
+> | IBN | 2026-12-21 |
 > | IDXX | 2026-12-21 |
 > | ILMN | 2026-12-21 |
+> | ING | 2026-12-21 |
 > | INTC | 2026-12-21 |
 > | INTU | 2026-12-21 |
 > | ISRG | 2026-12-21 |
@@ -142,6 +153,8 @@ _Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Stan
 > | NKE | 2026-12-21 |
 > | NOW | 2026-12-21 |
 > | NVDA | 2026-12-21 |
+> | NVO | 2026-12-21 |
+> | NVS | 2026-12-21 |
 > | NXPI | 2026-12-21 |
 > | ODFL | 2026-12-21 |
 > | ON | 2026-12-21 |
@@ -149,7 +162,6 @@ _Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Stan
 > | ORLY | 2026-12-21 |
 > | PANW | 2026-12-21 |
 > | PAYX | 2026-12-21 |
-> | PBR | 2026-12-21 |
 > | PCAR | 2026-12-21 |
 > | PDD | 2026-12-21 |
 > | PEP | 2026-12-21 |
@@ -164,18 +176,22 @@ _Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Stan
 > | PYPL | 2026-12-21 |
 > | QCOM | 2026-12-21 |
 > | REGN | 2026-12-21 |
+> | RIO | 2026-12-21 |
 > | ROP | 2026-12-21 |
 > | ROST | 2026-12-21 |
 > | RTX | 2026-12-21 |
 > | RY | 2026-12-21 |
+> | SAN | 2026-12-21 |
 > | SBUX | 2026-12-21 |
 > | SCCO | 2026-12-21 |
 > | SCHW | 2026-12-21 |
+> | SHEL | 2026-12-21 |
 > | SHOP | 2026-12-21 |
 > | SHW | 2026-12-21 |
 > | SNDK | 2026-12-21 |
 > | SNOW | 2026-12-21 |
 > | SNPS | 2026-12-21 |
+> | SNY | 2026-12-21 |
 > | SO | 2026-12-21 |
 > | SPG | 2026-12-21 |
 > | SPGI | 2026-12-21 |
@@ -191,9 +207,12 @@ _Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Stan
 > | TRV | 2026-12-21 |
 > | TSLA | 2026-12-21 |
 > | TTD | 2026-12-21 |
+> | TTE | 2026-12-21 |
 > | TTWO | 2026-12-21 |
 > | TXN | 2026-12-21 |
 > | UBER | 2026-12-21 |
+> | UBS | 2026-12-21 |
+> | UL | 2026-12-21 |
 > | UNH | 2026-12-21 |
 > | UNP | 2026-12-21 |
 > | UPS | 2026-12-21 |
@@ -211,6 +230,7 @@ _Stand: Schlusskurse vom 2026-12-22, aber 203 Werte haengen zurueck - siehe Stan
 > | XEL | 2026-12-21 |
 > | XOM | 2026-12-21 |
 > | ZS | 2026-12-21 |
+> | PBR | 2026-12-22 |
 
 ## 📖 Glossar (was die Spalten bedeuten)
 
@@ -227,37 +247,42 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | SKHY | - | SK hynix Inc. | Watchlist | 1182000.00 | -59% | 100% (5 Banken, ≤120T) | 2199739.24 (86% ueber Kurs) | 47 | 43 | 40 | keine in 30T |
-| 2 | LRCX | - | Lam Research Corporation | NASDAQ | 191.13 | -56% | 100% (7 Banken, ≤120T) | 337.50 (77% ueber Kurs) | 46 | 39 | 53 | keine in 30T |
-| 3 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2145.00 | -17% | 100% (5 Banken, ≤120T) | 3351.55 (56% ueber Kurs) | 49 | 47 | 55 | keine in 30T |
-| 4 | MU | - | Micron Technology, Inc. | NASDAQ | 800.00 | -34% | 100% (12 Banken, ≤120T) | 1200.00 (50% ueber Kurs) | 54 | 50 | 52 | keine in 30T |
-| 5 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 209.97 | -20% | 100% (5 Banken, ≤120T) | 295.50 (41% ueber Kurs) | 44 | 46 | 48 | keine in 30T |
-| 6 | ROST | - | Ross Stores, Inc. | NASDAQ | 196.30 | -23% | 100% (4 Banken, ≤120T) | 275.00 (40% ueber Kurs) | 37 | 40 | 44 | keine in 30T |
-| 7 | CVS | - | CVS Health Corporation | SP100 | 79.11 | -28% | 100% (4 Banken, ≤120T) | 109.00 (38% ueber Kurs) | 41 | 41 | 57 | keine in 30T |
-| 8 | MSFT | - | Microsoft Corporation | NASDAQ/DOW | 458.76 | -17% | 100% (22 Banken, ≤120T) | 630.00 (37% ueber Kurs) | 46 | 46 | 66 | keine in 30T |
-| 9 | DDOG | - | Datadog, Inc. | NASDAQ | 204.14 | -30% | 100% (19 Banken, ≤120T) | 275.00 (35% ueber Kurs) | 58 | 49 | 64 | keine in 30T |
-| 10 | ETN | - | Eaton Corporation, PLC | Watchlist | 337.04 | -26% | 100% (6 Banken, ≤120T) | 446.69 (32% ueber Kurs) | 50 | 42 | 68 | keine in 30T |
-| 11 | ARM | - | Arm Holdings plc | NASDAQ | 197.20 | -55% | 100% (7 Banken, ≤120T) | 260.00 (32% ueber Kurs) | 58 | 46 | 71 | keine in 30T |
-| 12 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 322.41 | -23% | 100% (4 Banken, ≤120T) | 420.00 (30% ueber Kurs) | 56 | 50 | 55 | keine in 30T |
-| 13 | BLK | - | BlackRock, Inc. | SP100 | 1117.80 | -8% | 100% (9 Banken, ≤120T) | 1402.50 (26% ueber Kurs) | 49 | 52 | 64 | keine in 30T |
-| 14 | MUFG | - | Mitsubishi UFJ Financial Group, | Watchlist | 3042.00 | -19% | 100% (2 Banken, ≤120T) | 3807.41 (25% ueber Kurs) | 41 | 44 | 56 | keine in 30T |
-| 15 | MFG | - | Mizuho Financial Group, Inc. Sp | Watchlist | 7556.00 | -15% | 100% (2 Banken, ≤120T) | 9371.43 (24% ueber Kurs) | 49 | 48 | 62 | keine in 30T |
-| 16 | CEG | - | Constellation Energy Corporatio | NASDAQ | 280.73 | -30% | 100% (6 Banken, ≤120T) | 345.00 (23% ueber Kurs) | 63 | 53 | 76 | keine in 30T |
-| 17 | WMT | - | Walmart Inc. | DOW | 121.66 | -9% | 100% (8 Banken, ≤120T) | 140.00 (15% ueber Kurs) | 42 | 53 | 53 | keine in 30T |
-| 18 | TEAM | - | Atlassian Corporation | NASDAQ | 129.55 | -72% | 94% (16 Banken, ≤120T) | 200.00 (54% ueber Kurs) | 38 | 44 | 60 | keine in 30T |
-| 19 | AVGO | - | Broadcom Inc. | NASDAQ | 399.79 | -16% | 94% (16 Banken, ≤120T) | 490.00 (23% ueber Kurs) | 70 | 59 | 74 | keine in 30T |
-| 20 | AMZN | - | Amazon.com, Inc. | NASDAQ/DOW | 269.62 | -5% | 94% (17 Banken, ≤120T) | 330.00 (22% ueber Kurs) | 61 | 57 | 75 | keine in 30T |
+| 1 | SKHY | - | SK hynix Inc. | Watchlist | 1189000.00 | -58% | 100% (5 Banken, ≤120T) | 2254415.09 (90% ueber Kurs) | 48 | 43 | 45 | 2026-12-09 RBC Capital: Rating bestaetigt: Outperform |
+| 2 | LRCX | - | Lam Research Corporation | NASDAQ | 191.13 | -56% | 100% (7 Banken, ≤120T) | 335.00 (75% ueber Kurs) | 46 | 39 | 42 | 2026-12-09 Needham: Rating bestaetigt: Buy |
+| 3 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2085.00 | -19% | 100% (5 Banken, ≤120T) | 3433.14 (65% ueber Kurs) | 45 | 45 | 41 | keine in 30T |
+| 4 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 209.97 | -20% | 100% (9 Banken, ≤120T) | 295.50 (41% ueber Kurs) | 44 | 46 | 55 | 2026-11-30 Oppenheimer: Rating bestaetigt: Outperform |
+| 5 | CVS | - | CVS Health Corporation | SP100 | 79.11 | -28% | 100% (5 Banken, ≤120T) | 109.00 (38% ueber Kurs) | 41 | 41 | 56 | keine in 30T |
+| 6 | MSFT | - | Microsoft Corporation | NASDAQ/DOW | 458.76 | -17% | 100% (23 Banken, ≤120T) | 630.00 (37% ueber Kurs) | 46 | 46 | 62 | 2026-12-08 Tigress Financial: Rating bestaetigt: Buy |
+| 7 | DDOG | - | Datadog, Inc. | NASDAQ | 204.14 | -30% | 100% (19 Banken, ≤120T) | 275.00 (35% ueber Kurs) | 58 | 49 | 47 | keine in 30T |
+| 8 | ARM | - | Arm Holdings plc | NASDAQ | 197.20 | -55% | 100% (7 Banken, ≤120T) | 260.00 (32% ueber Kurs) | 58 | 46 | 51 | keine in 30T |
+| 9 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 322.41 | -23% | 100% (4 Banken, ≤120T) | 420.00 (30% ueber Kurs) | 56 | 50 | 17 | keine in 30T |
+| 10 | RIO | - | Rio Tinto Plc | Watchlist | 60.55 | -27% | 100% (3 Banken, ≤120T) | 77.50 (28% ueber Kurs) | 51 | 41 | 55 | 2026-12-03 JP Morgan: hochgestuft auf Overweight |
+| 11 | MUFG | - | Mitsubishi UFJ Financial Group, | Watchlist | 3037.00 | -19% | 100% (2 Banken, ≤120T) | 3830.11 (26% ueber Kurs) | 41 | 44 | 57 | keine in 30T |
+| 12 | MFG | - | Mizuho Financial Group, Inc. Sp | Watchlist | 7478.00 | -16% | 100% (2 Banken, ≤120T) | 9418.38 (26% ueber Kurs) | 47 | 48 | 53 | keine in 30T |
+| 13 | BLK | - | BlackRock, Inc. | SP100 | 1117.80 | -8% | 100% (10 Banken, ≤120T) | 1402.50 (26% ueber Kurs) | 49 | 52 | 63 | keine in 30T |
+| 14 | CEG | - | Constellation Energy Corporatio | NASDAQ | 280.73 | -30% | 100% (8 Banken, ≤120T) | 345.00 (23% ueber Kurs) | 63 | 53 | 69 | 2026-12-09 Keybanc: Rating bestaetigt: Overweight |
+| 15 | SNY | - | Sanofi | Watchlist | 97.62 | -3% | 100% (5 Banken, ≤120T) | 117.61 (20% ueber Kurs) | 62 | 72 | 65 | 2026-12-03 UBS: hochgestuft auf Buy |
+| 16 | WMT | - | Walmart Inc. | DOW | 121.66 | -9% | 100% (20 Banken, ≤120T) | 140.00 (15% ueber Kurs) | 42 | 53 | 63 | 2026-11-23 Guggenheim: Rating bestaetigt: Buy |
+| 17 | AMZN | - | Amazon.com, Inc. | NASDAQ/DOW | 269.62 | -5% | 95% (19 Banken, ≤120T) | 330.00 (22% ueber Kurs) | 61 | 57 | 75 | 2026-12-08 Stifel: neu bewertet mit Buy |
+| 18 | TEAM | - | Atlassian Corporation | NASDAQ | 129.55 | -72% | 94% (16 Banken, ≤120T) | 200.00 (54% ueber Kurs) | 38 | 44 | 50 | keine in 30T |
+| 19 | LLY | - | Eli Lilly and Company | SP100 | 1314.47 | -9% | 94% (17 Banken, ≤120T) | 1600.00 (22% ueber Kurs) | 38 | 55 | 50 | 2026-12-08 JP Morgan: Rating bestaetigt: Overweight |
+| 20 | AMAT | - | Applied Materials, Inc. | NASDAQ | 317.75 | -56% | 93% (15 Banken, ≤120T) | 560.00 (76% ueber Kurs) | 46 | 39 | 42 | 2026-12-09 Needham: Rating bestaetigt: Buy |
 
 
 ## 🧭 Analysten-Einstufungen (Filtertreffer, letzte 30 Tage)
 
+**AMAT** (Applied Materials, Inc., NASDAQ)
+- 2026-12-09: Needham – Bestaetigung (Buy → Buy)
+- 2026-12-08: TD Cowen – Bestaetigung (Buy → Buy)
+- 2026-12-03: Morgan Stanley – Bestaetigung (Equal-Weight → Equal-Weight)
+- 2026-11-25: UBS – Bestaetigung (Buy → Buy)
+
 **AMZN** (Amazon.com, Inc., NASDAQ/DOW)
-- keine Ratingaenderung in den letzten 30 Tagen
+- 2026-12-08: Stifel – Erstbewertung (Buy)
+- 2026-12-07: TD Cowen – Bestaetigung (Buy → Buy)
+- 2026-12-02: RBC Capital – Bestaetigung (Outperform → Outperform)
 
 **ARM** (Arm Holdings plc, NASDAQ)
-- keine Ratingaenderung in den letzten 30 Tagen
-
-**AVGO** (Broadcom Inc., NASDAQ)
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **BLK** (BlackRock, Inc., SP100)
@@ -267,7 +292,8 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **CEG** (Constellation Energy Corporatio, NASDAQ)
-- keine Ratingaenderung in den letzten 30 Tagen
+- 2026-12-09: Keybanc – Bestaetigung (Overweight → Overweight)
+- 2026-11-23: Morgan Stanley – Bestaetigung (Overweight → Overweight)
 
 **CVS** (CVS Health Corporation, SP100)
 - keine Ratingaenderung in den letzten 30 Tagen
@@ -275,29 +301,39 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 **DDOG** (Datadog, Inc., NASDAQ)
 - keine Ratingaenderung in den letzten 30 Tagen
 
-**ETN** (Eaton Corporation, PLC, Watchlist)
-- keine Ratingaenderung in den letzten 30 Tagen
+**LLY** (Eli Lilly and Company, SP100)
+- 2026-12-08: JP Morgan – Bestaetigung (Overweight → Overweight)
+- 2026-12-08: TD Cowen – Bestaetigung (Buy → Buy)
+- 2026-12-07: William Blair – Erstbewertung (Outperform)
+- 2026-12-04: Guggenheim – Bestaetigung (Buy → Buy)
+- 2026-11-30: UBS – Bestaetigung (Buy → Buy)
 
 **LRCX** (Lam Research Corporation, NASDAQ)
-- keine Ratingaenderung in den letzten 30 Tagen
+- 2026-12-09: Needham – Bestaetigung (Buy → Buy)
+- 2026-12-03: Morgan Stanley – Bestaetigung (Overweight → Overweight)
 
 **MFG** (Mizuho Financial Group, Inc. Sp, Watchlist)
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **MSFT** (Microsoft Corporation, NASDAQ/DOW)
-- keine Ratingaenderung in den letzten 30 Tagen
-
-**MU** (Micron Technology, Inc., NASDAQ)
-- keine Ratingaenderung in den letzten 30 Tagen
+- 2026-12-08: Tigress Financial – Bestaetigung (Buy → Buy)
 
 **MUFG** (Mitsubishi UFJ Financial Group,, Watchlist)
 - keine Ratingaenderung in den letzten 30 Tagen
 
-**ROST** (Ross Stores, Inc., NASDAQ)
-- keine Ratingaenderung in den letzten 30 Tagen
+**RIO** (Rio Tinto Plc, Watchlist)
+- 2026-12-03: JP Morgan – Hochstufung (Neutral → Overweight)
+- 2026-11-30: UBS – Hochstufung (Neutral → Buy)
 
 **SKHY** (SK hynix Inc., Watchlist)
-- keine Ratingaenderung in den letzten 30 Tagen
+- 2026-12-09: RBC Capital – Bestaetigung (Outperform → Outperform)
+
+**SNY** (Sanofi, Watchlist)
+- 2026-12-03: UBS – Hochstufung (Neutral → Buy)
+- 2026-12-01: Wolfe Research – Hochstufung (Peer Perform → Outperform)
+- 2026-11-30: Citigroup – Hochstufung (Neutral → Buy)
+- 2026-11-25: RBC Capital – Hochstufung (Sector Perform → Outperform)
+- 2026-11-25: Barclays – Hochstufung (Equal-Weight → Overweight)
 
 **TEAM** (Atlassian Corporation, NASDAQ)
 - keine Ratingaenderung in den letzten 30 Tagen
@@ -306,10 +342,14 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **TTWO** (Take-Two Interactive Software,, NASDAQ)
-- keine Ratingaenderung in den letzten 30 Tagen
+- 2026-11-30: Oppenheimer – Bestaetigung (Outperform → Outperform)
+- 2026-11-30: Piper Sandler – Bestaetigung (Overweight → Overweight)
+- 2026-11-23: Freedom Capital Markets – Bestaetigung (Buy → Buy)
+- 2026-11-23: Wedbush – Bestaetigung (Outperform → Outperform)
+- 2026-11-23: B of A Securities – Bestaetigung (Buy → Buy)
 
 **WMT** (Walmart Inc., DOW)
-- keine Ratingaenderung in den letzten 30 Tagen
+- 2026-11-23: Guggenheim – Bestaetigung (Buy → Buy)
 
 
 ---

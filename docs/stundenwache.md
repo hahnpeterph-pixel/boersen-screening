@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-21 · 233 Werte mit Stundendaten · erstellt 2026-12-22 12:37 UTC
+Stand: 2026-12-22 · 233 Werte mit Stundendaten · erstellt 2026-12-23 02:19 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 20 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 5, 6, 7). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 11 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 1, 2, 3, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -13,91 +13,86 @@ Lesart der Urteile:
 - **angetestet** - nur mit dem Docht beruehrt, kein Schluss dahinter
 - **unklar** - Stunden- und Tagesreihe passen nicht zusammen, siehe unten
 
-## Tief gebrochen (0)
+## Tief gebrochen (4)
 
-Keine.
+Schluss unter dem juengsten Swing-Tief. Die Sequenz ist gerissen.
 
-## Tief zurueckerobert (0)
+| Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
+|---|---|---|---|---|
+| GLW | 108.5 | 106.99 | -0.275 | 7 |
+| STX | 591.5 | 587.05 | -0.113 | 6 |
+| WDC | 352.76 | 351.57 | -0.052 | 7 |
+| MS | 167.46 | 167.26 | -0.049 | 6 |
 
-Keine.
+## Tief zurueckerobert (2)
 
-## Tief angetestet (10)
+Im Tagesverlauf unter der Marke, am Ende darueber. Das ist der Fall, den die Tageskerze verschluckt.
+
+| Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
+|---|---|---|---|---|
+| SNDK | 85.82 | 86.38 | 0.063 | 4 |
+| COF | 168.8 | 169.78 | 0.214 | 3 |
+
+## Tief angetestet (2)
 
 Docht bis unter die Marke, kein Stundenschluss darunter.
 
 | Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
 |---|---|---|---|---|
-| TJX | 136.23 | 136.33 | 0.027 | 0 |
-| SPG | 219.18 | 219.515 | 0.079 | 0 |
-| MDT | 92.08 | 92.685 | 0.272 | 0 |
-| ORLY | 85.92 | 86.64 | 0.324 | 0 |
-| PGR | 222.88 | 224.54 | 0.364 | 0 |
-| KO | 92.14 | 92.77 | 0.42 | 0 |
-| BMO | 144.61 | 146.19 | 0.452 | 0 |
-| WELL | 252.04 | 255.51 | 0.695 | 0 |
-| UNH | 341.02 | 348.49 | 0.776 | 0 |
-| DUK | 124.12 | 125.64 | 0.846 | 0 |
+| LOW | 215.08 | 216.63 | 0.282 | 0 |
+| TJX | 136.23 | 137.48 | 0.337 | 0 |
 
-## Swing-Hoch ueberwunden (56)
+## Swing-Hoch ueberwunden (47)
 
 | Wert | Hoch | Schluss | Abstand (ATR) | Stunden darueber |
 |---|---|---|---|---|
-| AVGO | 346.06 | 399.91 | 3.037 | 7 |
-| PLTR | 182.73 | 207.01 | 3.03 | 7 |
-| ORCL | 103.85 | 120.99 | 2.672 | 7 |
-| ARM | 165.39 | 197.21 | 2.665 | 7 |
-| ANET | 204.05 | 230.63 | 2.527 | 7 |
-| DHR | 225.66 | 238.39 | 2.25 | 7 |
-| AMT | 191.0 | 199.105 | 2.176 | 7 |
-| AMD | 438.98 | 504.94 | 2.101 | 7 |
-| META | 669.3 | 722.3 | 2.044 | 7 |
-| GEV | 747.92 | 822.11 | 1.857 | 7 |
-| CAT | 545.51 | 581.49 | 1.854 | 7 |
-| GM | 85.97 | 91.42 | 1.729 | 7 |
-| DELL | 315.34 | 355.48 | 1.712 | 7 |
-| MRVL | 157.36 | 175.08 | 1.701 | 7 |
-| SPCX | 140.76 | 151.78 | 1.675 | 7 |
-| AXON | 410.58 | 445.8 | 1.658 | 7 |
-| GOOGL | 275.28 | 290.11 | 1.647 | 7 |
-| UL | 49.355 | 50.52 | 1.447 | 5 |
-| AMZN | 259.52 | 269.495 | 1.44 | 7 |
-| APP | 459.125 | 496.25 | 1.362 | 7 |
-| ILMN | 223.47 | 237.82 | 1.343 | 7 |
-| CSCO | 124.49 | 131.49 | 1.277 | 7 |
-| VZ | 48.82 | 50.17 | 1.241 | 7 |
-| PSX | 239.98 | 248.61 | 1.227 | 7 |
-| TM | 3469.0 | 3569.0 | 1.226 | 7 |
-| EMR | 157.27 | 162.6 | 1.191 | 7 |
-| TXN | 284.67 | 299.12 | 1.181 | 7 |
-| EQIX | 1025.6801 | 1054.61 | 1.084 | 7 |
-| CEG | 269.375 | 280.7 | 1.003 | 7 |
-| ISRG | 416.97 | 429.75 | 0.974 | 7 |
-| NVDA | 134.39 | 141.475 | 0.922 | 7 |
-| MPC | 352.49 | 362.4 | 0.826 | 7 |
-| FTNT | 186.37 | 195.145 | 0.741 | 7 |
-| DDOG | 195.22 | 204.14 | 0.688 | 7 |
-| TSLA | 379.02 | 391.4 | 0.679 | 7 |
-| BHP | 56.955 | 57.55 | 0.497 | 7 |
-| INTC | 57.61 | 59.26 | 0.473 | 5 |
-| APH | 77.78 | 79.2 | 0.465 | 7 |
-| NET | 386.98 | 397.69 | 0.382 | 7 |
-| CPRT | 33.09 | 33.421 | 0.282 | 3 |
-| GFS | 38.99 | 39.5 | 0.276 | 6 |
-| SAN | 10.458 | 10.52 | 0.266 | 5 |
-| UPS | 111.69 | 112.34 | 0.229 | 2 |
-| BTI | 44.7 | 44.87 | 0.206 | 5 |
-| CDNS | 319.83 | 322.29 | 0.195 | 7 |
-| TMO | 717.64 | 721.45 | 0.186 | 7 |
-| SHOP | 172.05 | 173.59 | 0.174 | 2 |
-| NFLX | 62.71 | 63.055 | 0.171 | 6 |
-| T | 23.48 | 23.57 | 0.151 | 7 |
-| SONY | 4224.0 | 4239.0 | 0.149 | 7 |
-| MELI | 1482.66 | 1488.84 | 0.127 | 3 |
-| DXCM | 80.04 | 80.275 | 0.067 | 7 |
-| IDXX | 718.74 | 719.26 | 0.033 | 5 |
-| MDB | 277.21 | 277.39 | 0.011 | 4 |
-| ETN | 336.89 | 337.0 | 0.009 | 1 |
-| GE | 349.15 | 349.22 | 0.007 | 1 |
+| AMT | 191.0 | 200.59 | 2.519 | 7 |
+| META | 669.3 | 732.19 | 2.458 | 7 |
+| ANET | 204.05 | 226.36 | 2.121 | 7 |
+| DHR | 225.66 | 237.48 | 2.089 | 7 |
+| AMZN | 259.52 | 272.81 | 1.975 | 7 |
+| PSX | 239.98 | 251.285 | 1.607 | 7 |
+| UL | 49.355 | 50.64 | 1.567 | 9 |
+| VZ | 48.82 | 50.42 | 1.536 | 7 |
+| SPCX | 140.76 | 150.32 | 1.453 | 7 |
+| DELL | 315.34 | 348.68 | 1.422 | 7 |
+| APP | 459.125 | 497.74 | 1.416 | 7 |
+| GEV | 747.92 | 799.67 | 1.296 | 7 |
+| TM | 3469.0 | 3573.0 | 1.24 | 3 |
+| MPC | 352.49 | 367.15 | 1.222 | 7 |
+| ISRG | 416.97 | 431.73 | 1.145 | 7 |
+| CSCO | 124.49 | 130.62 | 1.105 | 7 |
+| EQIX | 1025.6801 | 1054.42 | 1.077 | 7 |
+| GM | 85.97 | 89.29 | 1.053 | 7 |
+| EMR | 157.27 | 161.93 | 1.042 | 7 |
+| BHP | 56.955 | 58.13 | 1.025 | 3 |
+| AXON | 410.58 | 431.89 | 1.003 | 7 |
+| FTNT | 186.37 | 196.79 | 0.892 | 7 |
+| T | 23.48 | 23.95 | 0.791 | 7 |
+| MELI | 1482.66 | 1509.51 | 0.55 | 7 |
+| UPS | 111.69 | 113.22 | 0.539 | 7 |
+| MDB | 277.21 | 282.625 | 0.45 | 5 |
+| CPRT | 33.09 | 33.6 | 0.445 | 7 |
+| SHOP | 172.05 | 175.98 | 0.445 | 7 |
+| DUK | 126.08 | 126.87 | 0.44 | 7 |
+| IDXX | 718.74 | 724.725 | 0.387 | 7 |
+| MSTR | 59.42 | 61.505 | 0.384 | 3 |
+| SAN | 10.458 | 10.544 | 0.369 | 9 |
+| VLO | 361.61 | 365.74 | 0.352 | 7 |
+| RY | 180.16 | 181.14 | 0.281 | 5 |
+| NFLX | 62.71 | 63.22 | 0.255 | 7 |
+| BTI | 44.7 | 44.88 | 0.217 | 9 |
+| CM | 103.82 | 104.33 | 0.19 | 5 |
+| FDX | 304.36 | 305.63 | 0.169 | 3 |
+| ABT | 105.58 | 105.99 | 0.148 | 7 |
+| BBVA | 21.41 | 21.47 | 0.126 | 6 |
+| CB | 358.27 | 359.04 | 0.123 | 7 |
+| WELL | 258.03 | 258.57 | 0.108 | 5 |
+| DXCM | 80.04 | 80.34 | 0.086 | 7 |
+| WMT | 122.77 | 122.93 | 0.067 | 1 |
+| NET | 386.98 | 388.37 | 0.05 | 4 |
+| ORLY | 88.04 | 88.15 | 0.049 | 2 |
+| TMO | 717.64 | 717.83 | 0.009 | 6 |
 
 ## Reihen unstimmig - kein Urteil (0)
 

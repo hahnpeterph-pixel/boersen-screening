@@ -1,25 +1,73 @@
-# Datenpruefung (Kurse bis 2026-12-21)
+# Datenpruefung (Kurse bis 2026-12-22)
 
-**FEHLER - 12 Befunde bei Aktien, vor der Auswertung klaeren**
+**FEHLER - 77 Befunde bei Aktien, vor der Auswertung klaeren**
 
 Kalender Heimatboersen: verfuegbar
 
 | Quelle | Art | Rohstoff/Devise | Anzahl |
 |---|---|---|---|
 | kursverlauf | Platzhalter | ja | 2 |
-| kursverlauf | fehlt | nein | 12 |
+| kursverlauf | fehlt | nein | 77 |
 
 Aktien (hoechstens 60):
 
-- kursverlauf · fehlt · BABA · 2026-12-22
-- kursverlauf · fehlt · BHP · 2026-12-22
-- kursverlauf · fehlt · HDB · 2026-12-22
-- kursverlauf · fehlt · IBN · 2026-12-22
-- kursverlauf · fehlt · MFG · 2026-12-22
-- kursverlauf · fehlt · MUFG · 2026-12-22
-- kursverlauf · fehlt · SKHY · 2026-12-22
-- kursverlauf · fehlt · SMFG · 2026-12-22
-- kursverlauf · fehlt · SONY · 2026-12-22
-- kursverlauf · fehlt · TM · 2026-12-22
-- kursverlauf · fehlt · TSM · 2026-12-22
-- kursverlauf · fehlt · TSM · 2026-10-23
+- kursverlauf · fehlt · ANET · 2026-12-22
+- kursverlauf · fehlt · PM · 2026-12-22
+- kursverlauf · fehlt · SNDK · 2026-12-22
+- kursverlauf · fehlt · SHOP · 2026-12-22
+- kursverlauf · fehlt · SCHW · 2026-12-22
+- kursverlauf · fehlt · SCCO · 2026-12-22
+- kursverlauf · fehlt · RY · 2026-12-22
+- kursverlauf · fehlt · RTX · 2026-12-22
+- kursverlauf · fehlt · PSX · 2026-12-22
+- kursverlauf · fehlt · PLD · 2026-12-22
+- kursverlauf · fehlt · APH · 2026-12-22
+- kursverlauf · fehlt · PH · 2026-12-22
+- kursverlauf · fehlt · PGR · 2026-12-22
+- kursverlauf · fehlt · PFE · 2026-12-22
+- kursverlauf · fehlt · NOW · 2026-12-22
+- kursverlauf · fehlt · NET · 2026-12-22
+- kursverlauf · fehlt · NEM · 2026-12-22
+- kursverlauf · fehlt · NEE · 2026-12-22
+- kursverlauf · fehlt · SNOW · 2026-12-22
+- kursverlauf · fehlt · SO · 2026-12-22
+- kursverlauf · fehlt · SPCX · 2026-12-22
+- kursverlauf · fehlt · SPG · 2026-12-22
+- kursverlauf · fehlt · WFC · 2026-12-22
+- kursverlauf · fehlt · WELL · 2026-12-22
+- kursverlauf · fehlt · WDC · 2026-12-22
+- kursverlauf · fehlt · VLO · 2026-12-22
+- kursverlauf · fehlt · USB · 2026-12-22
+- kursverlauf · fehlt · UPS · 2026-12-22
+- kursverlauf · fehlt · UNP · 2026-12-22
+- kursverlauf · fehlt · UBER · 2026-12-22
+- kursverlauf · fehlt · TMO · 2026-12-22
+- kursverlauf · fehlt · TJX · 2026-12-22
+- kursverlauf · fehlt · TD · 2026-12-22
+- kursverlauf · fehlt · T · 2026-12-22
+- kursverlauf · fehlt · SYK · 2026-12-22
+- kursverlauf · fehlt · STX · 2026-12-22
+- kursverlauf · fehlt · SPOT · 2026-12-22
+- kursverlauf · fehlt · MSTR · 2026-12-22
+- kursverlauf · fehlt · MS · 2026-12-22
+- kursverlauf · fehlt · MPC · 2026-12-22
+- kursverlauf · fehlt · MO · 2026-12-22
+- kursverlauf · fehlt · DHR · 2026-12-22
+- kursverlauf · fehlt · DELL · 2026-12-22
+- kursverlauf · fehlt · DE · 2026-12-22
+- kursverlauf · fehlt · CVX · 2026-12-22
+- kursverlauf · fehlt · CVS · 2026-12-22
+- kursverlauf · fehlt · COP · 2026-12-22
+- kursverlauf · fehlt · COF · 2026-12-22
+- kursverlauf · fehlt · CNQ · 2026-12-22
+- kursverlauf · fehlt · CM · 2026-12-22
+- kursverlauf · fehlt · CCEP · 2026-12-22
+- kursverlauf · fehlt · CB · 2026-12-22
+- kursverlauf · fehlt · BNS · 2026-12-22
+- kursverlauf · fehlt · BMO · 2026-12-22
+- kursverlauf · fehlt · AXON · 2026-12-22
+- kursverlauf · fehlt · APP · 2026-12-22
+- kursverlauf · fehlt · DUK · 2026-12-22
+- kursverlauf · fehlt · EMR · 2026-12-22
+- kursverlauf · fehlt · ENB · 2026-12-22
+- kursverlauf · fehlt · GM · 2026-12-22

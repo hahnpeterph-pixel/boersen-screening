@@ -1,13 +1,227 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
-BABA,HKEX,2026-12-22,,2026-12-22: Wochentief 81.20 liegt UNTER allen bekannten Tagestiefs (81.45) - der fehlende Tag hatte ein tieferes Tief
-BHP,ASX,2026-12-22,,2026-12-22: Wochentief 57.17 liegt UNTER allen bekannten Tagestiefs (57.38) - der fehlende Tag hatte ein tieferes Tief
-HDB,NSE,2026-12-22,,2026-12-22: Wochentief 858.40 liegt UNTER allen bekannten Tagestiefs (868.45) - der fehlende Tag hatte ein tieferes Tief
-IBN,NSE,2026-12-22,,2026-12-22: Wochentief 1612.20 liegt UNTER allen bekannten Tagestiefs (1622.30) - der fehlende Tag hatte ein tieferes Tief
-MFG,TSE,2026-12-22,,2026-12-22: Wochentief 7462.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-MUFG,TSE,2026-12-22,,2026-12-22: Wochentief 3011.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-SKHY,KRX,2026-12-22,,2026-12-22: Wochentief 1170000.00 liegt UNTER allen bekannten Tagestiefs (1202000.00) - der fehlende Tag hatte ein tieferes Tief
-SMFG,TSE,2026-12-22,,2026-12-22: Wochentief 2911.50 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-SONY,TSE,2026-12-22,,2026-12-22: Wochentief 4125.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-TM,TSE,2026-12-22,,2026-12-22: Wochentief 3338.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-TSM,TWSE,2026-10-23 2026-12-22,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief; 2026-12-22: Wochentief 2135.00 liegt UNTER allen bekannten Tagestiefs (2145.00) - der fehlende Tag hatte ein tieferes Tief
+AAPL,USA,,2026-12-22:stunden,
+ABBV,USA,,2026-12-22:stunden,
+ABNB,USA,,2026-12-22:stunden,
+ABT,USA,,2026-12-22:stunden,
+ACN,USA,,2026-12-22:stunden,
+ADBE,USA,,2026-12-22:stunden,
+ADI,USA,,2026-12-22:stunden,
+ADP,USA,,2026-12-22:stunden,
+ADSK,USA,,2026-12-22:stunden,
+AEP,USA,,2026-12-22:stunden,
+AMAT,USA,,2026-12-22:stunden,
+AMD,USA,,2026-12-22:stunden,
+AMGN,USA,,2026-12-22:stunden,
+AMT,USA,,2026-12-22:stunden,
+AMZN,USA,,2026-12-22:stunden,
+ANET,USA,2026-12-22,,2026-12-22: Wochentief 221.10 liegt UNTER allen bekannten Tagestiefs (226.71) - der fehlende Tag hatte ein tieferes Tief
+APH,USA,2026-12-22,,2026-12-22: Wochentief 76.31 liegt UNTER allen bekannten Tagestiefs (78.30) - der fehlende Tag hatte ein tieferes Tief
+APP,USA,2026-12-22,,2026-12-22: Wochentief 489.80 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+ARM,USA,,2026-12-22:stunden,
+ASML,Euronext,,2026-12-22:stunden,
+AVGO,USA,,2026-12-22:stunden,
+AXON,USA,2026-12-22,,2026-12-22: Wochentief 431.00 liegt UNTER allen bekannten Tagestiefs (438.69) - der fehlende Tag hatte ein tieferes Tief
+AXP,USA,,2026-12-22:stunden,
+AZN,LSE,,2026-12-22:stunden,
+BA,USA,,2026-12-22:stunden,
+BAC,USA,,2026-12-22:stunden,
+BBVA,BME,,2026-12-22:stunden,
+BIIB,USA,,2026-12-22:stunden,
+BKNG,USA,,2026-12-22:stunden,
+BKR,USA,,2026-12-22:stunden,
+BLK,USA,,2026-12-22:stunden,
+BMO,USA,2026-12-22,,2026-12-22: Wochentief 144.61 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+BMY,USA,,2026-12-22:stunden,
+BNS,USA,2026-12-22,,2026-12-22: Wochentief 78.51 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+BNY,USA,,2026-12-22:stunden,
+BP,LSE,,2026-12-22:stunden,
+BRK-B,USA,,2026-12-22:stunden,
+BTI,LSE,,2026-12-22:stunden,
+C,USA,,2026-12-22:stunden,
+CAT,USA,,2026-12-22:stunden,
+CB,USA,2026-12-22,,2026-12-22: Wochentief 351.50 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+CCEP,USA,2026-12-22,,2026-12-22: Wochentief 113.65 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+CDNS,USA,,2026-12-22:stunden,
+CDW,USA,,2026-12-22:stunden,
+CEG,USA,,2026-12-22:stunden,
+CHTR,USA,,2026-12-22:stunden,
+CL,USA,,2026-12-22:stunden,
+CM,USA,2026-12-22,,2026-12-22: Wochentief 102.22 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+CMCSA,USA,,2026-12-22:stunden,
+CNQ,USA,2026-12-22,,2026-12-22: Wochentief 44.48 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+COF,USA,2026-12-22,,2026-12-22: Wochentief 168.15 liegt UNTER allen bekannten Tagestiefs (168.80) - der fehlende Tag hatte ein tieferes Tief
+COP,USA,2026-12-22,,2026-12-22: Wochentief 129.70 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+COST,USA,,2026-12-22:stunden,
+CPRT,USA,,2026-12-22:stunden,
+CRM,USA,,2026-12-22:stunden,
+CRWD,USA,,2026-12-22:stunden,
+CSCO,USA,,2026-12-22:stunden,
+CSGP,USA,,2026-12-22:stunden,
+CSX,USA,,2026-12-22:stunden,
+CTAS,USA,,2026-12-22:stunden,
+CTSH,USA,,2026-12-22:stunden,
+CVS,USA,2026-12-22,,2026-12-22: Wochentief 77.64 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+CVX,USA,2026-12-22,,2026-12-22: Wochentief 200.41 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+DASH,USA,,2026-12-22:stunden,
+DDOG,USA,,2026-12-22:stunden,
+DE,USA,2026-12-22,,2026-12-22: Wochentief 621.11 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+DELL,USA,2026-12-22,,2026-12-22: Wochentief 335.33 liegt UNTER allen bekannten Tagestiefs (346.32) - der fehlende Tag hatte ein tieferes Tief
+DHR,USA,2026-12-22,,2026-12-22: Wochentief 234.30 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+DIS,USA,,2026-12-22:stunden,
+DUK,USA,2026-12-22,,2026-12-22: Wochentief 124.12 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+DXCM,USA,,2026-12-22:stunden,
+EMR,USA,2026-12-22,,2026-12-22: Wochentief 160.29 liegt UNTER allen bekannten Tagestiefs (161.10) - der fehlende Tag hatte ein tieferes Tief
+ENB,USA,2026-12-22,,2026-12-22: Wochentief 47.49 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+EQIX,USA,2026-12-22,,2026-12-22: Wochentief 1042.97 liegt UNTER allen bekannten Tagestiefs (1047.63) - der fehlende Tag hatte ein tieferes Tief
+EQNR,OSL,,2026-12-22:stunden,
+ETN,USA,2026-12-22,,2026-12-22: Wochentief 323.01 liegt UNTER allen bekannten Tagestiefs (334.94) - der fehlende Tag hatte ein tieferes Tief
+EXC,USA,,2026-12-22:stunden,
+FANG,USA,,2026-12-22:stunden,
+FAST,USA,,2026-12-22:stunden,
+FDX,USA,2026-12-22,,2026-12-22: Wochentief 299.61 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+FTNT,USA,,2026-12-22:stunden,
+GD,USA,2026-12-22,,2026-12-22: Wochentief 369.94 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+GE,USA,2026-12-22,,2026-12-22: Wochentief 340.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+GEHC,USA,,2026-12-22:stunden,
+GEV,USA,2026-12-22,,2026-12-22: Wochentief 787.15 liegt UNTER allen bekannten Tagestiefs (813.52) - der fehlende Tag hatte ein tieferes Tief
+GFS,USA,2026-12-22,,2026-12-22: Wochentief 37.21 liegt UNTER allen bekannten Tagestiefs (38.89) - der fehlende Tag hatte ein tieferes Tief
+GILD,USA,,2026-12-22:stunden,
+GLW,USA,2026-12-22,,2026-12-22: Wochentief 103.72 liegt UNTER allen bekannten Tagestiefs (108.70) - der fehlende Tag hatte ein tieferes Tief
+GM,USA,2026-12-22,,2026-12-22: Wochentief 86.38 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+GOOGL,USA,,2026-12-22:stunden,
+GS,USA,,2026-12-22:stunden,
+GSK,LSE,,2026-12-22:stunden,
+HD,USA,,2026-12-22:stunden,
+HDB,NSE,,2026-12-22:stunden,
+HON,USA,,2026-12-22:stunden,
+HONA,USA,2026-12-22,,2026-12-22: Wochentief 167.57 liegt UNTER allen bekannten Tagestiefs (170.31) - der fehlende Tag hatte ein tieferes Tief
+HSBC,LSE,,2026-12-22:stunden,
+IBM,USA,,2026-12-22:stunden,
+IBN,NSE,,2026-12-22:stunden,
+IDXX,USA,,2026-12-22:stunden,
+ILMN,USA,,2026-12-22:stunden,
+ING,Euronext,,2026-12-22:stunden,
+INTC,USA,,2026-12-22:stunden,
+INTU,USA,,2026-12-22:stunden,
+ISRG,USA,,2026-12-22:stunden,
+JNJ,USA,,2026-12-22:stunden,
+JPM,USA,,2026-12-22:stunden,
+KDP,USA,,2026-12-22:stunden,
+KHC,USA,,2026-12-22:stunden,
+KLAC,USA,,2026-12-22:stunden,
+KO,USA,,2026-12-22:stunden,
+LIN,USA,,2026-12-22:stunden,
+LLY,USA,2026-12-22,,2026-12-22: Wochentief 1294.03 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+LMT,USA,2026-12-22,,2026-12-22: Wochentief 603.82 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+LOW,USA,2026-12-22,,2026-12-22: Wochentief 214.90 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+LRCX,USA,,2026-12-22:stunden,
+LULU,USA,,2026-12-22:stunden,
+MA,USA,2026-12-22,,2026-12-22: Wochentief 653.61 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+MAR,USA,,2026-12-22:stunden,
+MCD,USA,,2026-12-22:stunden,
+MCHP,USA,,2026-12-22:stunden,
+MCK,USA,2026-12-22,,2026-12-22: Wochentief 1057.93 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+MDB,USA,,2026-12-22:stunden,
+MDLZ,USA,,2026-12-22:stunden,
+MDT,USA,2026-12-22,,2026-12-22: Wochentief 92.08 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+MELI,USA,,2026-12-22:stunden,
+META,USA,,2026-12-22:stunden,
+MMM,USA,,2026-12-22:stunden,
+MNST,USA,,2026-12-22:stunden,
+MO,USA,2026-12-22,,2026-12-22: Wochentief 74.68 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+MPC,USA,2026-12-22,,2026-12-22: Wochentief 356.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+MRK,USA,,2026-12-22:stunden,
+MRNA,USA,,2026-12-22:stunden,
+MRVL,USA,,2026-12-22:stunden,
+MS,USA,2026-12-22,,2026-12-22: Wochentief 165.94 liegt UNTER allen bekannten Tagestiefs (167.46) - der fehlende Tag hatte ein tieferes Tief
+MSFT,USA,,2026-12-22:stunden,
+MSTR,USA,2026-12-22,,2026-12-22: Wochentief 57.11 liegt UNTER allen bekannten Tagestiefs (57.52) - der fehlende Tag hatte ein tieferes Tief
+MU,USA,,2026-12-22:stunden,
+NEE,USA,2026-12-22,,2026-12-22: Wochentief 81.50 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+NEM,USA,2026-12-22,,2026-12-22: Wochentief 104.90 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+NET,USA,2026-12-22,,2026-12-22: Wochentief 377.85 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+NFLX,USA,,2026-12-22:stunden,
+NKE,USA,,2026-12-22:stunden,
+NOW,USA,2026-12-22,,2026-12-22: Wochentief 77.51 liegt UNTER allen bekannten Tagestiefs (78.43) - der fehlende Tag hatte ein tieferes Tief
+NVDA,USA,,2026-12-22:stunden,
+NVO,CPH,,2026-12-22:stunden,
+NVS,SIX,,2026-12-22:stunden,
+NXPI,USA,,2026-12-22:stunden,
+ODFL,USA,,2026-12-22:stunden,
+ON,USA,,2026-12-22:stunden,
+ORCL,USA,,2026-12-22:stunden,
+ORLY,USA,,2026-12-22:stunden,
+PANW,USA,,2026-12-22:stunden,
+PAYX,USA,,2026-12-22:stunden,
+PCAR,USA,,2026-12-22:stunden,
+PDD,USA,,2026-12-22:stunden,
+PEP,USA,,2026-12-22:stunden,
+PFE,USA,2026-12-22,,2026-12-22: Wochentief 25.41 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+PG,USA,,2026-12-22:stunden,
+PGR,USA,2026-12-22,,2026-12-22: Wochentief 222.88 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+PH,USA,2026-12-22,,2026-12-22: Wochentief 934.26 liegt UNTER allen bekannten Tagestiefs (938.19) - der fehlende Tag hatte ein tieferes Tief
+PLD,USA,2026-12-22,,2026-12-22: Wochentief 127.98 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+PLTR,USA,,2026-12-22:stunden,
+PM,USA,2026-12-22,,2026-12-22: Wochentief 178.34 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+PSX,USA,2026-12-22,,2026-12-22: Wochentief 244.78 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+PYPL,USA,,2026-12-22:stunden,
+QCOM,USA,,2026-12-22:stunden,
+REGN,USA,,2026-12-22:stunden,
+RIO,LSE,,2026-12-22:stunden,
+ROP,USA,,2026-12-22:stunden,
+ROST,USA,,2026-12-22:stunden,
+RTX,USA,2026-12-22,,2026-12-22: Wochentief 201.09 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+RY,USA,2026-12-22,,2026-12-22: Wochentief 178.39 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SAN,BME,,2026-12-22:stunden,
+SBUX,USA,,2026-12-22:stunden,
+SCCO,USA,2026-12-22,,2026-12-22: Wochentief 139.69 liegt UNTER allen bekannten Tagestiefs (140.38) - der fehlende Tag hatte ein tieferes Tief
+SCHW,USA,2026-12-22,,2026-12-22: Wochentief 92.85 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SHEL,LSE,,2026-12-22:stunden,
+SHOP,USA,2026-12-22,,2026-12-22: Wochentief 164.28 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SHW,USA,,2026-12-22:stunden,
+SNDK,USA,2026-12-22,,2026-12-22: Wochentief 83.67 liegt UNTER allen bekannten Tagestiefs (87.69) - der fehlende Tag hatte ein tieferes Tief
+SNOW,USA,2026-12-22,,2026-12-22: Wochentief 290.27 liegt UNTER allen bekannten Tagestiefs (293.08) - der fehlende Tag hatte ein tieferes Tief
+SNPS,USA,,2026-12-22:stunden,
+SNY,Euronext,,2026-12-22:stunden,
+SO,USA,2026-12-22,,2026-12-22: Wochentief 90.95 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SPCX,USA,2026-12-22,,2026-12-22: Wochentief 146.95 liegt UNTER allen bekannten Tagestiefs (150.83) - der fehlende Tag hatte ein tieferes Tief
+SPG,USA,2026-12-22,,2026-12-22: Wochentief 219.18 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SPGI,USA,,2026-12-22:stunden,
+SPOT,USA,2026-12-22,,2026-12-22: Wochentief 598.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+STX,USA,2026-12-22,,2026-12-22: Wochentief 566.00 liegt UNTER allen bekannten Tagestiefs (595.00) - der fehlende Tag hatte ein tieferes Tief
+SYK,USA,2026-12-22,,2026-12-22: Wochentief 288.54 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+T,USA,2026-12-22,,2026-12-22: Wochentief 23.50 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TD,USA,2026-12-22,,2026-12-22: Wochentief 106.38 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TEAM,USA,,2026-12-22:stunden,
+TJX,USA,2026-12-22,,2026-12-22: Wochentief 136.18 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TMO,USA,2026-12-22,,2026-12-22: Wochentief 700.43 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TMUS,USA,,2026-12-22:stunden,
+TRV,USA,,2026-12-22:stunden,
+TSLA,USA,,2026-12-22:stunden,
+TSM,TWSE,2026-10-23,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief
+TTD,USA,,2026-12-22:stunden,
+TTE,Euronext,,2026-12-22:stunden,
+TTWO,USA,,2026-12-22:stunden,
+TXN,USA,,2026-12-22:stunden,
+UBER,USA,2026-12-22,,2026-12-22: Wochentief 59.83 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+UBS,SIX,,2026-12-22:stunden,
+UL,LSE,,2026-12-22:stunden,
+UNH,USA,,2026-12-22:stunden,
+UNP,USA,2026-12-22,,2026-12-22: Wochentief 279.25 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+UPS,USA,2026-12-22,,2026-12-22: Wochentief 109.48 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+USB,USA,2026-12-22,,2026-12-22: Wochentief 52.14 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+V,USA,,2026-12-22:stunden,
+VLO,USA,2026-12-22,,2026-12-22: Wochentief 353.37 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+VRSK,USA,,2026-12-22:stunden,
+VRTX,USA,,2026-12-22:stunden,
+VZ,USA,,2026-12-22:stunden,
+WDAY,USA,,2026-12-22:stunden,
+WDC,USA,2026-12-22,,2026-12-22: Wochentief 340.61 liegt UNTER allen bekannten Tagestiefs (357.24) - der fehlende Tag hatte ein tieferes Tief
+WELL,USA,2026-12-22,,2026-12-22: Wochentief 252.04 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+WFC,USA,2026-12-22,,2026-12-22: Wochentief 77.52 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+WMT,USA,,2026-12-22:stunden,
+XEL,USA,,2026-12-22:stunden,
+XOM,USA,2026-12-22,,2026-12-22: Wochentief 154.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+ZS,USA,,2026-12-22:stunden,
+^GDAXI,USA,,2026-12-22:stunden,
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

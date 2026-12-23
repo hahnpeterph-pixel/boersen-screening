@@ -5,6 +5,7 @@
    "CSGP",
    "PDD",
    "PEP",
+   "AZN",
    "HON",
    "NEE",
    "WMT",
@@ -15,24 +16,23 @@
    "GEHC",
    "DUK",
    "SO",
-   "TSLA",
-   "ADP"
+   "TSLA"
   ],
   "momentum": [
    "BIIB",
    "ADP",
    "REGN",
-   "SNY",
    "DIS",
    "ABNB",
    "V",
+   "AMGN",
    "CDW",
    "FTNT",
    "PG",
-   "AMZN",
    "MA",
+   "AMZN",
    "MMM",
-   "SHEL",
+   "IBN",
    "WELL"
   ],
   "value": [
@@ -48,27 +48,45 @@
    "V",
    "TTE",
    "PH",
-   "BHP",
    "APP",
-   "BLK"
+   "BLK",
+   "LLY"
   ]
  },
  "changes": {
   "turnaround": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "AZN",
+     "rank": 4
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "ADP",
+     "old_rank": 15
+    }
+   ],
    "moves": []
   },
   "momentum": {
    "entries": [
     {
-     "ticker": "WELL",
-     "rank": 15
+     "ticker": "AMGN",
+     "rank": 7
+    },
+    {
+     "ticker": "IBN",
+     "rank": 14
     }
    ],
    "exits": [
     {
-     "ticker": "TM",
+     "ticker": "SNY",
+     "old_rank": 4
+    },
+    {
+     "ticker": "SHEL",
      "old_rank": 14
     }
    ],
@@ -77,141 +95,18 @@
   "value": {
    "entries": [
     {
-     "ticker": "V",
-     "rank": 10
-    },
-    {
-     "ticker": "BHP",
-     "rank": 13
-    },
-    {
-     "ticker": "APP",
-     "rank": 14
+     "ticker": "LLY",
+     "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "UNP",
-     "old_rank": 12
-    },
-    {
-     "ticker": "REGN",
+     "ticker": "BHP",
      "old_rank": 13
-    },
-    {
-     "ticker": "DXCM",
-     "old_rank": 15
     }
    ],
-   "moves": [
-    {
-     "ticker": "RIO",
-     "rank": 3,
-     "delta": 5
-    },
-    {
-     "ticker": "BLK",
-     "rank": 15,
-     "delta": -5
-    }
-   ]
+   "moves": []
   },
-  "analyst_flips": [
-   {
-    "ticker": "ABNB",
-    "now": 1,
-    "old": 0
-   },
-   {
-    "ticker": "ADP",
-    "now": 2,
-    "old": 0
-   },
-   {
-    "ticker": "AMZN",
-    "now": 1,
-    "old": 0
-   },
-   {
-    "ticker": "APP",
-    "now": 2,
-    "old": 0
-   },
-   {
-    "ticker": "CPRT",
-    "now": 1,
-    "old": 0
-   },
-   {
-    "ticker": "CSGP",
-    "now": 1,
-    "old": 0
-   },
-   {
-    "ticker": "FTNT",
-    "now": 1,
-    "old": 0
-   },
-   {
-    "ticker": "GEHC",
-    "now": -1,
-    "old": 0
-   },
-   {
-    "ticker": "HON",
-    "now": -1,
-    "old": 0
-   },
-   {
-    "ticker": "LMT",
-    "now": 1,
-    "old": 0
-   },
-   {
-    "ticker": "MA",
-    "now": 2,
-    "old": 0
-   },
-   {
-    "ticker": "META",
-    "now": 2,
-    "old": 0
-   },
-   {
-    "ticker": "PDD",
-    "now": 1,
-    "old": 0
-   },
-   {
-    "ticker": "PG",
-    "now": 1,
-    "old": 0
-   },
-   {
-    "ticker": "PH",
-    "now": 1,
-    "old": 0
-   },
-   {
-    "ticker": "RIO",
-    "now": 2,
-    "old": 0
-   },
-   {
-    "ticker": "SNY",
-    "now": 5,
-    "old": 0
-   },
-   {
-    "ticker": "TSLA",
-    "now": 1,
-    "old": 0
-   },
-   {
-    "ticker": "V",
-    "now": 2,
-    "old": 0
-   }
-  ]
+  "analyst_flips": []
  }
 }

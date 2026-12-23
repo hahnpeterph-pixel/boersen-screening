@@ -1,6 +1,6 @@
 # Tiefs, Volumen und Kaufregel-Check
 
-_Erstellt 2026-12-23 02:18 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
+_Erstellt 2026-12-23 12:07 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
 
 ## Kaufregel
 
@@ -60,7 +60,7 @@ _Legende: `+` unauffaellig, `!` beobachten (ab 60 RSI), `!!` ueberkauft (ab 70 R
 - **Micron**: Der Kurs 773,92 steht nur -1,43 x ATR ueber dem KO 859,80. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
 - **Microsoft II**: Die KO-Schwelle 474,89 liegt nur 0,15 x ATR unter dem Tief 477,15 vom 18.08.2026. Nach Regel 2 bedeutet das reduzierten Einsatz, kein Ausschluss.
 - **Microsoft II**: Der Kurs 458,90 steht nur -1,08 x ATR ueber dem KO 474,89. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
-- **Oracle**: Der Kurs 118,04 steht nur 0,83 x ATR ueber dem KO 112,72. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
+- **Oracle**: Der Kurs 118,03 steht nur 0,83 x ATR ueber dem KO 112,72. Eine Tagesschwankung reicht rechnerisch fuer den Totalverlust.
 
 ## Ohne Befund
 
@@ -101,7 +101,7 @@ Tief minus 2,0 x ATR. Die Hebelangabe ist das, was sich bei diesem KO rechnerisc
 | Micron (MU) | 773,92 | 59,86 | 628,12 | 5,3x | 428,40 | 2,2x |
 | Microsoft (MSFT) | 458,90 | 14,84 | 425,67 | 13,8x | 388,99 | 6,6x |
 | Microsoft II (MSFT) | 458,90 | 14,84 | 425,67 | 13,8x | 388,99 | 6,6x |
-| Oracle (ORCL) | 118,04 | 6,41 | 103,32 | 8,0x | 79,45 | 3,1x |
+| Oracle (ORCL) | 118,03 | 6,41 | 103,32 | 8,0x | 79,45 | 3,1x |
 
 _'nach Trendtief' orientiert sich am juengsten Tief und laesst mehr Hebel zu. 'konservativ' orientiert sich am tiefsten Tief des Fensters und ueberlebt auch einen Rueckfall dorthin._
 
@@ -138,7 +138,7 @@ _Diese Zeilen in die gelben Spalten uebertragen. Reihenfolge wie dort._
 | META | 732,19 | 25,59 | 68,1 | 524,52 | 2026-07-30 | 0,85 |
 | MU | 773,92 | 59,86 | 51,4 | 915,18 | 2026-08-19 | 1,31 |
 | MSFT | 458,90 | 14,84 | 46,1 | 477,15 | 2026-08-18 | 0,59 |
-| ORCL | 118,04 | 6,41 | 56,3 | 137,44 | 2026-08-19 | 0,51 |
+| ORCL | 118,03 | 6,41 | 56,3 | 137,44 | 2026-08-19 | 0,51 |
 | NVDA | 134,91 | 7,69 | 42,5 | 133,89 | 2026-12-22 | - |
 | AMAT | 300,09 | 19,25 | 42,1 | 292,58 | 2026-12-22 | - |
 

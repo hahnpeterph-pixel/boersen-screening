@@ -51,7 +51,7 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | Brent Oel (BZ=F) | 327 | 326 | 100% | 0 | 3 | 25 | 1 |
 | C (C) | 661 | 644 | 97% | 0 | 3 | 17 | 17 |
 | CAT (CAT) | 668 | 645 | 97% | 0 | 3 | 22 | 23 |
-| CB (CB) | 541 | 528 | 98% | 0 | 1 | 6 | 13 |
+| CB (CB) | 542 | 529 | 98% | 0 | 1 | 6 | 13 |
 | CCEP (CCEP) | 467 | 450 | 96% | 0 | 2 | 10 | 17 |
 | CDNS (CDNS) | 440 | 422 | 96% | 0 | 1 | 13 | 18 |
 | CDW (CDW) | 310 | 302 | 97% | 0 | 2 | 17 | 8 |
@@ -81,7 +81,7 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | DELL (DELL) | 290 | 278 | 96% | 0 | 3 | 21 | 12 |
 | DHR (DHR) | 553 | 525 | 95% | 0 | 1 | 10 | 28 |
 | DIS (DIS) | 525 | 506 | 96% | 0 | 2 | 16 | 19 |
-| DUK (DUK) | 385 | 383 | 99% | 0 | 0 | 3 | 2 |
+| DUK (DUK) | 386 | 384 | 99% | 0 | 0 | 3 | 2 |
 | DXCM (DXCM) | 310 | 299 | 96% | 0 | 1 | 19 | 11 |
 | EMR (EMR) | 578 | 567 | 98% | 0 | 2 | 12 | 11 |
 | ENB (ENB) | 588 | 580 | 99% | 0 | 1 | 9 | 8 |
@@ -128,7 +128,7 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | LIN (LIN) | 618 | 600 | 97% | 0 | 1 | 9 | 18 |
 | LLY (LLY) | 486 | 463 | 95% | 0 | 1 | 7 | 23 |
 | LMT (LMT) | 446 | 433 | 97% | 0 | 1 | 7 | 13 |
-| LOW (LOW) | 463 | 449 | 97% | 0 | 2 | 12 | 14 |
+| LOW (LOW) | 464 | 450 | 97% | 0 | 2 | 12 | 14 |
 | LRCX (LRCX) | 587 | 562 | 96% | 0 | 2 | 17 | 25 |
 | LULU (LULU) | 450 | 438 | 97% | 0 | 1 | 16 | 12 |
 | MA (MA) | 615 | 589 | 96% | 0 | 1 | 8 | 26 |
@@ -144,7 +144,7 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | MFG (MFG) | 823 | 803 | 98% | 0 | 3 | 15 | 20 |
 | MMM (MMM) | 526 | 517 | 98% | 0 | 2 | 19 | 9 |
 | MNST (MNST) | 426 | 409 | 96% | 0 | 1 | 12 | 17 |
-| MO (MO) | 466 | 459 | 98% | 0 | 1 | 7 | 7 |
+| MO (MO) | 467 | 460 | 99% | 0 | 1 | 7 | 7 |
 | MPC (MPC) | 373 | 360 | 97% | 0 | 1 | 8 | 13 |
 | MRK (MRK) | 449 | 437 | 97% | 0 | 1 | 11 | 12 |
 | MRNA (MRNA) | 149 | 144 | 97% | 0 | 2 | 15 | 5 |
@@ -154,7 +154,7 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | MSTR (MSTR) | 414 | 408 | 99% | 0 | 2 | 24 | 6 |
 | MU (MU) | 664 | 638 | 96% | 0 | 4 | 18 | 26 |
 | MUFG (MUFG) | 926 | 898 | 97% | 1 | 4 | 20 | 28 |
-| NEE (NEE) | 422 | 411 | 97% | 0 | 1 | 7 | 11 |
+| NEE (NEE) | 423 | 412 | 97% | 0 | 1 | 7 | 11 |
 | NEM (NEM) | 638 | 630 | 99% | 0 | 2 | 11 | 8 |
 | NET (NET) | 197 | 190 | 96% | 0 | 3 | 28 | 7 |
 | NFLX (NFLX) | 440 | 416 | 95% | 0 | 2 | 14 | 24 |
@@ -178,7 +178,7 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | PEP (PEP) | 430 | 428 | 100% | 0 | 1 | 7 | 2 |
 | PFE (PFE) | 403 | 399 | 99% | 0 | 2 | 15 | 4 |
 | PG (PG) | 397 | 386 | 97% | 0 | 2 | 9 | 11 |
-| PGR (PGR) | 522 | 506 | 97% | 0 | 0 | 4 | 16 |
+| PGR (PGR) | 523 | 507 | 97% | 0 | 0 | 4 | 16 |
 | PH (PH) | 596 | 578 | 97% | 0 | 2 | 13 | 18 |
 | Platin (PL=F) | 1012 | 989 | 98% | 3 | 11 | 64 | 23 |
 | PLD (PLD) | 459 | 447 | 97% | 0 | 1 | 7 | 12 |
@@ -215,8 +215,8 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | SPGI (SPGI) | 527 | 506 | 96% | 0 | 1 | 11 | 21 |
 | SPOT (SPOT) | 219 | 209 | 95% | 0 | 1 | 8 | 10 |
 | STX (STX) | 507 | 489 | 96% | 0 | 2 | 19 | 18 |
-| SYK (SYK) | 523 | 509 | 97% | 0 | 2 | 12 | 14 |
-| T (T) | 448 | 445 | 99% | 0 | 2 | 18 | 3 |
+| SYK (SYK) | 524 | 510 | 97% | 0 | 2 | 12 | 14 |
+| T (T) | 449 | 446 | 99% | 0 | 2 | 18 | 3 |
 | TD (TD) | 714 | 699 | 98% | 0 | 3 | 19 | 15 |
 | TEAM (TEAM) | 219 | 213 | 97% | 0 | 2 | 10 | 6 |
 | TJX (TJX) | 466 | 447 | 96% | 0 | 1 | 6 | 19 |
@@ -272,9 +272,9 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | AMGN (AMGN) | 375 | 375 | 100% | 0 | 1 | 14 | 0 |
 | AMT (AMT) | 343 | 339 | 99% | 0 | 1 | 9 | 4 |
 | AMZN (AMZN) | 421 | 421 | 100% | 0 | 2 | 13 | 0 |
-| ANET (ANET) | 266 | 266 | 100% | 0 | 3 | 19 | 0 |
-| APH (APH) | 500 | 500 | 100% | 0 | 2 | 9 | 0 |
-| APP (APP) | 122 | 120 | 98% | 0 | 2 | 32 | 2 |
+| ANET (ANET) | 267 | 267 | 100% | 0 | 3 | 19 | 0 |
+| APH (APH) | 501 | 501 | 100% | 0 | 2 | 9 | 0 |
+| APP (APP) | 123 | 121 | 98% | 0 | 2 | 31 | 2 |
 | ARM (ARM) | 92 | 87 | 95% | 1 | 3 | 20 | 5 |
 | ASML (ASML) | 608 | 606 | 100% | 0 | 2 | 10 | 2 |
 | AVGO (AVGO) | 392 | 391 | 100% | 0 | 2 | 8 | 1 |
@@ -301,7 +301,7 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | C (C) | 572 | 566 | 99% | 0 | 3 | 19 | 6 |
 | CAT (CAT) | 517 | 513 | 99% | 0 | 3 | 15 | 4 |
 | CB (CB) | 450 | 450 | 100% | 0 | 1 | 4 | 0 |
-| CCEP (CCEP) | 436 | 436 | 100% | 0 | 1 | 10 | 0 |
+| CCEP (CCEP) | 437 | 437 | 100% | 0 | 1 | 10 | 0 |
 | CDNS (CDNS) | 385 | 385 | 100% | 0 | 1 | 8 | 0 |
 | CDW (CDW) | 273 | 271 | 99% | 0 | 3 | 15 | 2 |
 | CEG (CEG) | 82 | 81 | 99% | 0 | 2 | 9 | 1 |
@@ -310,7 +310,7 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | WTI Oel (CL=F) | 51 | 51 | 100% | 0 | 4 | 49 | 0 |
 | CM (CM) | 561 | 559 | 100% | 0 | 3 | 20 | 2 |
 | CMCSA (CMCSA) | 381 | 378 | 99% | 0 | 1 | 7 | 3 |
-| CNQ (CNQ) | 611 | 609 | 100% | 0 | 3 | 14 | 2 |
+| CNQ (CNQ) | 612 | 610 | 100% | 0 | 3 | 14 | 2 |
 | COF (COF) | 515 | 513 | 100% | 0 | 2 | 10 | 2 |
 | COP (COP) | 576 | 576 | 100% | 0 | 2 | 10 | 0 |
 | COST (COST) | 378 | 378 | 100% | 0 | 2 | 14 | 0 |
@@ -327,16 +327,16 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | DASH (DASH) | 115 | 114 | 99% | 0 | 1 | 8 | 1 |
 | DDOG (DDOG) | 160 | 157 | 98% | 0 | 2 | 7 | 3 |
 | DE (DE) | 482 | 482 | 100% | 0 | 2 | 11 | 0 |
-| DELL (DELL) | 240 | 238 | 99% | 0 | 3 | 11 | 2 |
+| DELL (DELL) | 241 | 239 | 99% | 0 | 3 | 11 | 2 |
 | DHR (DHR) | 464 | 462 | 100% | 0 | 1 | 8 | 2 |
 | DIS (DIS) | 439 | 436 | 99% | 0 | 2 | 11 | 3 |
 | DUK (DUK) | 276 | 276 | 100% | 0 | 1 | 11 | 0 |
 | DXCM (DXCM) | 249 | 248 | 100% | 0 | 1 | 9 | 1 |
 | EMR (EMR) | 503 | 503 | 100% | 0 | 2 | 14 | 0 |
-| ENB (ENB) | 441 | 440 | 100% | 0 | 2 | 13 | 1 |
+| ENB (ENB) | 442 | 441 | 100% | 0 | 2 | 13 | 1 |
 | EQIX (EQIX) | 288 | 288 | 100% | 0 | 2 | 9 | 0 |
 | EQNR (EQNR) | 639 | 639 | 100% | 0 | 2 | 18 | 0 |
-| ETN (ETN) | 484 | 483 | 100% | 0 | 2 | 9 | 1 |
+| ETN (ETN) | 485 | 484 | 100% | 0 | 2 | 9 | 1 |
 | EXC (EXC) | 259 | 259 | 100% | 0 | 2 | 8 | 0 |
 | FANG (FANG) | 306 | 306 | 100% | 0 | 2 | 10 | 0 |
 | FAST (FAST) | 360 | 360 | 100% | 0 | 2 | 11 | 0 |
@@ -346,10 +346,10 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | GD (GD) | 405 | 405 | 100% | 0 | 1 | 9 | 0 |
 | GE (GE) | 459 | 459 | 100% | 0 | 2 | 14 | 0 |
 | GEHC (GEHC) | 73 | 73 | 100% | 0 | 2 | 14 | 0 |
-| GEV (GEV) | 53 | 51 | 96% | 0 | 2 | 6 | 2 |
-| GFS (GFS) | 145 | 141 | 97% | 0 | 2 | 24 | 4 |
+| GEV (GEV) | 54 | 52 | 96% | 0 | 2 | 6 | 2 |
+| GFS (GFS) | 146 | 142 | 97% | 0 | 2 | 24 | 4 |
 | GILD (GILD) | 338 | 338 | 100% | 0 | 1 | 8 | 0 |
-| GLW (GLW) | 529 | 525 | 99% | 0 | 2 | 13 | 4 |
+| GLW (GLW) | 530 | 526 | 99% | 0 | 2 | 13 | 4 |
 | GM (GM) | 412 | 412 | 100% | 0 | 4 | 27 | 0 |
 | GOOGL (GOOGL) | 455 | 453 | 100% | 0 | 2 | 11 | 2 |
 | GS (GS) | 525 | 524 | 100% | 0 | 2 | 17 | 1 |
@@ -398,18 +398,18 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | MRK (MRK) | 408 | 408 | 100% | 0 | 1 | 10 | 0 |
 | MRNA (MRNA) | 136 | 133 | 98% | 0 | 1 | 37 | 3 |
 | MRVL (MRVL) | 472 | 470 | 100% | 0 | 2 | 10 | 2 |
-| MS (MS) | 546 | 546 | 100% | 0 | 3 | 14 | 0 |
+| MS (MS) | 547 | 547 | 100% | 0 | 3 | 13 | 0 |
 | MSFT (MSFT) | 454 | 454 | 100% | 0 | 2 | 12 | 0 |
 | MSTR (MSTR) | 353 | 346 | 98% | 0 | 2 | 16 | 7 |
 | MU (MU) | 505 | 502 | 99% | 0 | 2 | 11 | 3 |
 | MUFG (MUFG) | 801 | 799 | 100% | 1 | 4 | 25 | 2 |
 | NEE (NEE) | 323 | 322 | 100% | 0 | 1 | 9 | 1 |
-| NEM (NEM) | 590 | 588 | 100% | 0 | 3 | 31 | 2 |
+| NEM (NEM) | 591 | 589 | 100% | 0 | 3 | 31 | 2 |
 | NET (NET) | 152 | 152 | 100% | 0 | 1 | 9 | 0 |
 | NFLX (NFLX) | 329 | 324 | 98% | 0 | 3 | 23 | 5 |
 | Erdgas (NG=F) | 163 | 162 | 99% | 1 | 6 | 22 | 1 |
 | NKE (NKE) | 482 | 470 | 98% | 0 | 2 | 9 | 12 |
-| NOW (NOW) | 266 | 263 | 99% | 0 | 1 | 9 | 3 |
+| NOW (NOW) | 267 | 264 | 99% | 0 | 1 | 9 | 3 |
 | NVDA (NVDA) | 444 | 441 | 99% | 0 | 2 | 12 | 3 |
 | NVO (NVO) | 481 | 477 | 99% | 0 | 1 | 8 | 4 |
 | NVS (NVS) | 546 | 546 | 100% | 0 | 1 | 14 | 0 |
@@ -445,25 +445,25 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | SAN (SAN) | 388 | 387 | 100% | 0 | 2 | 22 | 1 |
 | Zucker (SB=F) | 80 | 79 | 99% | 0 | 5 | 19 | 1 |
 | SBUX (SBUX) | 425 | 423 | 100% | 0 | 2 | 12 | 2 |
-| SCCO (SCCO) | 654 | 651 | 100% | 0 | 3 | 15 | 3 |
+| SCCO (SCCO) | 655 | 652 | 100% | 0 | 3 | 15 | 3 |
 | SCHW (SCHW) | 460 | 459 | 100% | 0 | 2 | 15 | 1 |
 | SHEL (SHEL) | 459 | 458 | 100% | 0 | 2 | 15 | 1 |
-| SHOP (SHOP) | 215 | 215 | 100% | 0 | 2 | 12 | 0 |
+| SHOP (SHOP) | 216 | 216 | 100% | 0 | 2 | 12 | 0 |
 | SHW (SHW) | 420 | 420 | 100% | 0 | 1 | 10 | 0 |
 | Silber (SI=F) | 984 | 970 | 99% | 2 | 8 | 46 | 14 |
 | SKHY (SKHY) | 626 | 622 | 99% | 0 | 2 | 12 | 4 |
 | SMFG (SMFG) | 806 | 804 | 100% | 1 | 4 | 24 | 2 |
-| SNDK (SNDK) | 49 | 46 | 94% | 0 | 2 | 4 | 3 |
-| SNOW (SNOW) | 161 | 160 | 99% | 0 | 2 | 11 | 1 |
+| SNDK (SNDK) | 50 | 47 | 94% | 0 | 2 | 4 | 3 |
+| SNOW (SNOW) | 162 | 161 | 99% | 0 | 2 | 11 | 1 |
 | SNPS (SNPS) | 441 | 440 | 100% | 0 | 1 | 6 | 1 |
 | SNY (SNY) | 525 | 525 | 100% | 0 | 1 | 10 | 0 |
 | SO (SO) | 295 | 295 | 100% | 0 | 1 | 11 | 0 |
 | SONY (SONY) | 867 | 867 | 100% | 1 | 4 | 32 | 0 |
-| SPCX (SPCX) | 11 | 10 | 91% | 1 | 5 | 17 | 1 |
+| SPCX (SPCX) | 12 | 11 | 92% | 1 | 4 | 15 | 1 |
 | SPG (SPG) | 349 | 349 | 100% | 0 | 1 | 11 | 0 |
 | SPGI (SPGI) | 416 | 415 | 100% | 0 | 1 | 10 | 1 |
 | SPOT (SPOT) | 185 | 185 | 100% | 0 | 2 | 14 | 0 |
-| STX (STX) | 438 | 436 | 100% | 0 | 2 | 22 | 2 |
+| STX (STX) | 439 | 437 | 100% | 0 | 2 | 22 | 2 |
 | SYK (SYK) | 404 | 402 | 100% | 0 | 2 | 10 | 2 |
 | T (T) | 399 | 396 | 99% | 0 | 3 | 17 | 3 |
 | TD (TD) | 571 | 570 | 100% | 0 | 2 | 13 | 1 |
@@ -487,12 +487,12 @@ Aufwaerts- und Abwaerts-Luecken werden getrennt ausgewiesen: eine Aufwaerts-Luec
 | UPS (UPS) | 463 | 458 | 99% | 0 | 2 | 16 | 5 |
 | USB (USB) | 511 | 511 | 100% | 0 | 2 | 11 | 0 |
 | V (V) | 407 | 407 | 100% | 0 | 1 | 6 | 0 |
-| VLO (VLO) | 353 | 353 | 100% | 0 | 2 | 10 | 0 |
+| VLO (VLO) | 354 | 354 | 100% | 0 | 2 | 10 | 0 |
 | VRSK (VRSK) | 338 | 336 | 99% | 0 | 0 | 4 | 2 |
 | VRTX (VRTX) | 274 | 274 | 100% | 0 | 1 | 15 | 0 |
 | VZ (VZ) | 384 | 382 | 99% | 0 | 3 | 15 | 2 |
 | WDAY (WDAY) | 273 | 269 | 99% | 0 | 2 | 18 | 4 |
-| WDC (WDC) | 480 | 478 | 100% | 0 | 2 | 9 | 2 |
+| WDC (WDC) | 481 | 479 | 100% | 0 | 2 | 9 | 2 |
 | WELL (WELL) | 313 | 313 | 100% | 0 | 1 | 9 | 0 |
 | WFC (WFC) | 534 | 534 | 100% | 0 | 2 | 16 | 0 |
 | WMT (WMT) | 397 | 397 | 100% | 0 | 1 | 8 | 0 |
@@ -538,7 +538,7 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | AMT (AMT) | aufwaerts | 58/64 (91%) | 31/37 (84%) | 13/18 (72%) |
 | AMZN (AMZN) | abwaerts | 73/73 (100%) | 36/36 (100%) | 18/18 (100%) |
 | AMZN (AMZN) | aufwaerts | 105/138 (76%) | 49/82 (60%) | 17/50 (34%) |
-| ANET (ANET) | abwaerts | 53/53 (100%) | 24/24 (100%) | 14/14 (100%) |
+| ANET (ANET) | abwaerts | 54/54 (100%) | 24/24 (100%) | 14/14 (100%) |
 | ANET (ANET) | aufwaerts | 56/76 (74%) | 29/49 (59%) | 12/32 (38%) |
 | APH (APH) | abwaerts | 68/68 (100%) | 31/31 (100%) | 12/12 (100%) |
 | APH (APH) | aufwaerts | 87/119 (73%) | 48/80 (60%) | 22/54 (41%) |
@@ -925,7 +925,7 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | SYK (SYK) | abwaerts | 60/62 (97%) | 24/26 (92%) | 9/11 (82%) |
 | SYK (SYK) | aufwaerts | 70/84 (83%) | 36/50 (72%) | 17/31 (55%) |
 | T (T) | abwaerts | 76/79 (96%) | 37/40 (92%) | 21/23 (91%) |
-| T (T) | aufwaerts | 71/74 (96%) | 41/44 (93%) | 29/32 (91%) |
+| T (T) | aufwaerts | 72/75 (96%) | 41/44 (93%) | 29/32 (91%) |
 | TD (TD) | abwaerts | 86/87 (99%) | 48/49 (98%) | 30/30 (100%) |
 | TD (TD) | aufwaerts | 121/136 (89%) | 68/83 (82%) | 34/49 (69%) |
 | TEAM (TEAM) | abwaerts | 32/35 (91%) | 16/19 (84%) | 10/11 (91%) |
@@ -1051,18 +1051,19 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | AMZN (AMZN) | 2026-04-08 | aufwaerts | 213.97 | 1.576 | 4.589 | 179 |
 | AMZN (AMZN) | 2026-12-17 | aufwaerts | 251.8 | 0.355 | 1.191 | 3 |
 | AMZN (AMZN) | 2026-12-21 | aufwaerts | 266.71 | 0.164 | 0.506 | 1 |
-| ANET (ANET) | 2026-04-08 | aufwaerts | 133.7 | 1.401 | 6.956 | 178 |
-| ANET (ANET) | 2026-11-27 | aufwaerts | 165.0 | 0.391 | 3.109 | 16 |
-| ANET (ANET) | 2026-11-30 | aufwaerts | 175.09 | 0.282 | 2.073 | 15 |
-| ANET (ANET) | 2026-12-17 | aufwaerts | 206.22 | 0.397 | 2.318 | 2 |
-| APH (APH) | 2026-05-22 | aufwaerts | 62.585 | 0.346 | 1.558 | 146 |
-| APH (APH) | 2026-05-26 | aufwaerts | 66.295 | 0.708 | 3.236 | 145 |
-| APH (APH) | 2026-12-04 | abwaerts | 81.95 | 0.512 | 2.624 | 11 |
-| APH (APH) | 2026-12-17 | aufwaerts | 73.84 | 0.522 | 2.654 | 2 |
-| APP (APP) | 2025-12-29 | abwaerts | 708.2 | 0.102 | 0.448 | 246 |
-| APP (APP) | 2026-07-13 | abwaerts | 504.19 | 0.199 | 1.426 | 113 |
-| APP (APP) | 2026-11-04 | aufwaerts | 248.485 | 0.175 | 0.996 | 32 |
-| APP (APP) | 2026-11-05 | aufwaerts | 275.48 | 3.746 | 26.989 | 31 |
+| ANET (ANET) | 2026-04-08 | aufwaerts | 133.7 | 1.401 | 6.956 | 179 |
+| ANET (ANET) | 2026-11-27 | aufwaerts | 165.0 | 0.391 | 3.109 | 17 |
+| ANET (ANET) | 2026-11-30 | aufwaerts | 175.09 | 0.282 | 2.073 | 16 |
+| ANET (ANET) | 2026-12-17 | aufwaerts | 206.22 | 0.397 | 2.318 | 3 |
+| APH (APH) | 2026-05-22 | aufwaerts | 62.585 | 0.346 | 1.558 | 147 |
+| APH (APH) | 2026-05-26 | aufwaerts | 66.295 | 0.708 | 3.236 | 146 |
+| APH (APH) | 2026-12-04 | abwaerts | 81.95 | 0.512 | 2.624 | 12 |
+| APH (APH) | 2026-12-17 | aufwaerts | 73.84 | 0.522 | 2.654 | 3 |
+| APH (APH) | 2026-12-22 | abwaerts | 78.3 | 0.404 | 1.814 | 0 |
+| APP (APP) | 2025-12-29 | abwaerts | 708.2 | 0.102 | 0.448 | 247 |
+| APP (APP) | 2026-07-13 | abwaerts | 504.19 | 0.199 | 1.426 | 114 |
+| APP (APP) | 2026-11-04 | aufwaerts | 248.485 | 0.175 | 0.996 | 33 |
+| APP (APP) | 2026-11-05 | aufwaerts | 275.48 | 3.746 | 26.989 | 32 |
 | ARM (ARM) | 2026-03-16 | aufwaerts | 118.06 | 0.242 | 1.22 | 195 |
 | ARM (ARM) | 2026-03-17 | aufwaerts | 123.439 | 0.287 | 1.402 | 194 |
 | ARM (ARM) | 2026-03-20 | aufwaerts | 130.725 | 0.998 | 4.724 | 191 |
@@ -1081,7 +1082,7 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | AVGO (AVGO) | 2026-06-04 | abwaerts | 472.64 | 2.921 | 13.467 | 139 |
 | AVGO (AVGO) | 2026-12-10 | aufwaerts | 318.05 | 0.319 | 1.846 | 8 |
 | AVGO (AVGO) | 2026-12-22 | abwaerts | 389.83 | 0.267 | 1.277 | 0 |
-| AXON (AXON) | 2026-12-18 | aufwaerts | 418.39 | 0.146 | 0.777 | 1 |
+| AXON (AXON) | 2026-12-18 | aufwaerts | 418.39 | 0.146 | 0.777 | 2 |
 | AXP (AXP) | 2026-01-12 | abwaerts | 373.83 | 1.596 | 3.566 | 238 |
 | AZN (AZN) | 2026-10-30 | aufwaerts | 131.66 | 0.796 | 2.066 | 37 |
 | BA (BA) | 2026-12-07 | abwaerts | 169.2 | 0.516 | 1.578 | 11 |
@@ -1112,12 +1113,12 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | BIIB (BIIB) | 2026-12-03 | aufwaerts | 261.85 | 1.173 | 4.984 | 13 |
 | BKR (BKR) | 2026-12-17 | aufwaerts | 44.8 | 0.269 | 1.004 | 3 |
 | BLK (BLK) | 2026-12-03 | abwaerts | 1166.73 | 0.749 | 2.004 | 13 |
-| BMO (BMO) | 2026-04-08 | aufwaerts | 138.29 | 1.425 | 3.16 | 178 |
-| BMO (BMO) | 2026-12-11 | abwaerts | 152.96 | 0.315 | 0.798 | 6 |
+| BMO (BMO) | 2026-04-08 | aufwaerts | 138.29 | 1.425 | 3.16 | 179 |
+| BMO (BMO) | 2026-12-11 | abwaerts | 152.96 | 0.315 | 0.798 | 7 |
 | BMY (BMY) | 2026-09-08 | abwaerts | 66.58 | 0.584 | 1.382 | 74 |
 | BMY (BMY) | 2026-12-14 | abwaerts | 59.69 | 2.051 | 7.12 | 6 |
-| BNS (BNS) | 2026-04-08 | aufwaerts | 70.0 | 0.922 | 1.786 | 178 |
-| BNS (BNS) | 2026-12-17 | aufwaerts | 77.99 | 0.156 | 0.333 | 2 |
+| BNS (BNS) | 2026-04-08 | aufwaerts | 70.0 | 0.922 | 1.786 | 179 |
+| BNS (BNS) | 2026-12-17 | aufwaerts | 77.99 | 0.156 | 0.333 | 3 |
 | BNY (BNY) | 2026-04-08 | aufwaerts | 125.25 | 0.347 | 0.814 | 179 |
 | BNY (BNY) | 2026-12-03 | abwaerts | 150.25 | 0.645 | 1.498 | 13 |
 | BP (BP) | 2026-01-09 | aufwaerts | 4.184 | 0.352 | 0.777 | 242 |
@@ -1136,9 +1137,10 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | CAT (CAT) | 2026-10-29 | abwaerts | 707.63 | 2.351 | 10.076 | 37 |
 | CAT (CAT) | 2026-11-04 | abwaerts | 617.01 | 0.255 | 1.225 | 33 |
 | CAT (CAT) | 2026-12-17 | aufwaerts | 554.28 | 0.179 | 0.77 | 3 |
-| CB (CB) | 2026-12-11 | abwaerts | 365.49 | 0.507 | 0.903 | 6 |
-| CCEP (CCEP) | 2026-06-09 | aufwaerts | 95.48 | 0.336 | 0.786 | 135 |
-| CCEP (CCEP) | 2026-10-15 | aufwaerts | 107.27 | 1.235 | 2.405 | 46 |
+| CB (CB) | 2026-12-11 | abwaerts | 365.49 | 0.507 | 0.903 | 7 |
+| CB (CB) | 2026-12-22 | aufwaerts | 356.43 | 0.57 | 1.002 | 0 |
+| CCEP (CCEP) | 2026-06-09 | aufwaerts | 95.48 | 0.336 | 0.786 | 136 |
+| CCEP (CCEP) | 2026-10-15 | aufwaerts | 107.27 | 1.235 | 2.405 | 47 |
 | CDNS (CDNS) | 2026-12-22 | abwaerts | 321.01 | 0.393 | 1.872 | 0 |
 | CDW (CDW) | 2026-05-27 | aufwaerts | 110.69 | 0.15 | 0.669 | 145 |
 | CEG (CEG) | 2026-01-16 | abwaerts | 335.04 | 0.74 | 3.758 | 234 |
@@ -1147,27 +1149,28 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | CHTR (CHTR) | 2026-04-24 | abwaerts | 241.41 | 0.645 | 3.484 | 167 |
 | CHTR (CHTR) | 2026-12-08 | aufwaerts | 161.67 | 0.639 | 3.538 | 10 |
 | WTI Oel (CL=F) | 2026-12-22 | aufwaerts | 82.73 | 0.532 | 1.994 | 0 |
-| CM (CM) | 2026-04-08 | aufwaerts | 98.3 | 1.302 | 2.869 | 178 |
-| CM (CM) | 2026-11-17 | abwaerts | 113.68 | 0.115 | 0.229 | 23 |
-| CM (CM) | 2026-11-18 | abwaerts | 111.33 | 0.104 | 0.225 | 22 |
+| CM (CM) | 2026-04-08 | aufwaerts | 98.3 | 1.302 | 2.869 | 179 |
+| CM (CM) | 2026-11-17 | abwaerts | 113.68 | 0.115 | 0.229 | 24 |
+| CM (CM) | 2026-11-18 | abwaerts | 111.33 | 0.104 | 0.225 | 23 |
 | CMCSA (CMCSA) | 2026-10-30 | aufwaerts | 22.29 | 0.839 | 2.602 | 36 |
-| CNQ (CNQ) | 2026-01-13 | aufwaerts | 32.39 | 0.12 | 0.34 | 236 |
-| CNQ (CNQ) | 2026-07-08 | aufwaerts | 40.7 | 0.615 | 1.794 | 116 |
-| CNQ (CNQ) | 2026-11-02 | abwaerts | 55.35 | 0.488 | 1.229 | 34 |
-| CNQ (CNQ) | 2026-11-04 | abwaerts | 53.24 | 0.284 | 0.826 | 32 |
-| CNQ (CNQ) | 2026-12-11 | abwaerts | 46.43 | 1.029 | 2.865 | 6 |
-| CNQ (CNQ) | 2026-12-17 | aufwaerts | 42.95 | 0.351 | 1.001 | 2 |
-| COF (COF) | 2026-01-12 | abwaerts | 249.09 | 3.047 | 7.684 | 237 |
-| COF (COF) | 2026-01-23 | abwaerts | 232.31 | 1.136 | 3.668 | 229 |
-| COF (COF) | 2026-12-03 | abwaerts | 182.02 | 0.596 | 1.769 | 12 |
-| COP (COP) | 2025-12-30 | aufwaerts | 92.73 | 0.285 | 0.669 | 245 |
-| COP (COP) | 2026-01-23 | aufwaerts | 97.01 | 0.487 | 1.412 | 229 |
-| COP (COP) | 2026-07-13 | aufwaerts | 109.42 | 0.526 | 1.417 | 113 |
-| COP (COP) | 2026-07-17 | aufwaerts | 112.89 | 0.953 | 2.463 | 109 |
-| COP (COP) | 2026-08-10 | aufwaerts | 118.52 | 0.2 | 0.599 | 93 |
-| COP (COP) | 2026-12-11 | abwaerts | 134.82 | 1.583 | 4.287 | 6 |
-| COP (COP) | 2026-12-17 | aufwaerts | 123.89 | 0.488 | 1.396 | 2 |
-| COP (COP) | 2026-12-18 | aufwaerts | 127.37 | 0.203 | 0.557 | 1 |
+| CNQ (CNQ) | 2026-01-13 | aufwaerts | 32.39 | 0.12 | 0.34 | 237 |
+| CNQ (CNQ) | 2026-07-08 | aufwaerts | 40.7 | 0.615 | 1.794 | 117 |
+| CNQ (CNQ) | 2026-11-02 | abwaerts | 55.35 | 0.488 | 1.229 | 35 |
+| CNQ (CNQ) | 2026-11-04 | abwaerts | 53.24 | 0.284 | 0.826 | 33 |
+| CNQ (CNQ) | 2026-12-11 | abwaerts | 46.43 | 1.029 | 2.865 | 7 |
+| CNQ (CNQ) | 2026-12-17 | aufwaerts | 42.95 | 0.351 | 1.001 | 3 |
+| CNQ (CNQ) | 2026-12-22 | aufwaerts | 45.07 | 0.54 | 1.42 | 0 |
+| COF (COF) | 2026-01-12 | abwaerts | 249.09 | 3.047 | 7.684 | 238 |
+| COF (COF) | 2026-01-23 | abwaerts | 232.31 | 1.136 | 3.668 | 230 |
+| COF (COF) | 2026-12-03 | abwaerts | 182.02 | 0.596 | 1.769 | 13 |
+| COP (COP) | 2025-12-30 | aufwaerts | 92.73 | 0.285 | 0.669 | 246 |
+| COP (COP) | 2026-01-23 | aufwaerts | 97.01 | 0.487 | 1.412 | 230 |
+| COP (COP) | 2026-07-13 | aufwaerts | 109.42 | 0.526 | 1.417 | 114 |
+| COP (COP) | 2026-07-17 | aufwaerts | 112.89 | 0.953 | 2.463 | 110 |
+| COP (COP) | 2026-08-10 | aufwaerts | 118.52 | 0.2 | 0.599 | 94 |
+| COP (COP) | 2026-12-17 | aufwaerts | 123.89 | 0.488 | 1.396 | 3 |
+| COP (COP) | 2026-12-18 | aufwaerts | 127.37 | 0.203 | 0.557 | 2 |
+| COP (COP) | 2026-12-22 | aufwaerts | 132.91 | 0.401 | 1.076 | 0 |
 | COST (COST) | 2026-10-07 | aufwaerts | 937.04 | 0.248 | 0.406 | 53 |
 | COST (COST) | 2026-10-30 | aufwaerts | 996.42 | 0.955 | 1.569 | 36 |
 | COST (COST) | 2026-12-22 | aufwaerts | 1037.8 | 0.577 | 1.079 | 0 |
@@ -1202,17 +1205,18 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | CTSH (CTSH) | 2026-07-27 | aufwaerts | 45.49 | 0.494 | 2.198 | 104 |
 | CTSH (CTSH) | 2026-07-28 | aufwaerts | 48.0 | 0.171 | 0.771 | 103 |
 | CTSH (CTSH) | 2026-07-29 | aufwaerts | 51.05 | 0.505 | 2.468 | 102 |
-| CVS (CVS) | 2026-04-07 | aufwaerts | 73.75 | 1.696 | 4.976 | 179 |
-| CVS (CVS) | 2026-07-30 | abwaerts | 105.84 | 0.319 | 0.794 | 100 |
-| CVS (CVS) | 2026-08-05 | abwaerts | 103.27 | 3.134 | 9.248 | 96 |
-| CVS (CVS) | 2026-11-17 | abwaerts | 88.02 | 0.716 | 2.477 | 23 |
-| CVX (CVX) | 2026-07-07 | aufwaerts | 169.26 | 0.217 | 0.52 | 117 |
-| CVX (CVX) | 2026-07-13 | aufwaerts | 176.42 | 0.645 | 1.474 | 113 |
-| CVX (CVX) | 2026-07-17 | aufwaerts | 184.83 | 0.675 | 1.428 | 109 |
-| CVX (CVX) | 2026-08-10 | aufwaerts | 187.75 | 0.242 | 0.602 | 93 |
-| CVX (CVX) | 2026-11-04 | abwaerts | 224.46 | 0.369 | 0.846 | 32 |
-| CVX (CVX) | 2026-12-11 | abwaerts | 209.68 | 1.77 | 3.997 | 6 |
-| CVX (CVX) | 2026-12-17 | aufwaerts | 193.04 | 0.519 | 1.228 | 2 |
+| CVS (CVS) | 2026-04-07 | aufwaerts | 73.75 | 1.696 | 4.976 | 180 |
+| CVS (CVS) | 2026-07-30 | abwaerts | 105.84 | 0.319 | 0.794 | 101 |
+| CVS (CVS) | 2026-08-05 | abwaerts | 103.27 | 3.134 | 9.248 | 97 |
+| CVS (CVS) | 2026-11-17 | abwaerts | 88.02 | 0.716 | 2.477 | 24 |
+| CVX (CVX) | 2026-07-07 | aufwaerts | 169.26 | 0.217 | 0.52 | 118 |
+| CVX (CVX) | 2026-07-13 | aufwaerts | 176.42 | 0.645 | 1.474 | 114 |
+| CVX (CVX) | 2026-07-17 | aufwaerts | 184.83 | 0.675 | 1.428 | 110 |
+| CVX (CVX) | 2026-08-10 | aufwaerts | 187.75 | 0.242 | 0.602 | 94 |
+| CVX (CVX) | 2026-11-04 | abwaerts | 224.46 | 0.369 | 0.846 | 33 |
+| CVX (CVX) | 2026-12-11 | abwaerts | 209.68 | 1.77 | 3.997 | 7 |
+| CVX (CVX) | 2026-12-17 | aufwaerts | 193.04 | 0.519 | 1.228 | 3 |
+| CVX (CVX) | 2026-12-22 | aufwaerts | 204.44 | 0.351 | 0.778 | 0 |
 | DASH (DASH) | 2026-09-08 | abwaerts | 211.18 | 0.268 | 1.061 | 74 |
 | DDOG (DDOG) | 2026-04-16 | aufwaerts | 121.18 | 1.0 | 5.95 | 173 |
 | DDOG (DDOG) | 2026-05-07 | aufwaerts | 145.69 | 4.13 | 29.034 | 158 |
@@ -1221,25 +1225,26 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | DDOG (DDOG) | 2026-11-04 | abwaerts | 211.65 | 0.695 | 5.627 | 33 |
 | DDOG (DDOG) | 2026-11-27 | aufwaerts | 158.65 | 0.371 | 3.044 | 17 |
 | DDOG (DDOG) | 2026-12-22 | abwaerts | 202.675 | 0.149 | 0.915 | 0 |
-| DE (DE) | 2026-01-14 | aufwaerts | 499.59 | 0.294 | 0.729 | 235 |
-| DE (DE) | 2026-06-02 | aufwaerts | 544.57 | 1.025 | 3.201 | 140 |
-| DELL (DELL) | 2026-02-27 | aufwaerts | 126.0 | 1.583 | 9.024 | 205 |
-| DELL (DELL) | 2026-05-06 | aufwaerts | 217.4 | 0.352 | 1.564 | 158 |
-| DELL (DELL) | 2026-05-22 | aufwaerts | 254.38 | 0.912 | 5.394 | 146 |
-| DELL (DELL) | 2026-10-30 | abwaerts | 472.17 | 1.656 | 11.254 | 35 |
-| DELL (DELL) | 2026-11-04 | abwaerts | 396.52 | 0.365 | 2.983 | 32 |
-| DELL (DELL) | 2026-12-04 | abwaerts | 365.0 | 0.235 | 2.145 | 11 |
-| DELL (DELL) | 2026-12-17 | aufwaerts | 324.82 | 0.446 | 3.981 | 2 |
-| DHR (DHR) | 2026-07-23 | aufwaerts | 180.12 | 0.657 | 2.776 | 105 |
+| DE (DE) | 2026-01-14 | aufwaerts | 499.59 | 0.294 | 0.729 | 236 |
+| DE (DE) | 2026-06-02 | aufwaerts | 544.57 | 1.025 | 3.201 | 141 |
+| DELL (DELL) | 2026-02-27 | aufwaerts | 126.0 | 1.583 | 9.024 | 206 |
+| DELL (DELL) | 2026-05-06 | aufwaerts | 217.4 | 0.352 | 1.564 | 159 |
+| DELL (DELL) | 2026-05-22 | aufwaerts | 254.38 | 0.912 | 5.394 | 147 |
+| DELL (DELL) | 2026-10-30 | abwaerts | 472.17 | 1.656 | 11.254 | 36 |
+| DELL (DELL) | 2026-11-04 | abwaerts | 396.52 | 0.365 | 2.983 | 33 |
+| DELL (DELL) | 2026-12-04 | abwaerts | 365.0 | 0.235 | 2.145 | 12 |
+| DELL (DELL) | 2026-12-17 | aufwaerts | 324.82 | 0.446 | 3.981 | 3 |
+| DHR (DHR) | 2026-07-23 | aufwaerts | 180.12 | 0.657 | 2.776 | 106 |
 | DIS (DIS) | 2026-08-03 | aufwaerts | 96.59 | 0.443 | 1.066 | 99 |
 | DIS (DIS) | 2026-08-05 | aufwaerts | 98.57 | 1.4 | 3.47 | 97 |
 | DIS (DIS) | 2026-12-22 | aufwaerts | 131.17 | 0.254 | 0.549 | 0 |
 | DXCM (DXCM) | 2026-12-03 | abwaerts | 84.61 | 3.04 | 13.344 | 13 |
-| EMR (EMR) | 2026-12-07 | abwaerts | 166.11 | 0.188 | 0.602 | 10 |
-| ENB (ENB) | 2026-09-10 | abwaerts | 49.85 | 1.615 | 3.129 | 71 |
-| ENB (ENB) | 2026-12-18 | aufwaerts | 46.38 | 0.207 | 0.388 | 1 |
-| EQIX (EQIX) | 2026-02-12 | aufwaerts | 868.02 | 3.247 | 10.186 | 215 |
-| EQIX (EQIX) | 2026-12-17 | aufwaerts | 1038.47 | 0.344 | 1.034 | 2 |
+| EMR (EMR) | 2026-12-07 | abwaerts | 166.11 | 0.188 | 0.602 | 11 |
+| ENB (ENB) | 2026-09-10 | abwaerts | 49.85 | 1.615 | 3.129 | 72 |
+| ENB (ENB) | 2026-12-18 | aufwaerts | 46.38 | 0.207 | 0.388 | 2 |
+| ENB (ENB) | 2026-12-22 | aufwaerts | 48.37 | 0.211 | 0.372 | 0 |
+| EQIX (EQIX) | 2026-02-12 | aufwaerts | 868.02 | 3.247 | 10.186 | 216 |
+| EQIX (EQIX) | 2026-12-17 | aufwaerts | 1038.47 | 0.344 | 1.034 | 3 |
 | EQNR (EQNR) | 2026-01-09 | aufwaerts | 234.1 | 0.762 | 1.709 | 241 |
 | EQNR (EQNR) | 2026-01-13 | aufwaerts | 241.2 | 0.529 | 1.161 | 239 |
 | EQNR (EQNR) | 2026-02-19 | aufwaerts | 270.2 | 0.243 | 0.666 | 212 |
@@ -1247,44 +1252,46 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | EQNR (EQNR) | 2026-07-08 | aufwaerts | 326.3 | 0.801 | 2.36 | 119 |
 | EQNR (EQNR) | 2026-07-13 | aufwaerts | 331.8 | 0.535 | 1.567 | 116 |
 | EQNR (EQNR) | 2026-12-22 | aufwaerts | 381.2 | 0.139 | 0.341 | 0 |
-| ETN (ETN) | 2026-10-15 | abwaerts | 404.4 | 0.613 | 2.295 | 46 |
-| ETN (ETN) | 2026-12-04 | abwaerts | 352.25 | 0.322 | 1.51 | 11 |
-| ETN (ETN) | 2026-12-07 | abwaerts | 340.94 | 0.599 | 2.901 | 10 |
-| ETN (ETN) | 2026-12-17 | aufwaerts | 315.63 | 0.711 | 3.333 | 2 |
+| ETN (ETN) | 2026-10-15 | abwaerts | 404.4 | 0.613 | 2.295 | 47 |
+| ETN (ETN) | 2026-12-04 | abwaerts | 352.25 | 0.322 | 1.51 | 12 |
+| ETN (ETN) | 2026-12-07 | abwaerts | 340.94 | 0.599 | 2.901 | 11 |
+| ETN (ETN) | 2026-12-17 | aufwaerts | 315.63 | 0.711 | 3.333 | 3 |
+| ETN (ETN) | 2026-12-22 | abwaerts | 334.94 | 0.587 | 2.394 | 0 |
 | FANG (FANG) | 2026-12-11 | abwaerts | 179.8 | 1.234 | 3.643 | 7 |
-| FDX (FDX) | 2026-02-03 | aufwaerts | 270.4351 | 0.948 | 2.303 | 222 |
+| FDX (FDX) | 2026-02-03 | aufwaerts | 270.4351 | 0.948 | 2.303 | 223 |
 | FTNT (FTNT) | 2026-05-07 | aufwaerts | 90.11 | 3.57 | 16.813 | 158 |
 | FTNT (FTNT) | 2026-11-30 | aufwaerts | 139.66 | 0.103 | 0.544 | 16 |
 | FTNT (FTNT) | 2026-12-03 | aufwaerts | 148.65 | 1.259 | 6.983 | 13 |
 | FTNT (FTNT) | 2026-12-18 | aufwaerts | 180.11 | 0.358 | 2.004 | 2 |
 | Gold (GC=F) | 2026-12-22 | abwaerts | 3628.8 | 0.126 | 0.35 | 0 |
-| GD (GD) | 2026-04-29 | aufwaerts | 314.75 | 2.439 | 7.412 | 163 |
-| GD (GD) | 2026-12-21 | aufwaerts | 367.88 | 0.296 | 0.598 | 0 |
-| GE (GE) | 2026-11-27 | aufwaerts | 318.92 | 0.325 | 1.076 | 16 |
-| GE (GE) | 2026-12-21 | aufwaerts | 339.89 | 0.157 | 0.462 | 0 |
+| GD (GD) | 2026-04-29 | aufwaerts | 314.75 | 2.439 | 7.412 | 164 |
+| GD (GD) | 2026-12-21 | aufwaerts | 367.88 | 0.296 | 0.598 | 1 |
+| GE (GE) | 2026-11-27 | aufwaerts | 318.92 | 0.325 | 1.076 | 17 |
+| GE (GE) | 2026-12-21 | aufwaerts | 339.89 | 0.157 | 0.462 | 1 |
 | GEHC (GEHC) | 2026-10-28 | aufwaerts | 71.803 | 2.029 | 5.845 | 38 |
 | GEHC (GEHC) | 2026-12-09 | abwaerts | 82.675 | 0.222 | 0.575 | 9 |
 | GEHC (GEHC) | 2026-12-10 | abwaerts | 79.78 | 0.173 | 0.476 | 8 |
-| GEV (GEV) | 2026-08-18 | abwaerts | 1065.405 | 0.347 | 1.737 | 87 |
-| GEV (GEV) | 2026-11-04 | abwaerts | 881.9 | 0.505 | 3.022 | 32 |
-| GEV (GEV) | 2026-12-16 | aufwaerts | 730.615 | 0.139 | 0.874 | 3 |
-| GEV (GEV) | 2026-12-17 | aufwaerts | 769.63 | 0.485 | 2.907 | 2 |
-| GFS (GFS) | 2026-07-01 | abwaerts | 80.37 | 0.664 | 4.361 | 120 |
-| GFS (GFS) | 2026-07-13 | abwaerts | 67.97 | 0.194 | 1.42 | 113 |
-| GFS (GFS) | 2026-08-18 | abwaerts | 53.27 | 0.577 | 3.801 | 87 |
-| GFS (GFS) | 2026-10-30 | abwaerts | 45.01 | 0.778 | 4.366 | 35 |
-| GFS (GFS) | 2026-12-17 | aufwaerts | 37.87 | 0.458 | 2.641 | 2 |
+| GEV (GEV) | 2026-08-18 | abwaerts | 1065.405 | 0.347 | 1.737 | 88 |
+| GEV (GEV) | 2026-11-04 | abwaerts | 881.9 | 0.505 | 3.022 | 33 |
+| GEV (GEV) | 2026-12-16 | aufwaerts | 730.615 | 0.139 | 0.874 | 4 |
+| GEV (GEV) | 2026-12-17 | aufwaerts | 769.63 | 0.485 | 2.907 | 3 |
+| GEV (GEV) | 2026-12-22 | abwaerts | 813.52 | 0.532 | 2.757 | 0 |
+| GFS (GFS) | 2026-07-01 | abwaerts | 80.37 | 0.664 | 4.361 | 121 |
+| GFS (GFS) | 2026-07-13 | abwaerts | 67.97 | 0.194 | 1.42 | 114 |
+| GFS (GFS) | 2026-08-18 | abwaerts | 53.27 | 0.577 | 3.801 | 88 |
+| GFS (GFS) | 2026-10-30 | abwaerts | 45.01 | 0.778 | 4.366 | 36 |
+| GFS (GFS) | 2026-12-22 | abwaerts | 38.89 | 0.46 | 2.443 | 0 |
 | GILD (GILD) | 2026-08-18 | aufwaerts | 139.49 | 0.132 | 0.366 | 88 |
 | GILD (GILD) | 2026-12-22 | aufwaerts | 156.38 | 0.962 | 2.702 | 0 |
-| GLW (GLW) | 2026-01-15 | aufwaerts | 90.8 | 0.382 | 1.322 | 234 |
-| GLW (GLW) | 2026-07-01 | abwaerts | 250.5 | 0.557 | 4.391 | 120 |
-| GLW (GLW) | 2026-10-08 | abwaerts | 161.79 | 0.419 | 2.182 | 51 |
-| GLW (GLW) | 2026-10-15 | abwaerts | 139.25 | 0.499 | 3.052 | 46 |
-| GLW (GLW) | 2026-11-04 | abwaerts | 125.36 | 0.403 | 2.457 | 32 |
-| GLW (GLW) | 2026-12-04 | abwaerts | 116.63 | 0.406 | 2.872 | 11 |
-| GLW (GLW) | 2026-12-17 | aufwaerts | 106.39 | 0.519 | 3.384 | 2 |
-| GM (GM) | 2026-05-20 | aufwaerts | 72.88 | 0.208 | 0.7 | 148 |
-| GM (GM) | 2026-10-27 | aufwaerts | 77.09 | 0.486 | 1.66 | 38 |
+| GLW (GLW) | 2026-01-15 | aufwaerts | 90.8 | 0.382 | 1.322 | 235 |
+| GLW (GLW) | 2026-07-01 | abwaerts | 250.5 | 0.557 | 4.391 | 121 |
+| GLW (GLW) | 2026-10-08 | abwaerts | 161.79 | 0.419 | 2.182 | 52 |
+| GLW (GLW) | 2026-10-15 | abwaerts | 139.25 | 0.499 | 3.052 | 47 |
+| GLW (GLW) | 2026-11-04 | abwaerts | 125.36 | 0.403 | 2.457 | 33 |
+| GLW (GLW) | 2026-12-04 | abwaerts | 116.63 | 0.406 | 2.872 | 12 |
+| GLW (GLW) | 2026-12-22 | abwaerts | 108.7 | 0.598 | 3.579 | 0 |
+| GM (GM) | 2026-05-20 | aufwaerts | 72.88 | 0.208 | 0.7 | 149 |
+| GM (GM) | 2026-10-27 | aufwaerts | 77.09 | 0.486 | 1.66 | 39 |
 | GOOGL (GOOGL) | 2026-10-21 | abwaerts | 338.36 | 0.16 | 0.408 | 43 |
 | GOOGL (GOOGL) | 2026-10-29 | abwaerts | 322.66 | 3.351 | 11.089 | 37 |
 | GOOGL (GOOGL) | 2026-12-17 | aufwaerts | 266.76 | 0.422 | 1.623 | 3 |
@@ -1306,8 +1313,8 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | Kupfer (HG=F) | 2026-12-17 | aufwaerts | 5.2735 | 0.917 | 2.209 | 3 |
 | Kupfer (HG=F) | 2026-12-21 | aufwaerts | 5.4 | 0.802 | 1.787 | 1 |
 | Kupfer (HG=F) | 2026-12-22 | aufwaerts | 5.45 | 0.294 | 0.615 | 0 |
-| HONA (HONA) | 2026-08-06 | abwaerts | 203.64 | 3.142 | 23.885 | 95 |
-| HONA (HONA) | 2026-11-27 | aufwaerts | 158.25 | 0.272 | 1.258 | 16 |
+| HONA (HONA) | 2026-08-06 | abwaerts | 203.64 | 3.142 | 23.885 | 96 |
+| HONA (HONA) | 2026-11-27 | aufwaerts | 158.25 | 0.272 | 1.258 | 17 |
 | HSBC (HSBC) | 2026-11-17 | abwaerts | 13.47 | 0.426 | 0.95 | 25 |
 | HSBC (HSBC) | 2026-12-11 | abwaerts | 12.424 | 1.048 | 2.511 | 7 |
 | HSBC (HSBC) | 2026-12-15 | abwaerts | 12.152 | 0.404 | 0.987 | 5 |
@@ -1366,18 +1373,17 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | KO (KO) | 2026-04-28 | aufwaerts | 76.71 | 1.879 | 3.663 | 165 |
 | KO (KO) | 2026-07-27 | aufwaerts | 82.33 | 0.443 | 0.911 | 104 |
 | KO (KO) | 2026-07-28 | aufwaerts | 84.14 | 2.07 | 4.944 | 103 |
-| LLY (LLY) | 2026-04-30 | aufwaerts | 869.02 | 0.945 | 3.425 | 162 |
-| LLY (LLY) | 2026-10-15 | aufwaerts | 1216.71 | 0.499 | 1.507 | 46 |
-| LLY (LLY) | 2026-12-16 | abwaerts | 1341.49 | 0.257 | 0.698 | 3 |
-| LMT (LMT) | 2026-10-15 | aufwaerts | 523.08 | 0.702 | 1.514 | 46 |
-| LMT (LMT) | 2026-10-16 | aufwaerts | 534.25 | 0.407 | 0.91 | 45 |
-| LMT (LMT) | 2026-10-22 | aufwaerts | 552.82 | 1.763 | 4.828 | 41 |
-| LMT (LMT) | 2026-11-04 | abwaerts | 634.21 | 1.015 | 3.084 | 32 |
-| LMT (LMT) | 2026-12-21 | aufwaerts | 601.56 | 0.253 | 0.638 | 0 |
-| LOW (LOW) | 2026-02-25 | abwaerts | 277.09 | 1.42 | 3.912 | 207 |
-| LOW (LOW) | 2026-10-15 | aufwaerts | 188.67 | 0.548 | 1.405 | 46 |
-| LOW (LOW) | 2026-10-29 | aufwaerts | 200.15 | 0.14 | 0.35 | 36 |
-| LOW (LOW) | 2026-10-30 | aufwaerts | 207.39 | 0.571 | 1.369 | 35 |
+| LLY (LLY) | 2026-04-30 | aufwaerts | 869.02 | 0.945 | 3.425 | 163 |
+| LLY (LLY) | 2026-10-15 | aufwaerts | 1216.71 | 0.499 | 1.507 | 47 |
+| LMT (LMT) | 2026-10-15 | aufwaerts | 523.08 | 0.702 | 1.514 | 47 |
+| LMT (LMT) | 2026-10-16 | aufwaerts | 534.25 | 0.407 | 0.91 | 46 |
+| LMT (LMT) | 2026-10-22 | aufwaerts | 552.82 | 1.763 | 4.828 | 42 |
+| LMT (LMT) | 2026-11-04 | abwaerts | 634.21 | 1.015 | 3.084 | 33 |
+| LMT (LMT) | 2026-12-21 | aufwaerts | 601.56 | 0.253 | 0.638 | 1 |
+| LOW (LOW) | 2026-02-25 | abwaerts | 277.09 | 1.42 | 3.912 | 208 |
+| LOW (LOW) | 2026-10-15 | aufwaerts | 188.67 | 0.548 | 1.405 | 47 |
+| LOW (LOW) | 2026-10-29 | aufwaerts | 200.15 | 0.14 | 0.35 | 37 |
+| LOW (LOW) | 2026-10-30 | aufwaerts | 207.39 | 0.571 | 1.369 | 36 |
 | LRCX (LRCX) | 2026-10-13 | abwaerts | 308.01 | 0.461 | 2.055 | 49 |
 | LRCX (LRCX) | 2026-10-15 | abwaerts | 284.75 | 0.664 | 3.357 | 47 |
 | LRCX (LRCX) | 2026-10-20 | abwaerts | 271.87 | 0.287 | 1.512 | 44 |
@@ -1388,9 +1394,10 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | LULU (LULU) | 2026-04-23 | abwaerts | 161.21 | 1.266 | 5.663 | 168 |
 | LULU (LULU) | 2026-04-29 | abwaerts | 142.23 | 0.109 | 0.513 | 164 |
 | LULU (LULU) | 2026-09-04 | abwaerts | 117.89 | 3.349 | 16.744 | 75 |
-| MA (MA) | 2026-07-27 | aufwaerts | 540.0 | 0.269 | 0.589 | 103 |
-| MA (MA) | 2026-10-29 | aufwaerts | 616.42 | 0.462 | 0.878 | 36 |
-| MA (MA) | 2026-12-18 | aufwaerts | 647.57 | 0.103 | 0.208 | 1 |
+| MA (MA) | 2026-07-27 | aufwaerts | 540.0 | 0.269 | 0.589 | 104 |
+| MA (MA) | 2026-10-29 | aufwaerts | 616.42 | 0.462 | 0.878 | 37 |
+| MA (MA) | 2026-12-18 | aufwaerts | 647.57 | 0.103 | 0.208 | 2 |
+| MA (MA) | 2026-12-22 | aufwaerts | 661.75 | 0.319 | 0.612 | 0 |
 | MAR (MAR) | 2026-10-15 | aufwaerts | 373.26 | 0.405 | 0.812 | 47 |
 | MCD (MCD) | 2026-03-03 | abwaerts | 334.41 | 0.757 | 1.292 | 204 |
 | MCD (MCD) | 2026-03-18 | abwaerts | 326.12 | 0.417 | 0.721 | 193 |
@@ -1400,15 +1407,15 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | MCD (MCD) | 2026-11-04 | aufwaerts | 264.0 | 0.819 | 1.814 | 33 |
 | MCHP (MCHP) | 2026-06-23 | abwaerts | 101.1 | 0.729 | 3.966 | 127 |
 | MCHP (MCHP) | 2026-12-17 | aufwaerts | 59.91 | 0.276 | 1.636 | 3 |
-| MCK (MCK) | 2026-06-04 | aufwaerts | 743.28 | 0.452 | 1.114 | 138 |
-| MCK (MCK) | 2026-08-05 | aufwaerts | 835.95 | 0.173 | 0.532 | 96 |
-| MCK (MCK) | 2026-10-01 | aufwaerts | 866.19 | 0.83 | 2.341 | 56 |
-| MCK (MCK) | 2026-10-30 | aufwaerts | 982.7 | 1.02 | 2.401 | 35 |
-| MCK (MCK) | 2026-12-18 | aufwaerts | 1032.66 | 0.601 | 1.389 | 1 |
+| MCK (MCK) | 2026-06-04 | aufwaerts | 743.28 | 0.452 | 1.114 | 139 |
+| MCK (MCK) | 2026-08-05 | aufwaerts | 835.95 | 0.173 | 0.532 | 97 |
+| MCK (MCK) | 2026-10-01 | aufwaerts | 866.19 | 0.83 | 2.341 | 57 |
+| MCK (MCK) | 2026-10-30 | aufwaerts | 982.7 | 1.02 | 2.401 | 36 |
+| MCK (MCK) | 2026-12-18 | aufwaerts | 1032.66 | 0.601 | 1.389 | 2 |
 | MDB (MDB) | 2026-12-02 | abwaerts | 324.485 | 1.252 | 8.96 | 14 |
 | MDB (MDB) | 2026-12-17 | aufwaerts | 261.9 | 0.262 | 1.722 | 3 |
 | MDLZ (MDLZ) | 2026-03-16 | aufwaerts | 55.02 | 0.377 | 1.018 | 195 |
-| MDT (MDT) | 2026-06-03 | aufwaerts | 74.48 | 1.447 | 3.545 | 139 |
+| MDT (MDT) | 2026-06-03 | aufwaerts | 74.48 | 1.447 | 3.545 | 140 |
 | MELI (MELI) | 2026-10-26 | abwaerts | 1792.21 | 3.212 | 11.938 | 40 |
 | MELI (MELI) | 2026-11-05 | abwaerts | 1700.0 | 1.143 | 5.295 | 32 |
 | META (META) | 2026-11-27 | aufwaerts | 611.06 | 0.681 | 2.836 | 17 |
@@ -1424,15 +1431,15 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | MMM (MMM) | 2026-12-18 | aufwaerts | 181.71 | 0.397 | 1.007 | 2 |
 | MNST (MNST) | 2026-05-08 | aufwaerts | 38.48 | 3.018 | 9.797 | 157 |
 | MNST (MNST) | 2026-11-06 | abwaerts | 47.74 | 2.754 | 7.75 | 31 |
-| MO (MO) | 2026-01-09 | aufwaerts | 56.29 | 0.514 | 0.87 | 238 |
-| MO (MO) | 2026-10-08 | aufwaerts | 69.62 | 0.266 | 0.546 | 51 |
-| MPC (MPC) | 2026-01-05 | aufwaerts | 165.36 | 1.642 | 4.711 | 242 |
-| MPC (MPC) | 2026-02-04 | aufwaerts | 187.64 | 0.218 | 0.719 | 221 |
-| MPC (MPC) | 2026-03-02 | aufwaerts | 200.01 | 0.546 | 1.96 | 204 |
-| MPC (MPC) | 2026-04-29 | aufwaerts | 233.73 | 0.276 | 0.941 | 163 |
-| MPC (MPC) | 2026-07-08 | aufwaerts | 269.49 | 0.246 | 0.794 | 116 |
-| MPC (MPC) | 2026-07-13 | aufwaerts | 287.15 | 0.408 | 1.278 | 113 |
-| MPC (MPC) | 2026-12-18 | aufwaerts | 354.29 | 0.165 | 0.672 | 1 |
+| MO (MO) | 2026-01-09 | aufwaerts | 56.29 | 0.514 | 0.87 | 239 |
+| MO (MO) | 2026-10-08 | aufwaerts | 69.62 | 0.266 | 0.546 | 52 |
+| MPC (MPC) | 2026-01-05 | aufwaerts | 165.36 | 1.642 | 4.711 | 243 |
+| MPC (MPC) | 2026-02-04 | aufwaerts | 187.64 | 0.218 | 0.719 | 222 |
+| MPC (MPC) | 2026-03-02 | aufwaerts | 200.01 | 0.546 | 1.96 | 205 |
+| MPC (MPC) | 2026-04-29 | aufwaerts | 233.73 | 0.276 | 0.941 | 164 |
+| MPC (MPC) | 2026-07-08 | aufwaerts | 269.49 | 0.246 | 0.794 | 117 |
+| MPC (MPC) | 2026-07-13 | aufwaerts | 287.15 | 0.408 | 1.278 | 114 |
+| MPC (MPC) | 2026-12-18 | aufwaerts | 354.29 | 0.165 | 0.672 | 2 |
 | MRK (MRK) | 2026-06-23 | aufwaerts | 115.63 | 0.282 | 0.778 | 127 |
 | MRNA (MRNA) | 2026-02-13 | aufwaerts | 40.91 | 0.291 | 2.298 | 215 |
 | MRNA (MRNA) | 2026-08-19 | aufwaerts | 64.46 | 4.483 | 79.988 | 87 |
@@ -1447,16 +1454,16 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | MRVL (MRVL) | 2026-10-30 | abwaerts | 214.56 | 0.497 | 4.092 | 36 |
 | MRVL (MRVL) | 2026-11-27 | aufwaerts | 131.14 | 0.512 | 6.344 | 17 |
 | MRVL (MRVL) | 2026-12-22 | abwaerts | 170.31 | 0.468 | 3.408 | 0 |
-| MS (MS) | 2026-12-17 | aufwaerts | 161.94 | 0.524 | 1.643 | 2 |
+| MS (MS) | 2026-12-17 | aufwaerts | 161.94 | 0.524 | 1.643 | 3 |
 | MSFT (MSFT) | 2026-07-30 | aufwaerts | 401.25 | 2.305 | 9.134 | 101 |
 | MSFT (MSFT) | 2026-12-17 | aufwaerts | 426.3 | 0.321 | 1.171 | 3 |
 | MSFT (MSFT) | 2026-12-21 | aufwaerts | 453.76 | 0.552 | 1.864 | 1 |
-| MSTR (MSTR) | 2026-05-18 | abwaerts | 173.61 | 0.385 | 2.552 | 150 |
-| MSTR (MSTR) | 2026-10-07 | abwaerts | 163.18 | 0.604 | 3.358 | 52 |
-| MSTR (MSTR) | 2026-11-12 | abwaerts | 120.21 | 0.674 | 5.066 | 26 |
-| MSTR (MSTR) | 2026-11-16 | abwaerts | 108.25 | 0.506 | 4.166 | 24 |
-| MSTR (MSTR) | 2026-11-18 | abwaerts | 96.35 | 0.154 | 1.38 | 22 |
-| MSTR (MSTR) | 2026-12-03 | abwaerts | 82.76 | 1.111 | 11.527 | 12 |
+| MSTR (MSTR) | 2026-05-18 | abwaerts | 173.61 | 0.385 | 2.552 | 151 |
+| MSTR (MSTR) | 2026-10-07 | abwaerts | 163.18 | 0.604 | 3.358 | 53 |
+| MSTR (MSTR) | 2026-11-12 | abwaerts | 120.21 | 0.674 | 5.066 | 27 |
+| MSTR (MSTR) | 2026-11-16 | abwaerts | 108.25 | 0.506 | 4.166 | 25 |
+| MSTR (MSTR) | 2026-11-18 | abwaerts | 96.35 | 0.154 | 1.38 | 23 |
+| MSTR (MSTR) | 2026-12-03 | abwaerts | 82.76 | 1.111 | 11.527 | 13 |
 | MU (MU) | 2026-01-02 | aufwaerts | 293.17 | 0.132 | 0.669 | 244 |
 | MU (MU) | 2026-04-01 | aufwaerts | 337.84 | 0.396 | 3.277 | 183 |
 | MU (MU) | 2026-04-08 | aufwaerts | 379.25 | 1.317 | 9.461 | 179 |
@@ -1472,11 +1479,11 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | MUFG (MUFG) | 2026-10-08 | abwaerts | 3622.0 | 0.34 | 0.856 | 50 |
 | MUFG (MUFG) | 2026-11-16 | abwaerts | 3464.0 | 0.243 | 0.779 | 25 |
 | MUFG (MUFG) | 2026-12-11 | abwaerts | 3159.0 | 0.679 | 2.216 | 7 |
-| NEE (NEE) | 2026-05-18 | abwaerts | 92.7 | 0.625 | 1.704 | 150 |
-| NEM (NEM) | 2026-11-10 | abwaerts | 124.58 | 0.853 | 3.331 | 28 |
-| NEM (NEM) | 2026-11-12 | abwaerts | 118.19 | 0.672 | 2.716 | 26 |
-| NET (NET) | 2026-11-06 | aufwaerts | 252.44 | 1.617 | 13.678 | 30 |
-| NET (NET) | 2026-11-30 | aufwaerts | 296.95 | 0.57 | 4.29 | 15 |
+| NEE (NEE) | 2026-05-18 | abwaerts | 92.7 | 0.625 | 1.704 | 151 |
+| NEM (NEM) | 2026-11-10 | abwaerts | 124.58 | 0.853 | 3.331 | 29 |
+| NEM (NEM) | 2026-11-12 | abwaerts | 118.19 | 0.672 | 2.716 | 27 |
+| NET (NET) | 2026-11-06 | aufwaerts | 252.44 | 1.617 | 13.678 | 31 |
+| NET (NET) | 2026-11-30 | aufwaerts | 296.95 | 0.57 | 4.29 | 16 |
 | NFLX (NFLX) | 2026-04-17 | abwaerts | 106.62 | 2.947 | 9.614 | 172 |
 | NFLX (NFLX) | 2026-09-18 | abwaerts | 75.3 | 1.658 | 5.352 | 66 |
 | NFLX (NFLX) | 2026-10-21 | abwaerts | 68.2 | 1.929 | 5.938 | 43 |
@@ -1486,7 +1493,7 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | NKE (NKE) | 2026-03-18 | abwaerts | 55.0 | 0.285 | 0.909 | 193 |
 | NKE (NKE) | 2026-04-01 | abwaerts | 51.69 | 2.466 | 9.925 | 183 |
 | NKE (NKE) | 2026-12-18 | abwaerts | 33.47 | 0.351 | 1.344 | 2 |
-| NOW (NOW) | 2026-10-29 | abwaerts | 148.22 | 3.196 | 18.425 | 36 |
+| NOW (NOW) | 2026-10-29 | abwaerts | 148.22 | 3.196 | 18.425 | 37 |
 | NVDA (NVDA) | 2026-10-30 | abwaerts | 212.08 | 0.505 | 1.481 | 36 |
 | NVDA (NVDA) | 2026-11-05 | abwaerts | 199.68 | 0.492 | 1.808 | 32 |
 | NVDA (NVDA) | 2026-11-09 | abwaerts | 185.22 | 1.449 | 6.56 | 30 |
@@ -1549,8 +1556,8 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | PDD (PDD) | 2026-05-27 | abwaerts | 94.5 | 1.558 | 6.148 | 145 |
 | PDD (PDD) | 2026-11-19 | aufwaerts | 77.84 | 1.686 | 6.012 | 22 |
 | PEP (PEP) | 2026-11-17 | abwaerts | 146.18 | 0.927 | 2.121 | 24 |
-| PFE (PFE) | 2026-11-06 | abwaerts | 29.85 | 1.02 | 2.613 | 30 |
-| PFE (PFE) | 2026-12-16 | abwaerts | 26.49 | 0.651 | 1.774 | 3 |
+| PFE (PFE) | 2026-11-06 | abwaerts | 29.85 | 1.02 | 2.613 | 31 |
+| PFE (PFE) | 2026-12-16 | abwaerts | 26.49 | 0.651 | 1.774 | 4 |
 | PG (PG) | 2026-10-06 | aufwaerts | 146.09 | 0.797 | 1.321 | 54 |
 | PG (PG) | 2026-10-15 | aufwaerts | 156.63 | 0.661 | 1.085 | 47 |
 | PG (PG) | 2026-10-30 | aufwaerts | 160.95 | 1.189 | 2.28 | 36 |
@@ -1572,19 +1579,20 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | Platin (PL=F) | 2026-11-25 | abwaerts | 1561.2 | 4.527 | 20.484 | 5 |
 | Platin (PL=F) | 2026-11-27 | aufwaerts | 1241.4 | 0.37 | 2.143 | 4 |
 | Platin (PL=F) | 2026-12-22 | aufwaerts | 1280.6 | 0.486 | 2.483 | 0 |
-| PLD (PLD) | 2026-08-31 | abwaerts | 140.41 | 0.18 | 0.292 | 78 |
+| PLD (PLD) | 2026-08-31 | abwaerts | 140.41 | 0.18 | 0.292 | 79 |
 | PLTR (PLTR) | 2026-06-29 | aufwaerts | 114.08 | 0.33 | 1.885 | 123 |
 | PLTR (PLTR) | 2026-08-03 | aufwaerts | 123.39 | 0.524 | 2.683 | 99 |
 | PLTR (PLTR) | 2026-08-04 | aufwaerts | 126.965 | 2.103 | 14.319 | 98 |
 | PLTR (PLTR) | 2026-11-27 | aufwaerts | 164.75 | 0.53 | 3.12 | 17 |
 | PLTR (PLTR) | 2026-12-17 | aufwaerts | 184.04 | 0.307 | 1.467 | 3 |
-| PM (PM) | 2026-11-06 | abwaerts | 200.99 | 0.582 | 1.647 | 30 |
-| PSX (PSX) | 2026-01-05 | aufwaerts | 130.63 | 1.534 | 4.111 | 242 |
-| PSX (PSX) | 2026-02-04 | aufwaerts | 148.1 | 0.434 | 1.283 | 221 |
-| PSX (PSX) | 2026-07-08 | aufwaerts | 180.89 | 0.274 | 0.857 | 116 |
-| PSX (PSX) | 2026-08-10 | aufwaerts | 206.04 | 0.269 | 0.908 | 93 |
-| PSX (PSX) | 2026-11-04 | abwaerts | 271.46 | 0.375 | 1.455 | 32 |
-| PSX (PSX) | 2026-12-18 | aufwaerts | 241.89 | 0.204 | 0.674 | 1 |
+| PM (PM) | 2026-11-06 | abwaerts | 200.99 | 0.582 | 1.647 | 31 |
+| PM (PM) | 2026-12-22 | aufwaerts | 180.94 | 0.244 | 0.586 | 0 |
+| PSX (PSX) | 2026-01-05 | aufwaerts | 130.63 | 1.534 | 4.111 | 243 |
+| PSX (PSX) | 2026-02-04 | aufwaerts | 148.1 | 0.434 | 1.283 | 222 |
+| PSX (PSX) | 2026-07-08 | aufwaerts | 180.89 | 0.274 | 0.857 | 117 |
+| PSX (PSX) | 2026-08-10 | aufwaerts | 206.04 | 0.269 | 0.908 | 94 |
+| PSX (PSX) | 2026-11-04 | abwaerts | 271.46 | 0.375 | 1.455 | 33 |
+| PSX (PSX) | 2026-12-18 | aufwaerts | 241.89 | 0.204 | 0.674 | 2 |
 | PYPL (PYPL) | 2026-06-15 | aufwaerts | 41.59 | 0.62 | 1.847 | 132 |
 | PYPL (PYPL) | 2026-07-10 | aufwaerts | 45.38 | 0.404 | 1.256 | 115 |
 | PYPL (PYPL) | 2026-07-15 | aufwaerts | 47.39 | 3.822 | 15.731 | 112 |
@@ -1600,22 +1608,22 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | ROP (ROP) | 2026-10-15 | aufwaerts | 373.84 | 0.703 | 1.688 | 47 |
 | ROP (ROP) | 2026-10-20 | aufwaerts | 385.08 | 0.309 | 0.758 | 44 |
 | ROP (ROP) | 2026-10-22 | aufwaerts | 398.92 | 0.766 | 2.221 | 42 |
-| RY (RY) | 2026-04-08 | aufwaerts | 165.6 | 1.294 | 2.289 | 178 |
-| RY (RY) | 2026-11-17 | abwaerts | 199.22 | 0.307 | 0.522 | 23 |
+| RY (RY) | 2026-04-08 | aufwaerts | 165.6 | 1.294 | 2.289 | 179 |
+| RY (RY) | 2026-11-17 | abwaerts | 199.22 | 0.307 | 0.522 | 24 |
 | SAN (SAN) | 2026-10-19 | abwaerts | 12.012 | 0.38 | 0.932 | 46 |
 | SAN (SAN) | 2026-12-22 | aufwaerts | 10.43 | 0.4 | 1.016 | 0 |
 | Zucker (SB=F) | 2026-10-26 | abwaerts | 20.02 | 0.258 | 0.849 | 40 |
 | SBUX (SBUX) | 2026-10-15 | aufwaerts | 93.42 | 0.562 | 1.499 | 47 |
-| SCCO (SCCO) | 2026-10-30 | abwaerts | 185.5247 | 0.546 | 2.412 | 35 |
-| SCCO (SCCO) | 2026-11-12 | abwaerts | 170.48 | 0.46 | 2.182 | 26 |
-| SCCO (SCCO) | 2026-11-16 | abwaerts | 162.58 | 0.474 | 2.368 | 24 |
-| SCCO (SCCO) | 2026-12-17 | aufwaerts | 135.0 | 0.558 | 2.593 | 2 |
-| SCHW (SCHW) | 2026-08-26 | abwaerts | 112.08 | 1.671 | 3.417 | 81 |
+| SCCO (SCCO) | 2026-10-30 | abwaerts | 185.5247 | 0.546 | 2.412 | 36 |
+| SCCO (SCCO) | 2026-11-12 | abwaerts | 170.48 | 0.46 | 2.182 | 27 |
+| SCCO (SCCO) | 2026-11-16 | abwaerts | 162.58 | 0.474 | 2.368 | 25 |
+| SCCO (SCCO) | 2026-12-17 | aufwaerts | 135.0 | 0.558 | 2.593 | 3 |
+| SCHW (SCHW) | 2026-08-26 | abwaerts | 112.08 | 1.671 | 3.417 | 82 |
 | SHEL (SHEL) | 2026-09-01 | aufwaerts | 33.4453 | 0.833 | 1.643 | 80 |
 | SHEL (SHEL) | 2026-11-02 | abwaerts | 40.28 | 0.505 | 1.03 | 36 |
 | SHEL (SHEL) | 2026-12-22 | aufwaerts | 37.23 | 0.26 | 0.551 | 0 |
-| SHOP (SHOP) | 2026-07-27 | aufwaerts | 114.6 | 0.573 | 3.137 | 103 |
-| SHOP (SHOP) | 2026-12-07 | aufwaerts | 144.22 | 0.566 | 3.314 | 10 |
+| SHOP (SHOP) | 2026-07-27 | aufwaerts | 114.6 | 0.573 | 3.137 | 104 |
+| SHOP (SHOP) | 2026-12-07 | aufwaerts | 144.22 | 0.566 | 3.314 | 11 |
 | SHW (SHW) | 2026-06-03 | aufwaerts | 295.57 | 0.594 | 1.671 | 140 |
 | Silber (SI=F) | 2026-05-15 | abwaerts | 84.9 | 1.136 | 5.053 | 147 |
 | Silber (SI=F) | 2026-05-27 | abwaerts | 76.095 | 0.491 | 2.004 | 140 |
@@ -1644,47 +1652,49 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | SMFG (SMFG) | 2026-10-08 | abwaerts | 3372.0 | 0.338 | 0.89 | 50 |
 | SMFG (SMFG) | 2026-11-17 | abwaerts | 3235.0 | 0.306 | 1.051 | 24 |
 | SMFG (SMFG) | 2026-12-11 | abwaerts | 3030.0 | 0.587 | 1.881 | 7 |
-| SNDK (SNDK) | 2026-01-02 | aufwaerts | 30.2375 | 0.12 | 1.013 | 243 |
-| SNDK (SNDK) | 2026-01-06 | aufwaerts | 35.625 | 0.153 | 1.314 | 241 |
-| SNDK (SNDK) | 2026-10-12 | abwaerts | 196.9612 | 0.389 | 2.385 | 49 |
-| SNDK (SNDK) | 2026-10-30 | abwaerts | 165.2487 | 1.067 | 8.086 | 35 |
-| SNDK (SNDK) | 2026-11-05 | abwaerts | 126.75 | 0.476 | 5.104 | 31 |
-| SNDK (SNDK) | 2026-11-27 | aufwaerts | 73.77 | 0.476 | 8.337 | 16 |
-| SNDK (SNDK) | 2026-12-18 | abwaerts | 93.1 | 0.386 | 4.264 | 1 |
-| SNOW (SNOW) | 2026-05-07 | aufwaerts | 140.63 | 1.471 | 9.102 | 157 |
-| SNOW (SNOW) | 2026-05-22 | aufwaerts | 165.74 | 0.239 | 1.207 | 146 |
-| SNOW (SNOW) | 2026-05-28 | aufwaerts | 179.1 | 4.584 | 32.328 | 143 |
-| SNOW (SNOW) | 2026-10-30 | abwaerts | 322.8 | 0.571 | 2.958 | 35 |
+| SNDK (SNDK) | 2026-01-02 | aufwaerts | 30.2375 | 0.12 | 1.013 | 244 |
+| SNDK (SNDK) | 2026-01-06 | aufwaerts | 35.625 | 0.153 | 1.314 | 242 |
+| SNDK (SNDK) | 2026-10-12 | abwaerts | 196.9612 | 0.389 | 2.385 | 50 |
+| SNDK (SNDK) | 2026-10-30 | abwaerts | 165.2487 | 1.067 | 8.086 | 36 |
+| SNDK (SNDK) | 2026-11-05 | abwaerts | 126.75 | 0.476 | 5.104 | 32 |
+| SNDK (SNDK) | 2026-11-27 | aufwaerts | 73.77 | 0.476 | 8.337 | 17 |
+| SNDK (SNDK) | 2026-12-18 | abwaerts | 93.1 | 0.386 | 4.264 | 2 |
+| SNDK (SNDK) | 2026-12-22 | abwaerts | 87.695 | 0.28 | 3.122 | 0 |
+| SNOW (SNOW) | 2026-05-07 | aufwaerts | 140.63 | 1.471 | 9.102 | 158 |
+| SNOW (SNOW) | 2026-05-22 | aufwaerts | 165.74 | 0.239 | 1.207 | 147 |
+| SNOW (SNOW) | 2026-05-28 | aufwaerts | 179.1 | 4.584 | 32.328 | 144 |
+| SNOW (SNOW) | 2026-10-30 | abwaerts | 322.8 | 0.571 | 2.958 | 36 |
 | SNPS (SNPS) | 2026-12-22 | abwaerts | 472.07 | 0.376 | 1.741 | 0 |
 | SNY (SNY) | 2026-10-30 | aufwaerts | 76.66 | 1.541 | 3.379 | 37 |
 | SNY (SNY) | 2026-11-03 | aufwaerts | 80.63 | 0.698 | 1.451 | 35 |
 | SNY (SNY) | 2026-11-24 | aufwaerts | 85.5 | 1.934 | 5.263 | 20 |
 | SNY (SNY) | 2026-12-22 | aufwaerts | 97.65 | 0.833 | 1.884 | 0 |
+| SO (SO) | 2026-12-22 | aufwaerts | 92.38 | 0.178 | 0.271 | 0 |
 | SONY (SONY) | 2026-06-29 | aufwaerts | 3199.0 | 0.17 | 0.531 | 118 |
 | SONY (SONY) | 2026-07-27 | aufwaerts | 3433.0 | 0.219 | 0.583 | 99 |
 | SONY (SONY) | 2026-12-01 | abwaerts | 4440.0 | 0.361 | 1.081 | 15 |
 | SONY (SONY) | 2026-12-22 | aufwaerts | 4205.0 | 0.874 | 2.354 | 0 |
-| SPCX (SPCX) | 2026-10-07 | abwaerts | 171.39 | 0.458 | 1.902 | 52 |
-| SPG (SPG) | 2026-04-08 | aufwaerts | 191.08 | 0.396 | 0.806 | 178 |
+| SPCX (SPCX) | 2026-10-07 | abwaerts | 171.39 | 0.458 | 1.902 | 53 |
+| SPG (SPG) | 2026-04-08 | aufwaerts | 191.08 | 0.396 | 0.806 | 179 |
 | SPGI (SPGI) | 2026-02-03 | abwaerts | 495.298 | 1.502 | 3.921 | 223 |
 | SPGI (SPGI) | 2026-10-15 | aufwaerts | 411.12 | 0.177 | 0.384 | 47 |
 | SPGI (SPGI) | 2026-10-20 | aufwaerts | 429.5 | 0.495 | 1.038 | 44 |
-| SPOT (SPOT) | 2026-10-22 | aufwaerts | 531.0 | 1.426 | 5.704 | 41 |
-| SPOT (SPOT) | 2026-10-30 | aufwaerts | 559.01 | 0.724 | 2.86 | 35 |
-| STX (STX) | 2026-04-01 | aufwaerts | 392.01 | 0.153 | 1.143 | 182 |
-| STX (STX) | 2026-04-06 | aufwaerts | 429.41 | 0.713 | 5.0 | 180 |
-| STX (STX) | 2026-08-18 | abwaerts | 978.63 | 0.667 | 5.02 | 87 |
-| STX (STX) | 2026-10-06 | abwaerts | 875.0 | 0.308 | 2.043 | 53 |
-| STX (STX) | 2026-11-27 | aufwaerts | 473.62 | 0.325 | 3.518 | 16 |
-| STX (STX) | 2026-12-17 | aufwaerts | 569.75 | 0.783 | 6.275 | 2 |
-| SYK (SYK) | 2026-03-05 | abwaerts | 380.87 | 0.435 | 0.982 | 201 |
-| SYK (SYK) | 2026-03-06 | abwaerts | 368.44 | 0.208 | 0.508 | 200 |
-| T (T) | 2026-04-08 | abwaerts | 27.92 | 1.053 | 2.471 | 178 |
-| T (T) | 2026-10-09 | abwaerts | 24.5 | 3.174 | 8.653 | 50 |
-| T (T) | 2026-12-18 | aufwaerts | 22.78 | 0.164 | 0.439 | 1 |
-| TD (TD) | 2026-04-08 | aufwaerts | 97.06 | 0.939 | 1.741 | 178 |
-| TD (TD) | 2026-11-17 | abwaerts | 121.41 | 0.122 | 0.214 | 23 |
-| TD (TD) | 2026-12-11 | abwaerts | 110.63 | 0.149 | 0.325 | 6 |
+| SPOT (SPOT) | 2026-10-22 | aufwaerts | 531.0 | 1.426 | 5.704 | 42 |
+| SPOT (SPOT) | 2026-10-30 | aufwaerts | 559.01 | 0.724 | 2.86 | 36 |
+| STX (STX) | 2026-04-01 | aufwaerts | 392.01 | 0.153 | 1.143 | 183 |
+| STX (STX) | 2026-04-06 | aufwaerts | 429.41 | 0.713 | 5.0 | 181 |
+| STX (STX) | 2026-08-18 | abwaerts | 978.63 | 0.667 | 5.02 | 88 |
+| STX (STX) | 2026-10-06 | abwaerts | 875.0 | 0.308 | 2.043 | 54 |
+| STX (STX) | 2026-11-27 | aufwaerts | 473.62 | 0.325 | 3.518 | 17 |
+| STX (STX) | 2026-12-22 | abwaerts | 595.0 | 0.437 | 3.193 | 0 |
+| SYK (SYK) | 2026-03-05 | abwaerts | 380.87 | 0.435 | 0.982 | 202 |
+| SYK (SYK) | 2026-03-06 | abwaerts | 368.44 | 0.208 | 0.508 | 201 |
+| T (T) | 2026-04-08 | abwaerts | 27.92 | 1.053 | 2.471 | 179 |
+| T (T) | 2026-10-09 | abwaerts | 24.5 | 3.174 | 8.653 | 51 |
+| T (T) | 2026-12-18 | aufwaerts | 22.78 | 0.164 | 0.439 | 2 |
+| TD (TD) | 2026-04-08 | aufwaerts | 97.06 | 0.939 | 1.741 | 179 |
+| TD (TD) | 2026-11-17 | abwaerts | 121.41 | 0.122 | 0.214 | 24 |
+| TD (TD) | 2026-12-11 | abwaerts | 110.63 | 0.149 | 0.325 | 7 |
 | TEAM (TEAM) | 2026-05-01 | aufwaerts | 69.585 | 2.313 | 19.164 | 162 |
 | TEAM (TEAM) | 2026-07-01 | aufwaerts | 79.2 | 0.25 | 1.793 | 121 |
 | TEAM (TEAM) | 2026-07-27 | aufwaerts | 87.09 | 0.455 | 3.491 | 104 |
@@ -1692,15 +1702,15 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | TEAM (TEAM) | 2026-08-07 | aufwaerts | 110.88 | 3.672 | 30.894 | 95 |
 | TEAM (TEAM) | 2026-10-29 | abwaerts | 216.0 | 0.798 | 3.532 | 37 |
 | TEAM (TEAM) | 2026-11-06 | abwaerts | 180.813 | 2.233 | 14.32 | 31 |
-| TJX (TJX) | 2026-08-12 | abwaerts | 155.49 | 0.539 | 1.19 | 91 |
-| TJX (TJX) | 2026-08-19 | abwaerts | 150.85 | 1.856 | 4.448 | 86 |
+| TJX (TJX) | 2026-08-12 | abwaerts | 155.49 | 0.539 | 1.19 | 92 |
+| TJX (TJX) | 2026-08-19 | abwaerts | 150.85 | 1.856 | 4.448 | 87 |
 | TM (TM) | 2026-11-05 | aufwaerts | 3067.0 | 1.075 | 3.293 | 32 |
 | TM (TM) | 2026-12-21 | aufwaerts | 3314.0 | 0.328 | 0.815 | 1 |
 | TM (TM) | 2026-12-22 | aufwaerts | 3448.0 | 0.482 | 1.218 | 0 |
-| TMO (TMO) | 2026-05-28 | aufwaerts | 457.4 | 0.262 | 0.842 | 143 |
-| TMO (TMO) | 2026-06-24 | aufwaerts | 471.12 | 0.501 | 1.486 | 125 |
-| TMO (TMO) | 2026-07-23 | aufwaerts | 528.81 | 2.532 | 8.485 | 105 |
-| TMO (TMO) | 2026-08-19 | aufwaerts | 592.22 | 0.187 | 0.488 | 86 |
+| TMO (TMO) | 2026-05-28 | aufwaerts | 457.4 | 0.262 | 0.842 | 144 |
+| TMO (TMO) | 2026-06-24 | aufwaerts | 471.12 | 0.501 | 1.486 | 126 |
+| TMO (TMO) | 2026-07-23 | aufwaerts | 528.81 | 2.532 | 8.485 | 106 |
+| TMO (TMO) | 2026-08-19 | aufwaerts | 592.22 | 0.187 | 0.488 | 87 |
 | TMUS (TMUS) | 2026-12-18 | aufwaerts | 157.2 | 0.502 | 1.609 | 2 |
 | TRV (TRV) | 2026-07-17 | aufwaerts | 337.99 | 0.501 | 1.382 | 110 |
 | TRV (TRV) | 2026-12-11 | abwaerts | 389.6 | 0.23 | 0.508 | 7 |
@@ -1727,7 +1737,7 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | TXN (TXN) | 2026-04-23 | aufwaerts | 238.8 | 2.415 | 9.008 | 168 |
 | TXN (TXN) | 2026-06-23 | abwaerts | 326.04 | 0.83 | 3.72 | 127 |
 | TXN (TXN) | 2026-12-17 | aufwaerts | 275.8 | 0.321 | 1.653 | 3 |
-| UBER (UBER) | 2026-12-08 | abwaerts | 63.39 | 0.492 | 1.704 | 9 |
+| UBER (UBER) | 2026-12-08 | abwaerts | 63.39 | 0.492 | 1.704 | 10 |
 | UBS (UBS) | 2026-04-08 | aufwaerts | 31.95 | 1.039 | 3.286 | 181 |
 | UBS (UBS) | 2026-05-13 | aufwaerts | 34.96 | 0.493 | 1.259 | 157 |
 | UBS (UBS) | 2026-09-15 | abwaerts | 43.29 | 1.038 | 2.402 | 70 |
@@ -1735,17 +1745,18 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | UBS (UBS) | 2026-12-17 | aufwaerts | 36.19 | 0.601 | 1.382 | 3 |
 | UNH (UNH) | 2026-04-07 | aufwaerts | 283.3 | 2.685 | 9.019 | 180 |
 | UNH (UNH) | 2026-11-17 | abwaerts | 409.03 | 0.843 | 2.396 | 24 |
-| UNP (UNP) | 2026-04-08 | aufwaerts | 246.75 | 0.774 | 1.516 | 178 |
-| UNP (UNP) | 2026-04-23 | aufwaerts | 254.76 | 1.351 | 3.14 | 167 |
-| UNP (UNP) | 2026-10-02 | aufwaerts | 272.59 | 0.224 | 0.415 | 55 |
-| UPS (UPS) | 2026-10-15 | aufwaerts | 95.82 | 0.254 | 0.511 | 46 |
-| USB (USB) | 2026-12-03 | abwaerts | 58.26 | 0.985 | 2.352 | 12 |
+| UNP (UNP) | 2026-04-08 | aufwaerts | 246.75 | 0.774 | 1.516 | 179 |
+| UNP (UNP) | 2026-04-23 | aufwaerts | 254.76 | 1.351 | 3.14 | 168 |
+| UNP (UNP) | 2026-10-02 | aufwaerts | 272.59 | 0.224 | 0.415 | 56 |
+| UNP (UNP) | 2026-12-22 | aufwaerts | 283.19 | 0.118 | 0.24 | 0 |
+| UPS (UPS) | 2026-10-15 | aufwaerts | 95.82 | 0.254 | 0.511 | 47 |
+| USB (USB) | 2026-12-03 | abwaerts | 58.26 | 0.985 | 2.352 | 13 |
 | V (V) | 2026-12-18 | aufwaerts | 424.27 | 0.145 | 0.285 | 2 |
 | V (V) | 2026-12-22 | aufwaerts | 433.57 | 0.332 | 0.623 | 0 |
-| VLO (VLO) | 2026-01-05 | aufwaerts | 165.67 | 2.672 | 8.463 | 242 |
-| VLO (VLO) | 2026-03-02 | aufwaerts | 205.03 | 1.481 | 4.858 | 204 |
-| VLO (VLO) | 2026-07-08 | aufwaerts | 269.54 | 0.247 | 0.916 | 116 |
-| VLO (VLO) | 2026-12-18 | aufwaerts | 349.07 | 0.234 | 0.885 | 1 |
+| VLO (VLO) | 2026-01-05 | aufwaerts | 165.67 | 2.672 | 8.463 | 243 |
+| VLO (VLO) | 2026-03-02 | aufwaerts | 205.03 | 1.481 | 4.858 | 205 |
+| VLO (VLO) | 2026-07-08 | aufwaerts | 269.54 | 0.247 | 0.916 | 117 |
+| VLO (VLO) | 2026-12-18 | aufwaerts | 349.07 | 0.234 | 0.885 | 2 |
 | VRSK (VRSK) | 2026-10-15 | aufwaerts | 181.27 | 0.756 | 2.311 | 47 |
 | VRSK (VRSK) | 2026-10-30 | aufwaerts | 192.46 | 0.62 | 2.032 | 36 |
 | VRSK (VRSK) | 2026-12-22 | aufwaerts | 207.64 | 0.38 | 1.141 | 0 |
@@ -1756,23 +1767,24 @@ _Je Wert und Richtung: von den Luecken, die nach X Tagen noch offen waren, wurde
 | WDAY (WDAY) | 2026-07-01 | aufwaerts | 123.3 | 0.768 | 4.428 | 121 |
 | WDAY (WDAY) | 2026-07-27 | aufwaerts | 136.0 | 0.653 | 4.081 | 104 |
 | WDAY (WDAY) | 2026-11-17 | abwaerts | 193.82 | 0.562 | 2.141 | 24 |
-| WDC (WDC) | 2026-07-01 | abwaerts | 630.3 | 0.471 | 4.084 | 120 |
-| WDC (WDC) | 2026-10-30 | abwaerts | 388.36 | 0.862 | 5.541 | 35 |
-| WDC (WDC) | 2026-11-27 | aufwaerts | 272.96 | 0.44 | 4.415 | 16 |
-| WDC (WDC) | 2026-12-17 | aufwaerts | 348.88 | 0.687 | 5.048 | 2 |
-| WELL (WELL) | 2026-10-29 | aufwaerts | 228.82 | 0.234 | 0.634 | 36 |
-| WFC (WFC) | 2026-12-17 | aufwaerts | 74.31 | 0.533 | 1.507 | 2 |
-| WFC (WFC) | 2026-12-18 | aufwaerts | 77.07 | 0.263 | 0.714 | 1 |
+| WDC (WDC) | 2026-07-01 | abwaerts | 630.3 | 0.471 | 4.084 | 121 |
+| WDC (WDC) | 2026-10-30 | abwaerts | 388.36 | 0.862 | 5.541 | 36 |
+| WDC (WDC) | 2026-11-27 | aufwaerts | 272.96 | 0.44 | 4.415 | 17 |
+| WDC (WDC) | 2026-12-22 | abwaerts | 357.24 | 0.245 | 1.696 | 0 |
+| WELL (WELL) | 2026-10-29 | aufwaerts | 228.82 | 0.234 | 0.634 | 37 |
+| WFC (WFC) | 2026-12-17 | aufwaerts | 74.31 | 0.533 | 1.507 | 3 |
+| WFC (WFC) | 2026-12-18 | aufwaerts | 77.07 | 0.263 | 0.714 | 2 |
 | WMT (WMT) | 2026-10-15 | aufwaerts | 116.24 | 1.494 | 3.235 | 47 |
 | XEL (XEL) | 2026-10-02 | aufwaerts | 70.69 | 0.493 | 0.919 | 56 |
 | XEL (XEL) | 2026-12-22 | aufwaerts | 78.41 | 0.171 | 0.281 | 0 |
-| XOM (XOM) | 2026-01-13 | aufwaerts | 124.5 | 0.199 | 0.402 | 236 |
-| XOM (XOM) | 2026-07-13 | aufwaerts | 138.97 | 0.553 | 1.403 | 113 |
-| XOM (XOM) | 2026-11-02 | abwaerts | 184.68 | 0.166 | 0.379 | 34 |
-| XOM (XOM) | 2026-11-04 | abwaerts | 177.2 | 0.643 | 1.659 | 32 |
-| XOM (XOM) | 2026-12-11 | abwaerts | 160.04 | 1.468 | 3.462 | 6 |
-| XOM (XOM) | 2026-12-17 | aufwaerts | 147.57 | 0.299 | 0.739 | 2 |
-| XOM (XOM) | 2026-12-18 | aufwaerts | 150.39 | 0.46 | 1.13 | 1 |
+| XOM (XOM) | 2026-01-13 | aufwaerts | 124.5 | 0.199 | 0.402 | 237 |
+| XOM (XOM) | 2026-07-13 | aufwaerts | 138.97 | 0.553 | 1.403 | 114 |
+| XOM (XOM) | 2026-11-02 | abwaerts | 184.68 | 0.166 | 0.379 | 35 |
+| XOM (XOM) | 2026-11-04 | abwaerts | 177.2 | 0.643 | 1.659 | 33 |
+| XOM (XOM) | 2026-12-11 | abwaerts | 160.04 | 1.468 | 3.462 | 7 |
+| XOM (XOM) | 2026-12-17 | aufwaerts | 147.57 | 0.299 | 0.739 | 3 |
+| XOM (XOM) | 2026-12-18 | aufwaerts | 150.39 | 0.46 | 1.13 | 2 |
+| XOM (XOM) | 2026-12-22 | aufwaerts | 156.35 | 0.65 | 1.497 | 0 |
 | Mais (ZC=F) | 2026-12-15 | aufwaerts | 429.0 | 1.83 | 3.846 | 5 |
 | ZS (ZS) | 2026-06-29 | aufwaerts | 132.54 | 0.232 | 1.471 | 123 |
 | ZS (ZS) | 2026-09-14 | aufwaerts | 165.95 | 0.676 | 4.128 | 70 |

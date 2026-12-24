@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:17:57.262571+00:00",
+ "updated": "2026-12-24T02:40:12.068961+00:00",
  "version": 7,
  "data": {
   "AAPL": {
@@ -19,7 +19,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 341.54,
+    "current": 342.43,
     "high": 425.0,
     "low": 250.0,
     "mean": 350.33212,
@@ -54,7 +54,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 288.17,
+    "current": 290.74,
     "high": 350.0,
     "low": 237.0,
     "mean": 318.64285,
@@ -96,7 +96,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 184.61,
+    "current": 183.6,
     "high": 245.0,
     "low": 164.0,
     "mean": 208.2545,
@@ -123,7 +123,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 105.98,
+    "current": 106.77,
     "high": 130.0,
     "low": 100.0,
     "mean": 119.34852,
@@ -178,15 +178,15 @@
     }
    ],
    "consensus": {
-    "kaufen_pct": 47,
-    "halten_pct": 53,
+    "kaufen_pct": 44,
+    "halten_pct": 56,
     "verkaufen_pct": 0,
-    "total": 19,
+    "total": 18,
     "unclassified": 0
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 223.75,
+    "current": 223.89,
     "high": 300.0,
     "low": 205.0,
     "mean": 244.7636,
@@ -228,7 +228,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 205.89,
+    "current": 205.06,
     "high": 360.0,
     "low": 140.0,
     "mean": 232.39455,
@@ -291,7 +291,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 356.59,
+    "current": 362.62,
     "high": 575.0,
     "low": 323.0,
     "mean": 441.65625,
@@ -347,7 +347,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 312.36,
+    "current": 312.5,
     "high": 370.0,
     "low": 250.0,
     "mean": 314.0588,
@@ -410,7 +410,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 220.12,
+    "current": 215.8,
     "high": 370.0,
     "low": 215.0,
     "mean": 306.9497,
@@ -424,18 +424,10 @@
    "upgrades_30d": 0,
    "downgrades_30d": 0,
    "net_30d": 0,
-   "last_action": "main",
-   "last_firm": "Morgan Stanley",
-   "last_date": "2026-11-23",
-   "actions": [
-    {
-     "date": "2026-11-23",
-     "firm": "Morgan Stanley",
-     "action": "main",
-     "to_grade": "Overweight",
-     "from_grade": "Overweight"
-    }
-   ],
+   "last_action": null,
+   "last_firm": null,
+   "last_date": null,
+   "actions": [],
    "consensus": {
     "kaufen_pct": 70,
     "halten_pct": 30,
@@ -445,7 +437,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 124.81,
+    "current": 125.46,
     "high": 154.0,
     "low": 119.0,
     "mean": 141.86365,
@@ -501,7 +493,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 299.945,
+    "current": 302.12,
     "high": 800.0,
     "low": 370.0,
     "mean": 539.6857,
@@ -520,15 +512,15 @@
    "last_date": null,
    "actions": [],
    "consensus": {
-    "kaufen_pct": 86,
-    "halten_pct": 14,
+    "kaufen_pct": 85,
+    "halten_pct": 15,
     "verkaufen_pct": 0,
-    "total": 21,
+    "total": 20,
     "unclassified": 0
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 475.64,
+    "current": 487.62,
     "high": 1250.0,
     "low": 500.0,
     "mean": 643.3347,
@@ -559,13 +551,6 @@
      "action": "init",
      "to_grade": "Outperform",
      "from_grade": null
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Mizuho",
-     "action": "main",
-     "to_grade": "Neutral",
-     "from_grade": "Neutral"
     }
    ],
    "consensus": {
@@ -577,7 +562,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 466.96,
+    "current": 473.88,
     "high": 550.0,
     "low": 230.0,
     "mean": 445.71234,
@@ -612,7 +597,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 200.66,
+    "current": 201.18,
     "high": 260.0,
     "low": 188.0,
     "mean": 217.83333,
@@ -661,7 +646,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 272.83,
+    "current": 273.24,
     "high": 405.0,
     "low": 230.0,
     "mean": 327.2036,
@@ -696,7 +681,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 226.3,
+    "current": 231.83,
     "high": 305.0,
     "low": 201.73,
     "mean": 249.64662,
@@ -759,7 +744,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 137.85,
+    "current": 152.91,
     "high": 300.0,
     "low": 90.0,
     "mean": 149.07689,
@@ -773,18 +758,10 @@
    "upgrades_30d": 0,
    "downgrades_30d": 0,
    "net_30d": 0,
-   "last_action": "main",
-   "last_firm": "Baird",
-   "last_date": "2026-11-23",
-   "actions": [
-    {
-     "date": "2026-11-23",
-     "firm": "Baird",
-     "action": "main",
-     "to_grade": "Outperform",
-     "from_grade": "Outperform"
-    }
-   ],
+   "last_action": null,
+   "last_firm": null,
+   "last_date": null,
+   "actions": [],
    "consensus": {
     "kaufen_pct": 91,
     "halten_pct": 9,
@@ -794,7 +771,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 77.5,
+    "current": 78.31,
     "high": 130.0,
     "low": 85.0,
     "mean": 105.21053,
@@ -843,11 +820,11 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 497.6,
+    "current": 496.49,
     "high": 655.0,
     "low": 347.0,
-    "mean": 490.68854,
-    "median": 485.0
+    "mean": 491.27676,
+    "median": 495.0
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -870,7 +847,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 187.13,
+    "current": 187.6,
     "high": 500.0,
     "low": 125.0,
     "mean": 264.905,
@@ -897,18 +874,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 1241.5445,
-    "high": 2586.2768,
-    "low": 761.1938,
-    "mean": 1810.5537,
-    "median": 1893.8929
+    "current": 1261.0,
+    "high": 2596.5307,
+    "low": 764.2117,
+    "mean": 1817.7321,
+    "median": 1901.4019
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.919663,
-    "tag": "2026-12-21",
+    "faktor": 0.923803,
+    "tag": "2026-12-23",
     "quelle": "ASML.AS",
     "waehrung": "EUR"
    }
@@ -938,7 +915,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 388.94,
+    "current": 399.65,
     "high": 690.0,
     "low": 350.0,
     "mean": 502.06512,
@@ -965,7 +942,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 431.99,
+    "current": 423.93,
     "high": 700.0,
     "low": 380.0,
     "mean": 521.85,
@@ -1000,7 +977,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 300.29,
+    "current": 302.54,
     "high": 425.0,
     "low": 329.0,
     "mean": 364.29,
@@ -1027,18 +1004,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 138.1647,
-    "high": 188.8248,
-    "low": 124.3097,
-    "mean": 166.8648,
-    "median": 171.5159
+    "current": 138.62,
+    "high": 188.3104,
+    "low": 123.971,
+    "mean": 166.4102,
+    "median": 171.0486
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.78677,
-    "tag": "2026-12-21",
+    "faktor": 0.784627,
+    "tag": "2026-12-23",
     "quelle": "AZN.L",
     "waehrung": "GBP"
    }
@@ -1075,10 +1052,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 161.02,
+    "current": 161.19,
     "high": 305.0,
     "low": 153.0,
-    "mean": 230.10715,
+    "mean": 229.75,
     "median": 232.5
    },
    "konsens_firmen": [],
@@ -1089,18 +1066,10 @@
    "upgrades_30d": 0,
    "downgrades_30d": 0,
    "net_30d": 0,
-   "last_action": "main",
-   "last_firm": "Susquehanna",
-   "last_date": "2026-11-23",
-   "actions": [
-    {
-     "date": "2026-11-23",
-     "firm": "Susquehanna",
-     "action": "main",
-     "to_grade": "Positive",
-     "from_grade": "Positive"
-    }
-   ],
+   "last_action": null,
+   "last_firm": null,
+   "last_date": null,
+   "actions": [],
    "consensus": {
     "kaufen_pct": 100,
     "halten_pct": 0,
@@ -1110,18 +1079,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 84.3802,
-    "high": 203.7393,
-    "low": 77.4228,
-    "mean": 153.3653,
-    "median": 155.5375
+    "current": 81.9525,
+    "high": 196.9408,
+    "low": 74.8393,
+    "mean": 148.2477,
+    "median": 150.3475
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.996813,
-    "tag": "2026-12-21",
+    "faktor": 0.962788,
+    "tag": "2026-12-22",
     "quelle": "9988.HK",
     "waehrung": "HKD"
    }
@@ -1165,7 +1134,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 46.53,
+    "current": 46.89,
     "high": 71.0,
     "low": 54.0,
     "mean": 61.19565,
@@ -1192,18 +1161,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 21.6073,
-    "high": 28.0009,
-    "low": 23.8941,
-    "mean": 26.1622,
-    "median": 26.5915
+    "current": 21.7,
+    "high": 28.0967,
+    "low": 23.9758,
+    "mean": 26.2517,
+    "median": 26.6825
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.933363,
-    "tag": "2026-12-21",
+    "faktor": 0.936556,
+    "tag": "2026-12-23",
     "quelle": "BBVA.MC",
     "waehrung": "EUR"
    }
@@ -1225,18 +1194,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 57.0887,
-    "high": 69.4714,
-    "low": 51.1493,
-    "mean": 59.6015,
-    "median": 58.7835
+    "current": 57.81,
+    "high": 68.9387,
+    "low": 50.757,
+    "mean": 59.1444,
+    "median": 58.3327
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.763422,
-    "tag": "2026-12-21",
+    "faktor": 0.757568,
+    "tag": "2026-12-23",
     "quelle": "BHP.AX",
     "waehrung": "AUD"
    }
@@ -1294,7 +1263,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 298.19,
+    "current": 300.63,
     "high": 383.0,
     "low": 210.0,
     "mean": 299.32062,
@@ -1336,7 +1305,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 152.83,
+    "current": 151.22,
     "high": 267.0,
     "low": 150.0,
     "mean": 213.42857,
@@ -1363,7 +1332,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 47.75,
+    "current": 48.28,
     "high": 85.0,
     "low": 50.0,
     "mean": 68.6087,
@@ -1390,7 +1359,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 1118.57,
+    "current": 1129.72,
     "high": 1450.0,
     "low": 1250.0,
     "mean": 1372.7778,
@@ -1417,11 +1386,11 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 146.56,
-    "high": 181.931,
-    "low": 146.794,
-    "mean": 162.29395,
-    "median": 158.15686
+    "current": 148.0,
+    "high": 181.79413,
+    "low": 146.68358,
+    "mean": 162.17184,
+    "median": 158.03787
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -1431,18 +1400,10 @@
    "upgrades_30d": 0,
    "downgrades_30d": 0,
    "net_30d": 0,
-   "last_action": "reit",
-   "last_firm": "RBC Capital",
-   "last_date": "2026-11-23",
-   "actions": [
-    {
-     "date": "2026-11-23",
-     "firm": "RBC Capital",
-     "action": "reit",
-     "to_grade": "Sector Perform",
-     "from_grade": "Sector Perform"
-    }
-   ],
+   "last_action": null,
+   "last_firm": null,
+   "last_date": null,
+   "actions": [],
    "consensus": {
     "kaufen_pct": 14,
     "halten_pct": 71,
@@ -1452,7 +1413,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 56.06,
+    "current": 56.1,
     "high": 80.0,
     "low": 40.0,
     "mean": 64.125,
@@ -1479,11 +1440,11 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 79.48,
-    "high": 94.75357,
-    "low": 78.42384,
-    "mean": 88.87603,
-    "median": 93.450676
+    "current": 80.2,
+    "high": 94.68228,
+    "low": 78.36484,
+    "mean": 88.809166,
+    "median": 93.38037
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -1514,7 +1475,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 140.63,
+    "current": 141.28,
     "high": 182.0,
     "low": 135.0,
     "mean": 164.1,
@@ -1549,18 +1510,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 5.6688,
-    "high": 9.5374,
-    "low": 5.0988,
-    "mean": 7.1831,
-    "median": 7.256
+    "current": 5.637,
+    "high": 9.5566,
+    "low": 5.1091,
+    "mean": 7.1976,
+    "median": 7.2706
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.130739,
-    "tag": "2026-12-21",
+    "faktor": 0.131002,
+    "tag": "2026-12-23",
     "quelle": "BP.L",
     "waehrung": "GBP"
    }
@@ -1582,7 +1543,7 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 584.17,
+    "current": 585.42,
     "high": 628.0,
     "low": 510.0,
     "mean": 564.6667,
@@ -1609,18 +1570,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 44.8193,
-    "high": 58.5414,
-    "low": 49.1748,
-    "mean": 54.6647,
-    "median": 55.0289
+    "current": 45.75,
+    "high": 58.9359,
+    "low": 49.5062,
+    "mean": 55.0331,
+    "median": 55.3998
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.780552,
-    "tag": "2026-12-21",
+    "faktor": 0.785812,
+    "tag": "2026-12-23",
     "quelle": "BATS.L",
     "waehrung": "GBP"
    }
@@ -1678,7 +1639,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 110.43,
+    "current": 111.48,
     "high": 170.0,
     "low": 127.0,
     "mean": 147.60417,
@@ -1705,7 +1666,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 574.32,
+    "current": 586.4,
     "high": 1013.0,
     "low": 575.0,
     "mean": 774.7604,
@@ -1732,10 +1693,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 359.12,
+    "current": 360.47,
     "high": 438.0,
     "low": 314.0,
-    "mean": 379.78262,
+    "mean": 378.0435,
     "median": 380.0
    },
    "konsens_firmen": [],
@@ -1788,11 +1749,11 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 115.1,
-    "high": 130.29207,
-    "low": 94.58222,
-    "mean": 118.19345,
-    "median": 117.38419
+    "current": 115.82,
+    "high": 130.22241,
+    "low": 94.531654,
+    "mean": 118.130264,
+    "median": 117.321434
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -1815,7 +1776,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 277.71,
+    "current": 278.68,
     "high": 470.0,
     "low": 300.0,
     "mean": 409.28458,
@@ -1850,7 +1811,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 183.18,
+    "current": 184.87,
     "high": 205.0,
     "low": 164.0,
     "mean": 187.22221,
@@ -1874,13 +1835,6 @@
      "action": "main",
      "to_grade": "Overweight",
      "from_grade": "Overweight"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Morgan Stanley",
-     "action": "main",
-     "to_grade": "Overweight",
-     "from_grade": "Overweight"
     }
    ],
    "consensus": {
@@ -1892,7 +1846,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 279.81,
+    "current": 281.66,
     "high": 400.0,
     "low": 238.0,
     "mean": 334.45166,
@@ -1927,7 +1881,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 175.69,
+    "current": 179.18,
     "high": 345.0,
     "low": 73.0,
     "mean": 170.88235,
@@ -1938,21 +1892,13 @@
    "merged_ziele": {}
   },
   "CL": {
-   "upgrades_30d": 1,
+   "upgrades_30d": 0,
    "downgrades_30d": 0,
-   "net_30d": 1,
-   "last_action": "up",
-   "last_firm": "Argus Research",
-   "last_date": "2026-11-23",
-   "actions": [
-    {
-     "date": "2026-11-23",
-     "firm": "Argus Research",
-     "action": "up",
-     "to_grade": "Buy",
-     "from_grade": "Hold"
-    }
-   ],
+   "net_30d": 0,
+   "last_action": null,
+   "last_firm": null,
+   "last_date": null,
+   "actions": [],
    "consensus": {
     "kaufen_pct": 73,
     "halten_pct": 27,
@@ -1962,7 +1908,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 95.11,
+    "current": 95.81,
     "high": 112.0,
     "low": 88.0,
     "mean": 102.35,
@@ -1989,11 +1935,11 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 104.31,
-    "high": 123.872055,
-    "low": 105.316826,
-    "mean": 117.03295,
-    "median": 121.90996
+    "current": 105.16,
+    "high": 123.81941,
+    "low": 105.27207,
+    "mean": 116.983215,
+    "median": 121.85815
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -2031,7 +1977,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 26.93,
+    "current": 27.1,
     "high": 42.0,
     "low": 17.0,
     "mean": 29.45455,
@@ -2058,11 +2004,11 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 45.88,
-    "high": 55.90267,
-    "low": 43.214912,
-    "mean": 48.4765,
-    "median": 47.39421
+    "current": 45.82,
+    "high": 55.863342,
+    "low": 43.18451,
+    "mean": 48.442398,
+    "median": 47.36087
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -2092,15 +2038,15 @@
     }
    ],
    "consensus": {
-    "kaufen_pct": 91,
-    "halten_pct": 9,
+    "kaufen_pct": 90,
+    "halten_pct": 10,
     "verkaufen_pct": 0,
-    "total": 11,
+    "total": 10,
     "unclassified": 0
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 169.88,
+    "current": 170.83,
     "high": 290.0,
     "low": 196.0,
     "mean": 247.33455,
@@ -2135,7 +2081,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 135.24,
+    "current": 135.37,
     "high": 185.0,
     "low": 122.0,
     "mean": 154.31033,
@@ -2198,11 +2144,11 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 1047.7,
+    "current": 1046.57,
     "high": 1315.0,
     "low": 770.0,
-    "mean": 1117.4445,
-    "median": 1135.0
+    "mean": 1119.4722,
+    "median": 1142.5
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -2240,7 +2186,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 33.58,
+    "current": 33.83,
     "high": 55.0,
     "low": 23.0,
     "mean": 38.54545,
@@ -2303,7 +2249,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 154.69,
+    "current": 153.8,
     "high": 475.0,
     "low": 145.0,
     "mean": 244.93388,
@@ -2366,7 +2312,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 253.46,
+    "current": 257.07,
     "high": 320.0,
     "low": 174.0,
     "mean": 257.894,
@@ -2401,7 +2347,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 130.62,
+    "current": 131.09,
     "high": 160.0,
     "low": 109.0,
     "mean": 129.04167,
@@ -2436,7 +2382,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 32.15,
+    "current": 31.36,
     "high": 50.0,
     "low": 26.0,
     "mean": 35.66667,
@@ -2471,10 +2417,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 48.46,
+    "current": 49.09,
     "high": 60.0,
     "low": 32.0,
-    "mean": 53.41609,
+    "mean": 53.45957,
     "median": 54.57
    },
    "konsens_firmen": [],
@@ -2498,7 +2444,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 224.3,
+    "current": 225.12,
     "high": 266.0,
     "low": 186.0,
     "mean": 234.8125,
@@ -2525,7 +2471,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 60.05,
+    "current": 59.72,
     "high": 84.0,
     "low": 47.0,
     "mean": 69.97037,
@@ -2552,7 +2498,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 79.17,
+    "current": 79.34,
     "high": 146.0,
     "low": 86.0,
     "mean": 109.19077,
@@ -2594,7 +2540,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 208.29,
+    "current": 208.5,
     "high": 272.0,
     "low": 202.0,
     "mean": 241.52,
@@ -2629,7 +2575,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 174.89,
+    "current": 174.54,
     "high": 330.0,
     "low": 185.0,
     "mean": 246.84256,
@@ -2656,7 +2602,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 196.45,
+    "current": 195.2,
     "high": 330.0,
     "low": 168.75,
     "mean": 267.5073,
@@ -2705,7 +2651,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 630.77,
+    "current": 638.08,
     "high": 891.0,
     "low": 590.0,
     "mean": 704.05334,
@@ -2768,7 +2714,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 348.72,
+    "current": 360.77,
     "high": 700.0,
     "low": 325.0,
     "mean": 474.65384,
@@ -2803,7 +2749,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 237.43,
+    "current": 236.64,
     "high": 310.0,
     "low": 220.0,
     "mean": 263.56522,
@@ -2830,7 +2776,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 132.15,
+    "current": 134.94,
     "high": 195.0,
     "low": 86.0,
     "mean": 138.42656,
@@ -2854,13 +2800,6 @@
      "action": "main",
      "to_grade": "Buy",
      "from_grade": "Buy"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Morgan Stanley",
-     "action": "main",
-     "to_grade": "Equal-Weight",
-     "from_grade": "Equal-Weight"
     }
    ],
    "consensus": {
@@ -2872,7 +2811,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 126.88,
+    "current": 127.59,
     "high": 145.0,
     "low": 121.0,
     "mean": 135.5,
@@ -2921,7 +2860,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 80.34,
+    "current": 80.56,
     "high": 115.0,
     "low": 78.0,
     "mean": 97.11111,
@@ -2963,7 +2902,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 161.89,
+    "current": 164.4,
     "high": 209.0,
     "low": 113.0,
     "mean": 182.25851,
@@ -2990,11 +2929,11 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 48.48,
-    "high": 58.54308,
-    "low": 44.472946,
-    "mean": 50.38761,
-    "median": 48.145565
+    "current": 48.99,
+    "high": 58.50271,
+    "low": 44.44228,
+    "mean": 50.352867,
+    "median": 48.112366
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -3025,7 +2964,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 1054.42,
+    "current": 1061.93,
     "high": 1380.0,
     "low": 1100.0,
     "mean": 1230.4375,
@@ -3052,18 +2991,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 388.8939,
-    "high": 489.6147,
-    "low": 332.7381,
-    "mean": 411.0515,
-    "median": 409.6776
+    "current": 384.2,
+    "high": 489.236,
+    "low": 332.4808,
+    "mean": 410.7336,
+    "median": 409.3607
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 9.992136,
-    "tag": "2026-12-21",
+    "faktor": 9.984408,
+    "tag": "2026-12-23",
     "quelle": "EQNR.OL",
     "waehrung": "NOK"
    }
@@ -3096,13 +3035,6 @@
      "action": "main",
      "to_grade": "Outperform",
      "from_grade": "Outperform"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Baird",
-     "action": "main",
-     "to_grade": "Outperform",
-     "from_grade": "Outperform"
     }
    ],
    "consensus": {
@@ -3114,7 +3046,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 329.44,
+    "current": 335.89,
     "high": 556.0,
     "low": 333.0,
     "mean": 436.46155,
@@ -3149,7 +3081,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 43.62,
+    "current": 43.69,
     "high": 58.0,
     "low": 38.0,
     "mean": 47.82353,
@@ -3184,7 +3116,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 173.05,
+    "current": 172.18,
     "high": 265.0,
     "low": 180.0,
     "mean": 232.2,
@@ -3219,7 +3151,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 51.22,
+    "current": 52.06,
     "high": 60.0,
     "low": 39.9,
     "mean": 51.37692,
@@ -3254,7 +3186,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 305.6,
+    "current": 309.44,
     "high": 425.0,
     "low": 160.0,
     "mean": 357.07693,
@@ -3310,7 +3242,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 196.73,
+    "current": 199.41,
     "high": 240.0,
     "low": 110.0,
     "mean": 154.52081,
@@ -3345,11 +3277,11 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 378.31,
+    "current": 379.17,
     "high": 457.0,
     "low": 320.0,
-    "mean": 415.23544,
-    "median": 425.0
+    "mean": 413.23544,
+    "median": 415.5
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -3380,10 +3312,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 347.91,
+    "current": 356.07,
     "high": 431.0,
     "low": 245.0,
-    "mean": 377.36365,
+    "mean": 377.68182,
     "median": 380.0
    },
    "konsens_firmen": [],
@@ -3422,7 +3354,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 78.54,
+    "current": 79.06,
     "high": 100.43,
     "low": 75.0,
     "mean": 90.0187,
@@ -3464,7 +3396,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 799.2,
+    "current": 814.77,
     "high": 1400.0,
     "low": 498.0,
     "mean": 1097.464,
@@ -3491,7 +3423,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 37.72,
+    "current": 38.04,
     "high": 140.0,
     "low": 38.0,
     "mean": 62.72727,
@@ -3522,13 +3454,6 @@
      "action": "init",
      "to_grade": "Outperform",
      "from_grade": null
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Mizuho",
-     "action": "main",
-     "to_grade": "Outperform",
-     "from_grade": "Outperform"
     }
    ],
    "consensus": {
@@ -3540,10 +3465,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 161.51,
+    "current": 161.97,
     "high": 200.0,
     "low": 131.0,
-    "mean": 178.3077,
+    "mean": 178.5,
     "median": 182.5
    },
    "konsens_firmen": [],
@@ -3567,7 +3492,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 106.99,
+    "current": 109.1,
     "high": 220.0,
     "low": 120.0,
     "mean": 169.94444,
@@ -3609,7 +3534,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 89.3,
+    "current": 90.61,
     "high": 132.0,
     "low": 76.0,
     "mean": 103.33333,
@@ -3636,7 +3561,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 286.02,
+    "current": 285.5,
     "high": 460.0,
     "low": 320.0,
     "mean": 389.2,
@@ -3663,7 +3588,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 289.92,
+    "current": 289.42,
     "high": 500.0,
     "low": 300.0,
     "mean": 391.76465,
@@ -3705,7 +3630,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 811.48,
+    "current": 815.61,
     "high": 1250.0,
     "low": 730.0,
     "mean": 1010.5238,
@@ -3747,18 +3672,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 19.0505,
-    "high": 27.4843,
-    "low": 19.239,
-    "mean": 22.2876,
-    "median": 21.9482
+    "current": 19.18,
+    "high": 27.428,
+    "low": 19.1996,
+    "mean": 22.2419,
+    "median": 21.9032
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.392633,
-    "tag": "2026-12-21",
+    "faktor": 0.391828,
+    "tag": "2026-12-23",
     "quelle": "GSK.L",
     "waehrung": "GBP"
    }
@@ -3784,13 +3709,6 @@
      "action": "main",
      "to_grade": "Hold",
      "from_grade": "Hold"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Guggenheim",
-     "action": "main",
-     "to_grade": "Buy",
-     "from_grade": "Buy"
     }
    ],
    "consensus": {
@@ -3802,7 +3720,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 330.44,
+    "current": 331.41,
     "high": 420.0,
     "low": 310.0,
     "mean": 375.65625,
@@ -3829,18 +3747,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 859.6317,
-    "high": 1094.6849,
-    "low": 796.6874,
-    "mean": 966.9717,
-    "median": 988.2572
+    "current": 865.0,
+    "high": 1103.0818,
+    "low": 802.7985,
+    "mean": 974.389,
+    "median": 995.8378
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 30.407914,
-    "tag": "2026-12-21",
+    "faktor": 30.641162,
+    "tag": "2026-12-23",
     "quelle": "HDFCBANK.NS",
     "waehrung": "INR"
    }
@@ -3884,7 +3802,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 229.11,
+    "current": 231.82,
     "high": 290.0,
     "low": 186.0,
     "mean": 255.3913,
@@ -3926,11 +3844,11 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 169.71,
+    "current": 173.29,
     "high": 261.0,
     "low": 165.0,
-    "mean": 190.5625,
-    "median": 187.5
+    "mean": 190.1875,
+    "median": 186.5
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -3953,18 +3871,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 12.0184,
-    "high": 17.4167,
-    "low": 13.9893,
-    "mean": 16.0126,
-    "median": 16.6318
+    "current": 12.172,
+    "high": 17.4587,
+    "low": 14.023,
+    "mean": 16.0512,
+    "median": 16.6718
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.155437,
-    "tag": "2026-12-21",
+    "faktor": 0.155812,
+    "tag": "2026-12-23",
     "quelle": "HSBA.L",
     "waehrung": "GBP"
    }
@@ -4008,7 +3926,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 280.76,
+    "current": 280.08,
     "high": 345.0,
     "low": 174.0,
     "mean": 276.35376,
@@ -4035,18 +3953,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 1629.7129,
-    "high": 1992.3141,
-    "low": 1593.8513,
-    "mean": 1770.9459,
-    "median": 1748.809
+    "current": 1632.1,
+    "high": 1994.6904,
+    "low": 1595.7523,
+    "mean": 1773.0581,
+    "median": 1750.8949
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 44.273646,
-    "tag": "2026-12-21",
+    "faktor": 44.326453,
+    "tag": "2026-12-23",
     "quelle": "ICICIBANK.NS",
     "waehrung": "INR"
    }
@@ -4076,7 +3994,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 724.95,
+    "current": 724.43,
     "high": 810.0,
     "low": 470.0,
     "mean": 724.6667,
@@ -4111,7 +4029,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 232.47,
+    "current": 231.91,
     "high": 310.0,
     "low": 165.0,
     "mean": 247.33333,
@@ -4138,18 +4056,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 27.0138,
-    "high": 40.0964,
-    "low": 29.8392,
-    "mean": 34.1907,
-    "median": 32.6366
+    "current": 27.275,
+    "high": 40.124,
+    "low": 29.8597,
+    "mean": 34.2143,
+    "median": 32.6591
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.932475,
-    "tag": "2026-12-21",
+    "faktor": 0.933117,
+    "tag": "2026-12-23",
     "quelle": "INGA.AS",
     "waehrung": "EUR"
    }
@@ -4171,7 +4089,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 56.87,
+    "current": 58.0,
     "high": 160.0,
     "low": 50.0,
     "mean": 86.80952,
@@ -4195,20 +4113,6 @@
      "action": "main",
      "to_grade": "Positive",
      "from_grade": "Positive"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Citigroup",
-     "action": "main",
-     "to_grade": "Buy",
-     "from_grade": "Buy"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Mizuho",
-     "action": "main",
-     "to_grade": "Outperform",
-     "from_grade": "Outperform"
     }
    ],
    "consensus": {
@@ -4220,7 +4124,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 278.02,
+    "current": 279.0,
     "high": 670.0,
     "low": 270.0,
     "mean": 356.20844,
@@ -4247,7 +4151,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 431.72,
+    "current": 436.0,
     "high": 685.0,
     "low": 324.0,
     "mean": 487.85187,
@@ -4289,7 +4193,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 254.42,
+    "current": 256.17,
     "high": 320.0,
     "low": 220.0,
     "mean": 285.75635,
@@ -4338,7 +4242,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 307.5,
+    "current": 308.99,
     "high": 425.0,
     "low": 312.0,
     "mean": 369.95834,
@@ -4365,7 +4269,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 32.81,
+    "current": 33.16,
     "high": 42.0,
     "low": 32.0,
     "mean": 38.88095,
@@ -4392,7 +4296,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 23.64,
+    "current": 23.9,
     "high": 41.0,
     "low": 20.0,
     "mean": 25.16667,
@@ -4434,7 +4338,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 138.395,
+    "current": 140.57,
     "high": 260.0,
     "low": 145.0,
     "mean": 206.8077,
@@ -4469,7 +4373,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 93.28,
+    "current": 93.59,
     "high": 112.0,
     "low": 88.0,
     "mean": 101.04,
@@ -4496,7 +4400,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 502.56,
+    "current": 504.7,
     "high": 610.0,
     "low": 420.0,
     "mean": 558.7185,
@@ -4559,7 +4463,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 1321.72,
+    "current": 1329.23,
     "high": 1795.0,
     "low": 960.0,
     "mean": 1531.4257,
@@ -4594,11 +4498,11 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 614.74,
+    "current": 620.56,
     "high": 765.0,
     "low": 498.0,
-    "mean": 660.125,
-    "median": 667.5
+    "mean": 665.25,
+    "median": 674.0
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -4629,7 +4533,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 216.64,
+    "current": 218.14,
     "high": 290.0,
     "low": 190.0,
     "mean": 249.75758,
@@ -4671,7 +4575,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 180.08,
+    "current": 181.28,
     "high": 435.0,
     "low": 204.0,
     "mean": 327.23334,
@@ -4734,7 +4638,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 91.71,
+    "current": 95.47,
     "high": 255.0,
     "low": 44.0,
     "mean": 94.99643,
@@ -4792,12 +4696,12 @@
     "kaufen_pct": 91,
     "halten_pct": 9,
     "verkaufen_pct": 0,
-    "total": 23,
+    "total": 22,
     "unclassified": 0
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 669.88,
+    "current": 673.37,
     "high": 800.0,
     "low": 570.0,
     "mean": 734.78375,
@@ -4846,7 +4750,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 400.42,
+    "current": 399.05,
     "high": 479.0,
     "low": 302.0,
     "mean": 426.65384,
@@ -4881,7 +4785,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 283.91,
+    "current": 284.84,
     "high": 360.0,
     "low": 230.0,
     "mean": 298.7,
@@ -4944,7 +4848,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 66.14,
+    "current": 66.845,
     "high": 120.0,
     "low": 60.0,
     "mean": 84.48,
@@ -4971,7 +4875,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 1080.21,
+    "current": 1086.48,
     "high": 1260.0,
     "low": 965.0,
     "mean": 1174.5,
@@ -5034,7 +4938,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 282.55,
+    "current": 282.17,
     "high": 560.0,
     "low": 300.0,
     "mean": 406.84055,
@@ -5061,7 +4965,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 62.66,
+    "current": 63.27,
     "high": 77.0,
     "low": 56.0,
     "mean": 71.6087,
@@ -5124,7 +5028,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 93.1,
+    "current": 93.34,
     "high": 121.0,
     "low": 95.0,
     "mean": 108.0,
@@ -5151,7 +5055,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 1508.9,
+    "current": 1517.36,
     "high": 2700.0,
     "low": 1600.0,
     "mean": 2129.6824,
@@ -5196,13 +5100,6 @@
      "action": "main",
      "to_grade": "Overweight",
      "from_grade": "Overweight"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Morgan Stanley",
-     "action": "main",
-     "to_grade": "Overweight",
-     "from_grade": "Overweight"
     }
    ],
    "consensus": {
@@ -5214,7 +5111,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 732.04,
+    "current": 730.22,
     "high": 1050.0,
     "low": 685.0,
     "mean": 840.88336,
@@ -5241,18 +5138,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 7535.5302,
-    "high": 10580.8719,
-    "low": 8255.8977,
-    "mean": 9418.3848,
-    "median": 9418.3848
+    "current": 7460.9999,
+    "high": 10442.572,
+    "low": 8147.987,
+    "mean": 9295.2795,
+    "median": 9295.2795
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 809.401739,
-    "tag": "2026-12-21",
+    "faktor": 798.822257,
+    "tag": "2026-12-23",
     "quelle": "8411.T",
     "waehrung": "JPY"
    }
@@ -5282,7 +5179,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 184.85,
+    "current": 185.48,
     "high": 230.0,
     "low": 125.0,
     "mean": 193.83765,
@@ -5317,7 +5214,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 44.52,
+    "current": 44.4,
     "high": 57.0,
     "low": 37.0,
     "mean": 50.4,
@@ -5344,7 +5241,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 76.4,
+    "current": 76.83,
     "high": 88.0,
     "low": 59.0,
     "mean": 74.85714,
@@ -5375,13 +5272,6 @@
      "action": "down",
      "to_grade": "Neutral",
      "from_grade": "Buy"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Citigroup",
-     "action": "main",
-     "to_grade": "Neutral",
-     "from_grade": "Neutral"
     }
    ],
    "consensus": {
@@ -5393,7 +5283,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 367.24,
+    "current": 364.73,
     "high": 564.0,
     "low": 236.0,
     "mean": 423.5,
@@ -5412,15 +5302,15 @@
    "last_date": null,
    "actions": [],
    "consensus": {
-    "kaufen_pct": 71,
-    "halten_pct": 29,
+    "kaufen_pct": 67,
+    "halten_pct": 33,
     "verkaufen_pct": 0,
-    "total": 14,
+    "total": 12,
     "unclassified": 0
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 136.19,
+    "current": 137.88,
     "high": 186.0,
     "low": 105.0,
     "mean": 161.38461,
@@ -5447,15 +5337,15 @@
     }
    ],
    "consensus": {
-    "kaufen_pct": 18,
-    "halten_pct": 45,
-    "verkaufen_pct": 36,
-    "total": 11,
+    "kaufen_pct": 20,
+    "halten_pct": 40,
+    "verkaufen_pct": 40,
+    "total": 10,
     "unclassified": 0
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 249.31,
+    "current": 252.12,
     "high": 305.0,
     "low": 45.0,
     "mean": 169.89474,
@@ -5518,7 +5408,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 161.53,
+    "current": 164.58,
     "high": 370.0,
     "low": 145.0,
     "mean": 254.8569,
@@ -5553,7 +5443,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 167.29,
+    "current": 167.72,
     "high": 262.0,
     "low": 185.0,
     "mean": 208.90909,
@@ -5588,10 +5478,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 458.91,
+    "current": 460.21,
     "high": 870.0,
     "low": 440.0,
-    "mean": 634.13947,
+    "mean": 635.32465,
     "median": 630.0
    },
    "konsens_firmen": [],
@@ -5615,7 +5505,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 61.51,
+    "current": 61.41,
     "high": 435.0,
     "low": 75.0,
     "mean": 204.66667,
@@ -5678,11 +5568,11 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 773.915,
+    "current": 771.03,
     "high": 3000.0,
     "low": 361.0,
-    "mean": 1298.6888,
-    "median": 1200.0
+    "mean": 1287.3696,
+    "median": 1175.0
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -5705,18 +5595,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 3042.7768,
-    "high": 4275.7863,
-    "low": 3384.4445,
-    "mean": 3830.1146,
-    "median": 3830.1146
+    "current": 3030.0001,
+    "high": 4235.3989,
+    "low": 3352.4764,
+    "mean": 3793.9368,
+    "median": 3793.9368
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 161.164024,
-    "tag": "2026-12-21",
+    "faktor": 159.641732,
+    "tag": "2026-12-23",
     "quelle": "8306.T",
     "waehrung": "JPY"
    }
@@ -5746,7 +5636,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 83.04,
+    "current": 83.53,
     "high": 115.0,
     "low": 57.0,
     "mean": 95.04737,
@@ -5781,7 +5671,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 106.51,
+    "current": 107.8,
     "high": 165.0,
     "low": 70.0,
     "mean": 131.9857,
@@ -5812,13 +5702,6 @@
      "action": "main",
      "to_grade": "Buy",
      "from_grade": "Buy"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "TD Cowen",
-     "action": "reit",
-     "to_grade": "Buy",
-     "from_grade": "Buy"
     }
    ],
    "consensus": {
@@ -5830,7 +5713,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 388.59,
+    "current": 395.37,
     "high": 500.0,
     "low": 203.0,
     "mean": 379.3088,
@@ -5865,7 +5748,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 63.2,
+    "current": 64.75,
     "high": 126.0,
     "low": 57.0,
     "mean": 83.24091,
@@ -5900,7 +5783,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 32.62,
+    "current": 33.01,
     "high": 60.0,
     "low": 19.0,
     "mean": 35.40789,
@@ -5942,7 +5825,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 78.9,
+    "current": 78.08,
     "high": 266.0,
     "low": 70.0,
     "mean": 147.17174,
@@ -5953,9 +5836,9 @@
    "merged_ziele": {}
   },
   "NVDA": {
-   "upgrades_30d": 3,
+   "upgrades_30d": 2,
    "downgrades_30d": 0,
-   "net_30d": 3,
+   "net_30d": 2,
    "last_action": "init",
    "last_firm": "Canaccord Genuity",
    "last_date": "2026-12-09",
@@ -6005,7 +5888,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 134.93,
+    "current": 140.81,
     "high": 350.0,
     "low": 135.0,
     "mean": 231.21103,
@@ -6047,18 +5930,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 274.0533,
-    "high": 440.8161,
-    "low": 271.2713,
-    "mean": 317.3568,
-    "median": 311.3411
+    "current": 273.95,
+    "high": 434.6725,
+    "low": 267.4906,
+    "mean": 312.9339,
+    "median": 307.0019
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 7.068695,
-    "tag": "2026-12-21",
+    "faktor": 6.974288,
+    "tag": "2026-12-23",
     "quelle": "NOVO-B.CO",
     "waehrung": "DKK"
    }
@@ -6088,18 +5971,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 129.5418,
-    "high": 161.9597,
-    "low": 112.5923,
-    "mean": 140.3939,
-    "median": 146.37
+    "current": 130.9,
+    "high": 161.8293,
+    "low": 112.5017,
+    "mean": 140.2809,
+    "median": 146.2521
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.866095,
-    "tag": "2026-12-21",
+    "faktor": 0.865397,
+    "tag": "2026-12-23",
     "quelle": "NOVN.SW",
     "waehrung": "CHF"
    }
@@ -6129,7 +6012,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 265.04,
+    "current": 269.74,
     "high": 400.0,
     "low": 175.0,
     "mean": 301.2069,
@@ -6171,7 +6054,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 169.64,
+    "current": 172.02,
     "high": 245.0,
     "low": 158.0,
     "mean": 212.19048,
@@ -6195,13 +6078,6 @@
      "action": "down",
      "to_grade": "Sell",
      "from_grade": "Neutral"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Cantor Fitzgerald",
-     "action": "main",
-     "to_grade": "Neutral",
-     "from_grade": "Neutral"
     }
    ],
    "consensus": {
@@ -6213,7 +6089,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 68.06,
+    "current": 69.32,
     "high": 125.0,
     "low": 70.0,
     "mean": 93.48,
@@ -6276,7 +6152,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 118.06,
+    "current": 117.82,
     "high": 400.0,
     "low": 100.0,
     "mean": 204.25269,
@@ -6303,7 +6179,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 88.13,
+    "current": 88.65,
     "high": 122.0,
     "low": 91.0,
     "mean": 106.40741,
@@ -6352,7 +6228,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 492.88,
+    "current": 496.6,
     "high": 560.0,
     "low": 190.0,
     "mean": 436.18463,
@@ -6401,11 +6277,11 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 109.5,
+    "current": 110.8,
     "high": 150.0,
     "low": 96.0,
-    "mean": 118.0,
-    "median": 115.0
+    "mean": 118.66667,
+    "median": 117.0
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -6436,18 +6312,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 47.2848,
-    "high": 77.0018,
-    "low": 47.0567,
-    "mean": 59.9452,
-    "median": 58.7495
+    "current": 46.35,
+    "high": 76.5413,
+    "low": 46.7752,
+    "mean": 59.5866,
+    "median": 58.3982
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 2.85192,
-    "tag": "2026-12-21",
+    "faktor": 2.834862,
+    "tag": "2026-12-23",
     "quelle": "PETR3.SA",
     "waehrung": "BRL"
    }
@@ -6477,7 +6353,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 105.13,
+    "current": 106.28,
     "high": 150.0,
     "low": 113.0,
     "mean": 125.91375,
@@ -6488,35 +6364,27 @@
    "merged_ziele": {}
   },
   "PDD": {
-   "upgrades_30d": 1,
+   "upgrades_30d": 0,
    "downgrades_30d": 0,
-   "net_30d": 1,
-   "last_action": "up",
-   "last_firm": "Bernstein",
-   "last_date": "2026-11-23",
-   "actions": [
-    {
-     "date": "2026-11-23",
-     "firm": "Bernstein",
-     "action": "up",
-     "to_grade": "Outperform",
-     "from_grade": "Market Perform"
-    }
-   ],
+   "net_30d": 0,
+   "last_action": null,
+   "last_firm": null,
+   "last_date": null,
+   "actions": [],
    "consensus": {
-    "kaufen_pct": 60,
-    "halten_pct": 40,
+    "kaufen_pct": 50,
+    "halten_pct": 50,
     "verkaufen_pct": 0,
-    "total": 5,
+    "total": 4,
     "unclassified": 0
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 89.33,
-    "high": 151.34923,
-    "low": 84.62731,
-    "mean": 113.660965,
-    "median": 111.89144
+    "current": 89.88,
+    "high": 151.68408,
+    "low": 84.81455,
+    "mean": 113.91244,
+    "median": 112.139
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -6539,7 +6407,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 139.21,
+    "current": 139.7,
     "high": 165.0,
     "low": 106.0,
     "mean": 141.54546,
@@ -6566,7 +6434,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 26.27,
+    "current": 26.45,
     "high": 37.0,
     "low": 23.0,
     "mean": 29.68269,
@@ -6590,20 +6458,6 @@
      "action": "up",
      "to_grade": "Buy",
      "from_grade": "Hold"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "B of A Securities",
-     "action": "main",
-     "to_grade": "Buy",
-     "from_grade": "Buy"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Morgan Stanley",
-     "action": "main",
-     "to_grade": "Overweight",
-     "from_grade": "Overweight"
     }
    ],
    "consensus": {
@@ -6615,7 +6469,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 173.94,
+    "current": 175.13,
     "high": 205.0,
     "low": 151.0,
     "mean": 181.3913,
@@ -6664,7 +6518,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 227.43,
+    "current": 227.47,
     "high": 265.0,
     "low": 193.0,
     "mean": 233.66667,
@@ -6706,7 +6560,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 942.06,
+    "current": 954.22,
     "high": 1275.0,
     "low": 740.0,
     "mean": 1139.8916,
@@ -6733,7 +6587,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 129.81,
+    "current": 131.7,
     "high": 170.0,
     "low": 136.0,
     "mean": 151.35715,
@@ -6775,7 +6629,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 205.75,
+    "current": 207.83,
     "high": 274.0,
     "low": 80.0,
     "mean": 224.84454,
@@ -6802,7 +6656,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 182.46,
+    "current": 183.87,
     "high": 240.0,
     "low": 175.0,
     "mean": 212.5,
@@ -6837,7 +6691,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 251.31,
+    "current": 251.76,
     "high": 346.0,
     "low": 188.0,
     "mean": 282.21686,
@@ -6879,10 +6733,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 55.615,
+    "current": 56.42,
     "high": 80.0,
     "low": 36.0,
-    "mean": 56.99143,
+    "mean": 56.96286,
     "median": 58.0
    },
    "konsens_firmen": [],
@@ -6906,7 +6760,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 161.79,
+    "current": 164.19,
     "high": 305.0,
     "low": 100.0,
     "mean": 188.86208,
@@ -6941,10 +6795,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 1032.19,
-    "high": 1243.0,
+    "current": 1043.34,
+    "high": 1290.0,
     "low": 812.0,
-    "mean": 1039.0907,
+    "mean": 1043.35,
     "median": 1068.0
    },
    "konsens_firmen": [],
@@ -6983,18 +6837,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 60.1083,
-    "high": 86.7989,
-    "low": 67.0367,
-    "mean": 77.1115,
-    "median": 77.499
+    "current": 60.84,
+    "high": 87.0586,
+    "low": 67.2373,
+    "mean": 77.3423,
+    "median": 77.7309
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.77499,
-    "tag": "2026-12-21",
+    "faktor": 0.777309,
+    "tag": "2026-12-23",
     "quelle": "RIO.L",
     "waehrung": "GBP"
    }
@@ -7016,7 +6870,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 452.82,
+    "current": 446.64,
     "high": 550.0,
     "low": 335.0,
     "mean": 471.8207,
@@ -7051,7 +6905,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 194.58,
+    "current": 196.16,
     "high": 307.0,
     "low": 187.0,
     "mean": 264.0,
@@ -7093,10 +6947,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 206.84,
+    "current": 209.39,
     "high": 250.0,
     "low": 200.0,
-    "mean": 227.66667,
+    "mean": 227.83333,
     "median": 233.0
    },
    "konsens_firmen": [],
@@ -7120,11 +6974,11 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 181.24,
-    "high": 221.96434,
-    "low": 181.19432,
-    "mean": 201.72267,
-    "median": 202.00935
+    "current": 182.52,
+    "high": 221.83292,
+    "low": 181.08705,
+    "mean": 201.60324,
+    "median": 201.88976
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -7147,18 +7001,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 10.5516,
-    "high": 14.5646,
-    "low": 12.1605,
-    "mean": 13.6167,
-    "median": 14.1249
+    "current": 10.656,
+    "high": 14.6309,
+    "low": 12.2159,
+    "mean": 13.6786,
+    "median": 14.1892
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.935426,
-    "tag": "2026-12-21",
+    "faktor": 0.939683,
+    "tag": "2026-12-23",
     "quelle": "SAN.MC",
     "waehrung": "EUR"
    }
@@ -7188,7 +7042,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 104.72,
+    "current": 105.4,
     "high": 141.0,
     "low": 82.0,
     "mean": 111.48387,
@@ -7215,7 +7069,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 142.45,
+    "current": 143.69,
     "high": 235.0,
     "low": 143.47913,
     "mean": 168.91342,
@@ -7242,7 +7096,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 94.75,
+    "current": 95.33,
     "high": 147.0,
     "low": 79.0,
     "mean": 116.09091,
@@ -7277,18 +7131,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 38.0962,
-    "high": 50.3991,
-    "low": 39.4598,
-    "mean": 43.4375,
-    "median": 43.562
+    "current": 38.0994,
+    "high": 50.4239,
+    "low": 39.4792,
+    "mean": 43.4589,
+    "median": 43.5835
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.390691,
-    "tag": "2026-12-21",
+    "faktor": 0.390883,
+    "tag": "2026-12-22",
     "quelle": "SHEL.L",
     "waehrung": "GBP"
    }
@@ -7318,7 +7172,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 176.01,
+    "current": 178.48,
     "high": 220.0,
     "low": 120.0,
     "mean": 177.7204,
@@ -7345,7 +7199,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 341.12,
+    "current": 344.29,
     "high": 425.0,
     "low": 329.0,
     "mean": 377.125,
@@ -7380,18 +7234,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 1189761.6336,
-    "high": 3796909.6334,
-    "low": 1224503.3568,
-    "mean": 2260517.2032,
-    "median": 2254415.0948
+    "current": 1202275.2864,
+    "high": 3772139.89,
+    "low": 1216515.1145,
+    "mean": 2245770.36,
+    "median": 2239708.0597
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 9492.274083,
-    "tag": "2026-12-21",
+    "faktor": 9430.349725,
+    "tag": "2026-12-22",
     "quelle": "000660.KS",
     "waehrung": "KRW"
    }
@@ -7413,18 +7267,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 2946.858,
-    "high": 2110.3522,
-    "low": 2110.3522,
-    "mean": 2110.3522,
-    "median": 2110.3522
+    "current": 2938.0,
+    "high": 2095.4364,
+    "low": 2095.4364,
+    "mean": 2095.4364,
+    "median": 2095.4364
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 133.948093,
-    "tag": "2026-12-21",
+    "faktor": 133.001357,
+    "tag": "2026-12-23",
     "quelle": "8316.T",
     "waehrung": "JPY"
    }
@@ -7475,7 +7329,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 86.34,
+    "current": 87.315,
     "high": 375.0,
     "low": 85.0,
     "mean": 220.44792,
@@ -7530,19 +7384,19 @@
     }
    ],
    "consensus": {
-    "kaufen_pct": 88,
-    "halten_pct": 12,
+    "kaufen_pct": 87,
+    "halten_pct": 13,
     "verkaufen_pct": 0,
-    "total": 33,
+    "total": 31,
     "unclassified": 1
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 294.59,
+    "current": 292.95,
     "high": 540.0,
     "low": 300.0,
-    "mean": 431.23935,
-    "median": 437.5
+    "mean": 430.04276,
+    "median": 435.0
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -7594,7 +7448,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 422.1,
+    "current": 422.41,
     "high": 700.0,
     "low": 475.0,
     "mean": 595.0676,
@@ -7657,18 +7511,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 99.2815,
-    "high": 128.8158,
-    "low": 89.611,
-    "mean": 115.7579,
-    "median": 117.6145
+    "current": 100.62,
+    "high": 129.024,
+    "low": 89.7558,
+    "mean": 115.945,
+    "median": 117.8045
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 1.866896,
-    "tag": "2026-12-21",
+    "faktor": 1.869913,
+    "tag": "2026-12-23",
     "quelle": "SAN.PA",
     "waehrung": "EUR"
    }
@@ -7719,7 +7573,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 92.81,
+    "current": 93.43,
     "high": 115.0,
     "low": 80.0,
     "mean": 98.75,
@@ -7746,26 +7600,26 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 4227.2208,
-    "high": 5444.148,
-    "low": 4163.172,
-    "mean": 5083.8735,
-    "median": 5364.087
+    "current": 4262.0001,
+    "high": 5493.101,
+    "low": 4200.6067,
+    "mean": 5129.587,
+    "median": 5412.3201
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 160.122001,
-    "tag": "2026-12-21",
+    "faktor": 161.561794,
+    "tag": "2026-12-23",
     "quelle": "6758.T",
     "waehrung": "JPY"
    }
   },
   "SPCX": {
-   "upgrades_30d": 1,
+   "upgrades_30d": 0,
    "downgrades_30d": 0,
-   "net_30d": 1,
+   "net_30d": 0,
    "last_action": "main",
    "last_firm": "Macquarie",
    "last_date": "2026-12-07",
@@ -7776,13 +7630,6 @@
      "action": "main",
      "to_grade": "Outperform",
      "from_grade": "Outperform"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Jefferies",
-     "action": "init",
-     "to_grade": "Buy",
-     "from_grade": null
     }
    ],
    "consensus": {
@@ -7794,10 +7641,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 150.35,
+    "current": 154.91,
     "high": 800.0,
     "low": 70.0,
-    "mean": 251.358,
+    "mean": 252.233,
     "median": 235.0
    },
    "konsens_firmen": [],
@@ -7836,7 +7683,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 221.59,
+    "current": 222.38,
     "high": 275.0,
     "low": 216.5,
     "mean": 243.55263,
@@ -7885,7 +7732,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 466.73,
+    "current": 468.76,
     "high": 572.0,
     "low": 500.0,
     "mean": 533.1429,
@@ -7934,11 +7781,11 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 618.72,
-    "high": 751.685,
-    "low": 438.54288,
-    "mean": 641.8405,
-    "median": 645.7527
+    "current": 612.74,
+    "high": 751.2028,
+    "low": 438.26154,
+    "mean": 641.42883,
+    "median": 645.33844
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -7972,13 +7819,6 @@
      "action": "main",
      "to_grade": "Outperform",
      "from_grade": "Outperform"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Rosenblatt",
-     "action": "main",
-     "to_grade": "Buy",
-     "from_grade": "Buy"
     }
    ],
    "consensus": {
@@ -7990,7 +7830,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 588.95,
+    "current": 606.11,
     "high": 1588.0,
     "low": 520.0,
     "mean": 957.9583,
@@ -8039,7 +7879,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 291.99,
+    "current": 295.44,
     "high": 410.0,
     "low": 265.0,
     "mean": 339.86447,
@@ -8074,7 +7914,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 23.95,
+    "current": 24.18,
     "high": 34.0,
     "low": 19.0,
     "mean": 27.5,
@@ -8101,11 +7941,11 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 108.05,
-    "high": 130.80054,
-    "low": 104.30728,
-    "mean": 120.164764,
-    "median": 125.38646
+    "current": 109.15,
+    "high": 130.71945,
+    "low": 104.242615,
+    "mean": 120.09027,
+    "median": 125.30873
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -8128,7 +7968,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 127.43,
+    "current": 125.33,
     "high": 480.0,
     "low": 138.0,
     "mean": 212.13188,
@@ -8163,7 +8003,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 137.51,
+    "current": 138.94,
     "high": 190.0,
     "low": 130.0,
     "mean": 165.15,
@@ -8190,18 +8030,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 3496.2898,
-    "high": 4000.3678,
-    "low": 3636.698,
-    "mean": 3764.4254,
-    "median": 3710.318
+    "current": 3595.0,
+    "high": 4096.0819,
+    "low": 3723.7108,
+    "mean": 3854.4943,
+    "median": 3799.0923
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 15.81173,
-    "tag": "2026-12-21",
+    "faktor": 16.190047,
+    "tag": "2026-12-23",
     "quelle": "7203.T",
     "waehrung": "JPY"
    }
@@ -8238,7 +8078,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 718.05,
+    "current": 719.78,
     "high": 850.0,
     "low": 590.0,
     "mean": 766.0064,
@@ -8273,7 +8113,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 169.045,
+    "current": 169.48,
     "high": 296.0,
     "low": 170.0,
     "mean": 222.625,
@@ -8300,7 +8140,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 383.74,
+    "current": 383.15,
     "high": 460.0,
     "low": 262.0,
     "mean": 377.58334,
@@ -8363,7 +8203,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 392.16,
+    "current": 394.02,
     "high": 600.0,
     "low": 128.11,
     "mean": 407.37326,
@@ -8390,18 +8230,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 2127.8699,
-    "high": 6130.5998,
-    "low": 2697.4639,
-    "mean": 3629.885,
-    "median": 3433.1359
+    "current": 2065.0,
+    "high": 5902.5296,
+    "low": 2597.113,
+    "mean": 3494.8462,
+    "median": 3305.4165
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 6.1306,
-    "tag": "2026-12-21",
+    "faktor": 5.90253,
+    "tag": "2026-12-23",
     "quelle": "2330.TW",
     "waehrung": "TWD"
    }
@@ -8423,10 +8263,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 15.43,
+    "current": 15.02,
     "high": 20.0,
     "low": 8.0,
-    "mean": 14.98387,
+    "mean": 14.85484,
     "median": 15.0
    },
    "konsens_firmen": [],
@@ -8458,18 +8298,18 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 79.0176,
-    "high": 102.0729,
-    "low": 85.2168,
-    "mean": 93.9428,
-    "median": 94.5813
+    "current": 79.01,
+    "high": 102.2207,
+    "low": 85.3402,
+    "mean": 94.0788,
+    "median": 94.7182
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.936449,
-    "tag": "2026-12-21",
+    "faktor": 0.937804,
+    "tag": "2026-12-23",
     "quelle": "TTE.PA",
     "waehrung": "EUR"
    }
@@ -8495,27 +8335,6 @@
      "action": "reit",
      "to_grade": "Overweight",
      "from_grade": "Overweight"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Freedom Capital Markets",
-     "action": "main",
-     "to_grade": "Buy",
-     "from_grade": "Buy"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Wedbush",
-     "action": "main",
-     "to_grade": "Outperform",
-     "from_grade": "Outperform"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "B of A Securities",
-     "action": "main",
-     "to_grade": "Buy",
-     "from_grade": "Buy"
     }
    ],
    "consensus": {
@@ -8527,20 +8346,20 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 212.19,
+    "current": 211.3,
     "high": 350.0,
     "low": 170.0,
-    "mean": 290.14,
-    "median": 295.5
+    "mean": 290.54898,
+    "median": 296.0
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {}
   },
   "TXN": {
-   "upgrades_30d": 2,
+   "upgrades_30d": 1,
    "downgrades_30d": 0,
-   "net_30d": 2,
+   "net_30d": 1,
    "last_action": "up",
    "last_firm": "Goldman Sachs",
    "last_date": "2026-12-03",
@@ -8551,13 +8370,6 @@
      "action": "up",
      "to_grade": "Neutral",
      "from_grade": "Sell"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Cantor Fitzgerald",
-     "action": "up",
-     "to_grade": "Overweight",
-     "from_grade": "Neutral"
     }
    ],
    "consensus": {
@@ -8569,7 +8381,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 291.86,
+    "current": 293.7,
     "high": 422.0,
     "low": 278.0,
     "mean": 341.55173,
@@ -8611,7 +8423,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 60.92,
+    "current": 61.22,
     "high": 150.0,
     "low": 46.0,
     "mean": 94.67217,
@@ -8638,18 +8450,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 37.765,
-    "high": 51.836,
-    "low": 44.1342,
-    "mean": 46.9899,
-    "median": 44.9995
+    "current": 37.7263,
+    "high": 51.4997,
+    "low": 43.8478,
+    "mean": 46.6851,
+    "median": 44.7076
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.865376,
-    "tag": "2026-12-21",
+    "faktor": 0.859762,
+    "tag": "2026-12-22",
     "quelle": "UBSG.SW",
     "waehrung": "CHF"
    }
@@ -8671,18 +8483,18 @@
    },
    "quelle": "Aggregat",
    "price_targets": {
-    "current": 50.5794,
-    "high": 62.6034,
-    "low": 52.4799,
-    "mean": 56.6773,
-    "median": 56.2615
+    "current": 51.27,
+    "high": 62.8354,
+    "low": 52.6745,
+    "mean": 57.4322,
+    "median": 57.1701
    },
    "konsens_firmen": [],
    "merged_firmen": [],
    "merged_ziele": {},
    "umrechnung": {
-    "faktor": 0.780788,
-    "tag": "2026-12-21",
+    "faktor": 0.784185,
+    "tag": "2026-12-23",
     "quelle": "ULVR.L",
     "waehrung": "GBP"
    }
@@ -8712,7 +8524,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 344.11,
+    "current": 346.31,
     "high": 531.0,
     "low": 354.03,
     "mean": 464.69345,
@@ -8739,11 +8551,11 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 284.78,
+    "current": 288.9,
     "high": 375.0,
     "low": 256.0,
-    "mean": 332.20834,
-    "median": 335.0
+    "mean": 332.75,
+    "median": 337.0
    },
    "konsens_firmen": [],
    "merged_firmen": [],
@@ -8774,7 +8586,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 113.19,
+    "current": 113.98,
     "high": 135.0,
     "low": 76.0,
     "mean": 115.92308,
@@ -8816,7 +8628,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 52.72,
+    "current": 52.99,
     "high": 79.0,
     "low": 59.0,
     "mean": 68.13636,
@@ -8864,15 +8676,15 @@
     }
    ],
    "consensus": {
-    "kaufen_pct": 91,
-    "halten_pct": 9,
+    "kaufen_pct": 90,
+    "halten_pct": 10,
     "verkaufen_pct": 0,
-    "total": 22,
+    "total": 21,
     "unclassified": 0
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 438.72,
+    "current": 440.76,
     "high": 500.0,
     "low": 358.0,
     "mean": 460.55157,
@@ -8907,7 +8719,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 365.69,
+    "current": 367.29,
     "high": 530.0,
     "low": 238.0,
     "mean": 396.99115,
@@ -8942,7 +8754,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 210.645,
+    "current": 212.48,
     "high": 265.0,
     "low": 195.0,
     "mean": 235.63556,
@@ -8977,7 +8789,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 517.44,
+    "current": 522.31,
     "high": 725.0,
     "low": 350.0,
     "mean": 598.1429,
@@ -9004,7 +8816,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 50.41,
+    "current": 50.86,
     "high": 56.0,
     "low": 40.0,
     "mean": 50.31818,
@@ -9059,15 +8871,15 @@
     }
    ],
    "consensus": {
-    "kaufen_pct": 42,
-    "halten_pct": 54,
+    "kaufen_pct": 39,
+    "halten_pct": 57,
     "verkaufen_pct": 4,
-    "total": 24,
+    "total": 23,
     "unclassified": 0
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 165.3,
+    "current": 162.77,
     "high": 275.0,
     "low": 92.0,
     "mean": 200.68568,
@@ -9098,13 +8910,6 @@
      "action": "main",
      "to_grade": "Outperform",
      "from_grade": "Outperform"
-    },
-    {
-     "date": "2026-11-23",
-     "firm": "Rosenblatt",
-     "action": "main",
-     "to_grade": "Buy",
-     "from_grade": "Buy"
     }
    ],
    "consensus": {
@@ -9116,7 +8921,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 351.5,
+    "current": 362.62,
     "high": 900.0,
     "low": 300.0,
     "mean": 569.5,
@@ -9151,7 +8956,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 258.65,
+    "current": 262.81,
     "high": 300.0,
     "low": 230.0,
     "mean": 270.18182,
@@ -9193,7 +8998,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 78.3,
+    "current": 79.41,
     "high": 108.0,
     "low": 79.0,
     "mean": 96.96154,
@@ -9207,18 +9012,10 @@
    "upgrades_30d": 0,
    "downgrades_30d": 0,
    "net_30d": 0,
-   "last_action": "main",
-   "last_firm": "Guggenheim",
-   "last_date": "2026-11-23",
-   "actions": [
-    {
-     "date": "2026-11-23",
-     "firm": "Guggenheim",
-     "action": "main",
-     "to_grade": "Buy",
-     "from_grade": "Buy"
-    }
-   ],
+   "last_action": null,
+   "last_firm": null,
+   "last_date": null,
+   "actions": [],
    "consensus": {
     "kaufen_pct": 100,
     "halten_pct": 0,
@@ -9228,10 +9025,10 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 122.94,
+    "current": 123.35,
     "high": 155.0,
     "low": 81.0,
-    "mean": 136.80489,
+    "mean": 136.5238,
     "median": 140.0
    },
    "konsens_firmen": [],
@@ -9263,7 +9060,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 78.93,
+    "current": 79.4,
     "high": 103.0,
     "low": 76.0,
     "mean": 90.9,
@@ -9305,7 +9102,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 158.67,
+    "current": 159.18,
     "high": 213.0,
     "low": 162.0,
     "mean": 183.56522,
@@ -9368,7 +9165,7 @@
    },
    "quelle": "Einzelratings",
    "price_targets": {
-    "current": 282.74,
+    "current": 287.24,
     "high": 340.0,
     "low": 170.0,
     "mean": 260.4959,

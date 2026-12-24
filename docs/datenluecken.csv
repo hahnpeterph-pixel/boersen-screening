@@ -1,57 +1,13 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
-ABBV,USA,,2026-12-23:stunden,
-ABNB,USA,,2026-12-23:stunden,
-ANET,USA,,2026-12-23:stunden,
-APP,USA,,2026-12-23:stunden,
-ARM,USA,,2026-12-23:stunden,
-ASML,Euronext,,2026-12-23:stunden,
-AZN,LSE,,2026-12-23:stunden,
-BBVA,BME,,2026-12-23:stunden,
-BP,LSE,,2026-12-23:stunden,
-BTI,LSE,,2026-12-23:stunden,
-CDW,USA,,2026-12-23:stunden,
-CEG,USA,,2026-12-23:stunden,
-CRWD,USA,,2026-12-23:stunden,
-DASH,USA,,2026-12-23:stunden,
-DDOG,USA,,2026-12-23:stunden,
-DELL,USA,,2026-12-23:stunden,
-EQNR,OSL,,2026-12-23:stunden,
-FANG,USA,,2026-12-23:stunden,
-GEHC,USA,,2026-12-23:stunden,
-GEV,USA,,2026-12-23:stunden,
-GFS,USA,,2026-12-23:stunden,
-GSK,LSE,,2026-12-23:stunden,
-HONA,USA,,2026-12-23:stunden,
-HSBC,LSE,,2026-12-23:stunden,
-ING,Euronext,,2026-12-23:stunden,
-KHC,USA,,2026-12-23:stunden,
-MDB,USA,,2026-12-23:stunden,
-META,USA,,2026-12-23:stunden,
-MRNA,USA,,2026-12-23:stunden,
-NET,USA,,2026-12-23:stunden,
-NOW,USA,,2026-12-23:stunden,
-NVO,CPH,,2026-12-23:stunden,
-NVS,SIX,,2026-12-23:stunden,
-PANW,USA,,2026-12-23:stunden,
-PDD,USA,,2026-12-23:stunden,
-PLTR,USA,,2026-12-23:stunden,
-PSX,USA,,2026-12-23:stunden,
-PYPL,USA,,2026-12-23:stunden,
-RIO,LSE,,2026-12-23:stunden,
-SAN,BME,,2026-12-23:stunden,
-SHEL,LSE,,2026-12-23:stunden,
-SHOP,USA,,2026-12-23:stunden,
-SNDK,USA,,2026-12-23:stunden,
-SNOW,USA,,2026-12-23:stunden,
-SNY,Euronext,,2026-12-23:stunden,
-SPCX,USA,,2026-12-23:stunden,
-SPOT,USA,,2026-12-23:stunden,
-TEAM,USA,,2026-12-23:stunden,
-TSM,TWSE,2026-10-23,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief
-TTD,USA,,2026-12-23:stunden,
-TTE,Euronext,,2026-12-23:stunden,
-UBER,USA,,2026-12-23:stunden,
-UL,LSE,,2026-12-23:stunden,
-WDAY,USA,,2026-12-23:stunden,
-ZS,USA,,2026-12-23:stunden,
+BABA,HKEX,2026-12-24,,2026-12-24: Wochentief 81.20 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+BHP,ASX,2026-12-24,,2026-12-24: Wochentief 57.17 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+HDB,NSE,2026-12-24,,2026-12-24: Wochentief 852.30 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+IBN,NSE,2026-12-24,,2026-12-24: Wochentief 1608.60 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+MFG,TSE,2026-12-24,,2026-12-24: Wochentief 7419.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+MUFG,TSE,2026-12-24,,2026-12-24: Wochentief 3011.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SKHY,KRX,2026-12-24,,2026-12-24: Wochentief 1170000.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SMFG,TSE,2026-12-24,,2026-12-24: Wochentief 2911.50 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SONY,TSE,2026-12-24,,2026-12-24: Wochentief 4125.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TM,TSE,2026-12-24,,2026-12-24: Wochentief 3338.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TSM,TWSE,2026-10-23 2026-12-24,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief; 2026-12-24: Wochentief 2060.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

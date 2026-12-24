@@ -2,38 +2,38 @@
  "date": "2026-12-24",
  "ranks": {
   "turnaround": [
-   "PDD",
    "CMCSA",
+   "SPOT",
    "MCD",
    "NXPI",
    "LOW",
    "CHTR",
-   "SPOT",
-   "GEHC",
    "PEP",
+   "HD",
+   "GEHC",
    "NEE",
    "VRSK",
    "CPRT",
    "MMM",
-   "KHC",
-   "CL"
+   "CL",
+   "COST"
   ],
   "momentum": [
    "BIIB",
-   "SNY",
    "CDW",
+   "ABNB",
    "WELL",
    "AMGN",
    "SPOT",
-   "ADP",
    "PANW",
-   "ABNB",
+   "ADP",
+   "REGN",
    "PG",
    "VRSK",
-   "SHEL",
    "V",
    "MA",
-   "DIS"
+   "DIS",
+   "AMZN"
   ],
   "value": [
    "META",
@@ -42,8 +42,8 @@
    "MSFT",
    "MU",
    "NEM",
-   "VLO",
    "ABNB",
+   "VLO",
    "COP",
    "TTE",
    "V",
@@ -57,179 +57,64 @@
   "turnaround": {
    "entries": [
     {
-     "ticker": "CMCSA",
-     "rank": 2
+     "ticker": "HD",
+     "rank": 8
     },
     {
-     "ticker": "MCD",
-     "rank": 3
-    },
-    {
-     "ticker": "NXPI",
-     "rank": 4
-    },
-    {
-     "ticker": "LOW",
-     "rank": 5
-    },
-    {
-     "ticker": "SPOT",
-     "rank": 7
-    },
-    {
-     "ticker": "VRSK",
-     "rank": 11
-    },
-    {
-     "ticker": "MMM",
-     "rank": 13
-    },
-    {
-     "ticker": "KHC",
-     "rank": 14
-    },
-    {
-     "ticker": "CL",
+     "ticker": "COST",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "CSGP",
+     "ticker": "PDD",
      "old_rank": 1
     },
     {
-     "ticker": "AZN",
-     "old_rank": 4
-    },
-    {
-     "ticker": "HON",
-     "old_rank": 5
-    },
-    {
-     "ticker": "WMT",
-     "old_rank": 7
-    },
-    {
-     "ticker": "LMT",
-     "old_rank": 9
-    },
-    {
-     "ticker": "ABT",
-     "old_rank": 10
-    },
-    {
-     "ticker": "DUK",
-     "old_rank": 13
-    },
-    {
-     "ticker": "SO",
+     "ticker": "KHC",
      "old_rank": 14
-    },
-    {
-     "ticker": "TSLA",
-     "old_rank": 15
     }
    ],
    "moves": [
     {
-     "ticker": "CHTR",
-     "rank": 6,
+     "ticker": "SPOT",
+     "rank": 2,
      "delta": 5
-    },
-    {
-     "ticker": "PEP",
-     "rank": 9,
-     "delta": -6
     }
    ]
   },
   "momentum": {
    "entries": [
     {
-     "ticker": "SNY",
-     "rank": 2
-    },
-    {
-     "ticker": "SPOT",
-     "rank": 6
-    },
-    {
-     "ticker": "PANW",
-     "rank": 8
-    },
-    {
-     "ticker": "VRSK",
-     "rank": 11
-    },
-    {
-     "ticker": "SHEL",
-     "rank": 12
-    }
-   ],
-   "exits": [
-    {
      "ticker": "REGN",
-     "old_rank": 3
-    },
-    {
-     "ticker": "FTNT",
-     "old_rank": 9
+     "rank": 9
     },
     {
      "ticker": "AMZN",
-     "old_rank": 12
-    },
-    {
-     "ticker": "MMM",
-     "old_rank": 13
-    },
-    {
-     "ticker": "IBN",
-     "old_rank": 14
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "CDW",
-     "rank": 3,
-     "delta": 5
-    },
-    {
-     "ticker": "WELL",
-     "rank": 4,
-     "delta": 11
-    },
-    {
-     "ticker": "ADP",
-     "rank": 7,
-     "delta": -5
-    },
-    {
-     "ticker": "V",
-     "rank": 13,
-     "delta": -7
-    },
-    {
-     "ticker": "DIS",
-     "rank": 15,
-     "delta": -11
-    }
-   ]
-  },
-  "value": {
-   "entries": [
-    {
-     "ticker": "BHP",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "LLY",
-     "old_rank": 15
+     "ticker": "SNY",
+     "old_rank": 2
+    },
+    {
+     "ticker": "SHEL",
+     "old_rank": 12
     }
    ],
+   "moves": [
+    {
+     "ticker": "ABNB",
+     "rank": 3,
+     "delta": 6
+    }
+   ]
+  },
+  "value": {
+   "entries": [],
+   "exits": [],
    "moves": []
   },
   "analyst_flips": []

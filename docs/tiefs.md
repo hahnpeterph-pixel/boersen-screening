@@ -1,6 +1,6 @@
 # Tiefs, Volumen und Kaufregel-Check
 
-_Erstellt 2026-12-24 02:40 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
+_Erstellt 2026-12-24 12:14 UTC. Fenster: letzte 90 Kalendertage. Tiefs nach der Umkehr-Regel (tiefs_regel.py): ein Tief zaehlt, sobald eine spaetere Kerze das Hoch der Tiefkerze ueberschreitet. Solange es abwaerts geht, gilt das tiefste Tief der Strecke. Gerechnet wird auf abgeschlossenen Tageskerzen._
 
 ## Kaufregel
 
@@ -97,7 +97,7 @@ Tief minus 2,0 x ATR. Die Hebelangabe ist das, was sich bei diesem KO rechnerisc
 | Wert | Kurs | ATR | nach Trendtief | Hebel | konservativ | Hebel |
 |---|---|---|---|---|---|---|
 | Take-Two (TTWO) | 211,30 | 9,04 | 179,46 | 6,6x | 165,78 | 4,6x |
-| Meta Platforms (META) | 730,23 | 25,08 | 589,58 | 5,2x | 508,51 | 3,3x |
+| Meta Platforms (META) | 730,22 | 25,09 | 589,58 | 5,2x | 508,51 | 3,3x |
 | Micron (MU) | 771,03 | 57,57 | 632,72 | 5,6x | 433,00 | 2,3x |
 | Microsoft (MSFT) | 460,21 | 14,46 | 425,68 | 13,3x | 389,75 | 6,5x |
 | Microsoft II (MSFT) | 460,21 | 14,46 | 425,68 | 13,3x | 389,75 | 6,5x |
@@ -135,7 +135,7 @@ _Diese Zeilen in die gelben Spalten uebertragen. Reihenfolge wie dort._
 | Ticker | Kurs | ATR(14) | RSI | Chart-Tief | Datum Tief | Vol. rel. |
 |---|---|---|---|---|---|---|
 | TTWO | 211,30 | 9,04 | 45,4 | 231,58 | 2026-08-20 | 0,79 |
-| META | 730,23 | 25,08 | 67,5 | 524,52 | 2026-07-30 | 0,85 |
+| META | 730,22 | 25,09 | 67,5 | 524,52 | 2026-07-30 | 0,85 |
 | MU | 771,03 | 57,57 | 51,1 | 915,18 | 2026-08-19 | 0,71 |
 | MSFT | 460,21 | 14,46 | 46,7 | 477,15 | 2026-08-18 | 0,44 |
 | ORCL | 117,82 | 6,22 | 56,1 | 137,44 | 2026-08-19 | 0,32 |

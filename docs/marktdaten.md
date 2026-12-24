@@ -1,26 +1,31 @@
 # Marktdaten
 
-_Erstellt 2026-12-24 12:14 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0703._
+_Erstellt 2026-12-24 23:23 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.07._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
 Vollstaendige Daten: `docs/marktdaten.csv`
 
+> **Standwarnung: 5 von 234 Aktien haengen zurueck.** Neuester Handelstag 2026-12-24. Fuer die folgenden Werte gelten Kurs, ATR, RSI und Tiefs NICHT fuer diesen Tag. Die Spalte `stand_zurueck` in der CSV markiert sie ebenfalls.
+>
+> | Wert | letzte Kerze |
+> |---|---|
+> | EQNR | 2026-12-23 |
+> | NVO | 2026-12-23 |
+> | NVS | 2026-12-23 |
+> | PBR | 2026-12-23 |
+> | UBS | 2026-12-23 |
+
 ## Kerzensignale von gestern
 
 | Wert | Kurs | Hammer | hoeheres Hoch | Umkehrkerze | RSI |
 |---|---|---|---|---|---|
-| ADSK (ADSK) | 215.8 | - | - | ja | 35.46 |
-| BKNG (BKNG) | 151.22 | - | ja | ja | 48.87 |
-| CSGP (CSGP) | 31.36 | - | - | ja | 48.54 |
-| ROP (ROP) | 446.64 | - | - | ja | 39.67 |
-| TEAM (TEAM) | 125.33 | - | - | ja | 35.01 |
-| TTD (TTD) | 15.02 | - | - | ja | 53.3 |
-| TSM (TSM) | 2065.0 | - | - | ja | 43.12 |
-| SMFG (SMFG) | 2938.0 | - | - | ja | 43.37 |
-| MFG (MFG) | 7461.0 | - | - | ja | 47.05 |
-| HDB (HDB) | 865.0 | ja | - | - | 59.52 |
-| AXON (AXON) | 423.93 | - | - | ja | 61.24 |
+| ROST (ROST) | 193.74 | - | ja | ja | 35.98 |
+| TM (TM) | 3551.0 | - | - | ja | 60.89 |
+| Brent Oel (BZ=F) | 88.22 | - | - | ja | 43.46 |
+| Erdgas (NG=F) | 3.125 | - | - | ja | 37.97 |
+| EUR/CHF (EURCHF=X) | 0.9232 | - | - | ja | 44.85 |
+| EUR/KRW (EURKRW=X) | 1426.1 | - | - | ja | 43.96 |
 
 ## Ohne Daten
 

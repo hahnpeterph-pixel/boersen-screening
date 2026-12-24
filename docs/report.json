@@ -2,38 +2,38 @@
  "date": "2026-12-24",
  "ranks": {
   "turnaround": [
-   "CMCSA",
-   "SPOT",
-   "MCD",
-   "NXPI",
    "LOW",
-   "CHTR",
-   "PEP",
+   "MCD",
    "HD",
-   "GEHC",
-   "NEE",
-   "VRSK",
+   "CHTR",
+   "NXPI",
+   "PEP",
    "CPRT",
+   "KHC",
+   "NEE",
+   "COST",
+   "TTWO",
+   "EXC",
    "MMM",
-   "CL",
-   "COST"
+   "AZN",
+   "AMGN"
   ],
   "momentum": [
-   "BIIB",
    "CDW",
    "ABNB",
-   "WELL",
+   "SHOP",
    "AMGN",
-   "SPOT",
-   "PANW",
    "ADP",
    "REGN",
-   "PG",
-   "VRSK",
+   "TMO",
    "V",
    "MA",
    "DIS",
-   "AMZN"
+   "WELL",
+   "SPOT",
+   "MMM",
+   "VRSK",
+   "IBN"
   ],
   "value": [
    "META",
@@ -42,12 +42,12 @@
    "MSFT",
    "MU",
    "NEM",
-   "ABNB",
    "VLO",
+   "ABNB",
    "COP",
    "TTE",
-   "V",
    "PH",
+   "V",
    "BLK",
    "APP",
    "BHP"
@@ -57,28 +57,62 @@
   "turnaround": {
    "entries": [
     {
-     "ticker": "HD",
+     "ticker": "KHC",
      "rank": 8
     },
     {
-     "ticker": "COST",
+     "ticker": "TTWO",
+     "rank": 11
+    },
+    {
+     "ticker": "EXC",
+     "rank": 12
+    },
+    {
+     "ticker": "AZN",
+     "rank": 14
+    },
+    {
+     "ticker": "AMGN",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "PDD",
+     "ticker": "CMCSA",
      "old_rank": 1
     },
     {
-     "ticker": "KHC",
+     "ticker": "SPOT",
+     "old_rank": 2
+    },
+    {
+     "ticker": "GEHC",
+     "old_rank": 9
+    },
+    {
+     "ticker": "VRSK",
+     "old_rank": 11
+    },
+    {
+     "ticker": "CL",
      "old_rank": 14
     }
    ],
    "moves": [
     {
-     "ticker": "SPOT",
-     "rank": 2,
+     "ticker": "HD",
+     "rank": 3,
+     "delta": 5
+    },
+    {
+     "ticker": "CPRT",
+     "rank": 7,
+     "delta": 5
+    },
+    {
+     "ticker": "COST",
+     "rank": 10,
      "delta": 5
     }
    ]
@@ -86,29 +120,50 @@
   "momentum": {
    "entries": [
     {
-     "ticker": "REGN",
-     "rank": 9
+     "ticker": "SHOP",
+     "rank": 3
     },
     {
-     "ticker": "AMZN",
+     "ticker": "TMO",
+     "rank": 7
+    },
+    {
+     "ticker": "MMM",
+     "rank": 13
+    },
+    {
+     "ticker": "IBN",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "SNY",
-     "old_rank": 2
+     "ticker": "BIIB",
+     "old_rank": 1
     },
     {
-     "ticker": "SHEL",
-     "old_rank": 12
+     "ticker": "PANW",
+     "old_rank": 7
+    },
+    {
+     "ticker": "PG",
+     "old_rank": 10
+    },
+    {
+     "ticker": "AMZN",
+     "old_rank": 15
     }
    ],
    "moves": [
     {
-     "ticker": "ABNB",
-     "rank": 3,
-     "delta": 6
+     "ticker": "WELL",
+     "rank": 11,
+     "delta": -7
+    },
+    {
+     "ticker": "SPOT",
+     "rank": 12,
+     "delta": -6
     }
    ]
   },

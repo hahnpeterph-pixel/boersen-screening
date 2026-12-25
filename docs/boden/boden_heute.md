@@ -1,8 +1,8 @@
-# Boden-Screening 2026-12-24 (Stand 2026-12-24 23:25 UTC)
+# Boden-Screening 2026-12-24 (Stand 2026-12-25 02:34 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
-## Kandidaten (10)
+## Kandidaten (9)
 
 | Wert | Tief | RSI | Anker | KO-Marke | Analysten |
 |---|---|---|---|---|---|
@@ -11,9 +11,8 @@ Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RS
 | COST | 3 | 49 | 2.00 | 961.30 | 74 % |
 | CRM | 9 | 27 | 2.50 | 138.79 | 70 % |
 | CVS | 4 | 46 | 2.75 | 69.85 | 100 % |
-| EXC | 2 | 45 | 1.75 | 41.15 | 29 % |
+| EXC | 2 | 45 | 1.75 | 41.14 | 29 % |
 | HD | 3 | 43 | 3.00 | 308.86 | 69 % |
-| HSBC | 2 | 47 | 3.50 | 10.50 | 67 % |
 | MUFG | 2 | 43 | 1.50 | 2689.70 | 100 % |
 | TEAM | 4 | 40 | 2.50 | 104.99 | 94 % |
 
@@ -72,4 +71,4 @@ Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RS
 | WMT | 1 | 1 P, RSI >= 50 |
 | PM | 0 | 0 P, Tief 1, Umkehr a |
 
-Nicht aktuell (kein Kurs vom 2026-12-24): EQNR, NVO, NVS, PBR, UBS
+Nicht aktuell (kein Kurs vom 2026-12-24): AZN, BP, BTI, EQNR, GSK, HSBC, NVO, NVS, PBR, RIO, SHEL, UBS, UL

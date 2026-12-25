@@ -1,39 +1,39 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ranks": {
   "turnaround": [
-   "LOW",
-   "MCD",
-   "HD",
-   "CHTR",
-   "NXPI",
-   "PEP",
-   "CPRT",
-   "KHC",
-   "NEE",
-   "COST",
-   "TTWO",
-   "EXC",
-   "MMM",
    "AZN",
-   "AMGN"
+   "CMCSA",
+   "SPOT",
+   "MCD",
+   "NXPI",
+   "LOW",
+   "CHTR",
+   "PEP",
+   "HD",
+   "GEHC",
+   "NEE",
+   "VRSK",
+   "CPRT",
+   "MMM",
+   "CL"
   ],
   "momentum": [
+   "BIIB",
    "CDW",
    "ABNB",
-   "SHOP",
    "AMGN",
-   "ADP",
-   "REGN",
-   "TMO",
+   "SPOT",
+   "ZS",
+   "PANW",
+   "SNY",
+   "PG",
    "V",
+   "VRSK",
    "MA",
    "DIS",
    "WELL",
-   "SPOT",
-   "MMM",
-   "VRSK",
-   "IBN"
+   "AMZN"
   ],
   "value": [
    "META",
@@ -42,12 +42,12 @@
    "MSFT",
    "MU",
    "NEM",
-   "VLO",
    "ABNB",
+   "VLO",
    "COP",
    "TTE",
-   "PH",
    "V",
+   "PH",
    "BLK",
    "APP",
    "BHP"
@@ -57,113 +57,129 @@
   "turnaround": {
    "entries": [
     {
-     "ticker": "KHC",
-     "rank": 8
+     "ticker": "CMCSA",
+     "rank": 2
     },
     {
-     "ticker": "TTWO",
-     "rank": 11
+     "ticker": "SPOT",
+     "rank": 3
     },
     {
-     "ticker": "EXC",
+     "ticker": "GEHC",
+     "rank": 10
+    },
+    {
+     "ticker": "VRSK",
      "rank": 12
     },
     {
-     "ticker": "AZN",
-     "rank": 14
-    },
-    {
-     "ticker": "AMGN",
+     "ticker": "CL",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "CMCSA",
-     "old_rank": 1
+     "ticker": "KHC",
+     "old_rank": 8
     },
     {
-     "ticker": "SPOT",
-     "old_rank": 2
+     "ticker": "COST",
+     "old_rank": 10
     },
     {
-     "ticker": "GEHC",
-     "old_rank": 9
-    },
-    {
-     "ticker": "VRSK",
+     "ticker": "TTWO",
      "old_rank": 11
     },
     {
-     "ticker": "CL",
-     "old_rank": 14
+     "ticker": "EXC",
+     "old_rank": 12
+    },
+    {
+     "ticker": "AMGN",
+     "old_rank": 15
     }
    ],
    "moves": [
     {
+     "ticker": "AZN",
+     "rank": 1,
+     "delta": 13
+    },
+    {
+     "ticker": "LOW",
+     "rank": 6,
+     "delta": -5
+    },
+    {
      "ticker": "HD",
-     "rank": 3,
-     "delta": 5
+     "rank": 9,
+     "delta": -6
     },
     {
      "ticker": "CPRT",
-     "rank": 7,
-     "delta": 5
-    },
-    {
-     "ticker": "COST",
-     "rank": 10,
-     "delta": 5
+     "rank": 13,
+     "delta": -6
     }
    ]
   },
   "momentum": {
    "entries": [
     {
-     "ticker": "SHOP",
-     "rank": 3
+     "ticker": "BIIB",
+     "rank": 1
     },
     {
-     "ticker": "TMO",
+     "ticker": "ZS",
+     "rank": 6
+    },
+    {
+     "ticker": "PANW",
      "rank": 7
     },
     {
-     "ticker": "MMM",
-     "rank": 13
+     "ticker": "SNY",
+     "rank": 8
     },
     {
-     "ticker": "IBN",
+     "ticker": "PG",
+     "rank": 9
+    },
+    {
+     "ticker": "AMZN",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "BIIB",
-     "old_rank": 1
+     "ticker": "SHOP",
+     "old_rank": 3
     },
     {
-     "ticker": "PANW",
+     "ticker": "ADP",
+     "old_rank": 5
+    },
+    {
+     "ticker": "REGN",
+     "old_rank": 6
+    },
+    {
+     "ticker": "TMO",
      "old_rank": 7
     },
     {
-     "ticker": "PG",
-     "old_rank": 10
+     "ticker": "MMM",
+     "old_rank": 13
     },
     {
-     "ticker": "AMZN",
+     "ticker": "IBN",
      "old_rank": 15
     }
    ],
    "moves": [
     {
-     "ticker": "WELL",
-     "rank": 11,
-     "delta": -7
-    },
-    {
      "ticker": "SPOT",
-     "rank": 12,
-     "delta": -6
+     "rank": 5,
+     "delta": 7
     }
    ]
   },

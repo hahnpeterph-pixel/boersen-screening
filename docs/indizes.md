@@ -1,6 +1,6 @@
 # Indizes
 
-Stand Abruf: 25.12.2026 02:35 UTC
+Stand Abruf: 25.12.2026 12:04 UTC
 
 **Marktlage S&P 500:** VIX 14,8 ruhig · Fear & Greed 54 neutral – Risiko für einen Rückgang um 4 % in den nächsten 2 Wochen: **normal (9 von 100, sonst 11)**
 

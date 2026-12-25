@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-25 02:32 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0675._
+_Erstellt 2026-12-25 12:01 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0675._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -22,8 +22,7 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 |---|---|---|---|---|---|
 | ROST (ROST) | 193.74 | - | ja | ja | 35.98 |
 | TM (TM) | 3551.0 | - | - | ja | 60.89 |
-| Brent Oel (BZ=F) | 88.22 | - | - | ja | 43.46 |
-| Erdgas (NG=F) | 3.125 | - | - | ja | 37.97 |
+| Erdgas (NG=F) | 3.444 | - | - | ja | 46.75 |
 
 ## Ohne Daten
 

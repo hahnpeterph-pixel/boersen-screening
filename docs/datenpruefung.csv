@@ -1,6 +1,12 @@
 quelle,art,ticker,tag,rohstoff_fx
 kursverlauf,Platzhalter,BABA,2026-12-24,False
+kursverlauf,Platzhalter,PL=F,2026-12-24,True
 kursverlauf,Platzhalter,^TNX,2026-10-12,True
 kursverlauf,Platzhalter,^TNX,2026-11-11,True
+kursverlauf,fehlt,MFG,2026-12-25,False
+kursverlauf,fehlt,MUFG,2026-12-25,False
+kursverlauf,fehlt,SMFG,2026-12-25,False
+kursverlauf,fehlt,SONY,2026-12-25,False
+kursverlauf,fehlt,TM,2026-12-25,False
 kursverlauf,fehlt,TSM,2026-10-23,False
 kursverlauf,fehlt,^GDAXI,2026-12-24,True

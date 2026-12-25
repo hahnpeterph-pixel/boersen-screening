@@ -1,10 +1,9 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
-ASML,Euronext,,2026-12-24:archiv,
-BBVA,BME,,2026-12-24:stunden,
-ING,Euronext,,2026-12-24:stunden,
-SAN,BME,,2026-12-24:stunden,
-SNY,Euronext,,2026-12-24:stunden,
+MFG,TSE,2026-12-25,,2026-12-25: Wochentief 7419.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+MUFG,TSE,2026-12-25,,2026-12-25: Wochentief 3011.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SMFG,TSE,2026-12-25,,2026-12-25: Wochentief 2911.50 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+SONY,TSE,2026-12-25,,2026-12-25: Wochentief 4125.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+TM,TSE,2026-12-25,,2026-12-25: Wochentief 3338.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 TSM,TWSE,2026-10-23,,2026-10-23: Wochentief 2377.12 liegt UNTER allen bekannten Tagestiefs (2385.00) - der fehlende Tag hatte ein tieferes Tief
-TTE,Euronext,,2026-12-24:stunden,
 ^GDAXI,USA,2026-12-24,,2026-12-24: Wochentief 25619.57 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

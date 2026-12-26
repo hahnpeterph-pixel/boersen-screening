@@ -1,6 +1,6 @@
 # Indizes
 
-Stand Abruf: 25.12.2026 12:04 UTC
+Stand Abruf: 26.12.2026 06:01 UTC
 
 **Marktlage S&P 500:** VIX 14,8 ruhig · Fear & Greed 54 neutral – Risiko für einen Rückgang um 4 % in den nächsten 2 Wochen: **normal (9 von 100, sonst 11)**
 
@@ -14,5 +14,5 @@ Stand Abruf: 25.12.2026 12:04 UTC
 
 Beta = um wie viel Prozent der Wert im Schnitt mitgeht, wenn sein Index 1 % bewegt (US-Werte gegen S&P 500, deutsche gegen DAX). Einbruch-Faktor = Median des Wertverlusts geteilt durch den Indexverlust in 20-Tage-Fenstern mit mindestens 8 % Indexminus seit 2019.
 
-**S&P 500:** 232 Werte · Median Beta (250 T) 0,57 · abwaerts 0,57 · Einbruch-Faktor 1,02 · Gleichlauf (125 T) 0,26
+**S&P 500:** 232 Werte · Median Beta (250 T) 0,57 · abwaerts 0,59 · Einbruch-Faktor 1,02 · Gleichlauf (125 T) 0,26
 

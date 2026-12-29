@@ -1,233 +1,232 @@
 ticker,name,isin,index,kurs,sektor,land,quelle,kaufen_pct,kaufen_pct_vortag,kaufen_richtung,halten_pct,verkaufen_pct,banken,nicht_zuordenbar,empfehlung_yahoo,analysten_yahoo,kursziel,kursziel_vortag,kursziel_richtung,potenzial_pct,kursziel_hoch,kursziel_tief,kursziel_frisch,ziel_eigen,ziel_eigen_hoch,ziel_eigen_tief,anzahl_einzelziele,hochstufungen_30t,abstufungen_30t,netto_30t,letztes_datum,letzte_bank,letzte_aktion,letzte_von,letzte_nach,letzte_klartext,aenderungen_30t,einzelratings,boerse
-AAPL,Apple Inc.,,NASDAQ/DOW,345.67,Technology,United States,Einzelratings,56,56,bestaetigt,33,11,18,0,kaufen,38,360.0,360.0,bestaetigt,4.1,425.0,250.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ABBV,AbbVie Inc.,,SP100,292.62,Healthcare,United States,Einzelratings,85,85,bestaetigt,15,0,13,0,kaufen,28,325.0,325.0,bestaetigt,11.1,350.0,237.0,,,,,0,0,0,0,,,,,,,,,NYSE
-ABNB,"Airbnb, Inc.",,NASDAQ,184.62,Consumer Cyclical,United States,Einzelratings,70,70,bestaetigt,30,0,23,1,kaufen,40,210.5,210.5,bestaetigt,14.0,245.0,164.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ABT,Abbott Laboratories,,SP100,108.03,Healthcare,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,kaufen,27,120.0,120.0,bestaetigt,11.1,130.0,100.0,,,,,0,0,0,0,,,,,,,,,NYSE
-ACN,Accenture plc,,SP100,225.76,Technology,Ireland,Einzelratings,40,40,bestaetigt,60,0,15,0,kaufen,25,245.0,245.0,bestaetigt,8.5,300.0,205.0,,,,,0,0,0,0,,,,,,,,,NYSE
-ADBE,Adobe Inc.,,NASDAQ,209.3,Technology,United States,Einzelratings,18,18,bestaetigt,71,12,17,0,halten,33,220.0,220.0,bestaetigt,5.1,360.0,140.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ADI,"Analog Devices, Inc.",,NASDAQ,359.32,Technology,United States,Aggregat,91,91,bestaetigt,9,0,35,0,klar kaufen,32,437.5,437.5,bestaetigt,21.8,575.0,323.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ADP,"Automatic Data Processing, Inc.",,NASDAQ,317.59,Technology,United States,Einzelratings,29,29,bestaetigt,57,14,7,0,halten,17,322.0,322.0,bestaetigt,1.4,370.0,250.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ADSK,"Autodesk, Inc.",,NASDAQ,218.67,Technology,United States,Einzelratings,75,75,bestaetigt,25,0,8,0,klar kaufen,34,307.5,307.5,bestaetigt,40.6,370.0,215.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-AEP,American Electric Power Company,,NASDAQ,126.73,Utilities,United States,Einzelratings,67,67,bestaetigt,33,0,9,0,kaufen,22,145.0,145.0,bestaetigt,14.4,154.0,119.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-AMAT,"Applied Materials, Inc.",,NASDAQ,297.52,Technology,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,klar kaufen,35,560.0,560.0,bestaetigt,88.2,800.0,370.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-AMD,"Advanced Micro Devices, Inc.",,NASDAQ,481.1,Technology,United States,Einzelratings,85,85,bestaetigt,15,0,20,0,klar kaufen,49,650.0,650.0,bestaetigt,35.1,1250.0,500.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-AMGN,Amgen Inc.,,NASDAQ/DOW,476.44,Healthcare,United States,Einzelratings,33,33,bestaetigt,67,0,21,0,halten,30,446.0,446.0,bestaetigt,-6.4,550.0,230.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-AMT,American Tower Corporation (REI,,SP100,204.29,Real Estate,United States,Einzelratings,100,100,bestaetigt,0,0,7,0,klar kaufen,24,219.5,219.5,bestaetigt,7.4,260.0,188.0,,,,,0,0,0,0,,,,,,,,,NYSE
-AMZN,"Amazon.com, Inc.",,NASDAQ/DOW,274.21,Consumer Cyclical,United States,Einzelratings,94,94,bestaetigt,6,0,17,1,klar kaufen,61,330.0,330.0,bestaetigt,20.3,405.0,230.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ANET,"Arista Networks, Inc.",,Watchlist,234.54,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,13,0,klar kaufen,29,245.0,245.0,bestaetigt,4.5,305.0,201.73,,,,,0,0,0,0,,,,,,,,,NYSE
-APH,Amphenol Corporation,,Watchlist,78.47,Technology,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,klar kaufen,19,109.0,109.0,bestaetigt,38.9,170.0,85.0,,,,,0,0,0,0,,,,,,,,,NYSE
-APP,Applovin Corporation,,NASDAQ,505.65,Communication Services,United States,Einzelratings,80,80,bestaetigt,20,0,15,0,klar kaufen,34,495.0,495.0,bestaetigt,-2.1,655.0,347.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ARM,Arm Holdings plc,,NASDAQ,184.79,Technology,United Kingdom,Einzelratings,100,100,bestaetigt,0,0,7,0,kaufen,40,260.0,260.0,bestaetigt,40.7,500.0,125.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ASML,ASML Holding N.V. - New York Re,,NASDAQ,1298.0,Technology,Netherlands,Aggregat,93,93,bestaetigt,5,2,41,0,klar kaufen,16,1906.86,1951.05,gesenkt,46.9,2654.6644,781.3216,,,,,0,0,0,0,,,,,,,,,Amsterdam
-AVGO,Broadcom Inc.,,NASDAQ,398.38,Technology,United States,Einzelratings,94,94,bestaetigt,6,0,16,0,klar kaufen,47,490.0,490.0,bestaetigt,23.0,690.0,350.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-AXON,"Axon Enterprise, Inc.",,NASDAQ,440.53,Industrials,United States,Einzelratings,100,100,bestaetigt,0,0,7,0,kaufen,20,503.5,503.5,bestaetigt,14.3,700.0,380.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-AXP,American Express Company,,DOW,306.66,Financial Services,United States,Einzelratings,40,40,bestaetigt,60,0,10,0,kaufen,24,359.5,359.5,bestaetigt,17.2,425.0,329.0,,,,,0,0,0,0,,,,,,,,,NYSE
+AAPL,Apple Inc.,,NASDAQ/DOW,343.76,Technology,United States,Einzelratings,56,56,bestaetigt,33,11,18,0,kaufen,38,360.0,360.0,bestaetigt,4.7,425.0,250.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ABBV,AbbVie Inc.,,SP100,293.21,Healthcare,United States,Einzelratings,85,85,bestaetigt,15,0,13,0,kaufen,28,325.0,325.0,bestaetigt,10.8,350.0,237.0,,,,,0,0,0,0,,,,,,,,,NYSE
+ABNB,"Airbnb, Inc.",,NASDAQ,182.44,Consumer Cyclical,United States,Einzelratings,70,70,bestaetigt,30,0,23,1,kaufen,40,210.5,210.5,bestaetigt,15.4,245.0,164.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ABT,Abbott Laboratories,,SP100,107.52,Healthcare,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,kaufen,27,120.0,120.0,bestaetigt,11.6,130.0,100.0,,,,,0,0,0,0,,,,,,,,,NYSE
+ACN,Accenture plc,,SP100,227.42,Technology,Ireland,Einzelratings,40,40,bestaetigt,60,0,15,0,kaufen,25,245.0,245.0,bestaetigt,7.7,300.0,205.0,,,,,0,0,0,0,,,,,,,,,NYSE
+ADBE,Adobe Inc.,,NASDAQ,207.25,Technology,United States,Einzelratings,18,18,bestaetigt,71,12,17,0,halten,33,220.0,220.0,bestaetigt,6.2,360.0,140.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ADI,"Analog Devices, Inc.",,NASDAQ,362.43,Technology,United States,Aggregat,91,91,bestaetigt,9,0,35,0,klar kaufen,32,437.5,437.5,bestaetigt,20.7,575.0,323.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ADP,"Automatic Data Processing, Inc.",,NASDAQ,319.25,Technology,United States,Einzelratings,29,29,bestaetigt,57,14,7,0,halten,17,322.0,322.0,bestaetigt,0.9,370.0,250.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ADSK,"Autodesk, Inc.",,NASDAQ,216.89,Technology,United States,Einzelratings,75,75,bestaetigt,25,0,8,0,klar kaufen,34,307.5,307.5,bestaetigt,41.8,370.0,215.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+AEP,American Electric Power Company,,NASDAQ,126.9,Utilities,United States,Einzelratings,67,67,bestaetigt,33,0,9,0,kaufen,22,145.0,145.0,bestaetigt,14.3,154.0,119.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+AMAT,"Applied Materials, Inc.",,NASDAQ,303.99,Technology,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,klar kaufen,35,560.0,560.0,bestaetigt,84.2,800.0,370.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+AMD,"Advanced Micro Devices, Inc.",,NASDAQ,484.13,Technology,United States,Einzelratings,85,85,bestaetigt,15,0,20,0,klar kaufen,49,650.0,650.0,bestaetigt,34.3,1250.0,500.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+AMGN,Amgen Inc.,,NASDAQ/DOW,474.83,Healthcare,United States,Einzelratings,33,33,bestaetigt,67,0,21,0,halten,30,446.0,446.0,bestaetigt,-6.1,550.0,230.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+AMZN,"Amazon.com, Inc.",,NASDAQ/DOW,274.04,Consumer Cyclical,United States,Einzelratings,94,94,bestaetigt,6,0,17,1,klar kaufen,61,330.0,330.0,bestaetigt,20.4,405.0,230.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ANET,"Arista Networks, Inc.",,Watchlist,234.69,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,13,0,klar kaufen,29,245.0,245.0,bestaetigt,4.4,305.0,201.73,,,,,0,0,0,0,,,,,,,,,NYSE
+APH,Amphenol Corporation,,Watchlist,79.0,Technology,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,klar kaufen,19,109.0,109.0,bestaetigt,38.0,170.0,85.0,,,,,0,0,0,0,,,,,,,,,NYSE
+APP,Applovin Corporation,,NASDAQ,499.06,Communication Services,United States,Einzelratings,80,80,bestaetigt,20,0,15,0,klar kaufen,34,495.0,495.0,bestaetigt,-0.8,655.0,347.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ARM,Arm Holdings plc,,NASDAQ,187.12,Technology,United Kingdom,Einzelratings,100,100,bestaetigt,0,0,7,0,kaufen,40,260.0,260.0,bestaetigt,38.9,500.0,125.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ASML,ASML Holding N.V. - New York Re,,NASDAQ,1298.0,Technology,Netherlands,Aggregat,93,93,bestaetigt,5,2,41,0,klar kaufen,16,1906.86,1906.86,bestaetigt,46.9,2654.6644,781.3216,,,,,0,0,0,0,,,,,,,,,Amsterdam
+AVGO,Broadcom Inc.,,NASDAQ,404.12,Technology,United States,Einzelratings,94,94,bestaetigt,6,0,16,0,klar kaufen,47,490.0,490.0,bestaetigt,21.3,690.0,350.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+AXON,"Axon Enterprise, Inc.",,NASDAQ,432.0,Industrials,United States,Einzelratings,100,100,bestaetigt,0,0,7,0,kaufen,20,503.5,503.5,bestaetigt,16.6,700.0,380.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+AXP,American Express Company,,DOW,306.86,Financial Services,United States,Einzelratings,40,40,bestaetigt,60,0,10,0,kaufen,24,359.5,359.5,bestaetigt,17.2,425.0,329.0,,,,,0,0,0,0,,,,,,,,,NYSE
 AZN,AstraZeneca PLC,,NASDAQ,139.16,Healthcare,United Kingdom,Aggregat,83,83,bestaetigt,8,8,12,0,kaufen,12,169.98,169.98,bestaetigt,22.1,187.1373,123.1987,,,,,0,0,0,0,,,,,,,,,London
-BA,Boeing Company (The),,DOW,162.22,Industrials,United States,Einzelratings,92,92,bestaetigt,8,0,13,0,klar kaufen,28,232.5,232.5,bestaetigt,43.3,305.0,153.0,,,,,0,0,0,0,,,,,,,,,NYSE
-BABA,Alibaba Group Holding Limited,,Watchlist,81.75,Consumer Cyclical,China,Aggregat,92,100,gesenkt,5,2,40,0,klar kaufen,40,154.2,153.59,bestaetigt,88.6,201.9808,76.7545,,,,,0,0,0,0,,,,,,,,,Hongkong
-BAC,Bank of America Corporation,,SP100,47.45,Financial Services,United States,Einzelratings,92,92,bestaetigt,8,0,12,0,kaufen,23,60.0,60.0,bestaetigt,26.4,71.0,54.0,,,,,0,0,0,0,,,,,,,,,NYSE
+BA,Boeing Company (The),,DOW,161.74,Industrials,United States,Einzelratings,92,92,bestaetigt,8,0,13,0,klar kaufen,28,232.5,232.5,bestaetigt,43.7,305.0,153.0,,,,,0,0,0,0,,,,,,,,,NYSE
+BABA,Alibaba Group Holding Limited,,Watchlist,82.0,Consumer Cyclical,China,Aggregat,92,92,bestaetigt,5,2,40,0,klar kaufen,40,154.2,154.2,bestaetigt,88.0,201.9808,76.7545,,,,,0,0,0,0,,,,,,,,,Hongkong
+BAC,Bank of America Corporation,,SP100,47.23,Financial Services,United States,Einzelratings,92,92,bestaetigt,8,0,12,0,kaufen,23,60.0,60.0,bestaetigt,27.0,71.0,54.0,,,,,0,0,0,0,,,,,,,,,NYSE
 BBVA,Banco Bilbao Vizcaya Argentaria,,Watchlist,21.81,Financial Services,Spain,Aggregat,33,33,bestaetigt,33,33,3,0,keine Angabe,3,26.61,26.61,bestaetigt,22.0,28.0214,23.9116,,,,,0,0,0,0,,,,,,,,,Madrid
-BHP,BHP Group Limited,,Watchlist,58.73,Basic Materials,Australia,Aggregat,38,38,bestaetigt,38,25,8,0,kaufen,7,59.24,59.24,bestaetigt,0.9,70.0165,51.5506,,,,,0,0,0,0,,,,,,,,,Sydney
-BIIB,Biogen Inc.,,NASDAQ,304.43,Healthcare,United States,Einzelratings,72,72,bestaetigt,22,6,18,0,kaufen,32,295.35,295.35,bestaetigt,-3.0,383.0,210.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-BKNG,Booking Holdings Inc. Common St,,NASDAQ,153.0,Consumer Cyclical,United States,Einzelratings,78,78,bestaetigt,22,0,18,0,kaufen,35,211.0,211.0,bestaetigt,37.9,267.0,150.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-BKR,Baker Hughes Company,,NASDAQ,48.82,Energy,United States,Einzelratings,70,70,bestaetigt,30,0,10,0,klar kaufen,23,70.0,70.0,bestaetigt,43.4,85.0,50.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-BLK,"BlackRock, Inc.",,SP100,1142.03,Financial Services,United States,Einzelratings,100,100,bestaetigt,0,0,9,0,klar kaufen,18,1402.5,1402.5,bestaetigt,22.8,1450.0,1250.0,,,,,0,0,0,0,,,,,,,,,NYSE
-BMO,Bank Of Montreal,,Watchlist,148.85,Financial Services,Canada,Aggregat,27,27,bestaetigt,53,20,15,0,halten,3,158.0,158.22,bestaetigt,6.1,181.74728,146.64578,,,,,0,0,0,0,,,,,,,,,NYSE
-BMY,Bristol-Myers Squibb Company,,SP100,56.53,Healthcare,United States,Einzelratings,17,17,bestaetigt,67,17,6,0,kaufen,24,64.5,64.5,bestaetigt,14.1,80.0,40.0,,,,,0,0,0,0,,,,,,,,,NYSE
-BNS,Bank Nova Scotia Halifax Pfd 3,,Watchlist,80.51,Financial Services,Canada,Aggregat,36,36,bestaetigt,57,7,14,0,halten,3,93.37,93.49,bestaetigt,16.0,94.67437,78.35829,,,,,0,0,0,0,,,,,,,,,NYSE
-BNY,The Bank of New York Mellon Cor,,SP100,142.04,Financial Services,United States,Einzelratings,50,50,bestaetigt,50,0,4,0,kaufen,15,165.0,165.0,bestaetigt,16.2,182.0,135.0,,,,,0,0,0,0,,,,,,,,,NYSE
+BHP,BHP Group Limited,,Watchlist,58.56,Basic Materials,Australia,Aggregat,38,38,bestaetigt,38,25,8,0,kaufen,7,59.24,59.24,bestaetigt,1.2,70.0165,51.5506,,,,,0,0,0,0,,,,,,,,,Sydney
+BIIB,Biogen Inc.,,NASDAQ,303.62,Healthcare,United States,Einzelratings,72,72,bestaetigt,22,6,18,0,kaufen,32,295.35,295.35,bestaetigt,-2.7,383.0,210.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+BKNG,Booking Holdings Inc. Common St,,NASDAQ,151.58,Consumer Cyclical,United States,Einzelratings,78,78,bestaetigt,22,0,18,0,kaufen,35,211.0,211.0,bestaetigt,39.2,267.0,150.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+BKR,Baker Hughes Company,,NASDAQ,48.69,Energy,United States,Einzelratings,70,70,bestaetigt,30,0,10,0,klar kaufen,23,70.0,70.0,bestaetigt,43.8,85.0,50.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+BLK,"BlackRock, Inc.",,SP100,1141.53,Financial Services,United States,Einzelratings,100,100,bestaetigt,0,0,9,0,klar kaufen,18,1402.5,1402.5,bestaetigt,22.9,1450.0,1250.0,,,,,0,0,0,0,,,,,,,,,NYSE
+BMO,Bank Of Montreal,,Watchlist,148.68,Financial Services,Canada,Aggregat,27,27,bestaetigt,53,20,15,0,halten,3,158.0,158.0,bestaetigt,6.3,181.74728,146.64578,,,,,0,0,0,0,,,,,,,,,NYSE
+BMY,Bristol-Myers Squibb Company,,SP100,56.93,Healthcare,United States,Einzelratings,17,17,bestaetigt,67,17,6,0,kaufen,24,64.5,64.5,bestaetigt,13.3,80.0,40.0,,,,,0,0,0,0,,,,,,,,,NYSE
+BNS,Bank Nova Scotia Halifax Pfd 3,,Watchlist,80.29,Financial Services,Canada,Aggregat,36,36,bestaetigt,57,7,14,0,halten,3,93.37,93.37,bestaetigt,16.3,94.67437,78.35829,,,,,0,0,0,0,,,,,,,,,NYSE
+BNY,The Bank of New York Mellon Cor,,SP100,142.05,Financial Services,United States,Einzelratings,50,50,bestaetigt,50,0,4,0,kaufen,15,165.0,165.0,bestaetigt,16.2,182.0,135.0,,,,,0,0,0,0,,,,,,,,,NYSE
 BP,BP p.l.c.,,Watchlist,5.62,Energy,United Kingdom,Einzelratings,57,57,bestaetigt,43,0,7,0,kaufen,20,7.17,7.17,bestaetigt,27.7,9.4306,5.0417,,,,,0,0,0,0,,,,,,,,,London
-BRK-B,Berkshire Hathaway Inc. New,,SP100,587.84,Financial Services,United States,Aggregat,25,25,bestaetigt,50,25,4,0,keine Angabe,3,556.0,556.0,bestaetigt,-5.4,628.0,510.0,,,,,0,0,0,0,,,,,,,,,NYSE
+BRK-B,Berkshire Hathaway Inc. New,,SP100,589.19,Financial Services,United States,Aggregat,25,25,bestaetigt,50,25,4,0,keine Angabe,3,556.0,556.0,bestaetigt,-5.6,628.0,510.0,,,,,0,0,0,0,,,,,,,,,NYSE
 BTI,British American Tobacco Indus,,Watchlist,45.2,Consumer Defensive,United Kingdom,Aggregat,86,86,bestaetigt,14,0,7,0,klar kaufen,6,54.0,54.0,bestaetigt,19.5,57.4479,48.2562,,,,,0,0,0,0,,,,,,,,,London
-C,"Citigroup, Inc.",,SP100,112.22,Financial Services,United States,Einzelratings,67,67,bestaetigt,33,0,6,0,klar kaufen,24,150.0,150.0,bestaetigt,33.7,170.0,127.0,,,,,0,0,0,0,,,,,,,,,NYSE
-CAT,"Caterpillar, Inc.",,DOW,588.78,Industrials,United States,Einzelratings,64,64,bestaetigt,36,0,11,0,kaufen,26,770.5,770.5,bestaetigt,30.9,1013.0,575.0,,,,,0,0,0,0,,,,,,,,,NYSE
-CB,Chubb Limited,,Watchlist,362.98,Financial Services,Switzerland,Einzelratings,25,25,bestaetigt,75,0,8,0,halten,23,380.0,380.0,bestaetigt,4.7,438.0,314.0,,,,,0,0,0,0,,,,,,,,,NYSE
-CCEP,Coca-Cola Europacific Partners,,NASDAQ,116.32,Consumer Defensive,United Kingdom,Einzelratings,75,75,bestaetigt,25,0,4,0,kaufen,12,117.13,117.57,bestaetigt,0.7,130.01389,94.38027,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CDNS,"Cadence Design Systems, Inc.",,NASDAQ,279.62,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,4,0,klar kaufen,24,420.0,420.0,bestaetigt,50.2,470.0,300.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CDW,CDW Corporation,,NASDAQ,188.06,Technology,United States,Einzelratings,50,50,bestaetigt,50,0,4,0,keine Angabe,9,190.0,190.0,bestaetigt,1.0,205.0,164.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CEG,Constellation Energy Corporatio,,NASDAQ,280.65,Utilities,United States,Einzelratings,100,100,bestaetigt,0,0,6,1,kaufen,24,345.0,345.0,bestaetigt,22.9,400.0,238.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CHTR,"Charter Communications, Inc.",,NASDAQ,184.47,Communication Services,United States,Einzelratings,50,50,bestaetigt,17,33,6,0,halten,17,150.0,150.0,bestaetigt,-18.7,345.0,73.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CL,Colgate-Palmolive Company,,SP100,96.31,Consumer Defensive,United States,Einzelratings,70,70,bestaetigt,30,0,10,0,kaufen,20,102.5,102.5,bestaetigt,6.4,112.0,88.0,,,,,0,0,0,0,,,,,,,,,NYSE
-CM,Canadian Imperial Bank of Comme,,Watchlist,105.66,Financial Services,Canada,Aggregat,47,47,bestaetigt,53,0,15,0,kaufen,3,121.82,121.96,bestaetigt,15.3,123.78491,105.24274,,,,,0,0,0,0,,,,,,,,,NYSE
-CMCSA,Comcast Corporation,,NASDAQ,27.36,Communication Services,United States,Einzelratings,45,45,bestaetigt,45,9,11,0,kaufen,22,30.25,30.25,bestaetigt,10.6,42.0,17.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CNQ,Canadian Natural Resources Limi,,Watchlist,46.1,Energy,Canada,Aggregat,43,43,bestaetigt,57,0,23,0,kaufen,4,47.36,47.41,bestaetigt,2.7,55.863342,43.18451,,,,,0,0,0,0,,,,,,,,,NYSE
-COF,Capital One Financial Corporati,,SP100,171.88,Financial Services,United States,Einzelratings,89,89,bestaetigt,11,0,9,0,klar kaufen,22,245.0,245.0,bestaetigt,42.5,290.0,196.0,,,,,0,0,0,0,,,,,,,,,NYSE
-COP,ConocoPhillips,,SP100,136.24,Energy,United States,Einzelratings,56,56,bestaetigt,44,0,9,0,kaufen,29,151.0,151.0,bestaetigt,10.8,185.0,122.0,,,,,0,0,0,0,,,,,,,,,NYSE
-COST,Costco Wholesale Corporation,,NASDAQ,1051.81,Consumer Defensive,United States,Einzelratings,71,71,bestaetigt,24,6,17,0,kaufen,36,1142.5,1142.5,bestaetigt,8.6,1315.0,770.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CPRT,"Copart, Inc.",,NASDAQ,34.14,Industrials,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,kaufen,11,36.0,36.0,bestaetigt,5.4,55.0,23.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CRM,"Salesforce, Inc.",,DOW,156.67,Technology,United States,Einzelratings,71,67,angehoben,29,0,17,1,kaufen,54,240.0,240.0,bestaetigt,53.2,325.0,145.0,,,,,0,0,0,0,,,,,,,,,NYSE
-CRWD,"CrowdStrike Holdings, Inc.",,NASDAQ,259.64,Technology,United States,Einzelratings,80,76,angehoben,16,4,25,0,kaufen,50,260.0,260.0,bestaetigt,0.1,320.0,174.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CSCO,"Cisco Systems, Inc.",,NASDAQ/DOW,133.23,Technology,United States,Einzelratings,25,25,bestaetigt,75,0,4,0,kaufen,24,130.0,130.0,bestaetigt,-2.4,160.0,109.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CSGP,"CoStar Group, Inc.",,NASDAQ,32.16,Real Estate,United States,Einzelratings,75,75,bestaetigt,0,25,4,0,keine Angabe,21,34.0,34.0,bestaetigt,5.7,50.0,26.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CSX,CSX Corporation,,NASDAQ,49.51,Industrials,United States,Einzelratings,86,86,bestaetigt,14,0,7,0,kaufen,23,54.57,54.57,bestaetigt,10.2,60.0,32.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CTAS,Cintas Corporation,,NASDAQ,228.32,Industrials,United States,Einzelratings,67,67,bestaetigt,17,17,6,0,kaufen,16,241.0,241.0,bestaetigt,5.6,266.0,186.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CTSH,Cognizant Technology Solutions,,NASDAQ,60.64,Technology,United States,Einzelratings,62,62,bestaetigt,38,0,8,0,kaufen,27,68.2,68.2,bestaetigt,12.5,84.0,47.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-CVS,CVS Health Corporation,,SP100,80.43,Healthcare,United States,Einzelratings,100,100,bestaetigt,0,0,4,0,klar kaufen,26,109.0,109.0,bestaetigt,35.5,146.0,86.0,,,,,0,0,0,0,,,,,,,,,NYSE
-CVX,Chevron Corporation,,DOW,209.73,Energy,United States,Einzelratings,64,64,bestaetigt,36,0,11,0,kaufen,25,241.0,241.0,bestaetigt,14.9,272.0,202.0,,,,,0,0,0,0,,,,,,,,,NYSE
-DASH,"DoorDash, Inc.",,NASDAQ,177.34,Consumer Cyclical,United States,Einzelratings,75,75,bestaetigt,25,0,12,0,klar kaufen,39,250.0,250.0,bestaetigt,41.0,330.0,185.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-DDOG,"Datadog, Inc.",,NASDAQ,196.83,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,19,1,klar kaufen,48,275.0,275.0,bestaetigt,39.7,330.0,168.75,,,,,0,0,0,0,,,,,,,,,NASDAQ
-DE,Deere & Company,,SP100,641.24,Industrials,United States,Einzelratings,75,75,bestaetigt,25,0,4,0,kaufen,24,693.5,693.5,bestaetigt,8.1,891.0,590.0,,,,,0,0,0,0,,,,,,,,,NYSE
-DELL,Dell Technologies Inc.,,Watchlist,369.71,Technology,United States,Einzelratings,65,65,bestaetigt,35,0,17,0,kaufen,26,500.0,500.0,bestaetigt,35.2,700.0,325.0,,,,,0,0,0,0,,,,,,,,,NYSE
-DHR,Danaher Corporation,,SP100,239.49,Healthcare,United States,Einzelratings,100,100,bestaetigt,0,0,9,0,klar kaufen,23,260.0,260.0,bestaetigt,8.6,310.0,220.0,,,,,0,0,0,0,,,,,,,,,NYSE
-DIS,Walt Disney Company (The),,DOW,136.27,Communication Services,United States,Einzelratings,100,100,bestaetigt,0,0,4,0,kaufen,32,140.0,140.0,bestaetigt,2.7,195.0,86.0,,,,,0,0,0,0,,,,,,,,,NYSE
-DUK,Duke Energy Corporation (Holdin,,SP100,129.14,Utilities,United States,Einzelratings,50,50,bestaetigt,50,0,6,0,kaufen,19,136.0,136.0,bestaetigt,5.3,145.0,121.0,,,,,0,0,0,0,,,,,,,,,NYSE
-DXCM,"DexCom, Inc.",,NASDAQ,81.62,Healthcare,United States,Einzelratings,89,89,bestaetigt,11,0,9,0,klar kaufen,27,96.0,96.0,bestaetigt,17.6,115.0,78.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-EMR,Emerson Electric Company,,SP100,164.39,Industrials,United States,Einzelratings,75,75,bestaetigt,17,8,12,0,kaufen,27,190.0,190.0,bestaetigt,15.6,209.0,113.0,,,,,0,0,0,0,,,,,,,,,NYSE
-ENB,Enbridge Inc,,Watchlist,49.29,Energy,Canada,Aggregat,50,50,bestaetigt,46,4,24,0,kaufen,5,48.1,48.16,bestaetigt,-2.4,58.49008,44.432686,,,,,0,0,0,0,,,,,,,,,NYSE
-EQIX,"Equinix, Inc.",,Watchlist,1072.96,Real Estate,United States,Einzelratings,88,88,bestaetigt,12,0,8,1,klar kaufen,32,1225.0,1225.0,bestaetigt,14.2,1380.0,1100.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+C,"Citigroup, Inc.",,SP100,112.05,Financial Services,United States,Einzelratings,67,67,bestaetigt,33,0,6,0,klar kaufen,24,150.0,150.0,bestaetigt,33.9,170.0,127.0,,,,,0,0,0,0,,,,,,,,,NYSE
+CAT,"Caterpillar, Inc.",,DOW,586.31,Industrials,United States,Einzelratings,64,64,bestaetigt,36,0,11,0,kaufen,26,770.5,770.5,bestaetigt,31.4,1013.0,575.0,,,,,0,0,0,0,,,,,,,,,NYSE
+CB,Chubb Limited,,Watchlist,363.79,Financial Services,Switzerland,Einzelratings,25,25,bestaetigt,75,0,8,0,halten,23,380.0,380.0,bestaetigt,4.5,438.0,314.0,,,,,0,0,0,0,,,,,,,,,NYSE
+CCEP,Coca-Cola Europacific Partners,,NASDAQ,116.6,Consumer Defensive,United Kingdom,Einzelratings,75,75,bestaetigt,25,0,4,0,kaufen,12,117.13,117.13,bestaetigt,0.5,130.01389,94.38027,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CDNS,"Cadence Design Systems, Inc.",,NASDAQ,278.42,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,4,0,klar kaufen,24,420.0,420.0,bestaetigt,50.9,470.0,300.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CDW,CDW Corporation,,NASDAQ,188.68,Technology,United States,Einzelratings,50,50,bestaetigt,50,0,4,0,keine Angabe,9,190.0,190.0,bestaetigt,0.7,205.0,164.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CEG,Constellation Energy Corporatio,,NASDAQ,275.06,Utilities,United States,Einzelratings,100,100,bestaetigt,0,0,6,1,kaufen,24,345.0,345.0,bestaetigt,25.4,400.0,238.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CHTR,"Charter Communications, Inc.",,NASDAQ,185.51,Communication Services,United States,Einzelratings,50,50,bestaetigt,17,33,6,0,halten,17,150.0,150.0,bestaetigt,-19.1,345.0,73.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CL,Colgate-Palmolive Company,,SP100,95.72,Consumer Defensive,United States,Einzelratings,70,70,bestaetigt,30,0,10,0,kaufen,20,102.5,102.5,bestaetigt,7.1,112.0,88.0,,,,,0,0,0,0,,,,,,,,,NYSE
+CM,Canadian Imperial Bank of Comme,,Watchlist,105.07,Financial Services,Canada,Aggregat,47,47,bestaetigt,53,0,15,0,kaufen,3,121.82,121.82,bestaetigt,15.9,123.78491,105.24274,,,,,0,0,0,0,,,,,,,,,NYSE
+CMCSA,Comcast Corporation,,NASDAQ,27.53,Communication Services,United States,Einzelratings,45,45,bestaetigt,45,9,11,0,kaufen,22,30.25,30.25,bestaetigt,9.9,42.0,17.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CNQ,Canadian Natural Resources Limi,,Watchlist,46.13,Energy,Canada,Aggregat,43,43,bestaetigt,57,0,23,0,kaufen,4,47.36,47.36,bestaetigt,2.7,55.863342,43.18451,,,,,0,0,0,0,,,,,,,,,NYSE
+COF,Capital One Financial Corporati,,SP100,171.33,Financial Services,United States,Einzelratings,89,89,bestaetigt,11,0,9,0,klar kaufen,22,245.0,245.0,bestaetigt,43.0,290.0,196.0,,,,,0,0,0,0,,,,,,,,,NYSE
+COP,ConocoPhillips,,SP100,137.63,Energy,United States,Einzelratings,56,56,bestaetigt,44,0,9,0,kaufen,29,151.0,151.0,bestaetigt,9.7,185.0,122.0,,,,,0,0,0,0,,,,,,,,,NYSE
+COST,Costco Wholesale Corporation,,NASDAQ,1053.08,Consumer Defensive,United States,Einzelratings,71,71,bestaetigt,24,6,17,0,kaufen,36,1142.5,1142.5,bestaetigt,8.5,1315.0,770.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CPRT,"Copart, Inc.",,NASDAQ,33.96,Industrials,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,kaufen,11,36.0,36.0,bestaetigt,6.0,55.0,23.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CRM,"Salesforce, Inc.",,DOW,156.03,Technology,United States,Einzelratings,71,71,bestaetigt,29,0,17,1,kaufen,54,240.0,240.0,bestaetigt,53.8,325.0,145.0,,,,,0,0,0,0,,,,,,,,,NYSE
+CRWD,"CrowdStrike Holdings, Inc.",,NASDAQ,259.28,Technology,United States,Einzelratings,80,80,bestaetigt,16,4,25,0,kaufen,50,260.0,260.0,bestaetigt,0.3,320.0,174.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CSCO,"Cisco Systems, Inc.",,NASDAQ/DOW,132.2,Technology,United States,Einzelratings,25,25,bestaetigt,75,0,4,0,kaufen,24,130.0,130.0,bestaetigt,-1.7,160.0,109.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CSGP,"CoStar Group, Inc.",,NASDAQ,31.84,Real Estate,United States,Einzelratings,75,75,bestaetigt,0,25,4,0,keine Angabe,21,34.0,34.0,bestaetigt,6.8,50.0,26.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CSX,CSX Corporation,,NASDAQ,49.82,Industrials,United States,Einzelratings,86,86,bestaetigt,14,0,7,0,kaufen,23,54.57,54.57,bestaetigt,9.5,60.0,32.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CTAS,Cintas Corporation,,NASDAQ,229.5,Industrials,United States,Einzelratings,67,67,bestaetigt,17,17,6,0,kaufen,16,241.0,241.0,bestaetigt,5.0,266.0,186.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CTSH,Cognizant Technology Solutions,,NASDAQ,61.06,Technology,United States,Einzelratings,62,62,bestaetigt,38,0,8,0,kaufen,27,68.2,68.2,bestaetigt,11.7,84.0,47.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CVS,CVS Health Corporation,,SP100,79.99,Healthcare,United States,Einzelratings,100,100,bestaetigt,0,0,4,0,klar kaufen,26,109.0,109.0,bestaetigt,36.3,146.0,86.0,,,,,0,0,0,0,,,,,,,,,NYSE
+CVX,Chevron Corporation,,DOW,213.21,Energy,United States,Einzelratings,64,64,bestaetigt,36,0,11,0,kaufen,25,241.0,241.0,bestaetigt,13.0,272.0,202.0,,,,,0,0,0,0,,,,,,,,,NYSE
+DASH,"DoorDash, Inc.",,NASDAQ,175.22,Consumer Cyclical,United States,Einzelratings,75,75,bestaetigt,25,0,12,0,klar kaufen,39,250.0,250.0,bestaetigt,42.7,330.0,185.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+DDOG,"Datadog, Inc.",,NASDAQ,194.53,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,19,1,klar kaufen,48,275.0,275.0,bestaetigt,41.4,330.0,168.75,,,,,0,0,0,0,,,,,,,,,NASDAQ
+DE,Deere & Company,,SP100,639.28,Industrials,United States,Einzelratings,75,75,bestaetigt,25,0,4,0,kaufen,24,693.5,693.5,bestaetigt,8.5,891.0,590.0,,,,,0,0,0,0,,,,,,,,,NYSE
+DELL,Dell Technologies Inc.,,Watchlist,357.63,Technology,United States,Einzelratings,65,65,bestaetigt,35,0,17,0,kaufen,26,500.0,500.0,bestaetigt,39.8,700.0,325.0,,,,,0,0,0,0,,,,,,,,,NYSE
+DHR,Danaher Corporation,,SP100,239.1,Healthcare,United States,Einzelratings,100,100,bestaetigt,0,0,9,0,klar kaufen,23,260.0,260.0,bestaetigt,8.7,310.0,220.0,,,,,0,0,0,0,,,,,,,,,NYSE
+DIS,Walt Disney Company (The),,DOW,135.3,Communication Services,United States,Einzelratings,100,100,bestaetigt,0,0,4,0,kaufen,32,140.0,140.0,bestaetigt,3.5,195.0,86.0,,,,,0,0,0,0,,,,,,,,,NYSE
+DUK,Duke Energy Corporation (Holdin,,SP100,129.1,Utilities,United States,Einzelratings,50,50,bestaetigt,50,0,6,0,kaufen,19,136.0,136.0,bestaetigt,5.3,145.0,121.0,,,,,0,0,0,0,,,,,,,,,NYSE
+DXCM,"DexCom, Inc.",,NASDAQ,81.76,Healthcare,United States,Einzelratings,89,89,bestaetigt,11,0,9,0,klar kaufen,27,96.0,96.0,bestaetigt,17.4,115.0,78.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+EMR,Emerson Electric Company,,SP100,164.77,Industrials,United States,Einzelratings,75,75,bestaetigt,17,8,12,0,kaufen,27,190.0,190.0,bestaetigt,15.3,209.0,113.0,,,,,0,0,0,0,,,,,,,,,NYSE
+ENB,Enbridge Inc,,Watchlist,49.45,Energy,Canada,Aggregat,50,50,bestaetigt,46,4,24,0,kaufen,5,48.1,48.1,bestaetigt,-2.7,58.49008,44.432686,,,,,0,0,0,0,,,,,,,,,NYSE
+EQIX,"Equinix, Inc.",,Watchlist,1077.65,Real Estate,United States,Einzelratings,88,88,bestaetigt,12,0,8,1,klar kaufen,32,1225.0,1225.0,bestaetigt,13.7,1380.0,1100.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 EQNR,Equinor ASA,,Watchlist,384.1,Energy,Norway,Aggregat,12,12,bestaetigt,62,25,8,0,halten,8,409.25,409.25,bestaetigt,6.5,489.1086,332.3942,,,,,0,0,0,0,,,,,,,,,Oslo
-ETN,"Eaton Corporation, PLC",,Watchlist,335.28,Industrials,Ireland,Einzelratings,100,100,bestaetigt,0,0,5,0,kaufen,26,446.69,446.69,bestaetigt,33.2,556.0,333.0,,,,,0,0,0,0,,,,,,,,,NYSE
-EXC,Exelon Corporation,,NASDAQ,44.05,Utilities,United States,Einzelratings,17,17,bestaetigt,83,0,6,1,halten,17,47.0,47.0,bestaetigt,6.7,58.0,38.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-FANG,"Diamondback Energy, Inc.",,NASDAQ,174.95,Energy,United States,Einzelratings,67,67,bestaetigt,33,0,9,0,kaufen,30,230.5,230.5,bestaetigt,31.8,265.0,180.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-FAST,Fastenal Company,,NASDAQ,52.43,Industrials,United States,Einzelratings,50,50,bestaetigt,25,25,4,0,halten,13,53.0,53.0,bestaetigt,1.1,60.0,39.9,,,,,0,0,0,0,,,,,,,,,NASDAQ
-FDX,FedEx Corporation,,SP100,311.5,Industrials,United States,Einzelratings,80,80,bestaetigt,20,0,5,0,kaufen,26,364.0,364.0,bestaetigt,16.9,425.0,160.0,,,,,0,0,0,0,,,,,,,,,NYSE
-FTNT,"Fortinet, Inc.",,NASDAQ,202.14,Technology,United States,Einzelratings,26,26,bestaetigt,58,16,19,0,halten,37,145.0,145.0,bestaetigt,-28.3,240.0,110.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-GD,General Dynamics Corporation,,SP100,381.32,Industrials,United States,Einzelratings,33,33,bestaetigt,67,0,6,0,kaufen,22,415.5,415.5,bestaetigt,9.0,457.0,320.0,,,,,0,0,0,0,,,,,,,,,NYSE
-GE,GE Aerospace,,SP100,360.12,Industrials,United States,Einzelratings,88,88,bestaetigt,0,12,8,0,klar kaufen,22,380.0,380.0,bestaetigt,5.5,431.0,245.0,,,,,0,0,0,0,,,,,,,,,NYSE
-GEHC,GE HealthCare Technologies Inc.,,NASDAQ,79.63,Healthcare,United States,Einzelratings,62,62,bestaetigt,38,0,8,0,kaufen,23,90.0,90.0,bestaetigt,13.0,100.43,75.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-GEV,GE Vernova Inc.,,SP100,813.74,Industrials,United States,Einzelratings,80,80,bestaetigt,10,10,10,0,kaufen,33,1100.0,1100.0,bestaetigt,35.2,1400.0,498.0,,,,,0,0,0,0,,,,,,,,,NYSE
-GFS,GlobalFoundries Inc.,,NASDAQ,37.66,Technology,United States,Einzelratings,45,45,bestaetigt,55,0,11,0,kaufen,22,55.0,55.0,bestaetigt,46.0,140.0,38.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-GILD,"Gilead Sciences, Inc.",,NASDAQ,163.33,Healthcare,United States,Einzelratings,92,92,bestaetigt,8,0,13,0,kaufen,26,182.5,182.5,bestaetigt,11.7,200.0,131.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-GLW,Corning Incorporated,,Watchlist,107.11,Technology,United States,Einzelratings,56,56,bestaetigt,44,0,9,0,klar kaufen,18,170.0,170.0,bestaetigt,58.7,220.0,120.0,,,,,0,0,0,0,,,,,,,,,NYSE
-GM,General Motors Company,,SP100,91.67,Consumer Cyclical,United States,Einzelratings,100,100,bestaetigt,0,0,8,0,kaufen,24,105.0,105.0,bestaetigt,14.5,132.0,76.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-GOOG,Alphabet Inc.,,NASDAQ,289.2,Communication Services,United States,Einzelratings,75,75,bestaetigt,25,0,4,0,klar kaufen,15,380.0,380.0,bestaetigt,31.4,460.0,320.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-GOOGL,Alphabet Inc.,,NASDAQ,292.91,Communication Services,United States,Einzelratings,82,82,bestaetigt,18,0,22,0,klar kaufen,56,388.5,388.5,bestaetigt,32.6,500.0,300.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-GS,"Goldman Sachs Group, Inc. (The)",,DOW,819.19,Financial Services,United States,Einzelratings,36,36,bestaetigt,64,0,11,0,kaufen,21,1000.0,1000.0,bestaetigt,22.1,1250.0,730.0,,,,,0,0,0,0,,,,,,,,,NYSE
+ETN,"Eaton Corporation, PLC",,Watchlist,336.07,Industrials,Ireland,Einzelratings,100,100,bestaetigt,0,0,5,0,kaufen,26,446.69,446.69,bestaetigt,32.9,556.0,333.0,,,,,0,0,0,0,,,,,,,,,NYSE
+EXC,Exelon Corporation,,NASDAQ,44.16,Utilities,United States,Einzelratings,17,17,bestaetigt,83,0,6,1,halten,17,47.0,47.0,bestaetigt,6.4,58.0,38.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+FANG,"Diamondback Energy, Inc.",,NASDAQ,175.01,Energy,United States,Einzelratings,67,67,bestaetigt,33,0,9,0,kaufen,30,230.5,230.5,bestaetigt,31.7,265.0,180.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+FAST,Fastenal Company,,NASDAQ,52.52,Industrials,United States,Einzelratings,50,50,bestaetigt,25,25,4,0,halten,13,53.0,53.0,bestaetigt,0.9,60.0,39.9,,,,,0,0,0,0,,,,,,,,,NASDAQ
+FDX,FedEx Corporation,,SP100,315.96,Industrials,United States,Einzelratings,80,80,bestaetigt,20,0,5,0,kaufen,26,364.0,364.0,bestaetigt,15.2,425.0,160.0,,,,,0,0,0,0,,,,,,,,,NYSE
+FTNT,"Fortinet, Inc.",,NASDAQ,202.79,Technology,United States,Einzelratings,26,26,bestaetigt,58,16,19,0,halten,37,145.0,145.0,bestaetigt,-28.5,240.0,110.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+GD,General Dynamics Corporation,,SP100,380.61,Industrials,United States,Einzelratings,33,33,bestaetigt,67,0,6,0,kaufen,22,415.5,415.5,bestaetigt,9.2,457.0,320.0,,,,,0,0,0,0,,,,,,,,,NYSE
+GE,GE Aerospace,,SP100,359.23,Industrials,United States,Einzelratings,88,88,bestaetigt,0,12,8,0,klar kaufen,22,380.0,380.0,bestaetigt,5.8,431.0,245.0,,,,,0,0,0,0,,,,,,,,,NYSE
+GEHC,GE HealthCare Technologies Inc.,,NASDAQ,80.4,Healthcare,United States,Einzelratings,62,62,bestaetigt,38,0,8,0,kaufen,23,90.0,90.0,bestaetigt,11.9,100.43,75.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+GEV,GE Vernova Inc.,,SP100,816.09,Industrials,United States,Einzelratings,80,80,bestaetigt,10,10,10,0,kaufen,33,1100.0,1100.0,bestaetigt,34.8,1400.0,498.0,,,,,0,0,0,0,,,,,,,,,NYSE
+GFS,GlobalFoundries Inc.,,NASDAQ,39.03,Technology,United States,Einzelratings,45,45,bestaetigt,55,0,11,0,kaufen,22,55.0,55.0,bestaetigt,40.9,140.0,38.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+GILD,"Gilead Sciences, Inc.",,NASDAQ,165.6,Healthcare,United States,Einzelratings,92,92,bestaetigt,8,0,13,0,kaufen,26,182.5,182.5,bestaetigt,10.2,200.0,131.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+GLW,Corning Incorporated,,Watchlist,107.07,Technology,United States,Einzelratings,56,56,bestaetigt,44,0,9,0,klar kaufen,18,170.0,170.0,bestaetigt,58.8,220.0,120.0,,,,,0,0,0,0,,,,,,,,,NYSE
+GM,General Motors Company,,SP100,90.83,Consumer Cyclical,United States,Einzelratings,100,100,bestaetigt,0,0,8,0,kaufen,24,105.0,105.0,bestaetigt,15.6,132.0,76.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+GOOG,Alphabet Inc.,,NASDAQ,285.76,Communication Services,United States,Einzelratings,75,75,bestaetigt,25,0,4,0,klar kaufen,15,380.0,380.0,bestaetigt,33.0,460.0,320.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+GOOGL,Alphabet Inc.,,NASDAQ,290.16,Communication Services,United States,Einzelratings,82,82,bestaetigt,18,0,22,0,klar kaufen,56,388.5,388.5,bestaetigt,33.9,500.0,300.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+GS,"Goldman Sachs Group, Inc. (The)",,DOW,817.37,Financial Services,United States,Einzelratings,36,36,bestaetigt,64,0,11,0,kaufen,21,1000.0,1000.0,bestaetigt,22.3,1250.0,730.0,,,,,0,0,0,0,,,,,,,,,NYSE
 GSK,GSK plc,,Watchlist,19.29,Healthcare,United Kingdom,Aggregat,33,33,bestaetigt,33,33,9,0,halten,9,21.83,21.83,bestaetigt,13.2,27.334,19.1338,,,,,0,0,0,0,,,,,,,,,London
-HD,"Home Depot, Inc. (The)",,DOW,332.4,Consumer Cyclical,United States,Einzelratings,33,33,bestaetigt,67,0,3,0,kaufen,32,385.0,385.0,bestaetigt,15.8,420.0,310.0,,,,,0,0,0,0,,,,,,,,,NYSE
-HDB,HDFC Bank Limited,,Watchlist,859.8,Financial Services,India,Aggregat,75,75,bestaetigt,25,0,4,0,kaufen,4,992.31,992.31,bestaetigt,15.4,1099.1761,799.956,,,,,0,0,0,0,,,,,,,,,Mumbai
-HON,Honeywell International Inc.,,NASDAQ/DOW,234.48,Industrials,United States,Einzelratings,71,71,bestaetigt,29,0,7,0,kaufen,23,256.0,256.0,bestaetigt,9.2,290.0,186.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+HD,"Home Depot, Inc. (The)",,DOW,331.55,Consumer Cyclical,United States,Einzelratings,33,33,bestaetigt,67,0,3,0,kaufen,32,385.0,385.0,bestaetigt,16.1,420.0,310.0,,,,,0,0,0,0,,,,,,,,,NYSE
+HDB,HDFC Bank Limited,,Watchlist,861.0,Financial Services,India,Aggregat,75,75,bestaetigt,25,0,4,0,kaufen,4,992.31,992.31,bestaetigt,15.3,1099.1761,799.956,,,,,0,0,0,0,,,,,,,,,Mumbai
+HON,Honeywell International Inc.,,NASDAQ/DOW,234.9,Industrials,United States,Einzelratings,71,71,bestaetigt,29,0,7,0,kaufen,23,256.0,256.0,bestaetigt,9.0,290.0,186.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 HSBC,"HSBC Holdings, plc.",,Watchlist,12.31,Financial Services,United Kingdom,Aggregat,67,67,bestaetigt,0,33,3,0,keine Angabe,3,16.79,16.79,bestaetigt,36.4,17.5856,14.125,,,,,0,0,0,0,,,,,,,,,London
-IBM,International Business Machines,,DOW,284.53,Technology,United States,Einzelratings,50,50,bestaetigt,50,0,12,0,kaufen,24,272.75,272.75,bestaetigt,-4.1,345.0,174.0,,,,,0,0,0,0,,,,,,,,,NYSE
-IBN,ICICI Bank Limited,,Watchlist,1630.0,Financial Services,India,Aggregat,100,100,bestaetigt,0,0,4,0,keine Angabe,4,1735.44,1735.44,bestaetigt,6.5,1977.089,1581.6712,,,,,0,0,0,0,,,,,,,,,Mumbai
-IDXX,"IDEXX Laboratories, Inc.",,NASDAQ,732.14,Healthcare,United States,Einzelratings,67,67,bestaetigt,33,0,3,1,kaufen,12,737.5,737.5,bestaetigt,0.7,810.0,470.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ILMN,"Illumina, Inc.",,Watchlist,232.75,Healthcare,United States,Einzelratings,67,67,bestaetigt,17,17,12,0,kaufen,21,250.0,250.0,bestaetigt,7.4,310.0,165.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+IBM,International Business Machines,,DOW,281.79,Technology,United States,Einzelratings,50,50,bestaetigt,50,0,12,0,kaufen,24,272.75,272.75,bestaetigt,-3.2,345.0,174.0,,,,,0,0,0,0,,,,,,,,,NYSE
+IBN,ICICI Bank Limited,,Watchlist,1654.5,Financial Services,India,Aggregat,100,100,bestaetigt,0,0,4,0,keine Angabe,4,1735.44,1735.44,bestaetigt,4.9,1977.089,1581.6712,,,,,0,0,0,0,,,,,,,,,Mumbai
+IDXX,"IDEXX Laboratories, Inc.",,NASDAQ,730.1,Healthcare,United States,Einzelratings,67,67,bestaetigt,33,0,3,1,kaufen,12,737.5,737.5,bestaetigt,1.0,810.0,470.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ILMN,"Illumina, Inc.",,Watchlist,234.18,Healthcare,United States,Einzelratings,67,67,bestaetigt,17,17,12,0,kaufen,21,250.0,250.0,bestaetigt,6.8,310.0,165.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 ING,"ING Group, N.V.",,Watchlist,27.54,Financial Services,Netherlands,Aggregat,33,33,bestaetigt,67,0,3,0,keine Angabe,3,32.68,32.68,bestaetigt,18.7,40.1533,29.8816,,,,,0,0,0,0,,,,,,,,,Amsterdam
-INTC,Intel Corporation,,NASDAQ,57.07,Technology,United States,Einzelratings,31,31,bestaetigt,65,4,26,0,kaufen,42,84.0,84.0,bestaetigt,47.2,160.0,50.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-INTU,Intuit Inc.,,NASDAQ,284.41,Technology,United States,Einzelratings,50,43,angehoben,50,0,6,0,kaufen,32,327.5,327.5,bestaetigt,15.2,670.0,270.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ISRG,"Intuitive Surgical, Inc.",,NASDAQ,438.28,Healthcare,United States,Einzelratings,80,80,bestaetigt,20,0,10,0,kaufen,32,500.0,500.0,bestaetigt,14.1,685.0,324.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-JNJ,Johnson & Johnson,,DOW,257.76,Healthcare,United States,Einzelratings,89,89,bestaetigt,11,0,9,0,kaufen,22,293.5,293.5,bestaetigt,13.9,320.0,220.0,,,,,0,0,0,0,,,,,,,,,NYSE
-JPM,JP Morgan Chase & Co.,,DOW,311.5,Financial Services,United States,Einzelratings,38,38,bestaetigt,62,0,8,0,kaufen,24,371.0,371.0,bestaetigt,19.1,425.0,312.0,,,,,0,0,0,0,,,,,,,,,NYSE
-KDP,Keurig Dr Pepper Inc.,,NASDAQ,33.41,Consumer Defensive,United States,Einzelratings,78,78,bestaetigt,22,0,9,0,kaufen,21,40.0,40.0,bestaetigt,19.7,42.0,32.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-KHC,The Kraft Heinz Company,,NASDAQ,24.57,Consumer Defensive,United States,Einzelratings,14,14,bestaetigt,71,14,7,0,halten,18,24.0,24.0,bestaetigt,-2.3,41.0,20.0,,,,,0,0,0,0,,,,,,,,,NYSE
-KLAC,KLA Corporation,,NASDAQ,138.6,Technology,United States,Einzelratings,80,80,bestaetigt,20,0,10,0,kaufen,26,197.5,197.5,bestaetigt,42.5,260.0,145.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-KO,Coca-Cola Company (The),,DOW,94.07,Consumer Defensive,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,kaufen,25,100.0,100.0,bestaetigt,6.3,112.0,88.0,,,,,0,0,0,0,,,,,,,,,NYSE
-LIN,Linde plc,,NASDAQ,508.25,Basic Materials,United Kingdom,Einzelratings,100,100,bestaetigt,0,0,6,0,kaufen,27,565.0,565.0,bestaetigt,11.2,610.0,420.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-LLY,Eli Lilly and Company,,SP100,1349.81,Healthcare,United States,Einzelratings,93,93,bestaetigt,0,7,15,0,kaufen,30,1600.0,1600.0,bestaetigt,18.5,1795.0,960.0,,,,,0,0,0,0,,,,,,,,,NYSE
-LMT,Lockheed Martin Corporation,,SP100,624.79,Industrials,United States,Einzelratings,45,45,bestaetigt,55,0,11,0,kaufen,24,674.0,674.0,bestaetigt,7.9,765.0,498.0,,,,,0,0,0,0,,,,,,,,,NYSE
-LOW,"Lowe's Companies, Inc.",,SP100,219.4,Consumer Cyclical,United States,Einzelratings,60,60,bestaetigt,40,0,5,0,kaufen,33,255.0,255.0,bestaetigt,16.2,290.0,190.0,,,,,0,0,0,0,,,,,,,,,NYSE
-LRCX,Lam Research Corporation,,NASDAQ,179.05,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,7,0,klar kaufen,30,335.0,335.0,bestaetigt,87.1,435.0,204.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-LULU,lululemon athletica inc.,,NASDAQ,96.18,Consumer Cyclical,Canada,Einzelratings,0,0,bestaetigt,77,23,22,1,halten,28,91.0,91.0,bestaetigt,-5.4,255.0,44.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MA,Mastercard Incorporated,,SP100,685.49,Financial Services,United States,Einzelratings,89,89,bestaetigt,11,0,18,0,klar kaufen,40,740.0,740.0,bestaetigt,8.0,800.0,570.0,,,,,0,0,0,0,,,,,,,,,NYSE
-MAR,Marriott International,,NASDAQ,403.45,Consumer Cyclical,United States,Einzelratings,42,42,bestaetigt,58,0,12,0,kaufen,26,439.5,439.5,bestaetigt,8.9,479.0,302.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MCD,McDonald's Corporation,,DOW,287.03,Consumer Cyclical,United States,Einzelratings,53,53,bestaetigt,42,5,19,0,kaufen,30,300.0,300.0,bestaetigt,4.5,360.0,230.0,,,,,0,0,0,0,,,,,,,,,NYSE
-MCHP,Microchip Technology Incorporat,,NASDAQ,67.3,Technology,United States,Einzelratings,67,67,bestaetigt,33,0,15,0,klar kaufen,25,85.0,85.0,bestaetigt,26.3,120.0,60.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MCK,McKesson Corporation,,Watchlist,1092.86,Healthcare,United States,Einzelratings,71,71,bestaetigt,29,0,7,0,kaufen,14,1214.0,1214.0,bestaetigt,11.1,1260.0,965.0,,,,,0,0,0,0,,,,,,,,,NYSE
-MDB,"MongoDB, Inc.",,Watchlist,282.11,Technology,United States,Einzelratings,86,86,bestaetigt,14,0,22,1,klar kaufen,37,400.0,400.0,bestaetigt,41.8,560.0,300.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MDLZ,"Mondelez International, Inc.",,NASDAQ,63.89,Consumer Defensive,United States,Einzelratings,100,100,bestaetigt,0,0,6,0,kaufen,23,72.0,72.0,bestaetigt,12.7,77.0,56.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MDT,Medtronic plc.,,SP100,94.26,Healthcare,Ireland,Einzelratings,64,64,bestaetigt,36,0,11,0,kaufen,28,109.5,109.5,bestaetigt,16.2,121.0,95.0,,,,,0,0,0,0,,,,,,,,,NYSE
-MELI,"MercadoLibre, Inc.",,NASDAQ,1529.8,Consumer Cyclical,Uruguay,Einzelratings,75,75,bestaetigt,25,0,8,0,kaufen,26,2100.0,2100.0,bestaetigt,37.3,2700.0,1600.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-META,"Meta Platforms, Inc.",,NASDAQ,736.89,Communication Services,United States,Einzelratings,87,84,angehoben,13,0,30,1,klar kaufen,59,850.0,850.0,bestaetigt,15.3,1050.0,685.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MFG,"Mizuho Financial Group, Inc. Sp",,Watchlist,7584.0,Financial Services,Japan,Aggregat,100,100,bestaetigt,0,0,2,0,klar kaufen,2,9383.5,9383.5,bestaetigt,23.7,10541.6765,8225.3149,,,,,0,0,0,0,,,,,,,,,Tokio
-MMM,3M Company,,DOW,186.99,Industrials,United States,Einzelratings,29,29,bestaetigt,57,14,7,0,kaufen,17,198.0,198.0,bestaetigt,5.9,230.0,125.0,,,,,0,0,0,0,,,,,,,,,NYSE
-MNST,Monster Beverage Corporation,,NASDAQ,44.52,Consumer Defensive,United States,Einzelratings,40,40,bestaetigt,60,0,5,0,kaufen,25,51.0,51.0,bestaetigt,14.6,57.0,37.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MO,"Altria Group, Inc.",,SP100,77.42,Consumer Defensive,United States,Einzelratings,25,25,bestaetigt,50,25,4,0,halten,7,78.0,78.0,bestaetigt,0.7,88.0,59.0,,,,,0,0,0,0,,,,,,,,,NYSE
-MPC,Marathon Petroleum Corporation,,Watchlist,366.14,Energy,United States,Einzelratings,62,62,bestaetigt,38,0,13,0,kaufen,18,415.0,415.0,bestaetigt,13.3,564.0,236.0,,,,,0,0,0,0,,,,,,,,,NYSE
-MRK,"Merck & Company, Inc.",,DOW,138.86,Healthcare,United States,Einzelratings,67,67,bestaetigt,33,0,12,0,kaufen,26,165.0,165.0,bestaetigt,18.8,186.0,105.0,,,,,0,0,0,0,,,,,,,,,NYSE
-MRNA,"Moderna, Inc.",,Watchlist,250.86,Healthcare,United States,Einzelratings,14,25,gesenkt,57,29,7,0,halten,19,175.0,175.0,bestaetigt,-30.2,305.0,45.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MRVL,"Marvell Technology, Inc.",,NASDAQ,160.61,Technology,United States,Einzelratings,79,81,gesenkt,21,0,19,0,klar kaufen,38,250.0,250.0,bestaetigt,55.7,370.0,145.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MS,Morgan Stanley,,SP100,168.66,Financial Services,United States,Einzelratings,40,40,bestaetigt,60,0,10,0,kaufen,22,202.0,202.0,bestaetigt,19.8,262.0,185.0,,,,,0,0,0,0,,,,,,,,,NYSE
-MSFT,Microsoft Corporation,,NASDAQ/DOW,466.63,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,22,1,klar kaufen,54,630.0,630.0,bestaetigt,35.0,870.0,440.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MSTR,Strategy Inc,,NASDAQ,65.9,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,7,0,klar kaufen,15,180.0,180.0,bestaetigt,173.1,435.0,75.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MU,"Micron Technology, Inc.",,NASDAQ,760.19,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,12,0,klar kaufen,46,1175.0,1175.0,bestaetigt,54.6,3000.0,361.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-MUFG,"Mitsubishi UFJ Financial Group,",,Watchlist,3071.0,Financial Services,Japan,Aggregat,100,100,bestaetigt,0,0,2,0,klar kaufen,2,3820.67,3820.67,bestaetigt,24.4,4265.2477,3376.1028,,,,,0,0,0,0,,,,,,,,,Tokio
-NEE,"NextEra Energy, Inc.",,SP100,83.95,Utilities,United States,Einzelratings,50,50,bestaetigt,33,17,6,0,kaufen,19,100.0,100.0,bestaetigt,19.1,115.0,57.0,,,,,0,0,0,0,,,,,,,,,NYSE
-NEM,Newmont Corporation,,Watchlist,108.69,Basic Materials,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,kaufen,14,136.0,136.0,bestaetigt,25.1,165.0,70.0,,,,,0,0,0,0,,,,,,,,,NYSE
-NET,"Cloudflare, Inc.",,Watchlist,396.92,Technology,United States,Einzelratings,75,75,bestaetigt,19,6,16,1,kaufen,34,389.0,389.0,bestaetigt,-2.0,500.0,203.0,,,,,0,0,0,0,,,,,,,,,NYSE
-NFLX,"Netflix, Inc.",,NASDAQ,65.59,Communication Services,United States,Einzelratings,67,67,bestaetigt,29,4,24,0,kaufen,44,80.5,80.5,bestaetigt,22.7,126.0,57.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-NKE,"Nike, Inc.",,DOW,33.29,Consumer Cyclical,United States,Einzelratings,19,19,bestaetigt,54,27,26,0,halten,38,34.4,34.4,bestaetigt,3.3,60.0,19.0,,,,,0,0,0,0,,,,,,,,,NYSE
-NOW,"ServiceNow, Inc.",,SP100,80.26,Technology,United States,Einzelratings,86,86,bestaetigt,10,5,21,0,klar kaufen,46,150.0,150.0,bestaetigt,86.9,266.0,70.0,,,,,0,0,0,0,,,,,,,,,NYSE
-NVDA,NVIDIA Corporation,,NASDAQ/DOW,141.83,Technology,United States,Einzelratings,62,70,gesenkt,38,0,21,1,kaufen,58,230.0,230.0,bestaetigt,62.2,360.0,135.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-NVO,Novo Nordisk A/S,,Watchlist,273.95,Healthcare,Denmark,Aggregat,21,21,bestaetigt,64,14,14,0,halten,13,306.63,307.4,bestaetigt,11.9,434.1466,267.167,,,,,0,0,0,0,,,,,,,,,Kopenhagen
+INTC,Intel Corporation,,NASDAQ,58.44,Technology,United States,Einzelratings,31,31,bestaetigt,65,4,26,0,kaufen,42,84.0,84.0,bestaetigt,43.7,160.0,50.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+INTU,Intuit Inc.,,NASDAQ,279.92,Technology,United States,Einzelratings,50,50,bestaetigt,50,0,6,0,kaufen,32,327.5,327.5,bestaetigt,17.0,670.0,270.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ISRG,"Intuitive Surgical, Inc.",,NASDAQ,436.4,Healthcare,United States,Einzelratings,80,80,bestaetigt,20,0,10,0,kaufen,32,500.0,500.0,bestaetigt,14.6,685.0,324.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+JNJ,Johnson & Johnson,,DOW,259.13,Healthcare,United States,Einzelratings,89,89,bestaetigt,11,0,9,0,kaufen,22,293.5,293.5,bestaetigt,13.3,320.0,220.0,,,,,0,0,0,0,,,,,,,,,NYSE
+JPM,JP Morgan Chase & Co.,,DOW,311.42,Financial Services,United States,Einzelratings,38,38,bestaetigt,62,0,8,0,kaufen,24,371.0,371.0,bestaetigt,19.1,425.0,312.0,,,,,0,0,0,0,,,,,,,,,NYSE
+KDP,Keurig Dr Pepper Inc.,,NASDAQ,33.35,Consumer Defensive,United States,Einzelratings,78,78,bestaetigt,22,0,9,0,kaufen,21,40.0,40.0,bestaetigt,19.9,42.0,32.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+KHC,The Kraft Heinz Company,,NASDAQ,24.61,Consumer Defensive,United States,Einzelratings,14,14,bestaetigt,71,14,7,0,halten,18,24.0,24.0,bestaetigt,-2.5,41.0,20.0,,,,,0,0,0,0,,,,,,,,,NYSE
+KLAC,KLA Corporation,,NASDAQ,141.76,Technology,United States,Einzelratings,80,80,bestaetigt,20,0,10,0,kaufen,26,197.5,197.5,bestaetigt,39.3,260.0,145.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+KO,Coca-Cola Company (The),,DOW,94.86,Consumer Defensive,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,kaufen,25,100.0,100.0,bestaetigt,5.4,112.0,88.0,,,,,0,0,0,0,,,,,,,,,NYSE
+LIN,Linde plc,,NASDAQ,510.27,Basic Materials,United Kingdom,Einzelratings,100,100,bestaetigt,0,0,6,0,kaufen,27,565.0,565.0,bestaetigt,10.7,610.0,420.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+LLY,Eli Lilly and Company,,SP100,1346.24,Healthcare,United States,Einzelratings,93,93,bestaetigt,0,7,15,0,kaufen,30,1600.0,1600.0,bestaetigt,18.8,1795.0,960.0,,,,,0,0,0,0,,,,,,,,,NYSE
+LMT,Lockheed Martin Corporation,,SP100,623.61,Industrials,United States,Einzelratings,45,45,bestaetigt,55,0,11,0,kaufen,24,674.0,674.0,bestaetigt,8.1,765.0,498.0,,,,,0,0,0,0,,,,,,,,,NYSE
+LOW,"Lowe's Companies, Inc.",,SP100,219.73,Consumer Cyclical,United States,Einzelratings,60,60,bestaetigt,40,0,5,0,kaufen,33,255.0,255.0,bestaetigt,16.1,290.0,190.0,,,,,0,0,0,0,,,,,,,,,NYSE
+LRCX,Lam Research Corporation,,NASDAQ,185.93,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,7,0,klar kaufen,30,335.0,335.0,bestaetigt,80.2,435.0,204.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+LULU,lululemon athletica inc.,,NASDAQ,99.08,Consumer Cyclical,Canada,Einzelratings,0,0,bestaetigt,77,23,22,1,halten,28,91.0,91.0,bestaetigt,-8.2,255.0,44.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MA,Mastercard Incorporated,,SP100,682.01,Financial Services,United States,Einzelratings,89,89,bestaetigt,11,0,18,0,klar kaufen,40,740.0,740.0,bestaetigt,8.5,800.0,570.0,,,,,0,0,0,0,,,,,,,,,NYSE
+MAR,Marriott International,,NASDAQ,406.12,Consumer Cyclical,United States,Einzelratings,42,42,bestaetigt,58,0,12,0,kaufen,26,439.5,439.5,bestaetigt,8.2,479.0,302.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MCD,McDonald's Corporation,,DOW,287.81,Consumer Cyclical,United States,Einzelratings,53,53,bestaetigt,42,5,19,0,kaufen,30,300.0,300.0,bestaetigt,4.2,360.0,230.0,,,,,0,0,0,0,,,,,,,,,NYSE
+MCHP,Microchip Technology Incorporat,,NASDAQ,68.04,Technology,United States,Einzelratings,67,67,bestaetigt,33,0,15,0,klar kaufen,25,85.0,85.0,bestaetigt,24.9,120.0,60.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MCK,McKesson Corporation,,Watchlist,1098.5,Healthcare,United States,Einzelratings,71,71,bestaetigt,29,0,7,0,kaufen,14,1214.0,1214.0,bestaetigt,10.5,1260.0,965.0,,,,,0,0,0,0,,,,,,,,,NYSE
+MDB,"MongoDB, Inc.",,Watchlist,282.14,Technology,United States,Einzelratings,86,86,bestaetigt,14,0,22,1,klar kaufen,37,400.0,400.0,bestaetigt,41.8,560.0,300.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MDLZ,"Mondelez International, Inc.",,NASDAQ,64.32,Consumer Defensive,United States,Einzelratings,100,100,bestaetigt,0,0,6,0,kaufen,23,72.0,72.0,bestaetigt,11.9,77.0,56.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MDT,Medtronic plc.,,SP100,93.56,Healthcare,Ireland,Einzelratings,64,64,bestaetigt,36,0,11,0,kaufen,28,109.5,109.5,bestaetigt,17.0,121.0,95.0,,,,,0,0,0,0,,,,,,,,,NYSE
+MELI,"MercadoLibre, Inc.",,NASDAQ,1515.59,Consumer Cyclical,Uruguay,Einzelratings,75,75,bestaetigt,25,0,8,0,kaufen,26,2100.0,2100.0,bestaetigt,38.6,2700.0,1600.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+META,"Meta Platforms, Inc.",,NASDAQ,729.11,Communication Services,United States,Einzelratings,87,87,bestaetigt,13,0,30,1,klar kaufen,59,850.0,850.0,bestaetigt,16.6,1050.0,685.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MFG,"Mizuho Financial Group, Inc. Sp",,Watchlist,7619.0,Financial Services,Japan,Aggregat,100,100,bestaetigt,0,0,2,0,klar kaufen,2,9383.5,9383.5,bestaetigt,23.2,10541.6765,8225.3149,,,,,0,0,0,0,,,,,,,,,Tokio
+MMM,3M Company,,DOW,189.33,Industrials,United States,Einzelratings,29,29,bestaetigt,57,14,7,0,kaufen,17,198.0,198.0,bestaetigt,4.6,230.0,125.0,,,,,0,0,0,0,,,,,,,,,NYSE
+MNST,Monster Beverage Corporation,,NASDAQ,44.35,Consumer Defensive,United States,Einzelratings,40,40,bestaetigt,60,0,5,0,kaufen,25,51.0,51.0,bestaetigt,15.0,57.0,37.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MO,"Altria Group, Inc.",,SP100,77.56,Consumer Defensive,United States,Einzelratings,25,25,bestaetigt,50,25,4,0,halten,7,78.0,78.0,bestaetigt,0.6,88.0,59.0,,,,,0,0,0,0,,,,,,,,,NYSE
+MPC,Marathon Petroleum Corporation,,Watchlist,365.38,Energy,United States,Einzelratings,62,62,bestaetigt,38,0,13,0,kaufen,18,415.0,415.0,bestaetigt,13.6,564.0,236.0,,,,,0,0,0,0,,,,,,,,,NYSE
+MRK,"Merck & Company, Inc.",,DOW,138.22,Healthcare,United States,Einzelratings,67,67,bestaetigt,33,0,12,0,kaufen,26,165.0,165.0,bestaetigt,19.4,186.0,105.0,,,,,0,0,0,0,,,,,,,,,NYSE
+MRNA,"Moderna, Inc.",,Watchlist,234.82,Healthcare,United States,Einzelratings,14,14,bestaetigt,57,29,7,0,halten,19,175.0,175.0,bestaetigt,-25.5,305.0,45.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MRVL,"Marvell Technology, Inc.",,NASDAQ,161.91,Technology,United States,Einzelratings,79,79,bestaetigt,21,0,19,0,klar kaufen,38,250.0,250.0,bestaetigt,54.4,370.0,145.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MS,Morgan Stanley,,SP100,167.95,Financial Services,United States,Einzelratings,40,40,bestaetigt,60,0,10,0,kaufen,22,202.0,202.0,bestaetigt,20.3,262.0,185.0,,,,,0,0,0,0,,,,,,,,,NYSE
+MSFT,Microsoft Corporation,,NASDAQ/DOW,463.73,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,22,1,klar kaufen,54,630.0,630.0,bestaetigt,35.9,870.0,440.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MSTR,Strategy Inc,,NASDAQ,63.6,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,7,0,klar kaufen,15,180.0,180.0,bestaetigt,183.0,435.0,75.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MU,"Micron Technology, Inc.",,NASDAQ,746.26,Technology,United States,Einzelratings,100,100,bestaetigt,0,0,12,0,klar kaufen,46,1175.0,1175.0,bestaetigt,57.5,3000.0,361.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+MUFG,"Mitsubishi UFJ Financial Group,",,Watchlist,3083.0,Financial Services,Japan,Aggregat,100,100,bestaetigt,0,0,2,0,klar kaufen,2,3820.67,3820.67,bestaetigt,23.9,4265.2477,3376.1028,,,,,0,0,0,0,,,,,,,,,Tokio
+NEE,"NextEra Energy, Inc.",,SP100,84.14,Utilities,United States,Einzelratings,50,50,bestaetigt,33,17,6,0,kaufen,19,100.0,100.0,bestaetigt,18.8,115.0,57.0,,,,,0,0,0,0,,,,,,,,,NYSE
+NEM,Newmont Corporation,,Watchlist,107.98,Basic Materials,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,kaufen,14,136.0,136.0,bestaetigt,25.9,165.0,70.0,,,,,0,0,0,0,,,,,,,,,NYSE
+NET,"Cloudflare, Inc.",,Watchlist,393.82,Technology,United States,Einzelratings,75,75,bestaetigt,19,6,16,1,kaufen,34,389.0,389.0,bestaetigt,-1.2,500.0,203.0,,,,,0,0,0,0,,,,,,,,,NYSE
+NFLX,"Netflix, Inc.",,NASDAQ,64.6,Communication Services,United States,Einzelratings,67,67,bestaetigt,29,4,24,0,kaufen,44,80.5,80.5,bestaetigt,24.6,126.0,57.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+NKE,"Nike, Inc.",,DOW,33.69,Consumer Cyclical,United States,Einzelratings,19,19,bestaetigt,54,27,26,0,halten,38,34.4,34.4,bestaetigt,2.1,60.0,19.0,,,,,0,0,0,0,,,,,,,,,NYSE
+NOW,"ServiceNow, Inc.",,SP100,79.62,Technology,United States,Einzelratings,86,86,bestaetigt,10,5,21,0,klar kaufen,46,150.0,150.0,bestaetigt,88.4,266.0,70.0,,,,,0,0,0,0,,,,,,,,,NYSE
+NVDA,NVIDIA Corporation,,NASDAQ/DOW,141.85,Technology,United States,Einzelratings,62,62,bestaetigt,38,0,21,1,kaufen,58,230.0,230.0,bestaetigt,62.1,360.0,135.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+NVO,Novo Nordisk A/S,,Watchlist,273.95,Healthcare,Denmark,Aggregat,21,21,bestaetigt,64,14,14,0,halten,13,306.63,306.63,bestaetigt,11.9,434.1466,267.167,,,,,0,0,0,0,,,,,,,,,Kopenhagen
 NVS,Novartis AG,,Watchlist,130.76,Healthcare,Switzerland,Aggregat,55,55,bestaetigt,27,18,11,0,kaufen,10,146.1,146.1,bestaetigt,11.7,161.6562,112.3813,,,,,0,0,0,0,,,,,,,,,Zürich
-NXPI,NXP Semiconductors N.V.,,NASDAQ,267.52,Technology,Netherlands,Einzelratings,73,73,bestaetigt,27,0,11,0,kaufen,29,300.0,300.0,bestaetigt,12.1,400.0,175.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ODFL,"Old Dominion Freight Line, Inc.",,NASDAQ,172.2,Industrials,United States,Einzelratings,36,36,bestaetigt,64,0,11,0,kaufen,21,212.0,212.0,bestaetigt,23.1,245.0,158.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ON,ON Semiconductor Corporation,,NASDAQ,68.99,Technology,United States,Einzelratings,57,57,bestaetigt,43,0,14,0,kaufen,25,87.0,87.0,bestaetigt,26.1,125.0,70.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ORCL,Oracle Corporation,,Watchlist,120.04,Technology,United States,Einzelratings,89,89,bestaetigt,11,0,19,1,klar kaufen,41,200.0,200.0,bestaetigt,66.6,400.0,100.0,,,,,0,0,0,0,,,,,,,,,NYSE
-ORLY,"O'Reilly Automotive, Inc.",,NASDAQ,89.67,Consumer Cyclical,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,kaufen,27,108.0,108.0,bestaetigt,20.4,122.0,91.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-PANW,"Palo Alto Networks, Inc.",,NASDAQ,500.95,Technology,United States,Einzelratings,81,81,bestaetigt,19,0,21,0,kaufen,54,434.0,434.0,bestaetigt,-13.4,560.0,190.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-PAYX,"Paychex, Inc.",,NASDAQ,112.92,Technology,United States,Einzelratings,0,0,bestaetigt,80,20,10,0,halten,15,117.0,117.0,bestaetigt,3.6,150.0,96.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-PBR,Petroleo Brasileiro S.A. Petrob,,Watchlist,46.98,Energy,Brazil,Aggregat,71,71,bestaetigt,29,0,14,0,kaufen,13,58.4,58.4,bestaetigt,24.3,76.5413,46.7752,,,,,0,0,0,0,,,,,,,,,São Paulo
-PCAR,PACCAR Inc.,,NASDAQ,107.53,Industrials,United States,Einzelratings,50,50,bestaetigt,50,0,8,0,kaufen,16,121.0,121.0,bestaetigt,12.5,150.0,113.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-PDD,PDD Holdings Inc.,,NASDAQ,90.13,Consumer Cyclical,Ireland,Aggregat,71,71,bestaetigt,29,0,34,0,kaufen,33,112.41,112.46,bestaetigt,24.7,152.04549,85.01663,,,,,0,0,0,0,,,,,,,,,NASDAQ
-PEP,"Pepsico, Inc.",,NASDAQ,141.93,Consumer Defensive,United States,Einzelratings,27,27,bestaetigt,73,0,11,0,halten,22,140.5,140.5,bestaetigt,-1.0,165.0,106.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-PFE,"Pfizer, Inc.",,SP100,26.71,Healthcare,United States,Einzelratings,33,33,bestaetigt,67,0,9,0,kaufen,26,29.5,29.5,bestaetigt,10.4,37.0,23.0,,,,,0,0,0,0,,,,,,,,,NYSE
-PG,Procter & Gamble Company (The),,DOW,176.49,Consumer Defensive,United States,Einzelratings,75,75,bestaetigt,25,0,12,0,kaufen,23,186.0,186.0,bestaetigt,5.4,205.0,151.0,,,,,0,0,0,0,,,,,,,,,NYSE
-PGR,Progressive Corporation (The),,Watchlist,230.46,Financial Services,United States,Einzelratings,33,29,angehoben,50,17,6,0,halten,21,236.0,236.0,bestaetigt,2.4,265.0,193.0,,,,,0,0,0,0,,,,,,,,,NYSE
-PH,Parker-Hannifin Corporation,,Watchlist,955.7,Industrials,United States,Einzelratings,60,60,bestaetigt,40,0,5,0,kaufen,25,1200.0,1200.0,bestaetigt,25.6,1275.0,740.0,,,,,0,0,0,0,,,,,,,,,NYSE
-PLD,"Prologis, Inc.",,Watchlist,133.04,Real Estate,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,kaufen,14,151.5,151.5,bestaetigt,13.9,170.0,136.0,,,,,0,0,0,0,,,,,,,,,NYSE
-PLTR,Palantir Technologies Inc.,,NASDAQ,208.16,Technology,United States,Einzelratings,79,79,bestaetigt,14,7,14,0,kaufen,33,235.0,235.0,bestaetigt,12.9,274.0,80.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-PM,Philip Morris International Inc,,SP100,184.37,Consumer Defensive,United States,Einzelratings,75,75,bestaetigt,25,0,4,0,kaufen,16,216.5,216.5,bestaetigt,17.4,240.0,175.0,,,,,0,0,0,0,,,,,,,,,NYSE
-PSX,Phillips 66,,Watchlist,252.81,Energy,United States,Einzelratings,54,54,bestaetigt,46,0,13,0,kaufen,21,282.0,282.0,bestaetigt,11.5,346.0,188.0,,,,,0,0,0,0,,,,,,,,,NYSE
-PYPL,"PayPal Holdings, Inc.",,NASDAQ,57.17,Financial Services,United States,Einzelratings,7,7,bestaetigt,71,21,14,0,halten,35,58.0,58.0,bestaetigt,1.5,80.0,36.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-QCOM,QUALCOMM Incorporated,,NASDAQ,164.86,Technology,United States,Einzelratings,18,18,bestaetigt,73,9,11,0,halten,29,180.0,180.0,bestaetigt,9.2,305.0,100.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-REGN,"Regeneron Pharmaceuticals, Inc.",,NASDAQ,1049.51,Healthcare,United States,Einzelratings,65,65,bestaetigt,35,0,20,0,kaufen,27,1068.0,1068.0,bestaetigt,1.8,1290.0,812.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+NXPI,NXP Semiconductors N.V.,,NASDAQ,271.95,Technology,Netherlands,Einzelratings,73,73,bestaetigt,27,0,11,0,kaufen,29,300.0,300.0,bestaetigt,10.3,400.0,175.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ODFL,"Old Dominion Freight Line, Inc.",,NASDAQ,172.61,Industrials,United States,Einzelratings,36,36,bestaetigt,64,0,11,0,kaufen,21,212.0,212.0,bestaetigt,22.8,245.0,158.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ON,ON Semiconductor Corporation,,NASDAQ,69.19,Technology,United States,Einzelratings,57,57,bestaetigt,43,0,14,0,kaufen,25,87.0,87.0,bestaetigt,25.7,125.0,70.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ORCL,Oracle Corporation,,Watchlist,117.71,Technology,United States,Einzelratings,89,89,bestaetigt,11,0,19,1,klar kaufen,41,200.0,200.0,bestaetigt,69.9,400.0,100.0,,,,,0,0,0,0,,,,,,,,,NYSE
+ORLY,"O'Reilly Automotive, Inc.",,NASDAQ,90.63,Consumer Cyclical,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,kaufen,27,108.0,108.0,bestaetigt,19.2,122.0,91.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+PANW,"Palo Alto Networks, Inc.",,NASDAQ,500.11,Technology,United States,Einzelratings,81,81,bestaetigt,19,0,21,0,kaufen,54,434.0,434.0,bestaetigt,-13.2,560.0,190.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+PAYX,"Paychex, Inc.",,NASDAQ,113.92,Technology,United States,Einzelratings,0,0,bestaetigt,80,20,10,0,halten,15,117.0,117.0,bestaetigt,2.7,150.0,96.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+PBR,Petroleo Brasileiro S.A. Petrob,,Watchlist,46.35,Energy,Brazil,Aggregat,71,71,bestaetigt,29,0,14,0,kaufen,13,58.4,58.4,bestaetigt,26.0,76.5413,46.7752,,,,,0,0,0,0,,,,,,,,,São Paulo
+PCAR,PACCAR Inc.,,NASDAQ,107.46,Industrials,United States,Einzelratings,50,50,bestaetigt,50,0,8,0,kaufen,16,121.0,121.0,bestaetigt,12.6,150.0,113.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+PDD,PDD Holdings Inc.,,NASDAQ,89.34,Consumer Cyclical,Ireland,Aggregat,71,71,bestaetigt,29,0,34,0,kaufen,33,112.41,112.41,bestaetigt,25.8,152.04549,85.01663,,,,,0,0,0,0,,,,,,,,,NASDAQ
+PEP,"Pepsico, Inc.",,NASDAQ,141.34,Consumer Defensive,United States,Einzelratings,27,27,bestaetigt,73,0,11,0,halten,22,140.5,140.5,bestaetigt,-0.6,165.0,106.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+PFE,"Pfizer, Inc.",,SP100,26.72,Healthcare,United States,Einzelratings,33,33,bestaetigt,67,0,9,0,kaufen,26,29.5,29.5,bestaetigt,10.4,37.0,23.0,,,,,0,0,0,0,,,,,,,,,NYSE
+PG,Procter & Gamble Company (The),,DOW,175.35,Consumer Defensive,United States,Einzelratings,75,75,bestaetigt,25,0,12,0,kaufen,23,186.0,186.0,bestaetigt,6.1,205.0,151.0,,,,,0,0,0,0,,,,,,,,,NYSE
+PGR,Progressive Corporation (The),,Watchlist,231.1,Financial Services,United States,Einzelratings,33,33,bestaetigt,50,17,6,0,halten,21,236.0,236.0,bestaetigt,2.1,265.0,193.0,,,,,0,0,0,0,,,,,,,,,NYSE
+PH,Parker-Hannifin Corporation,,Watchlist,958.17,Industrials,United States,Einzelratings,60,60,bestaetigt,40,0,5,0,kaufen,25,1200.0,1200.0,bestaetigt,25.2,1275.0,740.0,,,,,0,0,0,0,,,,,,,,,NYSE
+PLD,"Prologis, Inc.",,Watchlist,133.21,Real Estate,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,kaufen,14,151.5,151.5,bestaetigt,13.7,170.0,136.0,,,,,0,0,0,0,,,,,,,,,NYSE
+PLTR,Palantir Technologies Inc.,,NASDAQ,206.82,Technology,United States,Einzelratings,79,79,bestaetigt,14,7,14,0,kaufen,33,235.0,235.0,bestaetigt,13.6,274.0,80.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+PM,Philip Morris International Inc,,SP100,185.7,Consumer Defensive,United States,Einzelratings,75,75,bestaetigt,25,0,4,0,kaufen,16,216.5,216.5,bestaetigt,16.6,240.0,175.0,,,,,0,0,0,0,,,,,,,,,NYSE
+PSX,Phillips 66,,Watchlist,253.96,Energy,United States,Einzelratings,54,54,bestaetigt,46,0,13,0,kaufen,21,282.0,282.0,bestaetigt,11.0,346.0,188.0,,,,,0,0,0,0,,,,,,,,,NYSE
+PYPL,"PayPal Holdings, Inc.",,NASDAQ,56.81,Financial Services,United States,Einzelratings,7,7,bestaetigt,71,21,14,0,halten,35,58.0,58.0,bestaetigt,2.1,80.0,36.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+QCOM,QUALCOMM Incorporated,,NASDAQ,164.41,Technology,United States,Einzelratings,18,18,bestaetigt,73,9,11,0,halten,29,180.0,180.0,bestaetigt,9.5,305.0,100.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+REGN,"Regeneron Pharmaceuticals, Inc.",,NASDAQ,1040.0,Healthcare,United States,Einzelratings,65,65,bestaetigt,35,0,20,0,kaufen,27,1068.0,1068.0,bestaetigt,2.7,1290.0,812.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 RIO,Rio Tinto Plc,,Watchlist,60.72,Basic Materials,United Kingdom,Aggregat,70,70,bestaetigt,20,10,10,0,kaufen,7,77.56,77.56,bestaetigt,27.7,86.8647,67.0875,,,,,0,0,0,0,,,,,,,,,London
-ROP,"Roper Technologies, Inc.",,NASDAQ,452.13,Technology,United States,Einzelratings,60,60,bestaetigt,40,0,5,0,kaufen,14,485.0,485.0,bestaetigt,7.3,550.0,335.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ROST,"Ross Stores, Inc.",,NASDAQ,193.74,Consumer Cyclical,United States,Einzelratings,100,100,bestaetigt,0,0,4,0,kaufen,19,275.0,275.0,bestaetigt,41.9,307.0,187.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-RTX,RTX Corporation,,SP100,211.38,Industrials,United States,Einzelratings,60,60,bestaetigt,40,0,5,0,kaufen,24,233.0,233.0,bestaetigt,10.2,250.0,200.0,,,,,0,0,0,0,,,,,,,,,NYSE
-RY,Royal Bank Of Canada,,Watchlist,183.25,Financial Services,Canada,Aggregat,60,60,bestaetigt,40,0,15,0,kaufen,3,201.91,202.11,bestaetigt,10.2,221.85301,181.10344,,,,,0,0,0,0,,,,,,,,,NYSE
+ROP,"Roper Technologies, Inc.",,NASDAQ,454.75,Technology,United States,Einzelratings,60,60,bestaetigt,40,0,5,0,kaufen,14,485.0,485.0,bestaetigt,6.7,550.0,335.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ROST,"Ross Stores, Inc.",,NASDAQ,196.77,Consumer Cyclical,United States,Einzelratings,100,100,bestaetigt,0,0,4,0,kaufen,19,275.0,275.0,bestaetigt,39.8,307.0,187.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+RTX,RTX Corporation,,SP100,210.25,Industrials,United States,Einzelratings,60,60,bestaetigt,40,0,5,0,kaufen,24,233.0,233.0,bestaetigt,10.8,250.0,200.0,,,,,0,0,0,0,,,,,,,,,NYSE
+RY,Royal Bank Of Canada,,Watchlist,182.86,Financial Services,Canada,Aggregat,60,60,bestaetigt,40,0,15,0,kaufen,3,201.91,201.91,bestaetigt,10.4,221.85301,181.10344,,,,,0,0,0,0,,,,,,,,,NYSE
 SAN,"Banco Santander, S.A. Sponsored",,Watchlist,10.74,Financial Services,Spain,Aggregat,33,33,bestaetigt,67,0,3,0,halten,3,14.16,14.16,bestaetigt,31.9,14.6045,12.1939,,,,,0,0,0,0,,,,,,,,,Madrid
-SBUX,Starbucks Corporation,,NASDAQ,106.66,Consumer Cyclical,United States,Einzelratings,40,40,bestaetigt,60,0,10,0,kaufen,31,111.0,111.0,bestaetigt,4.1,141.0,82.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-SCCO,Southern Copper Corporation,,Watchlist,142.69,Basic Materials,United States,Einzelratings,0,0,bestaetigt,67,33,3,0,unterdurchschnittlich,17,160.0,160.0,bestaetigt,12.1,235.0,143.47913,,,,,0,0,0,0,,,,,,,,,NYSE
-SCHW,Charles Schwab Corporation (The,,SP100,95.54,Financial Services,United States,Einzelratings,55,55,bestaetigt,36,9,11,1,kaufen,22,118.5,118.5,bestaetigt,24.0,147.0,79.0,,,,,0,0,0,0,,,,,,,,,NYSE
-SHEL,Shell PLC,,Watchlist,38.36,Energy,United Kingdom,Einzelratings,33,33,bestaetigt,67,0,3,0,kaufen,16,43.43,43.62,bestaetigt,13.2,50.4685,39.5141,,,,,0,0,0,0,,,,,,,,,London
-SHOP,Shopify Inc.,,Watchlist,179.99,Technology,Canada,Einzelratings,87,87,bestaetigt,13,0,15,0,kaufen,50,180.0,180.0,bestaetigt,0.0,220.0,120.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-SHW,Sherwin-Williams Company (The),,DOW,346.83,Basic Materials,United States,Einzelratings,62,62,bestaetigt,38,0,8,1,kaufen,24,375.0,375.0,bestaetigt,8.1,425.0,329.0,,,,,0,0,0,0,,,,,,,,,NYSE
+SBUX,Starbucks Corporation,,NASDAQ,107.89,Consumer Cyclical,United States,Einzelratings,40,40,bestaetigt,60,0,10,0,kaufen,31,111.0,111.0,bestaetigt,2.9,141.0,82.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+SCCO,Southern Copper Corporation,,Watchlist,142.8,Basic Materials,United States,Einzelratings,0,0,bestaetigt,67,33,3,0,unterdurchschnittlich,17,160.0,160.0,bestaetigt,12.0,235.0,143.47913,,,,,0,0,0,0,,,,,,,,,NYSE
+SCHW,Charles Schwab Corporation (The,,SP100,95.2,Financial Services,United States,Einzelratings,55,55,bestaetigt,36,9,11,1,kaufen,22,118.5,118.5,bestaetigt,24.5,147.0,79.0,,,,,0,0,0,0,,,,,,,,,NYSE
+SHEL,Shell PLC,,Watchlist,38.36,Energy,United Kingdom,Einzelratings,33,33,bestaetigt,67,0,3,0,kaufen,16,43.43,43.43,bestaetigt,13.2,50.4685,39.5141,,,,,0,0,0,0,,,,,,,,,London
+SHOP,Shopify Inc.,,Watchlist,175.07,Technology,Canada,Einzelratings,87,87,bestaetigt,13,0,15,0,kaufen,50,180.0,180.0,bestaetigt,2.8,220.0,120.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+SHW,Sherwin-Williams Company (The),,DOW,344.77,Basic Materials,United States,Einzelratings,62,62,bestaetigt,38,0,8,1,kaufen,24,375.0,375.0,bestaetigt,8.8,425.0,329.0,,,,,0,0,0,0,,,,,,,,,NYSE
 SKHY,SK hynix Inc.,,Watchlist,1168000.0,Technology,South Korea,Einzelratings,100,100,bestaetigt,0,0,5,0,klar kaufen,14,2248452.94,2248452.94,bestaetigt,92.5,3786868.1093,1221264.9653,,,,,0,0,0,0,,,,,,,,,Seoul
-SMFG,Sumitomo Mitsui Financial Group,,Watchlist,2979.5,Financial Services,Japan,Aggregat,100,100,bestaetigt,0,0,1,0,klar kaufen,1,2114.9,2114.9,bestaetigt,-29.0,2114.8989,2114.8989,,,,,0,0,0,0,,,,,,,,,Tokio
-SNDK,Sandisk Corporation,,Watchlist,87.46,Technology,United States,Einzelratings,62,62,bestaetigt,38,0,8,0,klar kaufen,24,228.12,228.12,bestaetigt,160.8,375.0,85.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-SNOW,Snowflake Inc.,,Watchlist,298.45,Technology,United States,Einzelratings,89,89,bestaetigt,11,0,27,1,klar kaufen,47,435.0,435.0,bestaetigt,45.8,540.0,300.0,,,,,0,0,0,0,,,,,,,,,NYSE
-SNPS,"Synopsys, Inc.",,NASDAQ,425.73,Technology,United States,Einzelratings,86,90,gesenkt,14,0,7,0,klar kaufen,25,600.0,600.0,bestaetigt,40.9,700.0,475.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+SMFG,Sumitomo Mitsui Financial Group,,Watchlist,2985.0,Financial Services,Japan,Aggregat,100,100,bestaetigt,0,0,1,0,klar kaufen,1,2114.9,2114.9,bestaetigt,-29.1,2114.8989,2114.8989,,,,,0,0,0,0,,,,,,,,,Tokio
+SNDK,Sandisk Corporation,,Watchlist,87.7,Technology,United States,Einzelratings,62,62,bestaetigt,38,0,8,0,klar kaufen,24,228.12,228.12,bestaetigt,160.1,375.0,85.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+SNOW,Snowflake Inc.,,Watchlist,302.31,Technology,United States,Einzelratings,89,89,bestaetigt,11,0,27,1,klar kaufen,47,435.0,435.0,bestaetigt,43.9,540.0,300.0,,,,,0,0,0,0,,,,,,,,,NYSE
+SNPS,"Synopsys, Inc.",,NASDAQ,420.43,Technology,United States,Einzelratings,86,86,bestaetigt,14,0,7,0,klar kaufen,25,600.0,600.0,bestaetigt,42.7,700.0,475.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 SNY,Sanofi,,Watchlist,100.8,Healthcare,France,Aggregat,70,70,bestaetigt,30,0,10,0,kaufen,9,117.19,117.19,bestaetigt,16.3,128.3484,89.2859,,,,,0,0,0,0,,,,,,,,,Paris
-SO,Southern Company (The),,SP100,94.38,Utilities,United States,Einzelratings,25,25,bestaetigt,50,25,8,0,halten,20,98.5,98.5,bestaetigt,4.4,115.0,80.0,,,,,0,0,0,0,,,,,,,,,NYSE
-SONY,Sony Group Corporation,,Watchlist,4257.0,Technology,Japan,Aggregat,75,75,bestaetigt,25,0,4,0,keine Angabe,4,5375.64,5375.64,bestaetigt,26.3,5455.8736,4172.1386,,,,,0,0,0,0,,,,,,,,,Tokio
-SPG,"Simon Property Group, Inc.",,SP100,223.62,Real Estate,United States,Einzelratings,20,17,angehoben,80,0,5,0,kaufen,19,239.0,239.0,bestaetigt,6.9,275.0,216.5,,,,,0,0,0,0,,,,,,,,,NYSE
-SPGI,S&P Global Inc.,,Watchlist,470.15,Financial Services,United States,Einzelratings,100,100,bestaetigt,0,0,8,0,klar kaufen,21,532.0,532.0,bestaetigt,13.2,572.0,500.0,,,,,0,0,0,0,,,,,,,,,NYSE
-SPOT,Spotify Technology S.A.,,Watchlist,621.6,Communication Services,Sweden,Einzelratings,64,64,bestaetigt,36,0,14,1,kaufen,39,644.44,646.79,bestaetigt,3.7,750.1601,437.6532,,,,,0,0,0,0,,,,,,,,,NYSE
-STX,Seagate Technology Holdings PLC,,Watchlist,601.03,Technology,Singapore,Einzelratings,80,80,bestaetigt,20,0,10,0,kaufen,24,1000.0,1000.0,bestaetigt,66.4,1588.0,520.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-SYK,Stryker Corporation,,Watchlist,298.98,Healthcare,United States,Einzelratings,77,77,bestaetigt,23,0,13,1,kaufen,29,341.0,341.0,bestaetigt,14.1,410.0,265.0,,,,,0,0,0,0,,,,,,,,,NYSE
-T,AT&T Inc.,,SP100,24.44,Communication Services,United States,Einzelratings,56,56,bestaetigt,44,0,9,0,kaufen,22,26.75,26.75,bestaetigt,9.5,34.0,19.0,,,,,0,0,0,0,,,,,,,,,NYSE
-TD,Toronto Dominion Bank (The),,Watchlist,109.85,Financial Services,Canada,Aggregat,57,57,bestaetigt,29,14,14,0,kaufen,3,125.3,125.45,bestaetigt,14.1,130.71399,104.238266,,,,,0,0,0,0,,,,,,,,,NYSE
-TEAM,Atlassian Corporation,,NASDAQ,128.68,Technology,Australia,Einzelratings,94,94,bestaetigt,6,0,16,0,kaufen,32,200.0,200.0,bestaetigt,55.4,480.0,138.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-TJX,"TJX Companies, Inc. (The)",,Watchlist,139.58,Consumer Cyclical,United States,Einzelratings,50,50,bestaetigt,50,0,4,0,kaufen,20,170.0,170.0,bestaetigt,21.8,190.0,130.0,,,,,0,0,0,0,,,,,,,,,NYSE
-TM,Toyota Motor Corporation,,Watchlist,3560.0,Consumer Cyclical,Japan,Aggregat,75,75,bestaetigt,25,0,4,0,kaufen,4,3763.1,3763.1,bestaetigt,5.7,4057.2778,3688.4344,,,,,0,0,0,0,,,,,,,,,Tokio
-TMO,Thermo Fisher Scientific Inc,,SP100,728.27,Healthcare,United States,Einzelratings,89,89,bestaetigt,11,0,9,0,klar kaufen,28,775.5,775.5,bestaetigt,6.5,850.0,590.0,,,,,0,0,0,0,,,,,,,,,NYSE
-TMUS,"T-Mobile US, Inc.",,NASDAQ,172.89,Communication Services,United States,Einzelratings,88,88,bestaetigt,12,0,8,0,kaufen,24,222.5,222.5,bestaetigt,28.7,296.0,170.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-TRV,"The Travelers Companies, Inc.",,DOW,385.98,Financial Services,United States,Einzelratings,22,22,bestaetigt,67,11,9,0,halten,24,379.5,379.5,bestaetigt,-1.7,460.0,262.0,,,,,0,0,0,0,,,,,,,,,NYSE
-TSLA,"Tesla, Inc.",,NASDAQ,393.52,Consumer Cyclical,United States,Einzelratings,50,50,bestaetigt,44,6,18,0,kaufen,43,430.0,430.0,bestaetigt,9.3,600.0,128.11,,,,,0,0,0,0,,,,,,,,,NASDAQ
-TSM,Taiwan Semiconductor Manufactur,,Watchlist,2145.0,Technology,Taiwan,Einzelratings,100,100,bestaetigt,0,0,5,0,klar kaufen,20,3410.42,3410.42,bestaetigt,59.0,6090.0293,2679.6129,,,,,0,0,0,0,,,,,,,,,Taipeh
-TTD,"The Trade Desk, Inc.",,NASDAQ,15.33,Communication Services,United States,Einzelratings,13,13,bestaetigt,80,7,15,0,halten,31,15.0,15.0,bestaetigt,-2.2,20.0,8.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+SO,Southern Company (The),,SP100,94.43,Utilities,United States,Einzelratings,25,25,bestaetigt,50,25,8,0,halten,20,98.5,98.5,bestaetigt,4.3,115.0,80.0,,,,,0,0,0,0,,,,,,,,,NYSE
+SONY,Sony Group Corporation,,Watchlist,4287.0,Technology,Japan,Aggregat,75,75,bestaetigt,25,0,4,0,keine Angabe,4,5375.64,5375.64,bestaetigt,25.4,5455.8736,4172.1386,,,,,0,0,0,0,,,,,,,,,Tokio
+SPG,"Simon Property Group, Inc.",,SP100,224.09,Real Estate,United States,Einzelratings,20,20,bestaetigt,80,0,5,0,kaufen,19,239.0,239.0,bestaetigt,6.7,275.0,216.5,,,,,0,0,0,0,,,,,,,,,NYSE
+SPGI,S&P Global Inc.,,Watchlist,470.6,Financial Services,United States,Einzelratings,100,100,bestaetigt,0,0,8,0,klar kaufen,21,532.0,532.0,bestaetigt,13.0,572.0,500.0,,,,,0,0,0,0,,,,,,,,,NYSE
+SPOT,Spotify Technology S.A.,,Watchlist,619.51,Communication Services,Sweden,Einzelratings,64,64,bestaetigt,36,0,14,1,kaufen,39,644.44,644.44,bestaetigt,4.0,750.1601,437.6532,,,,,0,0,0,0,,,,,,,,,NYSE
+STX,Seagate Technology Holdings PLC,,Watchlist,606.51,Technology,Singapore,Einzelratings,80,80,bestaetigt,20,0,10,0,kaufen,24,1000.0,1000.0,bestaetigt,64.9,1588.0,520.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+SYK,Stryker Corporation,,Watchlist,299.24,Healthcare,United States,Einzelratings,77,77,bestaetigt,23,0,13,1,kaufen,29,341.0,341.0,bestaetigt,14.0,410.0,265.0,,,,,0,0,0,0,,,,,,,,,NYSE
+T,AT&T Inc.,,SP100,24.48,Communication Services,United States,Einzelratings,56,56,bestaetigt,44,0,9,0,kaufen,22,26.75,26.75,bestaetigt,9.3,34.0,19.0,,,,,0,0,0,0,,,,,,,,,NYSE
+TD,Toronto Dominion Bank (The),,Watchlist,109.5,Financial Services,Canada,Aggregat,57,57,bestaetigt,29,14,14,0,kaufen,3,125.3,125.3,bestaetigt,14.4,130.71399,104.238266,,,,,0,0,0,0,,,,,,,,,NYSE
+TEAM,Atlassian Corporation,,NASDAQ,127.47,Technology,Australia,Einzelratings,94,94,bestaetigt,6,0,16,0,kaufen,32,200.0,200.0,bestaetigt,56.9,480.0,138.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+TJX,"TJX Companies, Inc. (The)",,Watchlist,140.74,Consumer Cyclical,United States,Einzelratings,50,50,bestaetigt,50,0,4,0,kaufen,20,170.0,170.0,bestaetigt,20.8,190.0,130.0,,,,,0,0,0,0,,,,,,,,,NYSE
+TM,Toyota Motor Corporation,,Watchlist,3568.0,Consumer Cyclical,Japan,Aggregat,75,75,bestaetigt,25,0,4,0,kaufen,4,3763.1,3763.1,bestaetigt,5.5,4057.2778,3688.4344,,,,,0,0,0,0,,,,,,,,,Tokio
+TMO,Thermo Fisher Scientific Inc,,SP100,727.25,Healthcare,United States,Einzelratings,89,89,bestaetigt,11,0,9,0,klar kaufen,28,775.5,775.5,bestaetigt,6.6,850.0,590.0,,,,,0,0,0,0,,,,,,,,,NYSE
+TMUS,"T-Mobile US, Inc.",,NASDAQ,171.25,Communication Services,United States,Einzelratings,88,88,bestaetigt,12,0,8,0,kaufen,24,222.5,222.5,bestaetigt,29.9,296.0,170.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+TRV,"The Travelers Companies, Inc.",,DOW,386.66,Financial Services,United States,Einzelratings,22,22,bestaetigt,67,11,9,0,halten,24,379.5,379.5,bestaetigt,-1.9,460.0,262.0,,,,,0,0,0,0,,,,,,,,,NYSE
+TSLA,"Tesla, Inc.",,NASDAQ,385.83,Consumer Cyclical,United States,Einzelratings,50,50,bestaetigt,44,6,18,0,kaufen,43,430.0,430.0,bestaetigt,11.4,600.0,128.11,,,,,0,0,0,0,,,,,,,,,NASDAQ
+TSM,Taiwan Semiconductor Manufactur,,Watchlist,2135.0,Technology,Taiwan,Einzelratings,100,100,bestaetigt,0,0,5,0,klar kaufen,20,3410.42,3410.42,bestaetigt,59.7,6090.0293,2679.6129,,,,,0,0,0,0,,,,,,,,,Taipeh
+TTD,"The Trade Desk, Inc.",,NASDAQ,15.24,Communication Services,United States,Einzelratings,13,13,bestaetigt,80,7,15,0,halten,31,15.0,15.0,bestaetigt,-1.6,20.0,8.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 TTE,TotalEnergies SE,,Watchlist,78.89,Energy,France,Einzelratings,25,25,bestaetigt,75,0,4,0,kaufen,11,93.83,93.83,bestaetigt,18.9,101.2601,84.5383,,,,,0,0,0,0,,,,,,,,,Paris
-TTWO,"Take-Two Interactive Software,",,NASDAQ,211.25,Communication Services,United States,Einzelratings,100,100,bestaetigt,0,0,5,0,klar kaufen,29,296.0,296.0,bestaetigt,40.1,350.0,170.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-TXN,Texas Instruments Incorporated,,NASDAQ,293.69,Technology,United States,Einzelratings,55,55,bestaetigt,36,9,11,0,kaufen,29,340.0,340.0,bestaetigt,15.8,422.0,278.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-UBER,"Uber Technologies, Inc.",,SP100,61.67,Technology,United States,Einzelratings,92,92,bestaetigt,8,0,13,1,kaufen,46,95.0,95.0,bestaetigt,54.0,150.0,46.0,,,,,0,0,0,0,,,,,,,,,NYSE
+TTWO,"Take-Two Interactive Software,",,NASDAQ,210.2,Communication Services,United States,Einzelratings,100,100,bestaetigt,0,0,5,0,klar kaufen,29,296.0,296.0,bestaetigt,40.8,350.0,170.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+TXN,Texas Instruments Incorporated,,NASDAQ,295.19,Technology,United States,Einzelratings,55,55,bestaetigt,36,9,11,0,kaufen,29,340.0,340.0,bestaetigt,15.2,422.0,278.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+UBER,"Uber Technologies, Inc.",,SP100,60.86,Technology,United States,Einzelratings,92,92,bestaetigt,8,0,13,1,kaufen,46,95.0,95.0,bestaetigt,56.1,150.0,46.0,,,,,0,0,0,0,,,,,,,,,NYSE
 UBS,UBS Group AG Registered,,Watchlist,38.12,Financial Services,Switzerland,Aggregat,67,67,bestaetigt,33,0,3,0,kaufen,3,44.79,44.79,bestaetigt,17.5,51.6003,43.9335,,,,,0,0,0,0,,,,,,,,,Zürich
-UL,Unilever PLC,,Watchlist,51.11,Consumer Defensive,United Kingdom,Aggregat,67,67,bestaetigt,33,0,6,0,kaufen,5,56.5,56.7,bestaetigt,10.5,62.0965,52.055,,,,,0,0,0,0,,,,,,,,,London
-UNH,UnitedHealth Group Incorporated,,DOW,350.35,Healthcare,United States,Einzelratings,80,80,bestaetigt,20,0,10,0,kaufen,26,491.0,491.0,bestaetigt,40.1,531.0,354.03,,,,,0,0,0,0,,,,,,,,,NYSE
-UNP,Union Pacific Corporation,,SP100,290.1,Industrials,United States,Einzelratings,75,75,bestaetigt,25,0,8,0,kaufen,24,337.0,337.0,bestaetigt,16.2,375.0,256.0,,,,,0,0,0,0,,,,,,,,,NYSE
-UPS,"United Parcel Service, Inc.",,SP100,115.13,Industrials,United States,Einzelratings,50,50,bestaetigt,40,10,10,0,kaufen,26,119.5,119.5,bestaetigt,3.8,135.0,76.0,,,,,0,0,0,0,,,,,,,,,NYSE
-USB,U.S. Bancorp,,SP100,53.56,Financial Services,United States,Einzelratings,80,80,bestaetigt,20,0,10,0,kaufen,22,68.0,68.0,bestaetigt,27.0,79.0,59.0,,,,,0,0,0,0,,,,,,,,,NYSE
-V,Visa Inc.,,DOW,447.41,Financial Services,United States,Einzelratings,94,94,bestaetigt,6,0,17,0,klar kaufen,38,465.0,465.0,bestaetigt,3.9,500.0,358.0,,,,,0,0,0,0,,,,,,,,,NYSE
-VLO,Valero Energy Corporation,,Watchlist,365.52,Energy,United States,Einzelratings,43,43,bestaetigt,50,7,14,0,kaufen,21,400.0,400.0,bestaetigt,9.4,530.0,238.0,,,,,0,0,0,0,,,,,,,,,NYSE
-VRSK,"Verisk Analytics, Inc.",,NASDAQ,215.45,Industrials,United States,Einzelratings,75,75,bestaetigt,25,0,4,0,kaufen,18,240.0,240.0,bestaetigt,11.4,265.0,195.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-VRTX,Vertex Pharmaceuticals Incorpor,,NASDAQ,525.41,Healthcare,United States,Einzelratings,91,91,bestaetigt,9,0,11,0,kaufen,28,619.5,619.5,bestaetigt,17.9,725.0,350.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-VZ,Verizon Communications Inc.,,DOW,51.29,Communication Services,United States,Einzelratings,67,67,bestaetigt,33,0,6,0,kaufen,22,50.0,50.0,bestaetigt,-2.5,56.0,40.0,,,,,0,0,0,0,,,,,,,,,NYSE
-WDAY,"Workday, Inc.",,NASDAQ,167.04,Technology,United States,Einzelratings,17,39,gesenkt,83,0,6,0,kaufen,37,203.37,203.37,bestaetigt,21.7,275.0,92.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-WDC,Western Digital Corporation,,Watchlist,359.77,Technology,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,kaufen,24,607.5,607.5,bestaetigt,68.9,900.0,300.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-WELL,Welltower Inc.,,Watchlist,266.81,Real Estate,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,kaufen,22,273.0,273.0,bestaetigt,2.3,300.0,230.0,,,,,0,0,0,0,,,,,,,,,NYSE
-WFC,Wells Fargo & Company,,SP100,79.84,Financial Services,United States,Einzelratings,67,67,bestaetigt,33,0,9,0,kaufen,26,95.5,95.5,bestaetigt,19.6,108.0,79.0,,,,,0,0,0,0,,,,,,,,,NYSE
-WMT,Walmart Inc.,,DOW,124.71,Consumer Defensive,United States,Einzelratings,100,100,bestaetigt,0,0,8,0,kaufen,42,140.0,140.0,bestaetigt,12.3,155.0,81.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-XEL,Xcel Energy Inc.,,NASDAQ,80.22,Utilities,United States,Einzelratings,86,86,bestaetigt,14,0,7,0,klar kaufen,20,92.0,92.0,bestaetigt,14.7,103.0,76.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-XOM,ExxonMobil Holdings Corporation,,SP100,160.16,Energy,United States,Einzelratings,60,60,bestaetigt,40,0,10,0,kaufen,23,182.0,182.0,bestaetigt,13.6,213.0,162.0,,,,,0,0,0,0,,,,,,,,,NYSE
-ZS,"Zscaler, Inc.",,NASDAQ,289.42,Technology,United States,Einzelratings,84,84,bestaetigt,16,0,31,1,kaufen,39,260.0,260.0,bestaetigt,-10.2,340.0,170.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+UL,Unilever PLC,,Watchlist,51.11,Consumer Defensive,United Kingdom,Aggregat,67,67,bestaetigt,33,0,6,0,kaufen,5,56.5,56.5,bestaetigt,10.5,62.0965,52.055,,,,,0,0,0,0,,,,,,,,,London
+UNH,UnitedHealth Group Incorporated,,DOW,355.21,Healthcare,United States,Einzelratings,80,80,bestaetigt,20,0,10,0,kaufen,26,491.0,491.0,bestaetigt,38.2,531.0,354.03,,,,,0,0,0,0,,,,,,,,,NYSE
+UNP,Union Pacific Corporation,,SP100,292.92,Industrials,United States,Einzelratings,75,75,bestaetigt,25,0,8,0,kaufen,24,337.0,337.0,bestaetigt,15.0,375.0,256.0,,,,,0,0,0,0,,,,,,,,,NYSE
+UPS,"United Parcel Service, Inc.",,SP100,115.39,Industrials,United States,Einzelratings,50,50,bestaetigt,40,10,10,0,kaufen,26,119.5,119.5,bestaetigt,3.6,135.0,76.0,,,,,0,0,0,0,,,,,,,,,NYSE
+USB,U.S. Bancorp,,SP100,53.47,Financial Services,United States,Einzelratings,80,80,bestaetigt,20,0,10,0,kaufen,22,68.0,68.0,bestaetigt,27.2,79.0,59.0,,,,,0,0,0,0,,,,,,,,,NYSE
+V,Visa Inc.,,DOW,447.08,Financial Services,United States,Einzelratings,94,94,bestaetigt,6,0,17,0,klar kaufen,38,465.0,465.0,bestaetigt,4.0,500.0,358.0,,,,,0,0,0,0,,,,,,,,,NYSE
+VLO,Valero Energy Corporation,,Watchlist,366.07,Energy,United States,Einzelratings,43,43,bestaetigt,50,7,14,0,kaufen,21,400.0,400.0,bestaetigt,9.3,530.0,238.0,,,,,0,0,0,0,,,,,,,,,NYSE
+VRSK,"Verisk Analytics, Inc.",,NASDAQ,215.0,Industrials,United States,Einzelratings,75,75,bestaetigt,25,0,4,0,kaufen,18,240.0,240.0,bestaetigt,11.6,265.0,195.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+VRTX,Vertex Pharmaceuticals Incorpor,,NASDAQ,522.51,Healthcare,United States,Einzelratings,91,91,bestaetigt,9,0,11,0,kaufen,28,619.5,619.5,bestaetigt,18.6,725.0,350.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+VZ,Verizon Communications Inc.,,DOW,51.33,Communication Services,United States,Einzelratings,67,67,bestaetigt,33,0,6,0,kaufen,22,50.0,50.0,bestaetigt,-2.6,56.0,40.0,,,,,0,0,0,0,,,,,,,,,NYSE
+WDAY,"Workday, Inc.",,NASDAQ,166.35,Technology,United States,Einzelratings,17,17,bestaetigt,83,0,6,0,kaufen,37,203.37,203.37,bestaetigt,22.3,275.0,92.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+WDC,Western Digital Corporation,,Watchlist,358.47,Technology,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,kaufen,24,607.5,607.5,bestaetigt,69.5,900.0,300.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+WELL,Welltower Inc.,,Watchlist,265.3,Real Estate,United States,Einzelratings,90,90,bestaetigt,10,0,10,0,kaufen,22,273.0,273.0,bestaetigt,2.9,300.0,230.0,,,,,0,0,0,0,,,,,,,,,NYSE
+WFC,Wells Fargo & Company,,SP100,79.61,Financial Services,United States,Einzelratings,67,67,bestaetigt,33,0,9,0,kaufen,26,95.5,95.5,bestaetigt,20.0,108.0,79.0,,,,,0,0,0,0,,,,,,,,,NYSE
+WMT,Walmart Inc.,,DOW,124.33,Consumer Defensive,United States,Einzelratings,100,100,bestaetigt,0,0,8,0,kaufen,42,140.0,140.0,bestaetigt,12.6,155.0,81.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+XEL,Xcel Energy Inc.,,NASDAQ,79.64,Utilities,United States,Einzelratings,86,86,bestaetigt,14,0,7,0,klar kaufen,20,92.0,92.0,bestaetigt,15.5,103.0,76.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+XOM,ExxonMobil Holdings Corporation,,SP100,161.4,Energy,United States,Einzelratings,60,60,bestaetigt,40,0,10,0,kaufen,23,182.0,182.0,bestaetigt,12.8,213.0,162.0,,,,,0,0,0,0,,,,,,,,,NYSE
+ZS,"Zscaler, Inc.",,NASDAQ,289.85,Technology,United States,Einzelratings,84,84,bestaetigt,16,0,31,1,kaufen,39,260.0,260.0,bestaetigt,-10.3,340.0,170.0,,,,,0,0,0,0,,,,,,,,,NASDAQ

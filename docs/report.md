@@ -1,8 +1,8 @@
-# Boersen-Screening - 2026-12-25
+# Boersen-Screening - 2026-12-29
 
-_Stand: Schlusskurse vom 2026-12-25, aber 227 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-25T12:01:48+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-29, aber 223 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-29T02:17:08+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 227 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-25.
+> **Standwarnung: 223 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-29.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
@@ -11,8 +11,6 @@ _Stand: Schlusskurse vom 2026-12-25, aber 227 Werte haengen zurueck - siehe Stan
 > | EQNR | 2026-12-23 |
 > | NVO | 2026-12-23 |
 > | NVS | 2026-12-23 |
-> | PBR | 2026-12-23 |
-> | UBS | 2026-12-23 |
 > | AAPL | 2026-12-24 |
 > | ABBV | 2026-12-24 |
 > | ABNB | 2026-12-24 |
@@ -32,16 +30,13 @@ _Stand: Schlusskurse vom 2026-12-25, aber 227 Werte haengen zurueck - siehe Stan
 > | APH | 2026-12-24 |
 > | APP | 2026-12-24 |
 > | ARM | 2026-12-24 |
-> | ASML | 2026-12-24 |
 > | AVGO | 2026-12-24 |
 > | AXON | 2026-12-24 |
 > | AXP | 2026-12-24 |
 > | AZN | 2026-12-24 |
 > | BA | 2026-12-24 |
-> | BABA | 2026-12-24 |
 > | BAC | 2026-12-24 |
 > | BBVA | 2026-12-24 |
-> | BHP | 2026-12-24 |
 > | BIIB | 2026-12-24 |
 > | BKNG | 2026-12-24 |
 > | BKR | 2026-12-24 |
@@ -115,7 +110,6 @@ _Stand: Schlusskurse vom 2026-12-25, aber 227 Werte haengen zurueck - siehe Stan
 > | IBN | 2026-12-24 |
 > | IDXX | 2026-12-24 |
 > | ILMN | 2026-12-24 |
-> | ING | 2026-12-24 |
 > | INTC | 2026-12-24 |
 > | INTU | 2026-12-24 |
 > | ISRG | 2026-12-24 |
@@ -192,7 +186,6 @@ _Stand: Schlusskurse vom 2026-12-25, aber 227 Werte haengen zurueck - siehe Stan
 > | SHEL | 2026-12-24 |
 > | SHOP | 2026-12-24 |
 > | SHW | 2026-12-24 |
-> | SKHY | 2026-12-24 |
 > | SNDK | 2026-12-24 |
 > | SNOW | 2026-12-24 |
 > | SNPS | 2026-12-24 |
@@ -211,7 +204,6 @@ _Stand: Schlusskurse vom 2026-12-25, aber 227 Werte haengen zurueck - siehe Stan
 > | TMUS | 2026-12-24 |
 > | TRV | 2026-12-24 |
 > | TSLA | 2026-12-24 |
-> | TSM | 2026-12-24 |
 > | TTD | 2026-12-24 |
 > | TTE | 2026-12-24 |
 > | TTWO | 2026-12-24 |
@@ -235,6 +227,10 @@ _Stand: Schlusskurse vom 2026-12-25, aber 227 Werte haengen zurueck - siehe Stan
 > | XEL | 2026-12-24 |
 > | XOM | 2026-12-24 |
 > | ZS | 2026-12-24 |
+> | ASML | 2026-12-28 |
+> | ING | 2026-12-28 |
+> | PBR | 2026-12-28 |
+> | UBS | 2026-12-28 |
 
 ## 📖 Glossar (was die Spalten bedeuten)
 
@@ -251,26 +247,26 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 
 | Rang | Ticker | ISIN | Name | Index | Kurs | Abstand ATH (Info) | Kaufen-Anteil Analysten | Kursziel | RSI Tag | RSI Woche | RSI Stunde | Letztes Rating |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | SKHY | - | SK hynix Inc. | Watchlist | 1178000.00 | -59% | 100% (5 Banken, ≤120T) | 2248452.94 (91% ueber Kurs) | 47 | 43 | 46 | keine in 30T |
-| 2 | LRCX | - | Lam Research Corporation | NASDAQ | 179.05 | -59% | 100% (7 Banken, ≤120T) | 335.00 (87% ueber Kurs) | 42 | 38 | 47 | keine in 30T |
-| 3 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2120.00 | -18% | 100% (5 Banken, ≤120T) | 3410.42 (61% ueber Kurs) | 48 | 46 | 53 | keine in 30T |
-| 4 | MU | - | Micron Technology, Inc. | NASDAQ | 760.19 | -37% | 100% (12 Banken, ≤120T) | 1175.00 (55% ueber Kurs) | 50 | 48 | 45 | keine in 30T |
-| 5 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 279.62 | -33% | 100% (4 Banken, ≤120T) | 420.00 (50% ueber Kurs) | 39 | 42 | 33 | keine in 30T |
-| 6 | ROST | - | Ross Stores, Inc. | NASDAQ | 193.74 | -24% | 100% (4 Banken, ≤120T) | 275.00 (42% ueber Kurs) | 36 | 39 | 38 | keine in 30T |
-| 7 | ARM | - | Arm Holdings plc | NASDAQ | 184.79 | -58% | 100% (7 Banken, ≤120T) | 260.00 (41% ueber Kurs) | 52 | 44 | 48 | keine in 30T |
-| 8 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 211.25 | -20% | 100% (5 Banken, ≤120T) | 296.00 (40% ueber Kurs) | 45 | 47 | 53 | keine in 30T |
-| 9 | DDOG | - | Datadog, Inc. | NASDAQ | 196.83 | -33% | 100% (19 Banken, ≤120T) | 275.00 (40% ueber Kurs) | 53 | 48 | 50 | keine in 30T |
-| 10 | CVS | - | CVS Health Corporation | SP100 | 80.43 | -26% | 100% (4 Banken, ≤120T) | 109.00 (36% ueber Kurs) | 46 | 43 | 63 | keine in 30T |
-| 11 | MSFT | - | Microsoft Corporation | NASDAQ/DOW | 466.63 | -16% | 100% (22 Banken, ≤120T) | 630.00 (35% ueber Kurs) | 50 | 48 | 67 | keine in 30T |
-| 12 | ETN | - | Eaton Corporation, PLC | Watchlist | 335.28 | -27% | 100% (6 Banken, ≤120T) | 446.69 (33% ueber Kurs) | 50 | 41 | 66 | keine in 30T |
-| 13 | MUFG | - | Mitsubishi UFJ Financial Group, | Watchlist | 3040.00 | -19% | 100% (2 Banken, ≤120T) | 3820.67 (26% ueber Kurs) | 42 | 44 | 50 | keine in 30T |
-| 14 | MFG | - | Mizuho Financial Group, Inc. Sp | Watchlist | 7477.00 | -16% | 100% (2 Banken, ≤120T) | 9383.50 (26% ueber Kurs) | 48 | 48 | 49 | keine in 30T |
-| 15 | CEG | - | Constellation Energy Corporatio | NASDAQ | 280.65 | -30% | 100% (6 Banken, ≤120T) | 345.00 (23% ueber Kurs) | 62 | 53 | 63 | keine in 30T |
-| 16 | BLK | - | BlackRock, Inc. | SP100 | 1142.03 | -6% | 100% (9 Banken, ≤120T) | 1402.50 (23% ueber Kurs) | 55 | 54 | 79 | keine in 30T |
-| 17 | TEAM | - | Atlassian Corporation | NASDAQ | 128.68 | -72% | 94% (16 Banken, ≤120T) | 200.00 (55% ueber Kurs) | 40 | 44 | 59 | keine in 30T |
-| 18 | AVGO | - | Broadcom Inc. | NASDAQ | 398.38 | -17% | 94% (16 Banken, ≤120T) | 490.00 (23% ueber Kurs) | 66 | 59 | 68 | keine in 30T |
-| 19 | AMZN | - | Amazon.com, Inc. | NASDAQ/DOW | 274.21 | -4% | 94% (17 Banken, ≤120T) | 330.00 (20% ueber Kurs) | 64 | 59 | 68 | keine in 30T |
-| 20 | ASML | - | ASML Holding N.V. - New York Re | NASDAQ | 1271.80 | -26% | 93% (41 Banken, ≤120T) | 1951.05 (53% ueber Kurs) | 51 | 45 | 52 | keine in 30T |
+| 1 | SKHY | - | SK hynix Inc. | Watchlist | 1168000.00 | -59% | 100% (5 Banken, ≤120T) | 2248452.94 (92% ueber Kurs) | 46 | 43 | 47 | keine in 30T |
+| 2 | LRCX | - | Lam Research Corporation | NASDAQ | 179.05 | -59% | 100% (7 Banken, ≤120T) | 335.00 (87% ueber Kurs) | 42 | 38 | 59 | keine in 30T |
+| 3 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2145.00 | -17% | 100% (5 Banken, ≤120T) | 3410.42 (59% ueber Kurs) | 50 | 47 | 57 | keine in 30T |
+| 4 | MU | - | Micron Technology, Inc. | NASDAQ | 760.19 | -37% | 100% (12 Banken, ≤120T) | 1175.00 (55% ueber Kurs) | 50 | 48 | 38 | keine in 30T |
+| 5 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 279.62 | -33% | 100% (4 Banken, ≤120T) | 420.00 (50% ueber Kurs) | 39 | 42 | 35 | keine in 30T |
+| 6 | ROST | - | Ross Stores, Inc. | NASDAQ | 193.74 | -24% | 100% (4 Banken, ≤120T) | 275.00 (42% ueber Kurs) | 36 | 39 | 56 | keine in 30T |
+| 7 | ARM | - | Arm Holdings plc | NASDAQ | 184.79 | -58% | 100% (7 Banken, ≤120T) | 260.00 (41% ueber Kurs) | 52 | 44 | 54 | keine in 30T |
+| 8 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 211.25 | -20% | 100% (5 Banken, ≤120T) | 296.00 (40% ueber Kurs) | 45 | 47 | 46 | keine in 30T |
+| 9 | DDOG | - | Datadog, Inc. | NASDAQ | 196.83 | -33% | 100% (19 Banken, ≤120T) | 275.00 (40% ueber Kurs) | 53 | 48 | 45 | keine in 30T |
+| 10 | CVS | - | CVS Health Corporation | SP100 | 80.43 | -26% | 100% (4 Banken, ≤120T) | 109.00 (36% ueber Kurs) | 46 | 43 | 57 | keine in 30T |
+| 11 | MSFT | - | Microsoft Corporation | NASDAQ/DOW | 466.63 | -16% | 100% (22 Banken, ≤120T) | 630.00 (35% ueber Kurs) | 50 | 48 | 62 | keine in 30T |
+| 12 | ETN | - | Eaton Corporation, PLC | Watchlist | 335.28 | -27% | 100% (5 Banken, ≤120T) | 446.69 (33% ueber Kurs) | 50 | 41 | 60 | keine in 30T |
+| 13 | MUFG | - | Mitsubishi UFJ Financial Group, | Watchlist | 3071.00 | -18% | 100% (2 Banken, ≤120T) | 3820.67 (24% ueber Kurs) | 45 | 45 | 64 | keine in 30T |
+| 14 | MFG | - | Mizuho Financial Group, Inc. Sp | Watchlist | 7584.00 | -14% | 100% (2 Banken, ≤120T) | 9383.50 (24% ueber Kurs) | 50 | 49 | 64 | keine in 30T |
+| 15 | CEG | - | Constellation Energy Corporatio | NASDAQ | 280.65 | -30% | 100% (6 Banken, ≤120T) | 345.00 (23% ueber Kurs) | 62 | 53 | 45 | keine in 30T |
+| 16 | BLK | - | BlackRock, Inc. | SP100 | 1142.03 | -6% | 100% (9 Banken, ≤120T) | 1402.50 (23% ueber Kurs) | 55 | 54 | 71 | keine in 30T |
+| 17 | TEAM | - | Atlassian Corporation | NASDAQ | 128.68 | -72% | 94% (16 Banken, ≤120T) | 200.00 (55% ueber Kurs) | 40 | 44 | 51 | keine in 30T |
+| 18 | AVGO | - | Broadcom Inc. | NASDAQ | 398.38 | -17% | 94% (16 Banken, ≤120T) | 490.00 (23% ueber Kurs) | 66 | 59 | 69 | keine in 30T |
+| 19 | AMZN | - | Amazon.com, Inc. | NASDAQ/DOW | 274.21 | -4% | 94% (17 Banken, ≤120T) | 330.00 (20% ueber Kurs) | 64 | 59 | 64 | keine in 30T |
+| 20 | ASML | - | ASML Holding N.V. - New York Re | NASDAQ | 1298.00 | -24% | 93% (41 Banken, ≤120T) | 1906.86 (47% ueber Kurs) | 54 | 47 | 66 | keine in 30T |
 
 
 ## 🧭 Analysten-Einstufungen (Filtertreffer, letzte 30 Tage)

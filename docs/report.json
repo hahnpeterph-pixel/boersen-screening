@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "ranks": {
   "turnaround": [
    "LOW",
@@ -26,14 +26,14 @@
    "ADP",
    "REGN",
    "TMO",
+   "WELL",
    "V",
    "MA",
    "DIS",
-   "WELL",
    "SPOT",
    "MMM",
    "VRSK",
-   "PG"
+   "AMZN"
   ],
   "value": [
    "AVGO",
@@ -55,172 +55,29 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [
-    {
-     "ticker": "KHC",
-     "rank": 8
-    },
-    {
-     "ticker": "COST",
-     "rank": 10
-    },
-    {
-     "ticker": "TTWO",
-     "rank": 11
-    },
-    {
-     "ticker": "EXC",
-     "rank": 12
-    },
-    {
-     "ticker": "AMGN",
-     "rank": 15
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "CMCSA",
-     "old_rank": 2
-    },
-    {
-     "ticker": "SPOT",
-     "old_rank": 3
-    },
-    {
-     "ticker": "GEHC",
-     "old_rank": 10
-    },
-    {
-     "ticker": "VRSK",
-     "old_rank": 12
-    },
-    {
-     "ticker": "CL",
-     "old_rank": 15
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "LOW",
-     "rank": 1,
-     "delta": 5
-    },
-    {
-     "ticker": "HD",
-     "rank": 3,
-     "delta": 6
-    },
-    {
-     "ticker": "CPRT",
-     "rank": 7,
-     "delta": 6
-    },
-    {
-     "ticker": "AZN",
-     "rank": 14,
-     "delta": -13
-    }
-   ]
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "momentum": {
    "entries": [
     {
-     "ticker": "SHOP",
-     "rank": 3
-    },
-    {
-     "ticker": "ADP",
-     "rank": 5
-    },
-    {
-     "ticker": "REGN",
-     "rank": 6
-    },
-    {
-     "ticker": "TMO",
-     "rank": 7
-    },
-    {
-     "ticker": "MMM",
-     "rank": 13
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "BIIB",
-     "old_rank": 1
-    },
-    {
-     "ticker": "ZS",
-     "old_rank": 6
-    },
-    {
-     "ticker": "PANW",
-     "old_rank": 7
-    },
-    {
-     "ticker": "SNY",
-     "old_rank": 8
-    },
-    {
      "ticker": "AMZN",
-     "old_rank": 15
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "SPOT",
-     "rank": 12,
-     "delta": -7
-    },
-    {
-     "ticker": "PG",
-     "rank": 15,
-     "delta": -6
-    }
-   ]
-  },
-  "value": {
-   "entries": [
-    {
-     "ticker": "MNST",
-     "rank": 13
-    },
-    {
-     "ticker": "REGN",
-     "rank": 14
-    },
-    {
-     "ticker": "UNP",
      "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "V",
-     "old_rank": 11
-    },
-    {
-     "ticker": "PH",
-     "old_rank": 12
-    },
-    {
-     "ticker": "APP",
-     "old_rank": 14
+     "ticker": "PG",
+     "old_rank": 15
     }
    ],
-   "moves": [
-    {
-     "ticker": "BHP",
-     "rank": 10,
-     "delta": 5
-    },
-    {
-     "ticker": "ABNB",
-     "rank": 12,
-     "delta": -5
-    }
-   ]
+   "moves": []
+  },
+  "value": {
+   "entries": [],
+   "exits": [],
+   "moves": []
   },
   "analyst_flips": []
  }

@@ -3,8 +3,10 @@
  "ranks": {
   "turnaround": [
    "LOW",
+   "NVO",
    "MCD",
    "NEE",
+   "GSK",
    "EXC",
    "HD",
    "SPOT",
@@ -12,11 +14,9 @@
    "CHTR",
    "PEP",
    "WMT",
+   "BTI",
    "SPG",
-   "CCEP",
-   "GEHC",
-   "VRSK",
-   "PAYX"
+   "GEHC"
   ],
   "momentum": [
    "BIIB",
@@ -24,8 +24,8 @@
    "NET",
    "CRWD",
    "TMO",
+   "SNY",
    "SPOT",
-   "IDXX",
    "CTAS",
    "V",
    "DIS",
@@ -57,180 +57,52 @@
   "turnaround": {
    "entries": [
     {
-     "ticker": "SPOT",
-     "rank": 6
+     "ticker": "NVO",
+     "rank": 2
     },
     {
-     "ticker": "APP",
-     "rank": 7
+     "ticker": "GSK",
+     "rank": 5
     },
     {
-     "ticker": "WMT",
-     "rank": 10
-    },
-    {
-     "ticker": "SPG",
-     "rank": 11
-    },
-    {
-     "ticker": "CCEP",
-     "rank": 12
-    },
-    {
-     "ticker": "GEHC",
+     "ticker": "BTI",
      "rank": 13
-    },
-    {
-     "ticker": "VRSK",
-     "rank": 14
-    },
-    {
-     "ticker": "PAYX",
-     "rank": 15
     }
    ],
    "exits": [
     {
-     "ticker": "NXPI",
-     "old_rank": 5
+     "ticker": "CCEP",
+     "old_rank": 12
     },
     {
-     "ticker": "CPRT",
-     "old_rank": 7
-    },
-    {
-     "ticker": "KHC",
-     "old_rank": 8
-    },
-    {
-     "ticker": "COST",
-     "old_rank": 10
-    },
-    {
-     "ticker": "TTWO",
-     "old_rank": 11
-    },
-    {
-     "ticker": "MMM",
-     "old_rank": 13
-    },
-    {
-     "ticker": "AZN",
+     "ticker": "VRSK",
      "old_rank": 14
     },
     {
-     "ticker": "AMGN",
+     "ticker": "PAYX",
      "old_rank": 15
     }
    ],
-   "moves": [
-    {
-     "ticker": "NEE",
-     "rank": 3,
-     "delta": 6
-    },
-    {
-     "ticker": "EXC",
-     "rank": 4,
-     "delta": 8
-    }
-   ]
+   "moves": []
   },
   "momentum": {
    "entries": [
     {
-     "ticker": "BIIB",
-     "rank": 1
-    },
-    {
-     "ticker": "PANW",
-     "rank": 2
-    },
-    {
-     "ticker": "NET",
-     "rank": 3
-    },
-    {
-     "ticker": "CRWD",
-     "rank": 4
-    },
+     "ticker": "SNY",
+     "rank": 6
+    }
+   ],
+   "exits": [
     {
      "ticker": "IDXX",
-     "rank": 7
-    },
-    {
-     "ticker": "CTAS",
-     "rank": 8
-    },
-    {
-     "ticker": "PG",
-     "rank": 11
-    },
-    {
-     "ticker": "META",
-     "rank": 15
+     "old_rank": 7
     }
    ],
-   "exits": [
-    {
-     "ticker": "CDW",
-     "old_rank": 1
-    },
-    {
-     "ticker": "ABNB",
-     "old_rank": 2
-    },
-    {
-     "ticker": "SHOP",
-     "old_rank": 3
-    },
-    {
-     "ticker": "AMGN",
-     "old_rank": 4
-    },
-    {
-     "ticker": "ADP",
-     "old_rank": 5
-    },
-    {
-     "ticker": "REGN",
-     "old_rank": 6
-    },
-    {
-     "ticker": "MMM",
-     "old_rank": 13
-    },
-    {
-     "ticker": "AMZN",
-     "old_rank": 15
-    }
-   ],
-   "moves": [
-    {
-     "ticker": "SPOT",
-     "rank": 6,
-     "delta": 6
-    },
-    {
-     "ticker": "WELL",
-     "rank": 13,
-     "delta": -5
-    }
-   ]
+   "moves": []
   },
   "value": {
-   "entries": [
-    {
-     "ticker": "PH",
-     "rank": 15
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "UNP",
-     "old_rank": 15
-    }
-   ],
+   "entries": [],
+   "exits": [],
    "moves": []
   },
   "analyst_flips": []

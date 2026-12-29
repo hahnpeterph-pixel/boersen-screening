@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-29 04:13 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0698._
+_Erstellt 2026-12-29 13:24 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0698._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -41,12 +41,16 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | SPCX (SPCX) | 154.47 | - | - | ja | 61.26 |
 | SKHY (SKHY) | 1134000.0 | - | - | ja | 42.62 |
 | SHOP (SHOP) | 175.07 | - | - | ja | 64.23 |
-| SAN (SAN) | 10.688 | - | - | ja | 52.32 |
 | SONY (SONY) | 4233.0 | - | - | ja | 52.34 |
 | BNS (BNS) | 80.29 | - | ja | ja | 38.31 |
 | CM (CM) | 105.07 | - | ja | ja | 47.09 |
 | ANT (ANT) | 154.16 | - | - | ja | 56.2 |
-| Erdgas (NG=F) | 2.731 | - | - | ja | 30.03 |
+| Gold (GC=F) | 3603.1001 | - | - | ja | 40.05 |
+| Silber (SI=F) | 41.553 | - | - | ja | 40.94 |
+| WTI Oel (CL=F) | 79.89 | - | ja | ja | 43.1 |
+| Erdgas (NG=F) | 2.987 | - | - | ja | 34.46 |
+| Weizen (ZW=F) | 538.0 | - | - | ja | 38.73 |
+| Mais (ZC=F) | 437.5 | - | - | ja | 45.7 |
 | Zucker (SB=F) | 17.09 | - | - | ja | 37.55 |
 
 ## Ohne Daten

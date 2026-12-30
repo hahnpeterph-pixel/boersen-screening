@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-30 00:16 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0676._
+_Erstellt 2026-12-30 02:42 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0676._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -40,15 +40,14 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | WELL (WELL) | 263.08 | - | - | ja | 65.5 |
 | PLD (PLD) | 131.64 | - | - | ja | 59.51 |
 | HSBC (HSBC) | 12.154 | - | - | ja | 44.13 |
-| NVS (NVS) | 130.64 | - | - | ja | 51.29 |
+| NVS (NVS) | 130.72 | - | - | ja | 51.53 |
 | RIO (RIO) | 60.63 | - | - | ja | 50.91 |
 | UL (UL) | 51.0 | - | - | ja | 55.9 |
-| HDB (HDB) | 849.0 | - | ja | ja | 50.06 |
+| HDB (HDB) | 850.75 | - | ja | ja | 51.0 |
 | ANT (ANT) | 150.34 | - | ja | ja | 53.88 |
-| Gold (GC=F) | 3554.0 | - | - | ja | 37.07 |
-| Silber (SI=F) | 41.315 | - | - | ja | 40.26 |
-| Brent Oel (BZ=F) | 86.86 | - | - | ja | 40.73 |
-| WTI Oel (CL=F) | 78.7 | - | - | ja | 40.81 |
+| Palladium (PA=F) | 916.0 | - | ja | ja | 39.26 |
+| Brent Oel (BZ=F) | 86.29 | - | - | ja | 39.85 |
+| WTI Oel (CL=F) | 78.26 | - | - | ja | 40.03 |
 | EUR/KRW (EURKRW=X) | 1426.75 | ja | - | - | 44.23 |
 
 ## Ohne Daten

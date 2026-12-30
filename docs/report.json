@@ -3,20 +3,20 @@
  "ranks": {
   "turnaround": [
    "HD",
-   "PDD",
-   "BTI",
-   "CHTR",
    "AZN",
+   "PDD",
+   "CHTR",
+   "GSK",
    "PEP",
+   "NVO",
    "LOW",
    "EXC",
    "SPOT",
-   "AMGN",
    "CMCSA",
-   "ISRG",
    "DUK",
    "VRSK",
-   "CPRT"
+   "CPRT",
+   "PG"
   ],
   "momentum": [
    "CDW",
@@ -55,8 +55,34 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "GSK",
+     "rank": 5
+    },
+    {
+     "ticker": "NVO",
+     "rank": 7
+    },
+    {
+     "ticker": "PG",
+     "rank": 15
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "BTI",
+     "old_rank": 3
+    },
+    {
+     "ticker": "AMGN",
+     "old_rank": 10
+    },
+    {
+     "ticker": "ISRG",
+     "old_rank": 12
+    }
+   ],
    "moves": []
   },
   "momentum": {
@@ -65,18 +91,8 @@
    "moves": []
   },
   "value": {
-   "entries": [
-    {
-     "ticker": "BHP",
-     "rank": 10
-    }
-   ],
-   "exits": [
-    {
-     "ticker": "UNP",
-     "old_rank": 15
-    }
-   ],
+   "entries": [],
+   "exits": [],
    "moves": []
   },
   "analyst_flips": []

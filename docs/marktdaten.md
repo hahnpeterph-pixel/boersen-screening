@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-30 02:42 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0676._
+_Erstellt 2026-12-30 12:41 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0676._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -45,9 +45,11 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | UL (UL) | 51.0 | - | - | ja | 55.9 |
 | HDB (HDB) | 850.75 | - | ja | ja | 51.0 |
 | ANT (ANT) | 150.34 | - | ja | ja | 53.88 |
+| Gold (GC=F) | 3564.2 | - | - | ja | 37.65 |
+| Silber (SI=F) | 41.133 | - | ja | ja | 39.76 |
 | Palladium (PA=F) | 916.0 | - | ja | ja | 39.26 |
-| Brent Oel (BZ=F) | 86.29 | - | - | ja | 39.85 |
-| WTI Oel (CL=F) | 78.26 | - | - | ja | 40.03 |
+| Brent Oel (BZ=F) | 89.37 | - | - | ja | 45.09 |
+| WTI Oel (CL=F) | 78.93 | - | - | ja | 41.24 |
 | EUR/KRW (EURKRW=X) | 1426.75 | ja | - | - | 44.23 |
 
 ## Ohne Daten

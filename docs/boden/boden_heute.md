@@ -1,17 +1,78 @@
-# Boden-Screening 2026-12-29 (Stand 2026-12-29 13:26 UTC)
+# Boden-Screening 2026-12-29 (Stand 2026-12-30 00:18 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
-## Kandidaten (0)
+## Kandidaten (2)
 
-_Keine._
+| Wert | Tief | RSI | Anker | KO-Marke | Analysten |
+|---|---|---|---|---|---|
+| ADSK | 3 | 41 | 3.00 | 190.47 | 75 % |
+| CVS | 4 | 46 | 2.75 | 70.65 | 100 % |
 
-## Weitere Pruefttage (3)
+## Weitere Pruefttage (63)
 
 | Wert | Punkte | Grund |
 |---|---|---|
+| LIN | 2 | RSI >= 50 |
+| PSX | 2 | RSI >= 50 |
+| ABBV | 1 | 1 P, RSI >= 50 |
+| ADP | 1 | 1 P, Tief 1, RSI >= 50 |
+| AMGN | 1 | 1 P, Tief 1, RSI >= 50 |
+| BA | 1 | 1 P |
+| BIIB | 1 | 1 P, RSI >= 50 |
+| BKR | 1 | 1 P, RSI >= 50 |
+| CB | 1 | 1 P, RSI >= 50 |
+| CEG | 1 | 1 P, Tief 1, RSI >= 50 |
+| CNQ | 1 | 1 P, RSI >= 50 |
+| CSCO | 1 | 1 P, Tief 1, RSI >= 50 |
+| CSGP | 1 | 1 P, Tief 1, RSI >= 50 |
+| DDOG | 1 | 1 P, RSI >= 50 |
+| FANG | 1 | 1 P, RSI >= 50 |
 | HDB | 1 | 1 P, RSI >= 50 |
+| IBM | 1 | 1 P, RSI >= 50 |
+| LLY | 1 | 1 P |
+| MCK | 1 | 1 P, Tief 1, RSI >= 50 |
+| MPC | 1 | 1 P, Tief 1, RSI >= 50 |
+| MRNA | 1 | 1 P, Tief 1, RSI >= 50 |
+| PCAR | 1 | 1 P, Tief 1, RSI >= 50 |
+| PGR | 1 | 1 P, RSI >= 50 |
+| RY | 1 | 1 P, Tief 1 |
+| SAN | 1 | 1 P, Tief 1, RSI >= 50 |
+| SCHW | 1 | 1 P, Tief 1, RSI >= 50 |
 | SKHY | 1 | 1 P, Tief 1 |
 | SONY | 1 | 1 P, Tief 1, RSI >= 50 |
-
-Nicht aktuell (kein Kurs vom 2026-12-29): AAPL, ABBV, ABNB, ABT, ACN, ADBE, ADI, ADP, ADSK, AEP, AMAT, AMD, AMGN, AMT, AMZN, ANET, APH, APP, ARM, ASML, AVGO, AXON, AXP, AZN, BA, BAC, BBVA, BIIB, BKNG, BKR, BLK, BMO, BMY, BNS, BNY, BP, BRK-B, BTI, C, CAT, CB, CCEP, CDNS, CDW, CEG, CHTR, CL, CM, CMCSA, CNQ, COF, COP, COST, CPRT, CRM, CRWD, CSCO, CSGP, CSX, CTAS, CTSH, CVS, CVX, DASH, DDOG, DE, DELL, DHR, DIS, DUK, DXCM, EMR, ENB, EQIX, EQNR, ETN, EXC, FANG, FAST, FDX, FTNT, GD, GE, GEHC, GEV, GFS, GILD, GLW, GM, GOOG, GOOGL, GS, GSK, HD, HON, HONA, HSBC, IBM, IDXX, ILMN, ING, INTC, INTU, ISRG, JNJ, JPM, KDP, KHC, KLAC, KO, LIN, LLY, LMT, LOW, LRCX, LULU, MA, MAR, MCD, MCHP, MCK, MDB, MDLZ, MDT, MELI, META, MMM, MNST, MO, MPC, MRK, MRNA, MRVL, MS, MSFT, MSTR, MU, NEE, NEM, NET, NFLX, NKE, NOW, NVDA, NVO, NVS, NXPI, ODFL, ON, ORCL, ORLY, PANW, PAYX, PBR, PCAR, PDD, PEP, PFE, PG, PGR, PH, PLD, PLTR, PM, PSX, PYPL, QCOM, REGN, RIO, ROP, ROST, RTX, RY, SAN, SBUX, SCCO, SCHW, SHEL, SHOP, SHW, SNDK, SNOW, SNPS, SNY, SO, SPCX, SPG, SPGI, SPOT, STX, SYK, T, TD, TEAM, TJX, TMO, TMUS, TRV, TSLA, TTD, TTE, TTWO, TXN, UBER, UBS, UL, UNH, UNP, UPS, USB, V, VLO, VRSK, VRTX, VZ, WDAY, WDC, WELL, WFC, WMT, XEL, XOM, ZS
+| SPG | 1 | 1 P, RSI >= 50 |
+| SPOT | 1 | 1 P, RSI >= 50 |
+| TD | 1 | 1 P |
+| TMO | 1 | 1 P, Tief 1, RSI >= 50 |
+| TRV | 1 | 1 P, Tief 1 |
+| VLO | 1 | 1 P, RSI >= 50 |
+| BRK-B | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| CCEP | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| CDNS | 0 | 0 P, Tief 1, Umkehr a |
+| CL | 0 | 0 P, Umkehr a |
+| CM | 0 | 0 P, Umkehr a |
+| COST | 0 | 0 P, RSI >= 50, Umkehr a |
+| DE | 0 | 0 P, Umkehr a |
+| DUK | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| ENB | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| EXC | 0 | 0 P, Umkehr a |
+| GD | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| HD | 0 | 0 P, Umkehr a |
+| KDP | 0 | 0 P, Umkehr a |
+| KHC | 0 | 0 P, RSI >= 50, Umkehr a |
+| KO | 0 | 0 P, RSI >= 50, Umkehr a |
+| LMT | 0 | 0 P, RSI >= 50, Umkehr a |
+| MDT | 0 | 0 P, Umkehr a |
+| MNST | 0 | 0 P, RSI >= 50, Umkehr a |
+| NEE | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| PEP | 0 | 0 P, RSI >= 50, Umkehr a |
+| PFE | 0 | 0 P, Tief 1, Umkehr a |
+| PG | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| PYPL | 0 | 0 P, RSI >= 50, Umkehr a |
+| REGN | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| SNPS | 0 | 0 P, Umkehr a |
+| V | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| VZ | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| WMT | 0 | 0 P, RSI >= 50, Umkehr a |
+| XEL | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |

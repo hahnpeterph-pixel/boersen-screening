@@ -1,8 +1,8 @@
 # Boersen-Screening - 2026-12-31
 
-_Stand: Schlusskurse vom 2026-12-31, aber 231 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-31T00:23:13+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-31, aber 229 Werte haengen zurueck - siehe Standwarnung. Erstellt 2026-12-31T02:37:44+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 231 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-31.
+> **Standwarnung: 229 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-31.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
@@ -15,18 +15,14 @@ _Stand: Schlusskurse vom 2026-12-31, aber 231 Werte haengen zurueck - siehe Stan
 > | BTI | 2026-12-29 |
 > | EQNR | 2026-12-29 |
 > | GSK | 2026-12-29 |
-> | HDB | 2026-12-29 |
 > | HSBC | 2026-12-29 |
-> | IBN | 2026-12-29 |
 > | ING | 2026-12-29 |
 > | NVO | 2026-12-29 |
-> | NVS | 2026-12-29 |
 > | RIO | 2026-12-29 |
 > | SAN | 2026-12-29 |
 > | SHEL | 2026-12-29 |
 > | SNY | 2026-12-29 |
 > | TTE | 2026-12-29 |
-> | UBS | 2026-12-29 |
 > | UL | 2026-12-29 |
 > | AAPL | 2026-12-30 |
 > | ABBV | 2026-12-30 |
@@ -51,7 +47,6 @@ _Stand: Schlusskurse vom 2026-12-31, aber 231 Werte haengen zurueck - siehe Stan
 > | AXON | 2026-12-30 |
 > | AXP | 2026-12-30 |
 > | BA | 2026-12-30 |
-> | BABA | 2026-12-30 |
 > | BAC | 2026-12-30 |
 > | BIIB | 2026-12-30 |
 > | BKNG | 2026-12-30 |
@@ -116,8 +111,10 @@ _Stand: Schlusskurse vom 2026-12-31, aber 231 Werte haengen zurueck - siehe Stan
 > | GOOGL | 2026-12-30 |
 > | GS | 2026-12-30 |
 > | HD | 2026-12-30 |
+> | HDB | 2026-12-30 |
 > | HON | 2026-12-30 |
 > | IBM | 2026-12-30 |
+> | IBN | 2026-12-30 |
 > | IDXX | 2026-12-30 |
 > | ILMN | 2026-12-30 |
 > | INTC | 2026-12-30 |
@@ -165,6 +162,7 @@ _Stand: Schlusskurse vom 2026-12-31, aber 231 Werte haengen zurueck - siehe Stan
 > | NKE | 2026-12-30 |
 > | NOW | 2026-12-30 |
 > | NVDA | 2026-12-30 |
+> | NVS | 2026-12-30 |
 > | NXPI | 2026-12-30 |
 > | ODFL | 2026-12-30 |
 > | ON | 2026-12-30 |
@@ -217,11 +215,11 @@ _Stand: Schlusskurse vom 2026-12-31, aber 231 Werte haengen zurueck - siehe Stan
 > | TMUS | 2026-12-30 |
 > | TRV | 2026-12-30 |
 > | TSLA | 2026-12-30 |
-> | TSM | 2026-12-30 |
 > | TTD | 2026-12-30 |
 > | TTWO | 2026-12-30 |
 > | TXN | 2026-12-30 |
 > | UBER | 2026-12-30 |
+> | UBS | 2026-12-30 |
 > | UNH | 2026-12-30 |
 > | UNP | 2026-12-30 |
 > | UPS | 2026-12-30 |
@@ -258,7 +256,7 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 | 1 | SKHY | - | SK hynix Inc. | Watchlist | 1124000.00 | -61% | 100% (5 Banken, ≤120T) | 2342205.09 (108% ueber Kurs) | 43 | 42 | 36 | keine in 30T |
 | 2 | LRCX | - | Lam Research Corporation | NASDAQ | 175.84 | -59% | 100% (7 Banken, ≤120T) | 335.00 (90% ueber Kurs) | 41 | 37 | 34 | keine in 30T |
 | 3 | MU | - | Micron Technology, Inc. | NASDAQ | 698.22 | -42% | 100% (12 Banken, ≤120T) | 1175.00 (68% ueber Kurs) | 43 | 44 | 22 | keine in 30T |
-| 4 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2175.00 | -16% | 100% (5 Banken, ≤120T) | 3498.06 (61% ueber Kurs) | 52 | 48 | 64 | keine in 30T |
+| 4 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2150.00 | -17% | 100% (5 Banken, ≤120T) | 3498.06 (63% ueber Kurs) | 50 | 47 | 55 | keine in 30T |
 | 5 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 272.15 | -35% | 100% (4 Banken, ≤120T) | 420.00 (54% ueber Kurs) | 36 | 41 | 35 | keine in 30T |
 | 6 | ARM | - | Arm Holdings plc | NASDAQ | 175.40 | -60% | 100% (7 Banken, ≤120T) | 260.00 (48% ueber Kurs) | 48 | 43 | 31 | keine in 30T |
 | 7 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 205.78 | -22% | 100% (5 Banken, ≤120T) | 296.00 (44% ueber Kurs) | 41 | 45 | 37 | keine in 30T |

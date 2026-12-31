@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-31 00:23 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0629._
+_Erstellt 2026-12-31 02:37 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0629._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -129,8 +129,8 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | TD (TD) | 109.45 | - | ja | ja | 41.36 |
 | RIO (RIO) | 60.25 | - | - | ja | 48.88 |
 | BMO (BMO) | 148.21 | - | ja | ja | 36.88 |
-| HDB (HDB) | 835.75 | - | - | ja | 43.47 |
-| IBN (IBN) | 1635.9 | - | ja | ja | 53.41 |
+| HDB (HDB) | 831.8 | - | - | ja | 41.85 |
+| IBN (IBN) | 1612.0 | - | ja | ja | 48.02 |
 | CCEP (CCEP) | 115.36 | - | - | ja | 44.93 |
 | CVX (CVX) | 213.12 | - | - | ja | 56.5 |
 | Zucker (SB=F) | 16.95 | - | - | ja | 36.34 |

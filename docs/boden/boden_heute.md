@@ -1,19 +1,57 @@
-# Boden-Screening 2026-12-30 (Stand 2026-12-30 12:47 UTC)
+# Boden-Screening 2026-12-30 (Stand 2026-12-31 00:25 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
-## Kandidaten (0)
+## Kandidaten (2)
 
-_Keine._
+| Wert | Tief | RSI | Anker | KO-Marke | Analysten |
+|---|---|---|---|---|---|
+| CRM | 9 | 25 | 2.50 | 140.92 | 69 % |
+| TEAM | 4 | 40 | 2.50 | 107.42 | 93 % |
 
-## Weitere Pruefttage (5)
+## Weitere Pruefttage (42)
 
 | Wert | Punkte | Grund |
 |---|---|---|
+| UBS | 2 | RSI >= 50 |
+| ABT | 1 | 1 P, Tief 1, RSI >= 50 |
+| AMD | 1 | 1 P, Tief 1, RSI >= 50 |
+| ANET | 1 | 1 P, Tief 1, RSI >= 50 |
+| APP | 1 | 1 P, Tief 1, RSI >= 50 |
+| AXON | 1 | 1 P, Tief 1, RSI >= 50 |
+| AZN | 1 | 1 P, Tief 1 |
 | BABA | 1 | 1 P, Daten unvollstaendig (2026-12-24) |
+| BMY | 1 | 1 P, Tief 1 |
+| BTI | 1 | 1 P, RSI >= 50 |
+| CDW | 1 | 1 P, Tief 1, RSI >= 50 |
+| CRWD | 1 | 1 P, Tief 1, RSI >= 50 |
+| DDOG | 1 | 1 P, RSI >= 50 |
+| DELL | 1 | 1 P, Tief 1, RSI >= 50 |
+| GEV | 1 | 1 P, Tief 1, RSI >= 50 |
+| GM | 1 | 1 P, Tief 1, RSI >= 50 |
+| GSK | 1 | 1 P, Tief 1, RSI >= 50 |
 | IBN | 1 | 1 P, Tief 1, RSI >= 50 |
+| IDXX | 1 | 1 P, Tief 1, RSI >= 50 |
+| MDB | 1 | 1 P, Tief 1 |
+| MSFT | 1 | 1 P |
+| NVS | 1 | 1 P, Tief 1, RSI >= 50 |
+| SBUX | 1 | 1 P, RSI >= 50 |
+| SNOW | 1 | 1 P, Tief 1, RSI >= 50 |
+| SNY | 1 | 1 P, Tief 1, RSI >= 50 |
 | SONY | 1 | 1 P, Tief 1, RSI >= 50 |
+| SPGI | 1 | 1 P, Tief 1, RSI >= 50 |
+| STX | 1 | 1 P, Tief 1, RSI >= 50 |
+| TSLA | 1 | 1 P, Tief 1, RSI >= 50 |
 | TSM | 1 | 1 P, Tief 1, RSI >= 50, Daten unvollstaendig (2026-10-23) |
+| UL | 1 | 1 P, Tief 1, RSI >= 50 |
+| VRSK | 1 | 1 P, Tief 1, RSI >= 50 |
+| VRTX | 1 | 1 P, Tief 1 |
+| ZS | 1 | 1 P, Tief 1, RSI >= 50 |
+| ASML | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
 | BHP | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
-
-Nicht aktuell (kein Kurs vom 2026-12-30): AAPL, ABBV, ABNB, ABT, ACN, ADBE, ADI, ADP, ADSK, AEP, AMAT, AMD, AMGN, AMT, AMZN, ANET, APH, APP, ARM, ASML, AVGO, AXON, AXP, AZN, BA, BAC, BBVA, BIIB, BKNG, BKR, BLK, BMO, BMY, BNS, BNY, BP, BRK-B, BTI, C, CAT, CB, CCEP, CDNS, CDW, CEG, CHTR, CL, CM, CMCSA, CNQ, COF, COP, COST, CPRT, CRM, CRWD, CSCO, CSGP, CSX, CTAS, CTSH, CVS, CVX, DASH, DDOG, DE, DELL, DHR, DIS, DUK, DXCM, EMR, ENB, EQIX, EQNR, ETN, EXC, FANG, FAST, FDX, FTNT, GD, GE, GEHC, GEV, GFS, GILD, GLW, GM, GOOG, GOOGL, GS, GSK, HD, HON, HONA, HSBC, IBM, IDXX, ILMN, ING, INTC, INTU, ISRG, JNJ, JPM, KDP, KHC, KLAC, KO, LIN, LLY, LMT, LOW, LRCX, LULU, MA, MAR, MCD, MCHP, MCK, MDB, MDLZ, MDT, MELI, META, MMM, MNST, MO, MPC, MRK, MRNA, MRVL, MS, MSFT, MSTR, MU, NEE, NEM, NET, NFLX, NKE, NOW, NVDA, NVO, NVS, NXPI, ODFL, ON, ORCL, ORLY, PANW, PAYX, PBR, PCAR, PDD, PEP, PFE, PG, PGR, PH, PLD, PLTR, PM, PSX, PYPL, QCOM, REGN, RIO, ROP, ROST, RTX, RY, SAN, SBUX, SCCO, SCHW, SHEL, SHOP, SHW, SNDK, SNOW, SNPS, SNY, SO, SPCX, SPG, SPGI, SPOT, STX, SYK, T, TD, TEAM, TJX, TMO, TMUS, TRV, TSLA, TTD, TTE, TTWO, TXN, UBER, UBS, UL, UNH, UNP, UPS, USB, V, VLO, VRSK, VRTX, VZ, WDAY, WDC, WELL, WFC, WMT, XEL, XOM, ZS
+| COST | 0 | 0 P, RSI >= 50, Umkehr a |
+| LULU | 0 | 0 P, RSI >= 50, Umkehr a |
+| PBR | 0 | 0 P, Tief 1, Umkehr a |
+| RTX | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| SKHY | 0 | 0 P, Umkehr a |
+| WDC | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |

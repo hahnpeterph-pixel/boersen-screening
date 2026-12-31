@@ -1,4 +1,4 @@
-Lauf 2026-12-30 12:47 UTC, pandas 3.1.2, yfinance 1.9.0
+Lauf 2026-12-31 00:25 UTC, pandas 3.1.2, yfinance 1.9.0
   ^VIX: 4025 Kerzen bis 2026-12-30
   ^V1X: keine Daten
   V1X.DE: keine Daten
@@ -6,8 +6,8 @@ Lauf 2026-12-30 12:47 UTC, pandas 3.1.2, yfinance 1.9.0
   VDAX.DE: keine Daten
   ^V2TX: keine Daten
   V2TX.DE: keine Daten
-  DAX-Schwankung (gemessen, 21T): 4057 Tage bis 2026-12-30
+  DAX-Schwankung (gemessen, 21T): 4056 Tage bis 2026-12-29
   Fear & Greed: 249 Tage bis 2026-12-30
   Fear & Greed Historie: 3999 Tage 2011-01-03 bis 2026-12-29; Kontrolle 2021-02-23: 51 (PDF 57), 2022-01-24: 23 (PDF 23), 2022-05-12: 3 (PDF 3), 2023-06-09: 77 (PDF 76), 2024-08-02: 41 (PDF 41), 2025-11-06: 24 (PDF 24)
 stimmung.csv: 4129 Tage, VIX 4025, VDAX 4057, F&G 4000
-Stimmung: VIX 15,6 (ruhig, 5T -1,8, 30.12.) · DAX-Schwankung gemessen 13,8 (normal, 5T -4,1, 30.12.) · Fear & Greed 49 (neutral, Vortag 0, 30.12.)
+Stimmung: VIX 16,8 (normal, 5T -0,5, 30.12.) · DAX-Schwankung gemessen 13,8 (normal, 5T -4,1, 30.12.) · Fear & Greed 44 (Angst, Vortag -7, 30.12.)

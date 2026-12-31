@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2026-12-31 02:37 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0629._
+_Erstellt 2026-12-31 13:01 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0629._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -127,13 +127,19 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | SPCX (SPCX) | 151.0 | - | - | ja | 56.07 |
 | RY (RY) | 182.02 | - | ja | ja | 42.2 |
 | TD (TD) | 109.45 | - | ja | ja | 41.36 |
-| RIO (RIO) | 60.25 | - | - | ja | 48.88 |
 | BMO (BMO) | 148.21 | - | ja | ja | 36.88 |
 | HDB (HDB) | 831.8 | - | - | ja | 41.85 |
 | IBN (IBN) | 1612.0 | - | ja | ja | 48.02 |
 | CCEP (CCEP) | 115.36 | - | - | ja | 44.93 |
 | CVX (CVX) | 213.12 | - | - | ja | 56.5 |
-| Zucker (SB=F) | 16.95 | - | - | ja | 36.34 |
+| Gold (GC=F) | 3533.6001 | - | - | ja | 35.83 |
+| Silber (SI=F) | 40.274 | - | - | ja | 37.41 |
+| Platin (PL=F) | 1379.2 | - | ja | ja | 41.98 |
+| Palladium (PA=F) | 885.3 | - | - | ja | 36.82 |
+| Brent Oel (BZ=F) | 87.03 | - | - | ja | 40.71 |
+| WTI Oel (CL=F) | 76.36 | - | - | ja | 36.66 |
+| Erdgas (NG=F) | 2.748 | - | - | ja | 31.44 |
+| Zucker (SB=F) | 16.97 | - | - | ja | 36.58 |
 | EUR/JPY (EURJPY=X) | 172.94 | ja | - | - | 41.38 |
 
 ## Ohne Daten

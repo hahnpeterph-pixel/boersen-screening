@@ -1,8 +1,8 @@
 # Stundenwache
 
-Stand: 2026-12-30 · 233 Werte mit Stundendaten · erstellt 2026-12-31 02:39 UTC
+Stand: 2026-12-30 · 233 Werte mit Stundendaten · erstellt 2026-12-31 13:03 UTC
 
-> **Sitzung noch nicht abgeschlossen.** 4 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 1, 2, 4, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
+> **Sitzung noch nicht abgeschlossen.** 18 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 2, 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
 Marken sind das juengste Swing-Tief und das juengste Swing-Hoch aus `tiefs_regel.py`, also dieselben wie im Tagesbericht. Geprueft wird nur, was der letzte Handelstag auf Stundenbasis damit gemacht hat.
 
@@ -55,37 +55,33 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | ETN | 327.91 | 331.15 | 0.34 | 0 |
 | SNPS | 405.22 | 411.41 | 0.343 | 0 |
 
-## Swing-Hoch ueberwunden (46)
+## Swing-Hoch ueberwunden (41)
 
 | Wert | Hoch | Schluss | Abstand (ATR) | Stunden darueber |
 |---|---|---|---|---|
 | PSX | 239.98 | 260.11 | 3.063 | 7 |
 | CSCO | 124.49 | 137.33 | 2.899 | 7 |
-| UL | 49.355 | 51.01 | 2.348 | 9 |
-| BTI | 44.7 | 45.73 | 1.487 | 9 |
+| UL | 49.355 | 50.84 | 2.179 | 5 |
 | ABT | 108.47 | 111.43 | 1.313 | 7 |
+| BTI | 44.7 | 45.51 | 1.266 | 5 |
 | FTNT | 204.5 | 214.79 | 1.238 | 7 |
-| BBVA | 21.41 | 21.84 | 1.132 | 9 |
 | CB | 358.27 | 364.2 | 1.118 | 7 |
 | UBS | 37.56 | 38.26 | 1.072 | 9 |
 | DXCM | 80.04 | 81.99 | 1.008 | 7 |
+| SHEL | 38.43 | 39.19 | 0.993 | 5 |
 | PAYX | 111.28 | 114.26 | 0.981 | 7 |
 | BNS | 79.51 | 80.54 | 0.981 | 7 |
 | ADP | 315.32 | 321.41 | 0.968 | 7 |
 | ZS | 293.87 | 304.55 | 0.854 | 7 |
-| GSK | 18.975 | 19.235 | 0.811 | 9 |
+| BP | 5.704 | 5.82 | 0.836 | 5 |
 | PANW | 506.91 | 522.9 | 0.78 | 7 |
 | EQNR | 388.7 | 395.2 | 0.778 | 8 |
 | NET | 400.31 | 417.02 | 0.766 | 7 |
-| TTE | 79.57 | 80.71 | 0.758 | 9 |
 | CPRT | 33.09 | 33.67 | 0.717 | 7 |
-| SNY | 99.55 | 100.48 | 0.68 | 9 |
-| SHEL | 38.43 | 38.925 | 0.662 | 9 |
 | PGR | 229.28 | 231.64 | 0.617 | 7 |
 | MCK | 1095.08 | 1105.24 | 0.541 | 7 |
 | SNOW | 300.486 | 306.85 | 0.512 | 7 |
 | PLTR | 209.55 | 212.81 | 0.45 | 6 |
-| BP | 5.704 | 5.764 | 0.434 | 9 |
 | TMO | 717.64 | 724.67 | 0.428 | 7 |
 | DDOG | 198.0 | 202.43 | 0.424 | 7 |
 | MAR | 405.34 | 408.375 | 0.404 | 7 |
@@ -95,13 +91,12 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | BMO | 147.55 | 148.2 | 0.28 | 7 |
 | MO | 76.8 | 77.225 | 0.269 | 7 |
 | MRNA | 255.08 | 259.79 | 0.248 | 7 |
-| AZN | 138.12 | 138.6 | 0.208 | 9 |
+| AZN | 138.12 | 138.58 | 0.206 | 5 |
 | WDAY | 167.94 | 168.64 | 0.159 | 7 |
 | TRV | 384.42 | 385.45 | 0.157 | 7 |
 | IBM | 284.37 | 285.54 | 0.154 | 4 |
 | ANET | 231.83 | 233.26 | 0.152 | 7 |
-| TSM | 2140.0 | 2150.0 | 0.151 | 2 |
-| SAN | 10.748 | 10.776 | 0.144 | 9 |
+| TSM | 2140.0 | 2150.0 | 0.151 | 5 |
 | CDW | 188.86 | 189.69 | 0.139 | 6 |
 | CNQ | 46.25 | 46.3 | 0.05 | 7 |
 | VLO | 374.95 | 374.98 | 0.003 | 1 |

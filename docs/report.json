@@ -2,71 +2,115 @@
  "date": "2026-12-31",
  "ranks": {
   "turnaround": [
-   "NVO",
    "PEP",
    "CHTR",
    "LOW",
    "CPRT",
-   "BTI",
    "EXC",
    "WMT",
-   "AZN",
    "NEE",
+   "BTI",
    "CMCSA",
+   "NVO",
    "AEP",
    "GEHC",
    "MCD",
+   "AMGN",
    "HON"
   ],
   "momentum": [
    "BIIB",
    "TMO",
-   "SNY",
    "SHOP",
    "DIS",
    "MA",
    "ANET",
    "CDW",
+   "REGN",
+   "SHEL",
    "VLO",
    "CTAS",
    "GM",
    "PSX",
    "MMM",
-   "VZ",
-   "TM"
+   "VZ"
   ],
   "value": [
    "AVGO",
    "MSFT",
-   "MU",
    "META",
+   "MU",
    "NEM",
    "RIO",
    "VLO",
-   "COP",
    "TTE",
+   "COP",
+   "BHP",
    "ABNB",
    "BLK",
    "MNST",
    "REGN",
-   "UNP",
    "PH"
   ]
  },
  "changes": {
   "turnaround": {
-   "entries": [],
-   "exits": [],
-   "moves": []
+   "entries": [
+    {
+     "ticker": "AMGN",
+     "rank": 14
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "AZN",
+     "old_rank": 9
+    }
+   ],
+   "moves": [
+    {
+     "ticker": "NVO",
+     "rank": 10,
+     "delta": -9
+    }
+   ]
   },
   "momentum": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "REGN",
+     "rank": 8
+    },
+    {
+     "ticker": "SHEL",
+     "rank": 9
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "SNY",
+     "old_rank": 3
+    },
+    {
+     "ticker": "TM",
+     "old_rank": 15
+    }
+   ],
    "moves": []
   },
   "value": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "BHP",
+     "rank": 10
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "UNP",
+     "old_rank": 14
+    }
+   ],
    "moves": []
   },
   "analyst_flips": []

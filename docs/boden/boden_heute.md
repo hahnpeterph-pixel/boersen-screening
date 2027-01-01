@@ -1,4 +1,4 @@
-# Boden-Screening 2026-12-31 (Stand 2027-01-01 00:10 UTC)
+# Boden-Screening 2026-12-31 (Stand 2027-01-01 02:50 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
@@ -6,7 +6,7 @@ Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RS
 
 | Wert | Tief | RSI | Anker | KO-Marke | Analysten |
 |---|---|---|---|---|---|
-| ADSK | 3 | 41 | 3.00 | 192.25 | 80 % |
+| ADSK | 3 | 41 | 3.00 | 192.23 | 80 % |
 | TEAM | 4 | 40 | 2.50 | 108.33 | 93 % |
 
 ## Weitere Pruefttage (57)
@@ -42,7 +42,6 @@ Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RS
 | DASH | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
 | DXCM | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
 | GEHC | 0 | 0 P, Tief 1, Umkehr a |
-| GM | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
 | GOOG | 0 | 0 P, Umkehr a |
 | GOOGL | 0 | 0 P, Umkehr a |
 | ING | 0 | 0 P, RSI >= 50, Umkehr a |
@@ -60,6 +59,7 @@ Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RS
 | NOW | 0 | 0 P, Tief 1, Umkehr a |
 | PDD | 0 | 0 P, Tief 1, Umkehr a |
 | PEP | 0 | 0 P, RSI >= 50, Umkehr a |
+| ROST | 0 | 0 P, Umkehr a |
 | SAN | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
 | SNY | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
 | T | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |

@@ -1,6 +1,6 @@
 # Marktdaten
 
-_Erstellt 2027-01-01 00:08 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0597._
+_Erstellt 2027-01-01 02:45 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0597._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
@@ -95,7 +95,6 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | QCOM (QCOM) | 158.28 | - | - | ja | 45.59 |
 | REGN (REGN) | 1026.73 | - | - | ja | 55.68 |
 | ROP (ROP) | 452.36 | - | - | ja | 44.56 |
-| ROST (ROST) | 195.49 | - | - | ja | 39.62 |
 | SBUX (SBUX) | 105.71 | - | - | ja | 49.68 |
 | SHW (SHW) | 333.03 | - | - | ja | 39.42 |
 | SPGI (SPGI) | 466.76 | - | - | ja | 53.79 |

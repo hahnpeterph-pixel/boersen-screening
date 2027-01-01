@@ -1,4 +1,4 @@
-Lauf 2027-01-01 00:10 UTC, pandas 3.1.2, yfinance 1.9.0
+Lauf 2027-01-01 02:50 UTC, pandas 3.1.2, yfinance 1.9.0
   ^VIX: 4026 Kerzen bis 2026-12-31
   ^V1X: keine Daten
   V1X.DE: keine Daten

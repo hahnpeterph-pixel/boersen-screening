@@ -1,8 +1,8 @@
 # Boersen-Screening - 2027-01-01
 
-_Stand: Schlusskurse vom 2026-12-31, aber 27 Werte haengen zurueck - siehe Standwarnung. Erstellt 2027-01-01T00:08:28+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2026-12-31, aber 25 Werte haengen zurueck - siehe Standwarnung. Erstellt 2027-01-01T02:45:34+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 27 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-31.
+> **Standwarnung: 25 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-31.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
@@ -15,9 +15,7 @@ _Stand: Schlusskurse vom 2026-12-31, aber 27 Werte haengen zurueck - siehe Stand
 > | BTI | 2026-12-30 |
 > | EQNR | 2026-12-30 |
 > | GSK | 2026-12-30 |
-> | HDB | 2026-12-30 |
 > | HSBC | 2026-12-30 |
-> | IBN | 2026-12-30 |
 > | ING | 2026-12-30 |
 > | MFG | 2026-12-30 |
 > | MUFG | 2026-12-30 |
@@ -53,7 +51,7 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | SKHY | - | SK hynix Inc. | Watchlist | 1124000.00 | -61% | 100% (5 Banken, ≤120T) | 2260975.15 (101% ueber Kurs) | 43 | 42 | 36 | keine in 30T |
 | 2 | LRCX | - | Lam Research Corporation | NASDAQ | 172.29 | -60% | 100% (7 Banken, ≤120T) | 335.00 (94% ueber Kurs) | 40 | 36 | 32 | keine in 30T |
-| 3 | MU | - | Micron Technology, Inc. | NASDAQ | 680.03 | -44% | 100% (12 Banken, ≤120T) | 1175.00 (73% ueber Kurs) | 42 | 44 | 21 | keine in 30T |
+| 3 | MU | - | Micron Technology, Inc. | NASDAQ | 680.03 | -44% | 100% (12 Banken, ≤120T) | 1175.00 (73% ueber Kurs) | 42 | 44 | 22 | keine in 30T |
 | 4 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2150.00 | -17% | 100% (5 Banken, ≤120T) | 3567.87 (66% ueber Kurs) | 50 | 47 | 53 | keine in 30T |
 | 5 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 268.19 | -36% | 100% (4 Banken, ≤120T) | 420.00 (57% ueber Kurs) | 35 | 40 | 33 | keine in 30T |
 | 6 | ARM | - | Arm Holdings plc | NASDAQ | 171.56 | -61% | 100% (7 Banken, ≤120T) | 260.00 (52% ueber Kurs) | 46 | 42 | 29 | keine in 30T |

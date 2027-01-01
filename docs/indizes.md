@@ -1,6 +1,6 @@
 # Indizes
 
-Stand Abruf: 01.01.2027 00:10 UTC
+Stand Abruf: 01.01.2027 02:51 UTC
 
 **Marktlage S&P 500:** VIX 17,7 normal · Fear & Greed 41 Angst – Risiko für einen Rückgang um 4 % in den nächsten 2 Wochen: **normal (14 von 100, sonst 11)**
 

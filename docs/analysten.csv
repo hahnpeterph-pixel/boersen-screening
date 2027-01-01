@@ -49,7 +49,7 @@ CEG,Constellation Energy Corporatio,,NASDAQ,267.2,Utilities,United States,Einzel
 CHTR,"Charter Communications, Inc.",,NASDAQ,177.66,Communication Services,United States,Einzelratings,50,50,bestaetigt,17,33,6,0,halten,17,150.0,150.0,bestaetigt,-15.6,345.0,73.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 CL,Colgate-Palmolive Company,,SP100,94.06,Consumer Defensive,United States,Einzelratings,70,70,bestaetigt,30,0,10,0,kaufen,20,102.5,102.5,bestaetigt,9.0,112.0,88.0,,,,,0,0,0,0,,,,,,,,,NYSE
 CM,Canadian Imperial Bank of Comme,,Watchlist,102.6,Financial Services,Canada,Aggregat,47,47,bestaetigt,53,0,15,0,kaufen,3,121.25,121.25,bestaetigt,18.2,123.19713,104.743,,,,,0,0,0,0,,,,,,,,,NYSE
-CMCSA,Comcast Corporation,,NASDAQ,27.27,Communication Services,United States,Einzelratings,45,45,bestaetigt,45,9,11,0,kaufen,22,30.25,30.25,bestaetigt,10.9,42.0,17.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+CMCSA,Comcast Corporation,,NASDAQ,27.28,Communication Services,United States,Einzelratings,45,45,bestaetigt,45,9,11,0,kaufen,22,30.25,30.25,bestaetigt,10.9,42.0,17.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 CNQ,Canadian Natural Resources Limi,,Watchlist,46.62,Energy,Canada,Aggregat,43,43,bestaetigt,57,0,23,0,kaufen,4,47.14,47.14,bestaetigt,1.1,55.59808,42.97945,,,,,0,0,0,0,,,,,,,,,NYSE
 COF,Capital One Financial Corporati,,SP100,166.28,Financial Services,United States,Einzelratings,89,89,bestaetigt,11,0,9,0,klar kaufen,22,245.0,245.0,bestaetigt,47.3,290.0,196.0,,,,,0,0,0,0,,,,,,,,,NYSE
 COP,ConocoPhillips,,SP100,139.42,Energy,United States,Einzelratings,56,56,bestaetigt,44,0,9,0,kaufen,29,151.0,151.0,bestaetigt,8.3,185.0,122.0,,,,,0,0,0,0,,,,,,,,,NYSE
@@ -95,13 +95,13 @@ GOOGL,Alphabet Inc.,,NASDAQ,281.25,Communication Services,United States,Einzelra
 GS,"Goldman Sachs Group, Inc. (The)",,DOW,797.02,Financial Services,United States,Einzelratings,36,36,bestaetigt,64,0,11,0,kaufen,21,1000.0,1000.0,bestaetigt,25.5,1250.0,730.0,,,,,0,0,0,0,,,,,,,,,NYSE
 GSK,GSK plc,,Watchlist,19.23,Healthcare,United Kingdom,Aggregat,33,33,bestaetigt,33,33,9,0,halten,9,22.09,22.09,bestaetigt,14.9,27.6676,19.3673,,,,,0,0,0,0,,,,,,,,,London
 HD,"Home Depot, Inc. (The)",,DOW,319.86,Consumer Cyclical,United States,Einzelratings,33,33,bestaetigt,67,0,3,0,kaufen,32,385.0,385.0,bestaetigt,20.4,420.0,310.0,,,,,0,0,0,0,,,,,,,,,NYSE
-HDB,HDFC Bank Limited,,Watchlist,831.8,Financial Services,India,Aggregat,75,75,bestaetigt,25,0,4,0,kaufen,4,991.33,991.33,bestaetigt,19.2,1098.0858,799.1624,,,,,0,0,0,0,,,,,,,,,Mumbai
+HDB,HDFC Bank Limited,,Watchlist,847.9,Financial Services,India,Aggregat,75,75,bestaetigt,25,0,4,0,kaufen,4,991.33,991.33,bestaetigt,16.9,1098.0858,799.1624,,,,,0,0,0,0,,,,,,,,,Mumbai
 HON,Honeywell International Inc.,,NASDAQ/DOW,227.27,Industrials,United States,Einzelratings,83,83,bestaetigt,17,0,6,0,kaufen,23,256.0,256.0,bestaetigt,12.6,290.0,186.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 HSBC,"HSBC Holdings, plc.",,Watchlist,12.17,Financial Services,United Kingdom,Aggregat,67,67,bestaetigt,0,33,3,0,keine Angabe,3,16.84,16.84,bestaetigt,38.4,17.6319,14.1621,,,,,0,0,0,0,,,,,,,,,London
 IBM,International Business Machines,,DOW,279.22,Technology,United States,Einzelratings,50,50,bestaetigt,50,0,12,0,kaufen,24,272.75,272.75,bestaetigt,-2.3,345.0,174.0,,,,,0,0,0,0,,,,,,,,,NYSE
-IBN,ICICI Bank Limited,,Watchlist,1612.0,Financial Services,India,Aggregat,100,100,bestaetigt,0,0,4,0,keine Angabe,4,1725.12,1725.12,bestaetigt,7.0,1965.3211,1572.2568,,,,,0,0,0,0,,,,,,,,,Mumbai
+IBN,ICICI Bank Limited,,Watchlist,1623.8,Financial Services,India,Aggregat,100,100,bestaetigt,0,0,4,0,keine Angabe,4,1725.12,1725.12,bestaetigt,6.2,1965.3211,1572.2568,,,,,0,0,0,0,,,,,,,,,Mumbai
 IDXX,"IDEXX Laboratories, Inc.",,NASDAQ,721.82,Healthcare,United States,Einzelratings,67,67,bestaetigt,33,0,3,1,kaufen,12,737.5,737.5,bestaetigt,2.2,810.0,470.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
-ILMN,"Illumina, Inc.",,Watchlist,232.51,Healthcare,United States,Einzelratings,67,67,bestaetigt,17,17,12,0,kaufen,21,250.0,250.0,bestaetigt,7.5,310.0,165.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
+ILMN,"Illumina, Inc.",,Watchlist,232.52,Healthcare,United States,Einzelratings,67,67,bestaetigt,17,17,12,0,kaufen,21,250.0,250.0,bestaetigt,7.5,310.0,165.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 ING,"ING Group, N.V.",,Watchlist,27.8,Financial Services,Netherlands,Aggregat,33,33,bestaetigt,67,0,3,0,keine Angabe,3,33.21,33.21,bestaetigt,19.5,40.7986,30.3618,,,,,0,0,0,0,,,,,,,,,Amsterdam
 INTC,Intel Corporation,,NASDAQ,55.52,Technology,United States,Einzelratings,31,31,bestaetigt,65,4,26,0,kaufen,42,84.0,84.0,bestaetigt,51.3,160.0,50.0,,,,,0,0,0,0,,,,,,,,,NASDAQ
 INTU,Intuit Inc.,,NASDAQ,274.99,Technology,United States,Einzelratings,50,50,bestaetigt,50,0,6,0,kaufen,32,327.5,327.5,bestaetigt,19.1,670.0,270.0,,,,,0,0,0,0,,,,,,,,,NASDAQ

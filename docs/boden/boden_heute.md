@@ -1,15 +1,74 @@
-# Boden-Screening 2026-12-31 (Stand 2026-12-31 13:03 UTC)
+# Boden-Screening 2026-12-31 (Stand 2027-01-01 00:10 UTC)
 
 Parallellauf, nur Information. Kandidat = Block-1-Umkehrzeichen + Tief >= 2 + RSI < 50 + mind. 2 Boden-Punkte (nur Technik). Die Filter (Analysten, Anker, CRV 2:1) stehen in docs/heute.csv. Boden-Anker = niedrigster Puffer mit 60 % Halterate fuer diese Gruppe und diesen Wert (Vollauf), KO-Marke = Bezugstief - Anker x ATR.
 
-## Kandidaten (0)
+## Kandidaten (2)
 
-_Keine._
+| Wert | Tief | RSI | Anker | KO-Marke | Analysten |
+|---|---|---|---|---|---|
+| ADSK | 3 | 41 | 3.00 | 192.25 | 80 % |
+| TEAM | 4 | 40 | 2.50 | 108.33 | 93 % |
 
-## Weitere Pruefttage (1)
+## Weitere Pruefttage (57)
 
 | Wert | Punkte | Grund |
 |---|---|---|
+| CVX | 2 | Tief 1, RSI >= 50 |
+| PSX | 2 | RSI >= 50 |
+| XOM | 2 | RSI >= 50 |
 | BHP | 1 | 1 P, Tief 1, RSI >= 50 |
+| CNQ | 1 | 1 P, RSI >= 50 |
+| COF | 1 | 1 P, Umkehr a |
+| COP | 1 | 1 P, RSI >= 50 |
+| CPRT | 1 | 1 P, Tief 1, RSI >= 50 |
+| CTSH | 1 | 1 P, Tief 1, RSI >= 50 |
+| FANG | 1 | 1 P |
+| MSTR | 1 | 1 P |
+| NEM | 1 | 1 P, Tief 1 |
+| SCCO | 1 | 1 P |
+| TSLA | 1 | 1 P, Tief 1, RSI >= 50 |
+| UBER | 1 | 1 P, Umkehr a |
+| VLO | 1 | 1 P, RSI >= 50 |
+| XEL | 1 | 1 P, Tief 1 |
+| ADBE | 0 | 0 P, Umkehr a |
+| AMT | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| APP | 0 | 0 P, RSI >= 50, Umkehr a |
+| BBVA | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| CB | 0 | 0 P, RSI >= 50, Umkehr a |
+| CL | 0 | 0 P, Umkehr a |
+| CMCSA | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| CSGP | 0 | 0 P, Tief 1, Umkehr a |
+| CVS | 0 | 0 P, Umkehr a |
+| DASH | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| DXCM | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| GEHC | 0 | 0 P, Tief 1, Umkehr a |
+| GM | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| GOOG | 0 | 0 P, Umkehr a |
+| GOOGL | 0 | 0 P, Umkehr a |
+| ING | 0 | 0 P, RSI >= 50, Umkehr a |
+| INTU | 0 | 0 P, Tief 1 |
+| ISRG | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| KHC | 0 | 0 P, Umkehr a |
+| LOW | 0 | 0 P |
+| LULU | 0 | 0 P, RSI >= 50, Umkehr a |
+| MCD | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| MDLZ | 0 | 0 P, Umkehr a |
+| MELI | 0 | 0 P, Umkehr a |
+| MRK | 0 | 0 P, Umkehr a |
+| NFLX | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| NKE | 0 | 0 P, Umkehr a |
+| NOW | 0 | 0 P, Tief 1, Umkehr a |
+| PDD | 0 | 0 P, Tief 1, Umkehr a |
+| PEP | 0 | 0 P, RSI >= 50, Umkehr a |
+| SAN | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| SNY | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| T | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| TMUS | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| TTD | 0 | 0 P, Umkehr a |
+| TTE | 0 | 0 P, RSI >= 50, Umkehr a |
+| UNH | 0 | 0 P, Umkehr a |
+| UPS | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| VRSK | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
+| VZ | 0 | 0 P, Tief 1, RSI >= 50, Umkehr a |
 
-Nicht aktuell (kein Kurs vom 2026-12-31): AAPL, ABBV, ABNB, ABT, ACN, ADBE, ADI, ADP, ADSK, AEP, AMAT, AMD, AMGN, AMT, AMZN, ANET, APH, APP, ARM, ASML, AVGO, AXON, AXP, AZN, BA, BABA, BAC, BBVA, BIIB, BKNG, BKR, BLK, BMO, BMY, BNS, BNY, BP, BRK-B, BTI, C, CAT, CB, CCEP, CDNS, CDW, CEG, CHTR, CL, CM, CMCSA, CNQ, COF, COP, COST, CPRT, CRM, CRWD, CSCO, CSGP, CSX, CTAS, CTSH, CVS, CVX, DASH, DDOG, DE, DELL, DHR, DIS, DUK, DXCM, EMR, ENB, EQIX, EQNR, ETN, EXC, FANG, FAST, FDX, FTNT, GD, GE, GEHC, GEV, GFS, GILD, GLW, GM, GOOG, GOOGL, GS, GSK, HD, HON, HONA, HSBC, IBM, IDXX, ILMN, ING, INTC, INTU, ISRG, JNJ, JPM, KDP, KHC, KLAC, KO, LIN, LLY, LMT, LOW, LRCX, LULU, MA, MAR, MCD, MCHP, MCK, MDB, MDLZ, MDT, MELI, META, MFG, MMM, MNST, MO, MPC, MRK, MRNA, MRVL, MS, MSFT, MSTR, MU, MUFG, NEE, NEM, NET, NFLX, NKE, NOW, NVDA, NVO, NVS, NXPI, ODFL, ON, ORCL, ORLY, PANW, PAYX, PBR, PCAR, PDD, PEP, PFE, PG, PGR, PH, PLD, PLTR, PM, PSX, PYPL, QCOM, REGN, RIO, ROP, ROST, RTX, RY, SAN, SBUX, SCCO, SCHW, SHEL, SHOP, SHW, SKHY, SMFG, SNDK, SNOW, SNPS, SNY, SO, SONY, SPCX, SPG, SPGI, SPOT, STX, SYK, T, TD, TEAM, TJX, TM, TMO, TMUS, TRV, TSLA, TTD, TTE, TTWO, TXN, UBER, UBS, UL, UNH, UNP, UPS, USB, V, VLO, VRSK, VRTX, VZ, WDAY, WDC, WELL, WFC, WMT, XEL, XOM, ZS
+Nicht aktuell (kein Kurs vom 2026-12-31): AZN, BP, BTI, EQNR, GSK, HSBC, MFG, MUFG, NVO, NVS, PBR, RIO, SHEL, SKHY, SMFG, SONY, TM, UBS, UL

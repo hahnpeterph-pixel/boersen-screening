@@ -1,146 +1,166 @@
 # Marktdaten
 
-_Erstellt 2026-12-31 13:01 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0629._
+_Erstellt 2027-01-01 00:08 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0597._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
 Vollstaendige Daten: `docs/marktdaten.csv`
 
+> **Standwarnung: 19 von 234 Aktien haengen zurueck.** Neuester Handelstag 2026-12-31. Fuer die folgenden Werte gelten Kurs, ATR, RSI und Tiefs NICHT fuer diesen Tag. Die Spalte `stand_zurueck` in der CSV markiert sie ebenfalls.
+>
+> | Wert | letzte Kerze |
+> |---|---|
+> | AZN | 2026-12-30 |
+> | BP | 2026-12-30 |
+> | BTI | 2026-12-30 |
+> | EQNR | 2026-12-30 |
+> | GSK | 2026-12-30 |
+> | HSBC | 2026-12-30 |
+> | MFG | 2026-12-30 |
+> | MUFG | 2026-12-30 |
+> | NVO | 2026-12-30 |
+> | NVS | 2026-12-30 |
+> | PBR | 2026-12-30 |
+> | RIO | 2026-12-30 |
+> | SHEL | 2026-12-30 |
+> | SKHY | 2026-12-30 |
+> | SMFG | 2026-12-30 |
+> | SONY | 2026-12-30 |
+> | TM | 2026-12-30 |
+> | UBS | 2026-12-30 |
+> | UL | 2026-12-30 |
+
 ## Kerzensignale von gestern
 
 | Wert | Kurs | Hammer | hoeheres Hoch | Umkehrkerze | RSI |
 |---|---|---|---|---|---|
-| AAPL (AAPL) | 339.98 | - | - | ja | 46.82 |
-| ADBE (ADBE) | 201.79 | - | - | ja | 37.7 |
-| ADI (ADI) | 354.56 | - | ja | ja | 48.64 |
-| AEP (AEP) | 124.86 | - | - | ja | 47.21 |
-| AMAT (AMAT) | 291.13 | - | - | ja | 40.43 |
-| AMD (AMD) | 473.05 | - | ja | ja | 50.32 |
-| AMGN (AMGN) | 472.89 | - | ja | ja | 52.56 |
-| AMZN (AMZN) | 271.84 | - | ja | ja | 60.42 |
-| ARM (ARM) | 175.4 | - | - | ja | 47.53 |
-| AVGO (AVGO) | 393.69 | - | - | ja | 62.45 |
-| AXP (AXP) | 301.47 | - | - | ja | 44.95 |
-| BKNG (BKNG) | 146.78 | - | - | ja | 42.77 |
-| CAT (CAT) | 574.12 | - | - | ja | 48.66 |
-| CDNS (CDNS) | 272.15 | - | - | ja | 36.1 |
-| CEG (CEG) | 270.99 | - | - | ja | 55.0 |
-| CHTR (CHTR) | 179.2 | - | - | ja | 62.03 |
-| CPRT (CPRT) | 33.66 | - | ja | ja | 60.95 |
-| CRM (CRM) | 152.95 | - | ja | ja | 24.79 |
-| CSGP (CSGP) | 30.96 | - | - | ja | 46.57 |
-| CSX (CSX) | 49.62 | - | ja | ja | 50.81 |
-| DASH (DASH) | 172.37 | - | - | ja | 49.16 |
-| DIS (DIS) | 134.86 | - | ja | ja | 64.95 |
-| EXC (EXC) | 43.61 | - | - | ja | 40.76 |
-| FANG (FANG) | 174.69 | - | - | ja | 47.89 |
-| FAST (FAST) | 51.85 | - | - | ja | 46.4 |
-| GEHC (GEHC) | 79.27 | - | - | ja | 49.27 |
-| GILD (GILD) | 164.59 | - | ja | ja | 50.33 |
-| GOOGL (GOOGL) | 282.05 | - | - | ja | 47.31 |
-| GS (GS) | 803.22 | - | - | ja | 43.12 |
-| HD (HD) | 324.49 | - | - | ja | 35.78 |
-| HON (HON) | 233.21 | - | - | ja | 56.43 |
-| ILMN (ILMN) | 233.26 | - | - | ja | 57.96 |
-| INTC (INTC) | 56.57 | - | - | ja | 45.73 |
-| ISRG (ISRG) | 429.76 | - | - | ja | 53.34 |
-| JPM (JPM) | 308.22 | - | - | ja | 44.96 |
-| KHC (KHC) | 23.98 | - | - | ja | 44.79 |
-| KLAC (KLAC) | 137.29 | - | - | ja | 45.24 |
-| LIN (LIN) | 506.27 | - | ja | ja | 48.35 |
-| LRCX (LRCX) | 175.84 | - | - | ja | 41.05 |
-| MCHP (MCHP) | 65.9 | - | ja | ja | 54.13 |
-| MDLZ (MDLZ) | 63.17 | - | - | ja | 41.49 |
-| MELI (MELI) | 1465.02 | - | - | ja | 45.54 |
-| META (META) | 705.19 | - | - | ja | 56.97 |
-| MMM (MMM) | 188.44 | - | ja | ja | 55.21 |
-| MRK (MRK) | 137.2 | - | ja | ja | 44.14 |
-| MRVL (MRVL) | 157.96 | - | - | ja | 47.93 |
-| MU (MU) | 698.22 | - | - | ja | 43.33 |
-| NFLX (NFLX) | 62.28 | - | - | ja | 50.89 |
-| NKE (NKE) | 32.47 | - | - | ja | 39.83 |
-| NVDA (NVDA) | 136.67 | - | - | ja | 43.79 |
-| NXPI (NXPI) | 266.3 | - | ja | ja | 52.88 |
-| ON (ON) | 66.52 | - | - | ja | 48.05 |
-| ORCL (ORCL) | 113.42 | - | - | ja | 50.09 |
-| ORLY (ORLY) | 89.78 | - | - | ja | 49.66 |
-| PCAR (PCAR) | 106.04 | - | ja | ja | 47.95 |
-| PDD (PDD) | 86.02 | - | - | ja | 47.79 |
-| PEP (PEP) | 138.78 | - | - | ja | 49.28 |
-| PG (PG) | 173.85 | - | ja | ja | 53.64 |
-| PYPL (PYPL) | 55.84 | - | - | ja | 47.66 |
-| QCOM (QCOM) | 160.38 | - | ja | ja | 47.38 |
-| SHW (SHW) | 337.21 | - | - | ja | 42.48 |
-| SNPS (SNPS) | 411.41 | - | - | ja | 41.78 |
-| TMUS (TMUS) | 168.08 | - | - | ja | 53.59 |
-| TTD (TTD) | 14.23 | - | - | ja | 45.4 |
-| TTWO (TTWO) | 205.78 | - | - | ja | 41.4 |
-| TXN (TXN) | 287.08 | - | - | ja | 50.24 |
-| UNH (UNH) | 349.5 | - | - | ja | 45.32 |
-| V (V) | 443.11 | - | ja | ja | 61.54 |
-| VRTX (VRTX) | 513.85 | - | ja | ja | 42.37 |
-| WMT (WMT) | 123.3 | - | - | ja | 47.43 |
-| XEL (XEL) | 78.84 | - | - | ja | 48.69 |
-| ABBV (ABBV) | 291.99 | - | ja | ja | 54.47 |
-| AMT (AMT) | 196.76 | - | - | ja | 55.78 |
-| BAC (BAC) | 46.7 | - | - | ja | 45.4 |
-| BLK (BLK) | 1121.9399 | - | - | ja | 48.08 |
-| BMY (BMY) | 56.04 | - | ja | ja | 40.25 |
-| BNY (BNY) | 140.26 | - | - | ja | 44.7 |
-| C (C) | 110.65 | - | - | ja | 43.55 |
-| CL (CL) | 94.2 | - | - | ja | 40.48 |
-| COF (COF) | 166.79 | - | - | ja | 32.65 |
-| DE (DE) | 627.68 | - | - | ja | 45.27 |
-| DHR (DHR) | 237.23 | - | ja | ja | 56.85 |
-| EMR (EMR) | 162.81 | - | ja | ja | 51.96 |
-| FDX (FDX) | 310.75 | - | - | ja | 52.59 |
-| GE (GE) | 351.43 | - | - | ja | 57.35 |
-| HONA (HONA) | 170.19 | - | - | ja | 53.77 |
-| LOW (LOW) | 215.55 | - | - | ja | 40.49 |
-| MA (MA) | 676.52 | - | - | ja | 58.61 |
-| MS (MS) | 164.37 | - | - | ja | 40.49 |
-| NEE (NEE) | 83.12 | - | - | ja | 48.61 |
-| PFE (PFE) | 26.55 | - | ja | ja | 40.1 |
-| PM (PM) | 184.48 | - | - | ja | 48.11 |
-| SCHW (SCHW) | 93.47 | - | - | ja | 51.36 |
-| SO (SO) | 93.27 | - | - | ja | 49.78 |
-| SPG (SPG) | 221.99 | - | ja | ja | 44.74 |
-| T (T) | 24.21 | - | - | ja | 65.97 |
-| UBER (UBER) | 58.27 | - | - | ja | 33.03 |
-| UNP (UNP) | 291.18 | - | ja | ja | 51.34 |
-| UPS (UPS) | 114.45 | - | - | ja | 57.05 |
-| USB (USB) | 52.61 | - | - | ja | 37.41 |
-| WFC (WFC) | 78.48 | - | - | ja | 46.67 |
-| XOM (XOM) | 161.81 | - | - | ja | 54.27 |
-| SNDK (SNDK) | 85.55 | - | ja | ja | 41.2 |
-| APH (APH) | 77.75 | - | - | ja | 50.84 |
-| GLW (GLW) | 104.44 | - | ja | ja | 44.35 |
-| ETN (ETN) | 331.14 | - | - | ja | 47.43 |
-| PH (PH) | 950.96 | - | - | ja | 53.58 |
-| TJX (TJX) | 139.91 | - | - | ja | 52.62 |
-| SYK (SYK) | 292.42 | - | - | ja | 40.27 |
-| SCCO (SCCO) | 139.6 | - | - | ja | 40.1 |
-| NEM (NEM) | 104.77 | - | - | ja | 44.33 |
-| WELL (WELL) | 261.72 | - | - | ja | 62.73 |
-| PLD (PLD) | 129.58 | - | - | ja | 52.14 |
-| EQIX (EQIX) | 1064.84 | - | - | ja | 59.83 |
-| SPCX (SPCX) | 151.0 | - | - | ja | 56.07 |
-| RY (RY) | 182.02 | - | ja | ja | 42.2 |
-| TD (TD) | 109.45 | - | ja | ja | 41.36 |
-| BMO (BMO) | 148.21 | - | ja | ja | 36.88 |
-| HDB (HDB) | 831.8 | - | - | ja | 41.85 |
-| IBN (IBN) | 1612.0 | - | ja | ja | 48.02 |
-| CCEP (CCEP) | 115.36 | - | - | ja | 44.93 |
-| CVX (CVX) | 213.12 | - | - | ja | 56.5 |
-| Gold (GC=F) | 3533.6001 | - | - | ja | 35.83 |
-| Silber (SI=F) | 40.274 | - | - | ja | 37.41 |
-| Platin (PL=F) | 1379.2 | - | ja | ja | 41.98 |
-| Palladium (PA=F) | 885.3 | - | - | ja | 36.82 |
-| Brent Oel (BZ=F) | 87.03 | - | - | ja | 40.71 |
-| WTI Oel (CL=F) | 76.36 | - | - | ja | 36.66 |
-| Erdgas (NG=F) | 2.748 | - | - | ja | 31.44 |
-| Zucker (SB=F) | 16.97 | - | - | ja | 36.58 |
-| EUR/JPY (EURJPY=X) | 172.94 | ja | - | - | 41.38 |
+| AAPL (AAPL) | 337.33 | - | - | ja | 44.08 |
+| ABNB (ABNB) | 178.1 | - | - | ja | 44.13 |
+| ADI (ADI) | 350.52 | - | - | ja | 47.13 |
+| ADP (ADP) | 317.76 | - | - | ja | 56.53 |
+| AEP (AEP) | 123.77 | - | - | ja | 43.85 |
+| AMAT (AMAT) | 286.24 | - | - | ja | 39.15 |
+| AMD (AMD) | 466.37 | - | - | ja | 48.95 |
+| AMGN (AMGN) | 470.33 | - | - | ja | 50.46 |
+| ARM (ARM) | 171.56 | - | - | ja | 45.64 |
+| AVGO (AVGO) | 386.85 | - | - | ja | 59.07 |
+| AXP (AXP) | 298.79 | - | - | ja | 42.32 |
+| BA (BA) | 158.98 | - | - | ja | 43.55 |
+| BIIB (BIIB) | 302.69 | - | - | ja | 63.29 |
+| BKNG (BKNG) | 145.33 | - | - | ja | 40.94 |
+| BKR (BKR) | 47.83 | - | - | ja | 49.01 |
+| CAT (CAT) | 567.74 | - | - | ja | 46.52 |
+| CDNS (CDNS) | 268.19 | - | - | ja | 34.66 |
+| CDW (CDW) | 186.96 | - | - | ja | 59.8 |
+| CEG (CEG) | 267.2 | - | - | ja | 52.63 |
+| CHTR (CHTR) | 177.66 | - | - | ja | 60.31 |
+| CRM (CRM) | 152.53 | - | - | ja | 24.52 |
+| CRWD (CRWD) | 269.57 | - | - | ja | 62.3 |
+| CSCO (CSCO) | 134.31 | - | - | ja | 70.89 |
+| CSX (CSX) | 49.15 | - | - | ja | 47.58 |
+| CTAS (CTAS) | 225.65 | - | - | ja | 52.31 |
+| DIS (DIS) | 133.12 | - | - | ja | 59.25 |
+| EXC (EXC) | 43.17 | - | - | ja | 36.6 |
+| FAST (FAST) | 50.83 | - | - | ja | 40.4 |
+| GILD (GILD) | 163.84 | - | - | ja | 48.96 |
+| GS (GS) | 797.02 | - | - | ja | 41.3 |
+| HD (HD) | 319.86 | - | - | ja | 32.26 |
+| HON (HON) | 227.27 | - | - | ja | 48.94 |
+| IBM (IBM) | 279.22 | - | - | ja | 58.28 |
+| INTC (INTC) | 55.52 | - | - | ja | 44.01 |
+| INTU (INTU) | 274.99 | ja | - | ja | 41.14 |
+| JNJ (JNJ) | 257.09 | - | - | ja | 42.17 |
+| JPM (JPM) | 305.29 | - | - | ja | 41.89 |
+| KLAC (KLAC) | 134.24 | - | - | ja | 43.23 |
+| KO (KO) | 93.24 | - | - | ja | 43.17 |
+| LIN (LIN) | 499.12 | - | - | ja | 42.77 |
+| LRCX (LRCX) | 172.29 | - | - | ja | 39.6 |
+| MAR (MAR) | 399.81 | - | - | ja | 41.57 |
+| MCHP (MCHP) | 65.04 | - | - | ja | 52.23 |
+| MMM (MMM) | 185.69 | - | - | ja | 50.06 |
+| MNST (MNST) | 43.85 | - | - | ja | 47.92 |
+| MRVL (MRVL) | 155.54 | - | - | ja | 46.44 |
+| MSFT (MSFT) | 457.31 | - | - | ja | 45.18 |
+| MU (MU) | 680.03 | - | - | ja | 41.47 |
+| NVDA (NVDA) | 134.85 | - | - | ja | 42.54 |
+| NXPI (NXPI) | 261.78 | - | - | ja | 50.22 |
+| ODFL (ODFL) | 168.6 | - | - | ja | 43.84 |
+| ON (ON) | 65.46 | - | - | ja | 46.26 |
+| ORCL (ORCL) | 111.04 | - | - | ja | 47.35 |
+| ORLY (ORLY) | 88.67 | - | - | ja | 45.71 |
+| PANW (PANW) | 514.17 | - | - | ja | 71.5 |
+| PCAR (PCAR) | 105.04 | - | - | ja | 45.14 |
+| PG (PG) | 172.63 | - | - | ja | 49.65 |
+| PYPL (PYPL) | 54.48 | - | - | ja | 41.79 |
+| QCOM (QCOM) | 158.28 | - | - | ja | 45.59 |
+| REGN (REGN) | 1026.73 | - | - | ja | 55.68 |
+| ROP (ROP) | 452.36 | - | - | ja | 44.56 |
+| ROST (ROST) | 195.49 | - | - | ja | 39.62 |
+| SBUX (SBUX) | 105.71 | - | - | ja | 49.68 |
+| SHW (SHW) | 333.03 | - | - | ja | 39.42 |
+| SPGI (SPGI) | 466.76 | - | - | ja | 53.79 |
+| TRV (TRV) | 383.08 | - | - | ja | 44.01 |
+| TXN (TXN) | 283.62 | - | - | ja | 48.46 |
+| V (V) | 434.24 | - | - | ja | 52.56 |
+| VRTX (VRTX) | 512.51 | - | - | ja | 41.73 |
+| XEL (XEL) | 78.56 | - | ja | ja | 47.19 |
+| ZS (ZS) | 301.12 | - | - | ja | 66.69 |
+| ABBV (ABBV) | 290.78 | - | - | ja | 52.39 |
+| BAC (BAC) | 46.49 | - | - | ja | 43.88 |
+| BLK (BLK) | 1104.59 | - | - | ja | 43.28 |
+| BMY (BMY) | 55.3 | - | - | ja | 37.72 |
+| BNY (BNY) | 138.68 | - | - | ja | 41.63 |
+| BRK-B (BRK-B) | 587.01 | - | - | ja | 60.91 |
+| C (C) | 109.7 | - | - | ja | 41.21 |
+| DE (DE) | 615.51 | - | - | ja | 40.74 |
+| DUK (DUK) | 127.08 | - | - | ja | 46.33 |
+| EMR (EMR) | 159.45 | - | - | ja | 46.53 |
+| FDX (FDX) | 308.42 | - | - | ja | 50.11 |
+| GE (GE) | 340.96 | - | - | ja | 50.57 |
+| HONA (HONA) | 166.8 | - | - | ja | 49.04 |
+| LLY (LLY) | 1326.73 | - | - | ja | 42.34 |
+| LOW (LOW) | 212.71 | ja | - | ja | 37.22 |
+| MA (MA) | 663.6 | - | - | ja | 50.73 |
+| MDT (MDT) | 92.6 | - | - | ja | 42.7 |
+| MO (MO) | 76.61 | - | - | ja | 50.29 |
+| MS (MS) | 163.47 | - | - | ja | 39.19 |
+| NEE (NEE) | 82.25 | - | - | ja | 44.5 |
+| PFE (PFE) | 26.41 | - | - | ja | 38.72 |
+| PM (PM) | 183.75 | - | - | ja | 46.73 |
+| SCHW (SCHW) | 92.25 | - | - | ja | 46.95 |
+| SO (SO) | 92.63 | - | - | ja | 46.1 |
+| SPG (SPG) | 218.4 | - | - | ja | 39.08 |
+| TMO (TMO) | 720.36 | - | - | ja | 56.88 |
+| UNP (UNP) | 288.77 | - | - | ja | 48.15 |
+| USB (USB) | 51.65 | - | - | ja | 33.23 |
+| WFC (WFC) | 78.06 | - | - | ja | 44.98 |
+| SNDK (SNDK) | 83.77 | - | - | ja | 39.84 |
+| ANET (ANET) | 228.02 | - | - | ja | 62.99 |
+| APH (APH) | 76.04 | - | - | ja | 47.2 |
+| WDC (WDC) | 346.05 | - | - | ja | 52.73 |
+| GLW (GLW) | 102.44 | - | - | ja | 42.28 |
+| ETN (ETN) | 324.49 | - | - | ja | 44.09 |
+| PH (PH) | 930.84 | - | - | ja | 46.76 |
+| PGR (PGR) | 230.18 | - | - | ja | 53.25 |
+| TJX (TJX) | 138.42 | - | - | ja | 49.48 |
+| SYK (SYK) | 289.61 | - | - | ja | 37.93 |
+| MCK (MCK) | 1093.0 | - | - | ja | 58.3 |
+| WELL (WELL) | 257.01 | - | - | ja | 54.16 |
+| PLD (PLD) | 127.84 | - | - | ja | 46.86 |
+| EQIX (EQIX) | 1049.22 | - | - | ja | 54.23 |
+| SHOP (SHOP) | 172.11 | - | - | ja | 59.25 |
+| RY (RY) | 179.6 | - | - | ja | 37.6 |
+| TD (TD) | 108.3 | - | - | ja | 37.78 |
+| BMO (BMO) | 146.21 | - | - | ja | 33.4 |
+| BNS (BNS) | 79.59 | - | - | ja | 36.23 |
+| ENB (ENB) | 48.62 | - | - | ja | 54.54 |
+| CM (CM) | 102.6 | - | - | ja | 40.04 |
+| AXON (AXON) | 423.08 | - | - | ja | 57.46 |
+| CCEP (CCEP) | 114.22 | - | - | ja | 41.31 |
+| GFS (GFS) | 37.54 | - | - | ja | 46.17 |
+| ANT (ANT) | 144.74 | - | - | ja | 50.21 |
+| EUR/GBP (EURGBP=X) | 0.8343 | ja | - | - | 44.72 |
+| EUR/AUD (EURAUD=X) | 1.6374 | ja | - | - | 44.47 |
 
 ## Ohne Daten
 

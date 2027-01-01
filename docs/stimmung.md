@@ -1,8 +1,8 @@
 # Marktstimmung
 
-Stand Abruf: 31.12.2026 13:04 UTC
+Stand Abruf: 01.01.2027 00:10 UTC
 
-**Stimmung: VIX 18,0 (normal, 5T +2,3, 31.12.) · DAX-Schwankung gemessen 13,8 (normal, 5T -4,1, 30.12.) · Fear & Greed 45 (Angst, Vortag -0, 31.12.)**
+**Stimmung: VIX 17,7 (normal, 5T +2,0, 31.12.) · DAX-Schwankung gemessen 13,8 (normal, 5T -4,1, 30.12.) · Fear & Greed 41 (Angst, Vortag -6, 31.12.)**
 
 Lagen: VIX ruhig < 16 · normal 16–22 · unruhig > 22 | VDAX-NEW ruhig < 18 · normal 18–24 · unruhig > 24 (gemessene DAX-Schwankung: < 13 · 13–19 · > 19) | Fear & Greed 0–25 extreme Angst · 25–45 Angst · 45–55 neutral · 55–75 Gier · 75–100 extreme Gier.
 
@@ -12,8 +12,8 @@ Nur Stimmung, kein Kaufsignal. Ob die Lage fuer unsere Tiefs etwas aussagt: sieh
 
 | Tag | VIX | VDAX | F&G |
 |---|---|---|---|
-| 31.12.2026 | 18,0 | – | 45 |
-| 30.12.2026 | 16,8 | 13,8 | 45 |
+| 31.12.2026 | 17,7 | – | 41 |
+| 30.12.2026 | 16,8 | 13,8 | 47 |
 | 29.12.2026 | 15,6 | 14,0 | 51 |
 | 28.12.2026 | 15,4 | 15,3 | 51 |
 | 24.12.2026 | 14,8 | – | 52 |

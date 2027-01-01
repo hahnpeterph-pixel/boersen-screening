@@ -1,38 +1,243 @@
 # Boersen-Screening - 2027-01-01
 
-_Stand: Schlusskurse vom 2026-12-31, aber 25 Werte haengen zurueck - siehe Standwarnung. Erstellt 2027-01-01T02:45:34+00:00 UTC. 232 Werte ausgewertet._
+_Stand: Schlusskurse vom 2027-01-01, aber 230 Werte haengen zurueck - siehe Standwarnung. Erstellt 2027-01-01T13:30:53+00:00 UTC. 232 Werte ausgewertet._
 
-> **Standwarnung: 25 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2026-12-31.
+> **Standwarnung: 230 von 232 Werten haengen zurueck.** Neuester Handelstag im Bericht ist 2027-01-01.
 >
 > Ursache ist in aller Regel Yahoo: die vorlaeufige Tageskerze einer Boerse wird ueber Nacht durch die offizielle Abrechnung ersetzt, und solange die fehlt, faellt der Tag weg. Betroffen sind meist die europaeischen Notierungen. Fuer diese Werte gelten Kurs, ATR, RSI und Tiefs unten NICHT fuer den neuesten Handelstag.
 >
 > | Wert | letzte Kerze |
 > |---|---|
-> | ASML | 2026-12-30 |
-> | AZN | 2026-12-30 |
-> | BBVA | 2026-12-30 |
-> | BP | 2026-12-30 |
-> | BTI | 2026-12-30 |
 > | EQNR | 2026-12-30 |
-> | GSK | 2026-12-30 |
-> | HSBC | 2026-12-30 |
-> | ING | 2026-12-30 |
 > | MFG | 2026-12-30 |
 > | MUFG | 2026-12-30 |
 > | NVO | 2026-12-30 |
 > | NVS | 2026-12-30 |
 > | PBR | 2026-12-30 |
-> | RIO | 2026-12-30 |
-> | SAN | 2026-12-30 |
-> | SHEL | 2026-12-30 |
 > | SKHY | 2026-12-30 |
 > | SMFG | 2026-12-30 |
-> | SNY | 2026-12-30 |
 > | SONY | 2026-12-30 |
 > | TM | 2026-12-30 |
-> | TTE | 2026-12-30 |
 > | UBS | 2026-12-30 |
-> | UL | 2026-12-30 |
+> | AAPL | 2026-12-31 |
+> | ABBV | 2026-12-31 |
+> | ABNB | 2026-12-31 |
+> | ABT | 2026-12-31 |
+> | ACN | 2026-12-31 |
+> | ADBE | 2026-12-31 |
+> | ADI | 2026-12-31 |
+> | ADP | 2026-12-31 |
+> | ADSK | 2026-12-31 |
+> | AEP | 2026-12-31 |
+> | AMAT | 2026-12-31 |
+> | AMD | 2026-12-31 |
+> | AMGN | 2026-12-31 |
+> | AMT | 2026-12-31 |
+> | AMZN | 2026-12-31 |
+> | ANET | 2026-12-31 |
+> | APH | 2026-12-31 |
+> | APP | 2026-12-31 |
+> | ARM | 2026-12-31 |
+> | ASML | 2026-12-31 |
+> | AVGO | 2026-12-31 |
+> | AXON | 2026-12-31 |
+> | AXP | 2026-12-31 |
+> | AZN | 2026-12-31 |
+> | BA | 2026-12-31 |
+> | BABA | 2026-12-31 |
+> | BAC | 2026-12-31 |
+> | BBVA | 2026-12-31 |
+> | BHP | 2026-12-31 |
+> | BIIB | 2026-12-31 |
+> | BKNG | 2026-12-31 |
+> | BKR | 2026-12-31 |
+> | BLK | 2026-12-31 |
+> | BMO | 2026-12-31 |
+> | BMY | 2026-12-31 |
+> | BNS | 2026-12-31 |
+> | BNY | 2026-12-31 |
+> | BP | 2026-12-31 |
+> | BRK-B | 2026-12-31 |
+> | BTI | 2026-12-31 |
+> | C | 2026-12-31 |
+> | CAT | 2026-12-31 |
+> | CB | 2026-12-31 |
+> | CCEP | 2026-12-31 |
+> | CDNS | 2026-12-31 |
+> | CDW | 2026-12-31 |
+> | CEG | 2026-12-31 |
+> | CHTR | 2026-12-31 |
+> | CL | 2026-12-31 |
+> | CM | 2026-12-31 |
+> | CMCSA | 2026-12-31 |
+> | CNQ | 2026-12-31 |
+> | COF | 2026-12-31 |
+> | COP | 2026-12-31 |
+> | COST | 2026-12-31 |
+> | CPRT | 2026-12-31 |
+> | CRM | 2026-12-31 |
+> | CRWD | 2026-12-31 |
+> | CSCO | 2026-12-31 |
+> | CSGP | 2026-12-31 |
+> | CSX | 2026-12-31 |
+> | CTAS | 2026-12-31 |
+> | CTSH | 2026-12-31 |
+> | CVS | 2026-12-31 |
+> | CVX | 2026-12-31 |
+> | DASH | 2026-12-31 |
+> | DDOG | 2026-12-31 |
+> | DE | 2026-12-31 |
+> | DELL | 2026-12-31 |
+> | DHR | 2026-12-31 |
+> | DIS | 2026-12-31 |
+> | DUK | 2026-12-31 |
+> | DXCM | 2026-12-31 |
+> | EMR | 2026-12-31 |
+> | ENB | 2026-12-31 |
+> | EQIX | 2026-12-31 |
+> | ETN | 2026-12-31 |
+> | EXC | 2026-12-31 |
+> | FANG | 2026-12-31 |
+> | FAST | 2026-12-31 |
+> | FDX | 2026-12-31 |
+> | FTNT | 2026-12-31 |
+> | GD | 2026-12-31 |
+> | GE | 2026-12-31 |
+> | GEHC | 2026-12-31 |
+> | GEV | 2026-12-31 |
+> | GFS | 2026-12-31 |
+> | GILD | 2026-12-31 |
+> | GLW | 2026-12-31 |
+> | GM | 2026-12-31 |
+> | GOOG | 2026-12-31 |
+> | GOOGL | 2026-12-31 |
+> | GS | 2026-12-31 |
+> | GSK | 2026-12-31 |
+> | HD | 2026-12-31 |
+> | HON | 2026-12-31 |
+> | HSBC | 2026-12-31 |
+> | IBM | 2026-12-31 |
+> | IDXX | 2026-12-31 |
+> | ILMN | 2026-12-31 |
+> | ING | 2026-12-31 |
+> | INTC | 2026-12-31 |
+> | INTU | 2026-12-31 |
+> | ISRG | 2026-12-31 |
+> | JNJ | 2026-12-31 |
+> | JPM | 2026-12-31 |
+> | KDP | 2026-12-31 |
+> | KHC | 2026-12-31 |
+> | KLAC | 2026-12-31 |
+> | KO | 2026-12-31 |
+> | LIN | 2026-12-31 |
+> | LLY | 2026-12-31 |
+> | LMT | 2026-12-31 |
+> | LOW | 2026-12-31 |
+> | LRCX | 2026-12-31 |
+> | LULU | 2026-12-31 |
+> | MA | 2026-12-31 |
+> | MAR | 2026-12-31 |
+> | MCD | 2026-12-31 |
+> | MCHP | 2026-12-31 |
+> | MCK | 2026-12-31 |
+> | MDB | 2026-12-31 |
+> | MDLZ | 2026-12-31 |
+> | MDT | 2026-12-31 |
+> | MELI | 2026-12-31 |
+> | META | 2026-12-31 |
+> | MMM | 2026-12-31 |
+> | MNST | 2026-12-31 |
+> | MO | 2026-12-31 |
+> | MPC | 2026-12-31 |
+> | MRK | 2026-12-31 |
+> | MRNA | 2026-12-31 |
+> | MRVL | 2026-12-31 |
+> | MS | 2026-12-31 |
+> | MSFT | 2026-12-31 |
+> | MSTR | 2026-12-31 |
+> | MU | 2026-12-31 |
+> | NEE | 2026-12-31 |
+> | NEM | 2026-12-31 |
+> | NET | 2026-12-31 |
+> | NFLX | 2026-12-31 |
+> | NKE | 2026-12-31 |
+> | NOW | 2026-12-31 |
+> | NVDA | 2026-12-31 |
+> | NXPI | 2026-12-31 |
+> | ODFL | 2026-12-31 |
+> | ON | 2026-12-31 |
+> | ORCL | 2026-12-31 |
+> | ORLY | 2026-12-31 |
+> | PANW | 2026-12-31 |
+> | PAYX | 2026-12-31 |
+> | PCAR | 2026-12-31 |
+> | PDD | 2026-12-31 |
+> | PEP | 2026-12-31 |
+> | PFE | 2026-12-31 |
+> | PG | 2026-12-31 |
+> | PGR | 2026-12-31 |
+> | PH | 2026-12-31 |
+> | PLD | 2026-12-31 |
+> | PLTR | 2026-12-31 |
+> | PM | 2026-12-31 |
+> | PSX | 2026-12-31 |
+> | PYPL | 2026-12-31 |
+> | QCOM | 2026-12-31 |
+> | REGN | 2026-12-31 |
+> | RIO | 2026-12-31 |
+> | ROP | 2026-12-31 |
+> | ROST | 2026-12-31 |
+> | RTX | 2026-12-31 |
+> | RY | 2026-12-31 |
+> | SAN | 2026-12-31 |
+> | SBUX | 2026-12-31 |
+> | SCCO | 2026-12-31 |
+> | SCHW | 2026-12-31 |
+> | SHEL | 2026-12-31 |
+> | SHOP | 2026-12-31 |
+> | SHW | 2026-12-31 |
+> | SNDK | 2026-12-31 |
+> | SNOW | 2026-12-31 |
+> | SNPS | 2026-12-31 |
+> | SNY | 2026-12-31 |
+> | SO | 2026-12-31 |
+> | SPG | 2026-12-31 |
+> | SPGI | 2026-12-31 |
+> | SPOT | 2026-12-31 |
+> | STX | 2026-12-31 |
+> | SYK | 2026-12-31 |
+> | T | 2026-12-31 |
+> | TD | 2026-12-31 |
+> | TEAM | 2026-12-31 |
+> | TJX | 2026-12-31 |
+> | TMO | 2026-12-31 |
+> | TMUS | 2026-12-31 |
+> | TRV | 2026-12-31 |
+> | TSLA | 2026-12-31 |
+> | TSM | 2026-12-31 |
+> | TTD | 2026-12-31 |
+> | TTE | 2026-12-31 |
+> | TTWO | 2026-12-31 |
+> | TXN | 2026-12-31 |
+> | UBER | 2026-12-31 |
+> | UL | 2026-12-31 |
+> | UNH | 2026-12-31 |
+> | UNP | 2026-12-31 |
+> | UPS | 2026-12-31 |
+> | USB | 2026-12-31 |
+> | V | 2026-12-31 |
+> | VLO | 2026-12-31 |
+> | VRSK | 2026-12-31 |
+> | VRTX | 2026-12-31 |
+> | VZ | 2026-12-31 |
+> | WDAY | 2026-12-31 |
+> | WDC | 2026-12-31 |
+> | WELL | 2026-12-31 |
+> | WFC | 2026-12-31 |
+> | WMT | 2026-12-31 |
+> | XEL | 2026-12-31 |
+> | XOM | 2026-12-31 |
+> | ZS | 2026-12-31 |
 
 ## 📖 Glossar (was die Spalten bedeuten)
 
@@ -51,8 +256,8 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | SKHY | - | SK hynix Inc. | Watchlist | 1124000.00 | -61% | 100% (5 Banken, ≤120T) | 2260975.15 (101% ueber Kurs) | 43 | 42 | 36 | keine in 30T |
 | 2 | LRCX | - | Lam Research Corporation | NASDAQ | 172.29 | -60% | 100% (7 Banken, ≤120T) | 335.00 (94% ueber Kurs) | 40 | 36 | 32 | keine in 30T |
-| 3 | MU | - | Micron Technology, Inc. | NASDAQ | 680.03 | -44% | 100% (12 Banken, ≤120T) | 1175.00 (73% ueber Kurs) | 42 | 44 | 22 | keine in 30T |
-| 4 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2150.00 | -17% | 100% (5 Banken, ≤120T) | 3567.87 (66% ueber Kurs) | 50 | 47 | 53 | keine in 30T |
+| 3 | MU | - | Micron Technology, Inc. | NASDAQ | 680.03 | -44% | 100% (12 Banken, ≤120T) | 1150.00 (69% ueber Kurs) | 42 | 44 | 21 | keine in 30T |
+| 4 | TSM | - | Taiwan Semiconductor Manufactur | Watchlist | 2150.00 | -17% | 100% (4 Banken, ≤120T) | 3550.68 (65% ueber Kurs) | 50 | 47 | 53 | keine in 30T |
 | 5 | CDNS | - | Cadence Design Systems, Inc. | NASDAQ | 268.19 | -36% | 100% (4 Banken, ≤120T) | 420.00 (57% ueber Kurs) | 35 | 40 | 33 | keine in 30T |
 | 6 | ARM | - | Arm Holdings plc | NASDAQ | 171.56 | -61% | 100% (7 Banken, ≤120T) | 260.00 (52% ueber Kurs) | 46 | 42 | 29 | keine in 30T |
 | 7 | TTWO | - | Take-Two Interactive Software, | NASDAQ | 204.85 | -22% | 100% (5 Banken, ≤120T) | 296.00 (44% ueber Kurs) | 41 | 44 | 39 | keine in 30T |
@@ -66,9 +271,9 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 | 15 | MUFG | - | Mitsubishi UFJ Financial Group, | Watchlist | 3100.00 | -17% | 100% (2 Banken, ≤120T) | 3902.14 (26% ueber Kurs) | 47 | 46 | 61 | keine in 30T |
 | 16 | MFG | - | Mizuho Financial Group, Inc. Sp | Watchlist | 7630.00 | -14% | 100% (2 Banken, ≤120T) | 9536.46 (25% ueber Kurs) | 51 | 50 | 61 | keine in 30T |
 | 17 | GM | - | General Motors Company | SP100 | 90.31 | -2% | 100% (8 Banken, ≤120T) | 105.00 (16% ueber Kurs) | 60 | 58 | 52 | keine in 30T |
-| 18 | AVGO | - | Broadcom Inc. | NASDAQ | 386.85 | -19% | 94% (16 Banken, ≤120T) | 490.00 (27% ueber Kurs) | 59 | 56 | 37 | keine in 30T |
-| 19 | AMZN | - | Amazon.com, Inc. | NASDAQ/DOW | 270.02 | -5% | 94% (17 Banken, ≤120T) | 330.00 (22% ueber Kurs) | 58 | 57 | 45 | keine in 30T |
-| 20 | TEAM | - | Atlassian Corporation | NASDAQ | 127.77 | -72% | 93% (15 Banken, ≤120T) | 200.00 (56% ueber Kurs) | 40 | 44 | 51 | keine in 30T |
+| 18 | AMZN | - | Amazon.com, Inc. | NASDAQ/DOW | 270.02 | -5% | 94% (17 Banken, ≤120T) | 330.00 (22% ueber Kurs) | 58 | 57 | 45 | keine in 30T |
+| 19 | TEAM | - | Atlassian Corporation | NASDAQ | 127.77 | -72% | 93% (15 Banken, ≤120T) | 195.00 (53% ueber Kurs) | 40 | 44 | 51 | keine in 30T |
+| 20 | ASML | - | ASML Holding N.V. - New York Re | NASDAQ | 1290.20 | -25% | 93% (41 Banken, ≤120T) | 1898.02 (47% ueber Kurs) | 53 | 46 | 47 | keine in 30T |
 
 
 ## 🧭 Analysten-Einstufungen (Filtertreffer, letzte 30 Tage)
@@ -79,7 +284,7 @@ _Ueber alle 232 ausgewerteten Werte. Sortiert nach Kaufen-Anteil absteigend, bei
 **ARM** (Arm Holdings plc, NASDAQ)
 - keine Ratingaenderung in den letzten 30 Tagen
 
-**AVGO** (Broadcom Inc., NASDAQ)
+**ASML** (ASML Holding N.V. - New York Re, NASDAQ)
 - keine Ratingaenderung in den letzten 30 Tagen
 
 **BLK** (BlackRock, Inc., SP100)

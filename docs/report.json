@@ -3,9 +3,7 @@
  "ranks": {
   "turnaround": [
    "PEP",
-   "GSK",
    "MCD",
-   "AZN",
    "HON",
    "CPRT",
    "UPS",
@@ -13,18 +11,21 @@
    "NEE",
    "KHC",
    "LOW",
+   "BTI",
    "NVO",
+   "IBN",
    "SPOT",
    "ADP",
-   "COST"
+   "AZN"
   ],
   "momentum": [
    "ADP",
    "CDW",
    "CRWD",
-   "SNY",
    "SPOT",
    "SHEL",
+   "IBN",
+   "SNY",
    "VLO",
    "VZ",
    "PSX",
@@ -32,8 +33,7 @@
    "ILMN",
    "MMM",
    "BRK-B",
-   "TM",
-   "ABBV"
+   "TM"
   ],
   "value": [
    "AVGO",
@@ -55,13 +55,47 @@
  },
  "changes": {
   "turnaround": {
-   "entries": [],
-   "exits": [],
-   "moves": []
+   "entries": [
+    {
+     "ticker": "BTI",
+     "rank": 10
+    },
+    {
+     "ticker": "IBN",
+     "rank": 12
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "GSK",
+     "old_rank": 2
+    },
+    {
+     "ticker": "COST",
+     "old_rank": 15
+    }
+   ],
+   "moves": [
+    {
+     "ticker": "AZN",
+     "rank": 15,
+     "delta": -11
+    }
+   ]
   },
   "momentum": {
-   "entries": [],
-   "exits": [],
+   "entries": [
+    {
+     "ticker": "IBN",
+     "rank": 6
+    }
+   ],
+   "exits": [
+    {
+     "ticker": "ABBV",
+     "old_rank": 15
+    }
+   ],
    "moves": []
   },
   "value": {

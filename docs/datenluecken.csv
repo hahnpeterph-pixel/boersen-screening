@@ -1,18 +1,6 @@
 ticker,boerse,fehlend,gefuellt,wochenkontrolle
-ASML,Euronext,,2026-12-31:archiv,
-AZN,LSE,2026-12-31,,2026-12-31: Wochentief 137.82 liegt UNTER allen bekannten Tagestiefs (138.22) - der fehlende Tag hatte ein tieferes Tief
 BABA,HKEX,2026-12-24,,2026-12-24: Wochentief 81.20 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-BBVA,BME,,2026-12-31:stunden,
-BP,LSE,2026-12-31,,2026-12-31: Wochentief 5.62 liegt UNTER allen bekannten Tagestiefs (5.69) - der fehlende Tag hatte ein tieferes Tief
-BTI,LSE,2026-12-31,,2026-12-31: Wochentief 45.11 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-GSK,LSE,2026-12-31,,2026-12-31: Wochentief 19.16 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-HSBC,LSE,2026-12-31,,2026-12-31: Wochentief 12.13 liegt UNTER allen bekannten Tagestiefs (12.15) - der fehlende Tag hatte ein tieferes Tief
-ING,Euronext,,2026-12-31:stunden,
-RIO,LSE,2026-12-31,,2026-12-31: Wochentief 60.18 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
-SAN,BME,,2026-12-31:stunden,
-SHEL,LSE,2026-12-31,,2026-12-31: Wochentief 38.36 liegt UNTER allen bekannten Tagestiefs (38.49) - der fehlende Tag hatte ein tieferes Tief
-SNY,Euronext,,2026-12-31:stunden,
-TTE,Euronext,,2026-12-31:stunden,
-UL,LSE,2026-12-31,,2026-12-31: Wochentief 50.70 liegt UNTER allen bekannten Tagestiefs (50.86) - der fehlende Tag hatte ein tieferes Tief
+HDB,NSE,2027-01-01,,2027-01-01: Wochentief 830.90 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
+IBN,NSE,2027-01-01,,2027-01-01: Wochentief 1612.00 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 ^GDAXI,USA,2026-12-24 2026-12-31,,2026-12-24: Wochentief 25619.57 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle); 2026-12-31: Wochentief 26308.46 = bekanntes Tief - kein Hinweis auf ein tieferes Tief am fehlenden Tag (Kontrolle aus derselben Quelle)
 ^TNX,USA,,2026-10-12:stunden 2026-11-11:stunden,

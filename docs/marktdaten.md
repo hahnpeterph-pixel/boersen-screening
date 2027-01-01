@@ -1,34 +1,26 @@
 # Marktdaten
 
-_Erstellt 2027-01-01 02:45 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0597._
+_Erstellt 2027-01-01 13:31 UTC. 257 Werte, Fenster 90 Kalendertage. EUR/USD 1.0597._
 
 Reiner Datenabzug. Knock-out-Schwellen, Positionsgroessen und Regelpruefung werden bewusst NICHT hier gerechnet - sie aendern sich staendig und wuerden diese Datei pflegebeduerftig machen.
 
 Vollstaendige Daten: `docs/marktdaten.csv`
 
-> **Standwarnung: 19 von 234 Aktien haengen zurueck.** Neuester Handelstag 2026-12-31. Fuer die folgenden Werte gelten Kurs, ATR, RSI und Tiefs NICHT fuer diesen Tag. Die Spalte `stand_zurueck` in der CSV markiert sie ebenfalls.
+> **Standwarnung: 11 von 234 Aktien haengen zurueck.** Neuester Handelstag 2026-12-31. Fuer die folgenden Werte gelten Kurs, ATR, RSI und Tiefs NICHT fuer diesen Tag. Die Spalte `stand_zurueck` in der CSV markiert sie ebenfalls.
 >
 > | Wert | letzte Kerze |
 > |---|---|
-> | AZN | 2026-12-30 |
-> | BP | 2026-12-30 |
-> | BTI | 2026-12-30 |
 > | EQNR | 2026-12-30 |
-> | GSK | 2026-12-30 |
-> | HSBC | 2026-12-30 |
 > | MFG | 2026-12-30 |
 > | MUFG | 2026-12-30 |
 > | NVO | 2026-12-30 |
 > | NVS | 2026-12-30 |
 > | PBR | 2026-12-30 |
-> | RIO | 2026-12-30 |
-> | SHEL | 2026-12-30 |
 > | SKHY | 2026-12-30 |
 > | SMFG | 2026-12-30 |
 > | SONY | 2026-12-30 |
 > | TM | 2026-12-30 |
 > | UBS | 2026-12-30 |
-> | UL | 2026-12-30 |
 
 ## Kerzensignale von gestern
 
@@ -148,16 +140,19 @@ Vollstaendige Daten: `docs/marktdaten.csv`
 | PLD (PLD) | 127.84 | - | - | ja | 46.86 |
 | EQIX (EQIX) | 1049.22 | - | - | ja | 54.23 |
 | SHOP (SHOP) | 172.11 | - | - | ja | 59.25 |
+| HSBC (HSBC) | 12.156 | - | - | ja | 44.23 |
 | RY (RY) | 179.6 | - | - | ja | 37.6 |
 | TD (TD) | 108.3 | - | - | ja | 37.78 |
 | BMO (BMO) | 146.21 | - | - | ja | 33.4 |
 | BNS (BNS) | 79.59 | - | - | ja | 36.23 |
 | ENB (ENB) | 48.62 | - | - | ja | 54.54 |
 | CM (CM) | 102.6 | - | - | ja | 40.04 |
+| GSK (GSK) | 19.175 | - | - | ja | 49.49 |
 | AXON (AXON) | 423.08 | - | - | ja | 57.46 |
 | CCEP (CCEP) | 114.22 | - | - | ja | 41.31 |
 | GFS (GFS) | 37.54 | - | - | ja | 46.17 |
-| ANT (ANT) | 144.74 | - | - | ja | 50.21 |
+| ANT (ANT) | 144.7 | - | - | ja | 50.19 |
+| Erdgas (NG=F) | 2.689 | - | - | ja | 30.43 |
 | EUR/GBP (EURGBP=X) | 0.8343 | ja | - | - | 44.72 |
 | EUR/AUD (EURAUD=X) | 1.6374 | ja | - | - | 44.47 |
 

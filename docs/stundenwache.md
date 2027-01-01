@@ -1,6 +1,6 @@
 # Stundenwache
 
-Stand: 2026-12-31 · 233 Werte mit Stundendaten · erstellt 2027-01-01 02:50 UTC
+Stand: 2026-12-31 · 233 Werte mit Stundendaten · erstellt 2027-01-01 13:32 UTC
 
 > **Sitzung noch nicht abgeschlossen.** 18 Werte haben weniger als 7 Stundenkerzen (erfasste Stunden: 2, 4, 5, 6, 7, 8, 9). Bei diesen ist "Schluss" der Stand im Moment des Abrufs, nicht der Tagesschluss - die Urteile koennen sich bis Handelsende noch drehen.
 
@@ -13,13 +13,9 @@ Lesart der Urteile:
 - **angetestet** - nur mit dem Docht beruehrt, kein Schluss dahinter
 - **unklar** - Stunden- und Tagesreihe passen nicht zusammen, siehe unten
 
-## Tief gebrochen (1)
+## Tief gebrochen (0)
 
-Schluss unter dem juengsten Swing-Tief. Die Sequenz ist gerissen.
-
-| Wert | Marke | Schluss | Abstand (ATR) | Stunden dahinter |
-|---|---|---|---|---|
-| HSBC | 12.154 | 12.1488 | -0.022 | 3 |
+Keine.
 
 ## Tief zurueckerobert (1)
 
@@ -38,16 +34,16 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | ODFL | 168.3 | 168.55 | 0.068 | 0 |
 | KO | 93.12 | 93.24 | 0.101 | 0 |
 | HON | 226.76 | 227.26 | 0.105 | 0 |
-| SNPS | 403.54 | 405.36 | 0.105 | 0 |
 | PLD | 127.53 | 127.79 | 0.109 | 0 |
+| SNPS | 403.54 | 405.47 | 0.112 | 0 |
 | BNY | 138.35 | 138.675 | 0.139 | 0 |
-| CDNS | 266.4 | 268.15 | 0.15 | 0 |
+| CDNS | 266.4 | 268.16 | 0.151 | 0 |
 | AMGN | 468.83 | 470.28 | 0.172 | 0 |
 | EQIX | 1045.53 | 1049.24 | 0.177 | 0 |
 | XEL | 78.35 | 78.57 | 0.186 | 0 |
 | NEE | 82.01 | 82.24 | 0.189 | 0 |
 | CSX | 48.98 | 49.15 | 0.217 | 0 |
-| TMUS | 167.8 | 168.79 | 0.249 | 0 |
+| TMUS | 167.8 | 168.8 | 0.251 | 0 |
 | SPGI | 464.76 | 466.77 | 0.252 | 0 |
 | MDT | 92.19 | 92.62 | 0.261 | 0 |
 | ROST | 194.31 | 195.43 | 0.276 | 0 |
@@ -62,22 +58,21 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | WDAY | 165.23 | 167.457 | 0.538 | 0 |
 | CTSH | 60.7 | 61.59 | 0.549 | 0 |
 
-## Swing-Hoch ueberwunden (21)
+## Swing-Hoch ueberwunden (20)
 
 | Wert | Hoch | Schluss | Abstand (ATR) | Stunden darueber |
 |---|---|---|---|---|
 | PSX | 239.98 | 260.29 | 3.158 | 7 |
-| UL | 49.355 | 50.8501 | 2.121 | 4 |
+| UL | 49.355 | 50.8501 | 2.194 | 4 |
 | CPRT | 33.09 | 33.94 | 1.206 | 7 |
+| BTI | 44.7 | 45.47 | 1.204 | 4 |
 | SNOW | 300.486 | 312.84 | 1.138 | 7 |
-| BTI | 44.7 | 45.47 | 1.112 | 4 |
-| SHEL | 38.43 | 39.236 | 1.078 | 4 |
 | UBS | 37.56 | 38.26 | 1.072 | 9 |
-| BP | 5.704 | 5.835 | 0.948 | 4 |
+| SHEL | 38.43 | 39.236 | 1.053 | 4 |
+| BP | 5.704 | 5.835 | 0.944 | 4 |
 | PAYX | 111.28 | 113.9 | 0.902 | 7 |
 | EQNR | 388.7 | 395.2 | 0.778 | 8 |
 | ABT | 108.47 | 110.0 | 0.704 | 7 |
-| GSK | 18.975 | 19.195 | 0.686 | 4 |
 | MPC | 372.94 | 379.21 | 0.589 | 7 |
 | SCCO | 143.74 | 145.935 | 0.479 | 7 |
 | CNQ | 46.25 | 46.63 | 0.393 | 7 |
@@ -85,7 +80,7 @@ Docht bis unter die Marke, kein Stundenschluss darunter.
 | MFG | 7559.0 | 7629.0 | 0.338 | 7 |
 | VLO | 374.95 | 378.54 | 0.329 | 7 |
 | DDOG | 198.0 | 200.7 | 0.253 | 6 |
-| AZN | 138.12 | 138.48 | 0.156 | 4 |
+| AZN | 138.12 | 138.48 | 0.161 | 4 |
 | TSM | 2140.0 | 2150.0 | 0.151 | 5 |
 
 ## Reihen unstimmig - kein Urteil (0)

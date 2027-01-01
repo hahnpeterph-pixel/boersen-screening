@@ -2,14 +2,8 @@ quelle,art,ticker,tag,rohstoff_fx
 kursverlauf,Platzhalter,BABA,2026-12-31,False
 kursverlauf,Platzhalter,^TNX,2026-10-12,True
 kursverlauf,Platzhalter,^TNX,2026-11-11,True
-kursverlauf,fehlt,AZN,2026-12-31,False
 kursverlauf,fehlt,BABA,2026-12-24,False
-kursverlauf,fehlt,BP,2026-12-31,False
-kursverlauf,fehlt,BTI,2026-12-31,False
-kursverlauf,fehlt,GSK,2026-12-31,False
-kursverlauf,fehlt,HSBC,2026-12-31,False
-kursverlauf,fehlt,RIO,2026-12-31,False
-kursverlauf,fehlt,SHEL,2026-12-31,False
-kursverlauf,fehlt,UL,2026-12-31,False
+kursverlauf,fehlt,HDB,2027-01-01,False
+kursverlauf,fehlt,IBN,2027-01-01,False
 kursverlauf,fehlt,^GDAXI,2026-12-24,True
 kursverlauf,fehlt,^GDAXI,2026-12-31,True

@@ -1,16 +1,16 @@
-# Boden-Screening - Stufe 1 (Stand 2026-12-02 05:46 UTC, 20 Jahre)
+# Boden-Screening - Stufe 1 (Stand 2027-01-01 16:40 UTC, 20 Jahre)
 
 Parallellauf, aendert nichts am bestehenden Screening. Pruefttage = alle Tage mit Block-1-Umkehrzeichen (ohne RSI- und Tief-1-Filter). Einstieg = Schluss, Bezugstief wie heute.py.
 
-Werte: 232 · Pruefttage: 313351 · davon mit 63-Tage-Ergebnis: 308671
+Werte: 234 · Pruefttage: 313824 · davon mit 63-Tage-Ergebnis: 309281
 
 ## Gutes Tief - Anteil je Wert
 
 | | Median | p25 | p75 |
 |---|---|---|---|
-| gut A | 28.2 % | 27.7 % | 28.5 % |
-| gut B | 29.0 % | 28.6 % | 29.5 % |
-| haelt 2 ATR | 50.6 % | 47.9 % | 53.6 % |
+| gut A | 28.2 % | 27.6 % | 28.5 % |
+| gut B | 29.0 % | 28.5 % | 29.5 % |
+| haelt 2 ATR | 50.6 % | 47.8 % | 53.6 % |
 
 Korrekturschwelle T (Median je Wert): Median 2.27 ATR, Spanne 2.01-3.18 ATR.
 
@@ -22,67 +22,67 @@ Werte = Werte mit mind. 10 Faellen mit UND ohne Merkmal in beiden Zeitraeumen. P
 
 | Merkmal | Werte | Plus | Minus | Diff |
 |---|---|---|---|---|
-| Korrektur >= T | 228 | 0 | 1 | -0.8 / -2.0 |
-| Korr. tiefer 7/10 | 223 | 9 | 1 | 1.2 / 0.9 |
-| Korr. laenger 7/10 | 224 | 7 | 3 | 1.0 / -1.2 |
-| RSI Tief unter 7/10 | 225 | 29 | 1 | 4.0 / 8.6 |
-| RSI < 50 (alt) | 228 | 2 | 4 | -0.1 / 0.2 |
-| RSI-Divergenz | 168 | 12 | 7 | 2.3 / -0.6 |
-| Ausverkauf | 198 | 37 | 3 | 3.8 / 9.5 |
-| Erschoepfung | 226 | 7 | 5 | 0.9 / -3.2 |
-| Erholung + Vol. | 165 | 29 | 0 | 5.4 / 10.4 |
+| Korrektur >= T | 228 | 0 | 1 | -0.6 / -1.6 |
+| Korr. tiefer 7/10 | 224 | 11 | 4 | 1.2 / 1.4 |
+| Korr. laenger 7/10 | 224 | 7 | 6 | 1.3 / -1.0 |
+| RSI Tief unter 7/10 | 225 | 26 | 1 | 4.2 / 8.0 |
+| RSI < 50 (alt) | 228 | 4 | 6 | 0.0 / -0.4 |
+| RSI-Divergenz | 173 | 14 | 6 | 2.2 / -1.1 |
+| Ausverkauf | 201 | 38 | 3 | 3.4 / 9.8 |
+| Erschoepfung | 226 | 7 | 5 | 1.0 / -2.9 |
+| Erholung + Vol. | 172 | 31 | 0 | 4.8 / 10.5 |
 | Umkehr a | 228 | 0 | 4 | -2.5 / -2.9 |
-| Umkehr b | 228 | 6 | 0 | 4.0 / 3.5 |
-| Hammer | 99 | 2 | 10 | -3.9 / -1.9 |
-| Doppelboden | 219 | 2 | 20 | -1.5 / -5.9 |
-| Schluss > VT-Hoch | 228 | 30 | 0 | 6.4 / 6.7 |
-| Kein neues Tief | 228 | 23 | 0 | 6.2 / 6.2 |
-| Ueber EMA200 | 220 | 1 | 23 | -3.5 / -6.0 |
-| Tief >= 2 (alt) | 227 | 15 | 1 | 2.9 / 5.5 |
+| Umkehr b | 228 | 6 | 0 | 4.0 / 3.6 |
+| Hammer | 104 | 3 | 9 | -3.7 / -0.8 |
+| Doppelboden | 219 | 2 | 21 | -1.4 / -6.2 |
+| Schluss > VT-Hoch | 228 | 29 | 0 | 6.5 / 6.2 |
+| Kein neues Tief | 228 | 27 | 0 | 6.2 / 6.0 |
+| Ueber EMA200 | 222 | 1 | 23 | -3.6 / -6.0 |
+| Tief >= 2 (alt) | 227 | 14 | 0 | 3.0 / 4.8 |
 
 ### gut (Chance B)
 
 | Merkmal | Werte | Plus | Minus | Diff |
 |---|---|---|---|---|
-| Korrektur >= T | 228 | 0 | 4 | -1.9 / -3.0 |
-| Korr. tiefer 7/10 | 223 | 11 | 6 | 0.4 / 0.2 |
-| Korr. laenger 7/10 | 224 | 4 | 3 | 0.6 / -2.9 |
-| RSI Tief unter 7/10 | 225 | 23 | 1 | 2.9 / 7.4 |
-| RSI < 50 (alt) | 228 | 0 | 10 | -1.6 / -2.3 |
-| RSI-Divergenz | 168 | 12 | 10 | 2.5 / 0.3 |
-| Ausverkauf | 198 | 31 | 3 | 2.3 / 8.4 |
-| Erschoepfung | 226 | 5 | 4 | 0.8 / -2.8 |
-| Erholung + Vol. | 165 | 43 | 1 | 7.4 / 11.9 |
+| Korrektur >= T | 228 | 0 | 2 | -1.7 / -2.8 |
+| Korr. tiefer 7/10 | 224 | 11 | 7 | 0.3 / 0.5 |
+| Korr. laenger 7/10 | 224 | 5 | 4 | 0.8 / -2.0 |
+| RSI Tief unter 7/10 | 225 | 28 | 1 | 2.5 / 8.2 |
+| RSI < 50 (alt) | 228 | 0 | 10 | -1.7 / -2.7 |
+| RSI-Divergenz | 173 | 12 | 9 | 2.4 / 0.8 |
+| Ausverkauf | 201 | 30 | 4 | 2.4 / 7.9 |
+| Erschoepfung | 226 | 4 | 3 | 1.1 / -2.5 |
+| Erholung + Vol. | 172 | 47 | 2 | 7.5 / 11.6 |
 | Umkehr a | 228 | 0 | 6 | -3.2 / -4.1 |
-| Umkehr b | 228 | 13 | 0 | 4.8 / 5.8 |
-| Hammer | 99 | 3 | 8 | -3.7 / -2.5 |
-| Doppelboden | 219 | 2 | 24 | -2.3 / -7.5 |
-| Schluss > VT-Hoch | 228 | 59 | 0 | 7.6 / 8.8 |
-| Kein neues Tief | 228 | 64 | 0 | 7.8 / 9.0 |
-| Ueber EMA200 | 220 | 2 | 15 | -1.6 / -5.3 |
-| Tief >= 2 (alt) | 227 | 15 | 0 | 2.6 / 4.2 |
+| Umkehr b | 228 | 15 | 0 | 4.9 / 5.4 |
+| Hammer | 104 | 0 | 9 | -3.8 / -1.6 |
+| Doppelboden | 219 | 2 | 22 | -2.2 / -7.3 |
+| Schluss > VT-Hoch | 228 | 58 | 0 | 7.6 / 8.8 |
+| Kein neues Tief | 228 | 62 | 0 | 7.8 / 8.7 |
+| Ueber EMA200 | 222 | 2 | 17 | -1.6 / -4.8 |
+| Tief >= 2 (alt) | 227 | 16 | 0 | 2.7 / 3.7 |
 
 ### haelt 2 ATR (63 T)
 
 | Merkmal | Werte | Plus | Minus | Diff |
 |---|---|---|---|---|
-| Korrektur >= T | 228 | 1 | 10 | -2.5 / -3.8 |
-| Korr. tiefer 7/10 | 223 | 14 | 10 | 1.2 / -1.1 |
-| Korr. laenger 7/10 | 224 | 3 | 13 | -1.2 / -3.6 |
-| RSI Tief unter 7/10 | 225 | 47 | 0 | 6.1 / 9.4 |
-| RSI < 50 (alt) | 228 | 1 | 11 | -0.9 / -2.2 |
-| RSI-Divergenz | 168 | 24 | 3 | 4.3 / 2.5 |
-| Ausverkauf | 198 | 63 | 2 | 8.9 / 11.9 |
-| Erschoepfung | 226 | 9 | 7 | 1.1 / -1.6 |
-| Erholung + Vol. | 165 | 78 | 0 | 11.1 / 16.4 |
-| Umkehr a | 228 | 0 | 14 | -4.9 / -5.5 |
-| Umkehr b | 228 | 28 | 0 | 6.5 / 6.7 |
-| Hammer | 99 | 3 | 11 | -4.5 / -2.5 |
-| Doppelboden | 219 | 3 | 29 | -3.6 / -6.3 |
-| Schluss > VT-Hoch | 228 | 110 | 0 | 9.9 / 10.5 |
-| Kein neues Tief | 228 | 104 | 0 | 10.1 / 10.2 |
-| Ueber EMA200 | 220 | 4 | 30 | -4.2 / -6.2 |
-| Tief >= 2 (alt) | 227 | 24 | 1 | 4.0 / 5.0 |
+| Korrektur >= T | 228 | 1 | 8 | -2.3 / -3.9 |
+| Korr. tiefer 7/10 | 224 | 14 | 9 | 0.7 / -1.2 |
+| Korr. laenger 7/10 | 224 | 5 | 14 | -0.4 / -3.5 |
+| RSI Tief unter 7/10 | 225 | 49 | 2 | 6.3 / 8.6 |
+| RSI < 50 (alt) | 228 | 1 | 13 | -0.9 / -2.5 |
+| RSI-Divergenz | 173 | 23 | 4 | 4.4 / 1.5 |
+| Ausverkauf | 201 | 65 | 2 | 9.0 / 10.9 |
+| Erschoepfung | 226 | 7 | 6 | 1.1 / -2.2 |
+| Erholung + Vol. | 172 | 77 | 0 | 10.9 / 16.1 |
+| Umkehr a | 228 | 0 | 16 | -5.0 / -5.3 |
+| Umkehr b | 228 | 20 | 0 | 6.5 / 6.0 |
+| Hammer | 104 | 3 | 13 | -4.2 / -1.0 |
+| Doppelboden | 219 | 4 | 29 | -3.8 / -6.2 |
+| Schluss > VT-Hoch | 228 | 111 | 0 | 9.9 / 10.6 |
+| Kein neues Tief | 228 | 103 | 0 | 10.1 / 10.2 |
+| Ueber EMA200 | 222 | 3 | 30 | -4.1 / -5.8 |
+| Tief >= 2 (alt) | 227 | 23 | 1 | 4.1 / 4.6 |
 
 ### Erklaerung der Merkmale
 
@@ -110,14 +110,14 @@ Anker = niedrigster Puffer unter dem Bezugstief, bei dem mind. 60 % der Faelle 6
 
 | Gruppe | Anker | R 19-22 | R ab 23 | Haelt ab 23 |
 |---|---|---|---|---|
-| 0 P | 3.25 | 6 % | 4 % | 59 % |
-| 1 P | 2.75 | 6 % | 3 % | 60 % |
-| 2+ P | 2.00 | 7 % | 11 % | 62 % |
-| 2+ P, Tief>=2 | 2.00 | 8 % | 15 % | 62 % |
-| 2+ P, Tief>=2, RSI<50 | 2.25 | 9 % | 14 % | 61 % |
-| alt: Tief>=2, RSI<50 | 2.75 | 8 % | 7 % | 60 % |
+| 0 P | 3.25 | 6 % | 4 % | 58 % |
+| 1 P | 2.75 | 5 % | 3 % | 60 % |
+| 2+ P | 2.00 | 7 % | 11 % | 61 % |
+| 2+ P, Tief>=2 | 2.00 | 8 % | 14 % | 61 % |
+| 2+ P, Tief>=2, RSI<50 | 2.25 | 9 % | 13 % | 61 % |
+| alt: Tief>=2, RSI<50 | 2.75 | 9 % | 7 % | 59 % |
 
-Werte je Gruppe: 0 P: 194 · 1 P: 222 · 2+ P: 219 · 2+ P, Tief>=2: 212 · 2+ P, Tief>=2, RSI<50: 201 · alt: Tief>=2, RSI<50: 215
+Werte je Gruppe: 0 P: 194 · 1 P: 224 · 2+ P: 218 · 2+ P, Tief>=2: 214 · 2+ P, Tief>=2, RSI<50: 202 · alt: Tief>=2, RSI<50: 215
 
 ## Rendite je Punktestufe (Renditeprobe KO-Schein)
 
@@ -130,11 +130,11 @@ Je Wert Mittelwert (mind. 10 Faelle), dann Median ueber die Werte. KO = Median d
 | Punkte | 19-22 | ab 23 | KO | Werte |
 |---|---|---|---|---|
 | 0 | 11 % | 12 % | 37 % | 228/232 |
-| 1 | 10 % | 7 % | 23 % | 228/232 |
-| 2 | 11 % | 15 % | 16 % | 226/232 |
-| 3 | -0 % | -20 % | 12 % | 128/1 |
+| 1 | 9 % | 6 % | 23 % | 228/232 |
+| 2 | 12 % | 14 % | 16 % | 226/232 |
+| 3 | 0 % | -24 % | 13 % | 127/2 |
 
-Stufe 2-3 gegen 0, je Wert: besser in beiden Zeitraeumen 57, schlechter in beiden 68, von 226.
+Stufe 2-3 gegen 0, je Wert: besser in beiden Zeitraeumen 52, schlechter in beiden 66, von 226.
 
 ### Puffer 2 ATR
 
@@ -142,10 +142,10 @@ Stufe 2-3 gegen 0, je Wert: besser in beiden Zeitraeumen 57, schlechter in beide
 |---|---|---|---|---|
 | 0 | 7 % | 8 % | 10 % | 228/232 |
 | 1 | 6 % | 3 % | 6 % | 228/232 |
-| 2 | 8 % | 12 % | 4 % | 226/232 |
-| 3 | 1 % | -16 % | 0 % | 128/1 |
+| 2 | 8 % | 11 % | 4 % | 226/232 |
+| 3 | 1 % | -13 % | 0 % | 127/2 |
 
-Stufe 2-3 gegen 0, je Wert: besser in beiden Zeitraeumen 60, schlechter in beiden 61, von 226.
+Stufe 2-3 gegen 0, je Wert: besser in beiden Zeitraeumen 54, schlechter in beiden 57, von 226.
 
 ### Puffer 3 ATR
 
@@ -154,82 +154,75 @@ Stufe 2-3 gegen 0, je Wert: besser in beiden Zeitraeumen 60, schlechter in beide
 | 0 | 6 % | 6 % | 2 % | 228/232 |
 | 1 | 5 % | 3 % | 1 % | 228/232 |
 | 2 | 6 % | 9 % | 0 % | 226/232 |
-| 3 | 0 % | -15 % | 0 % | 128/1 |
+| 3 | 0 % | -8 % | 0 % | 127/2 |
 
-Stufe 2-3 gegen 0, je Wert: besser in beiden Zeitraeumen 60, schlechter in beiden 55, von 226.
+Stufe 2-3 gegen 0, je Wert: besser in beiden Zeitraeumen 54, schlechter in beiden 55, von 226.
 
-## Pruefttage am 2026-12-01 (nur Information)
+## Pruefttage am 2026-12-31 (nur Information)
 
 | Wert | Tief | RSI | Punkte |
 |---|---|---|---|
-| AXP | 2 | 49 | 2 |
-| BNS | 2 | 33 | 2 |
-| COF | 1 | 35 | 2 |
-| ETN | 4 | 50 | 2 |
-| FANG | 1 | 53 | 2 |
-| GD | 2 | 61 | 2 |
-| ING | 2 | 45 | 2 |
-| INTU | 2 | 32 | 2 |
-| MS | 2 | 44 | 2 |
-| PBR | 3 | 35 | 2 |
-| PLD | 2 | 52 | 2 |
-| PLTR | 2 | 57 | 2 |
-| RIO | 2 | 46 | 2 |
-| SCCO | 8 | 41 | 2 |
-| UBER | 2 | 44 | 2 |
-| XOM | 2 | 44 | 2 |
-| ABNB | 3 | 58 | 1 |
-| AEP | 1 | 53 | 1 |
-| AMD | 3 | 47 | 1 |
-| AMZN | 3 | 54 | 1 |
-| ARM | 3 | 45 | 1 |
-| AZN | 2 | 63 | 1 |
-| BAC | 2 | 41 | 1 |
-| BKNG | 2 | 44 | 1 |
-| BNY | 1 | 55 | 1 |
-| CEG | 2 | 48 | 1 |
-| CRM | 5 | 38 | 1 (Umkehr a) |
-| CSX | 1 | 58 | 1 |
-| CVX | 3 | 49 | 1 |
-| DASH | 1 | 47 | 1 |
-| DHR | 3 | 46 | 1 |
-| DXCM | 1 | 54 | 1 |
-| EMR | 3 | 60 | 1 |
-| GEHC | 1 | 62 | 1 |
-| GFS | 3 | 50 | 1 |
-| GM | 2 | 54 | 1 |
-| HON | 2 | 63 | 1 |
-| LLY | 1 | 53 | 1 |
-| MA | 1 | 60 | 1 |
-| MAR | 2 | 64 | 1 |
-| MCHP | 3 | 50 | 1 |
-| MUFG | 1 | 48 | 1 |
-| NEM | 2 | 46 | 1 |
-| NOW | 1 | 30 | 1 (Umkehr a) |
-| NVO | 1 | 62 | 1 |
-| NVS | 2 | 45 | 1 |
-| ODFL | 7 | 59 | 1 |
-| PCAR | 2 | 59 | 1 |
-| PDD | 1 | 66 | 1 |
-| SCHW | 1 | 52 | 1 |
-| SMFG | 1 | 51 | 1 |
-| SNDK | 4 | 39 | 1 (Umkehr a) |
-| TEAM | 3 | 37 | 1 (Umkehr a) |
-| TM | 2 | 62 | 1 |
-| TMUS | 1 | 59 | 1 |
-| TSLA | 1 | 63 | 1 |
-| TTE | 2 | 53 | 1 |
-| TXN | 3 | 53 | 1 |
-| WFC | 2 | 45 | 1 |
-| AAPL | 1 | 52 | 0 (Umkehr a) |
-| ADSK | 2 | 48 | 0 (Umkehr a) |
-| BABA | 1 | 42 | 0 (Umkehr a) |
-| CDW | 1 | 56 | 0 (Umkehr a) |
-| COST | 2 | 56 | 0 (Umkehr a) |
-| FAST | 1 | 53 | 0 (Umkehr a) |
-| HD | 1 | 62 | 0 (Umkehr a) |
-| IBM | 2 | 56 | 0 (Umkehr a) |
-| LOW | 1 | 69 | 0 (Umkehr a) |
-| LULU | 4 | 48 | 0 (Umkehr a) |
-| MMM | 1 | 63 | 0 (Umkehr a) |
-| VRTX | 1 | 45 | 0 (Umkehr a) |
+| ADSK | 3 | 41 | 2 |
+| CVX | 1 | 60 | 2 |
+| PSX | 4 | 61 | 2 |
+| SHEL | 1 | 65 | 2 |
+| TEAM | 4 | 40 | 2 |
+| XOM | 3 | 58 | 2 |
+| AZN | 1 | 50 | 1 |
+| BHP | 1 | 60 | 1 |
+| BP | 2 | 60 | 1 |
+| CNQ | 3 | 53 | 1 |
+| COF | 2 | 32 | 1 (Umkehr a) |
+| COP | 2 | 59 | 1 |
+| CPRT | 1 | 63 | 1 |
+| CTSH | 1 | 51 | 1 |
+| FANG | 2 | 47 | 1 |
+| MSTR | 4 | 40 | 1 |
+| NEM | 1 | 47 | 1 |
+| RIO | 1 | 55 | 1 |
+| SCCO | 2 | 49 | 1 |
+| TSLA | 1 | 54 | 1 |
+| UBER | 3 | 34 | 1 (Umkehr a) |
+| VLO | 3 | 63 | 1 |
+| XEL | 1 | 47 | 1 |
+| ADBE | 7 | 38 | 0 (Umkehr a) |
+| AMT | 1 | 54 | 0 (Umkehr a) |
+| APP | 2 | 68 | 0 (Umkehr a) |
+| BBVA | 1 | 52 | 0 (Umkehr a) |
+| CB | 2 | 50 | 0 (Umkehr a) |
+| CL | 2 | 40 | 0 (Umkehr a) |
+| CMCSA | 1 | 62 | 0 (Umkehr a) |
+| CSGP | 1 | 46 | 0 (Umkehr a) |
+| CVS | 4 | 43 | 0 (Umkehr a) |
+| DASH | 1 | 50 | 0 (Umkehr a) |
+| DXCM | 1 | 55 | 0 (Umkehr a) |
+| GEHC | 1 | 48 | 0 (Umkehr a) |
+| GOOG | 2 | 47 | 0 (Umkehr a) |
+| GOOGL | 2 | 47 | 0 (Umkehr a) |
+| ING | 2 | 53 | 0 (Umkehr a) |
+| INTU | 1 | 41 | 0 |
+| ISRG | 1 | 54 | 0 (Umkehr a) |
+| KHC | 3 | 46 | 0 (Umkehr a) |
+| LOW | 4 | 37 | 0 |
+| LULU | 6 | 52 | 0 (Umkehr a) |
+| MCD | 1 | 62 | 0 (Umkehr a) |
+| MDLZ | 2 | 39 | 0 (Umkehr a) |
+| MELI | 3 | 48 | 0 (Umkehr a) |
+| MRK | 2 | 45 | 0 (Umkehr a) |
+| NFLX | 1 | 51 | 0 (Umkehr a) |
+| NKE | 2 | 40 | 0 (Umkehr a) |
+| NOW | 1 | 42 | 0 (Umkehr a) |
+| PDD | 1 | 49 | 0 (Umkehr a) |
+| PEP | 2 | 50 | 0 (Umkehr a) |
+| ROST | 4 | 40 | 0 (Umkehr a) |
+| SAN | 1 | 54 | 0 (Umkehr a) |
+| SNY | 1 | 69 | 0 (Umkehr a) |
+| T | 1 | 67 | 0 (Umkehr a) |
+| TMUS | 1 | 55 | 0 (Umkehr a) |
+| TTD | 2 | 48 | 0 (Umkehr a) |
+| TTE | 2 | 57 | 0 (Umkehr a) |
+| UL | 1 | 53 | 0 (Umkehr a) |
+| UNH | 3 | 46 | 0 (Umkehr a) |
+| UPS | 1 | 56 | 0 (Umkehr a) |
+| VRSK | 1 | 59 | 0 (Umkehr a) |
+| VZ | 1 | 70 | 0 (Umkehr a) |

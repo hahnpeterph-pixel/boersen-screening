@@ -1,6 +1,6 @@
 # Marktstimmung
 
-Stand Abruf: 01.01.2027 13:33 UTC
+Stand Abruf: 02.01.2027 06:14 UTC
 
 **Stimmung: VIX 17,7 (normal, 5T +2,0, 31.12.) · DAX-Schwankung gemessen 13,8 (normal, 5T -4,1, 30.12.) · Fear & Greed 41 (Angst, Vortag 0, 01.01.)**
 
